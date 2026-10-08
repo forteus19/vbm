@@ -135,14 +135,6 @@ CLASS com/boehmod/blockfront/unnamed/BF_677 com/boehmod/blockfront/game/Abstract
 		ARG 1 manager
 		ARG 2 player
 		ARG 3 message
-	METHOD method_2616 onPlayerMatchFinished (Lcom/boehmod/blockfront/unnamed/BF_445;ZLjava/util/UUID;Lnet/minecraft/network/chat/Component;Z)V
-		ARG 1 manager
-		ARG 2 awardAchievement
-		ARG 3 uuid
-		ARG 4 subtitle
-		ARG 5 victory
-	METHOD method_2617 (Lcom/boehmod/blockfront/unnamed/BF_445;ZLnet/minecraft/network/chat/Component;Ljava/util/UUID;Ljava/lang/Boolean;)V
-		ARG 4 uuid
 	METHOD method_2618 setMapInstance (Lcom/boehmod/blockfront/unnamed/BF_457;)V
 		ARG 1 mapInstance
 	METHOD method_2619 createGameClient (Lcom/boehmod/blockfront/unnamed/BF_606;)Lcom/boehmod/blockfront/unnamed/BF_679;
