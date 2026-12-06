@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/oB com/boehmod/blockfront/client/sound/GunSoundLayerPlayer
+	FIELD PM minVolume F
+	FIELD PN suppressedVolumeFactor F
+	FIELD PO suppressedPitchFactor F
+	FIELD PP closeRangeLimit F
+	METHOD a playGunSounds (Lcom/boehmod/blockfront/oD;)V
+	METHOD a applyCutoffMode (Lcom/boehmod/blockfront/oD;Lcom/boehmod/blockfront/oE$d;Lcom/boehmod/blockfront/oN;I)V
+	METHOD a playGunLayer (Lcom/boehmod/blockfront/oD;Lcom/boehmod/blockfront/oE;)V
+	METHOD a stopOrFadeSound (Lcom/boehmod/blockfront/oD;Lnet/minecraft/client/resources/sounds/SoundInstance;)V
+	METHOD a scheduleDelayedSoundStop (Lnet/minecraft/client/resources/sounds/SoundInstance;IJ)V
+	METHOD b playEjectSound (Lcom/boehmod/blockfront/oD;)V
+	METHOD c computeLowpassFactor (Lcom/boehmod/blockfront/oD;)F

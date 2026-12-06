@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1601 com/boehmod/blockfront/client/sound/instance/FlagpoleHoistSoundInstance
+CLASS com/boehmod/blockfront/oK com/boehmod/blockfront/client/sound/instance/FlagpoleHoistSoundInstance
+	FIELD b flag Lcom/boehmod/blockfront/mK;

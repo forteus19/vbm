@@ -1,18 +1,30 @@
-CLASS com/boehmod/blockfront/unnamed/BF_425 com/boehmod/blockfront/client/world/ShakeManager
-	FIELD field_1877 ACTIVE_SHAKES Ljava/util/List;
-	METHOD method_1479 getDelta (F)Lorg/joml/Vector3f;
+CLASS com/boehmod/blockfront/nB com/boehmod/blockfront/client/world/ShakeManager
+	FIELD Ot field_9417 F
+	FIELD Ou field_9418 F
+	FIELD Ov tickCounter F
+	FIELD Ow lastSampleTime F
+	FIELD bH field_9416 D
+	FIELD bv ACTIVE_SHAKES Ljava/util/List;
+	FIELD p deltaVector Lorg/joml/Vector3f;
+	FIELD q accumulatedShake Lorg/joml/Vector3f;
+	FIELD r smoothedShake Lorg/joml/Vector3f;
+	METHOD a getDelta (F)Lorg/joml/Vector3f;
 		ARG 0 t
-	METHOD method_1482 applyShake (Lcom/boehmod/blockfront/unnamed/BF_426;)V
-		ARG 0 applier
-	METHOD method_1483 applyShake (Lcom/boehmod/blockfront/unnamed/BF_427;)V
+	METHOD a applyShake (Lcom/boehmod/blockfront/Jr;)V
 		ARG 0 data
-	METHOD method_1484 applyShake (Lcom/boehmod/blockfront/unnamed/BF_427;F)V
+	METHOD a applyShake (Lcom/boehmod/blockfront/Jr;F)V
 		ARG 0 data
 		ARG 1 amplitude
-	METHOD method_1485 applyShake (Lcom/boehmod/blockfront/unnamed/BF_427;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/Vec3;F)V
+	METHOD a applyShake (Lcom/boehmod/blockfront/Jr;FZ)V
+	METHOD a applyShake (Lcom/boehmod/blockfront/Jr;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/Vec3;F)V
 		ARG 0 data
 		ARG 1 player
 		ARG 2 center
 		ARG 3 radius
-	METHOD method_1486 applyInstruction (Ljava/lang/String;)V
+	METHOD a applyShake (Lcom/boehmod/blockfront/nC;)V
+		ARG 0 applier
+	METHOD a orientShakeTowards (Lcom/boehmod/blockfront/nC;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD b applyPositionedInstruction (Ljava/lang/String;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD gq tick ()V
+	METHOD u applyInstruction (Ljava/lang/String;)V
 		ARG 0 instr

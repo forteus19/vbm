@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1172 com/boehmod/blockfront/common/block/BarrelBlock
+CLASS com/boehmod/blockfront/tj com/boehmod/blockfront/common/block/BarrelBlock
+	FIELD a SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;
+	METHOD a onShotClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)V
+	METHOD dS showParticle ()Z

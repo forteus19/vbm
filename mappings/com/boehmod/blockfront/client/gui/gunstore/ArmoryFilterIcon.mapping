@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/ql com/boehmod/blockfront/client/gui/gunstore/ArmoryFilterIcon
+	FIELD SP clickPitch F
+	FIELD SQ clickVolume F
+	FIELD W enabled Z
+	FIELD aq iconTexture Lcom/boehmod/blockfront/pT;
+	FIELD cd color Lcom/boehmod/blockfront/qM;
+	FIELD ce hoverColor Lcom/boehmod/blockfront/qM;
+	FIELD cf iconColor Lcom/boehmod/blockfront/qM;
+	FIELD cg iconHoverColor Lcom/boehmod/blockfront/qM;
+	METHOD D isEnabled ()Z
+	METHOD a clickSoundParams (FF)Lcom/boehmod/blockfront/ql;
+	METHOD a colorsRaw (II)Lcom/boehmod/blockfront/ql;
+	METHOD a colors (Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/ql;
+	METHOD a setEnabled (Z)Lcom/boehmod/blockfront/ql;
+	METHOD ar method_11987 ()V
+	METHOD as method_11994 ()V
+	METHOD b iconColors (Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/ql;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD d method_11995 (Ljava/lang/Runnable;Lcom/boehmod/blockfront/qB;)V
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V
+	METHOD p updateColors (Z)V

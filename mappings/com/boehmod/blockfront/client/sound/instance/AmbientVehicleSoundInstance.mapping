@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/oT com/boehmod/blockfront/client/sound/instance/AmbientVehicleSoundInstance
+	FIELD Qd baseVolume F
+	FIELD Qe fadeProgress F
+	FIELD a path Lcom/boehmod/blockfront/AD;
+	FIELD fx reverseFade Z
+	FIELD fy oneShot Z
+	METHOD a createOneShot (Lcom/boehmod/blockfront/AD;Lnet/minecraft/sounds/SoundEvent;F)Lcom/boehmod/blockfront/oT;
+	METHOD r setPitch (F)V
+	METHOD s setVolume (F)V

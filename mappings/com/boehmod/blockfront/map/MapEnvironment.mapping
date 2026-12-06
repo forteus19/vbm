@@ -1,125 +1,120 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1182 com/boehmod/blockfront/map/MapEnvironment
-	FIELD field_6725 DEFAULT_NAME Ljava/lang/String;
-	FIELD field_6727 name Ljava/lang/String;
-	FIELD field_6729 shader Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_6732 hasWaterColor Z
-	FIELD field_6735 disableClouds Z
-	FIELD field_6736 disableSky Z
-	FIELD field_6737 nearFogDensity F
-	FIELD field_6738 farFogDensity F
-	FIELD field_6739 skyColor I
-	FIELD field_6740 waterColor I
-	FIELD field_6741 fogColor I
-	FIELD field_6742 lightColor I
-	FIELD field_6820 command Lcom/boehmod/blockfront/unnamed/BF_462;
-	FIELD field_7536 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_8364 usedMapEffectTemplates Ljava/util/Map;
-	FIELD field_8365 time I
-	FIELD field_8366 renderingMapEffects Lit/unimi/dsi/fastutil/objects/Reference2ObjectMap;
-	FIELD field_8367 usedMapEffects Ljava/util/List;
-	FIELD field_8371 baseMapEffects Ljava/util/List;
-	FIELD field_8372 mapEffectTemplates Ljava/util/List;
-	FIELD field_8373 fogDensityAmount F
-	FIELD field_8374 skyColorAmount F
-	FIELD field_8375 fogColorAmount F
-	FIELD field_8376 lightColorAmount F
-	METHOD <init> (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD <init> (Ljava/lang/String;)V
-		ARG 1 name
-	METHOD method_5661 setTime (I)Lcom/boehmod/blockfront/unnamed/BF_1182;
+CLASS com/boehmod/blockfront/Dm com/boehmod/blockfront/map/MapEnvironment
+	FIELD KU skyColor_2 I
+	FIELD KV skyColor I
+	FIELD KW waterColor I
+	FIELD KX fogColor I
+	FIELD KY lightColor I
+	FIELD aW usedMapEffectTemplates Ljava/util/Map;
+	FIELD aaO nearFogDensity F
+	FIELD aaP farFogDensity F
+	FIELD abA darkness F
+	FIELD abB sniperGlintVisibility F
+	FIELD abw fogDensityAmount F
+	FIELD abx skyColorAmount F
+	FIELD aby fogColorAmount F
+	FIELD abz lightColorAmount F
+	FIELD au CODEC Lcom/mojang/serialization/Codec;
+	FIELD dH time I
+	FIELD ec baseMapEffects Ljava/util/List;
+	FIELD ed mapEffectTemplates Ljava/util/List;
+	FIELD ee usedMapEffects Ljava/util/List;
+	FIELD fc botViewDistance D
+	FIELD gM shader Lnet/minecraft/resources/ResourceLocation;
+	FIELD gi DEFAULT_NAME Ljava/lang/String;
+	FIELD gj name Ljava/lang/String;
+	FIELD jW disableSky Z
+	FIELD jX disableClouds Z
+	FIELD lj hasWaterColor Z
+	FIELD n command Lcom/boehmod/blockfront/sX;
+	METHOD J setDarkness (F)V
+	METHOD J mapEffectUsesTemplate (Ljava/util/UUID;)Z
+		ARG 1 uuid
+	METHOD K setSniperGlintVisibility (F)V
+	METHOD Y getShader ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD a updatePathedEffects (FLjava/util/function/Consumer;)V
+	METHOD a setTime (I)Lcom/boehmod/blockfront/Dm;
 		ARG 1 time
-	METHOD method_5664 updateGame (Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_445;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+	METHOD a addMapEffectTemplate (Lcom/boehmod/blockfront/tg;)V
+		ARG 1 template
+	METHOD a lambda_removeTemplateEffects (Lcom/boehmod/blockfront/tg;Ljava/util/Map$Entry;)Z
+	METHOD a updateGame (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
 		ARG 1 game
 		ARG 2 manager
 		ARG 3 level
 		ARG 4 players
-	METHOD method_5668 update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;F)V
-	METHOD method_5672 setShader (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_1182;
-		ARG 1 shader
-	METHOD method_5673 render (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;FF)V
-		ARG 1 event
-		ARG 2 minecraft
-		ARG 3 manager
-		ARG 4 player
-		ARG 5 level
-		ARG 6 blockDispatcher
-		ARG 7 buffer
-		ARG 8 poseStack
-		ARG 9 graphics
-		ARG 10 font
-		ARG 11 camera
-		ARG 12 renderTime
-		ARG 13 delta
-	METHOD method_5674 renderDebug (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;F)V
-		ARG 1 event
-		ARG 2 minecraft
-		ARG 3 player
-		ARG 4 level
-		ARG 5 buffer
-		ARG 6 poseStack
-		ARG 7 graphics
-		ARG 8 font
-		ARG 9 camera
-		ARG 10 delta
-	METHOD method_5677 getTime ()I
-	METHOD method_5678 getSkyColor ()I
-	METHOD method_5679 getWaterColor ()I
-	METHOD method_5680 getFogColor ()I
-	METHOD method_5681 getLightColor ()I
-	METHOD method_5682 getNearFogDensity ()F
-	METHOD method_5683 getFarFogDensity ()F
-	METHOD method_5699 hasWaterColor ()Z
-	METHOD method_5702 getDisableClouds ()Z
-	METHOD method_5704 getDisableSky ()Z
-	METHOD method_5710 getShader ()Lnet/minecraft/resources/ResourceLocation;
-	METHOD method_5754 getCommand ()Lcom/boehmod/blockfront/unnamed/BF_462;
-	METHOD method_5873 onReload ()V
-	METHOD method_6762 write (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD method_7791 reInit (Lnet/minecraft/client/Minecraft;)V
-		ARG 1 minecraft
-	METHOD method_7792 setCustomWaterColor (I)V
-		ARG 1 color
-	METHOD method_7793 setDisableClouds (Z)V
-		ARG 1 disableClouds
-	METHOD method_7794 setDisableSky (Z)V
-		ARG 1 disableSky
-	METHOD method_7795 addMapEffectTemplate (Lcom/boehmod/blockfront/unnamed/BF_1353;)V
-		ARG 1 template
-	METHOD method_7805 getUsedMapEffectTemplate (Ljava/util/UUID;)Lcom/boehmod/blockfront/unnamed/BF_1353;
+	METHOD a lambda_makeCodec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD a createFromCodec (Ljava/lang/String;Ljava/util/List;Ljava/util/List;)Lcom/boehmod/blockfront/Dm;
+	METHOD a lambda_effectHasTemplateKey (Ljava/util/Map$Entry;Lcom/boehmod/blockfront/zo;)Z
+	METHOD a getUsedMapEffectTemplate (Ljava/util/UUID;)Lcom/boehmod/blockfront/tg;
 		ARG 1 uuid
-	METHOD method_7808 reset (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
-	METHOD method_7810 getSkyColorAmount ()F
-	METHOD method_7811 getFogColorAmount ()F
-	METHOD method_7812 getLightColorAmount ()F
-	METHOD method_7814 getFogDensityAmount ()F
-	METHOD method_7815 getUsedMapEffects ()Ljava/util/List;
-	METHOD method_7819 getMapEffectTemplates ()Ljava/util/List;
-	METHOD method_7820 getBaseMapEffects ()Ljava/util/List;
-	METHOD method_7821 setFogDensity (FFF)V
+	METHOD a getUsedMapEffectTemplate_2 (Ljava/util/UUID;)Lcom/boehmod/blockfront/zo;
+	METHOD a setShader (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Dm;
+		ARG 1 shader
+	METHOD aL setDisableClouds (Z)V
+		ARG 1 disableClouds
+	METHOD aM setDisableSky (Z)V
+		ARG 1 disableSky
+	METHOD aS getBotViewDistance ()D
+	METHOD am setCustomWaterColor (I)V
+		ARG 1 color
+	METHOD b setFogDensity (FFF)V
 		ARG 1 near
 		ARG 2 far
 		ARG 3 amount
-	METHOD method_7822 setSkyColor (IF)V
+	METHOD b removeMapEffectTemplate (Lcom/boehmod/blockfront/tg;)V
+	METHOD b updateGame_2 (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+	METHOD b addMapEffect (Lcom/boehmod/blockfront/zo;)V
+	METHOD bV getUsedMapEffects ()Ljava/util/List;
+	METHOD bW getMapEffectTemplates ()Ljava/util/List;
+	METHOD bX getBaseMapEffects ()Ljava/util/List;
+	METHOD c setSkyColor (IF)V
 		ARG 1 color
 		ARG 2 amount
-	METHOD method_7825 removeMapEffect (Lcom/boehmod/blockfront/unnamed/BF_1391;)V
-		ARG 1 mapEffect
-	METHOD method_7826 affectsSkyColor ()Z
-	METHOD method_7827 affectsFogColor ()Z
-	METHOD method_7828 affectsLightColor ()Z
-	METHOD method_7830 affectsFogDensity ()Z
-	METHOD method_7831 setFogColor (IF)V
+	METHOD c instantiateMapEffectTemplates (Lcom/boehmod/blockfront/sK;)V
+	METHOD c removeMapEffect (Lcom/boehmod/blockfront/zo;)V
+	METHOD cF getTime ()I
+	METHOD d setFogColor (IF)V
 		ARG 1 color
 		ARG 2 amount
-	METHOD method_7835 resetSkyColor ()V
-	METHOD method_7836 resetFogColor ()V
-	METHOD method_7837 resetLightColor ()V
-	METHOD method_7839 resetFogDensity ()V
-	METHOD method_7840 setLightColor (IF)V
+	METHOD d replaceMapEffect (Lcom/boehmod/blockfront/zo;)V
+	METHOD dS getSkyColorAmount ()F
+	METHOD dT getFogColorAmount ()F
+	METHOD dU getLightColorAmount ()F
+	METHOD dV getDarkness ()F
+	METHOD dW getSniperGlintVisibility ()F
+	METHOD dX getFogDensityAmount ()F
+	METHOD dY getNearFogDensity ()F
+	METHOD dZ getFarFogDensity ()F
+	METHOD e setLightColor (IF)V
 		ARG 1 color
 		ARG 2 amount
-	METHOD method_7843 mapEffectUsesTemplate (Ljava/util/UUID;)Z
-		ARG 1 uuid
-	METHOD method_7844 getUsedMapEffectTemplates ()Ljava/util/Map;
+	METHOD e lambda_hasSameTemplateId (Lcom/boehmod/blockfront/zo;)Z
+	METHOD eU getId ()I
+	METHOD eV getSkyColor ()I
+	METHOD eW getWaterColor ()I
+	METHOD eX getFogColor ()I
+	METHOD eY getLightColor ()I
+	METHOD hk affectsSkyColor ()Z
+	METHOD hl hasWaterColor ()Z
+	METHOD hm affectsFogColor ()Z
+	METHOD hn affectsLightColor ()Z
+	METHOD ho hasDarkness ()Z
+	METHOD hp getDisableClouds ()Z
+	METHOD hq affectsFogDensity ()Z
+	METHOD hr getDisableSky ()Z
+	METHOD jL onReload ()V
+	METHOD kZ resetUsedMapEffects ()V
+	METHOD la rebuildRenderingMapEffects ()V
+	METHOD lb resetSkyColor ()V
+	METHOD lc resetFogColor ()V
+	METHOD ld resetLightColor ()V
+	METHOD le resetDarkness ()V
+	METHOD lf resetSniperGlintVisibility ()V
+	METHOD lg resetFogDensity ()V
+	METHOD m setMapEffectEnabled (Ljava/lang/String;Z)V
+	METHOD r getUsedMapEffectTemplates ()Ljava/util/Map;
+	METHOD <init> (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 name
+	METHOD write (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 buf

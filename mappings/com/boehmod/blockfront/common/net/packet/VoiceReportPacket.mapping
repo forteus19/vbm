@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/IH com/boehmod/blockfront/common/net/packet/VoiceReportPacket
+	FIELD QA MAX_REASON_LENGTH I
+	FIELD aI reportedPlayerId Ljava/util/UUID;
+	FIELD bu TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD by STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD jB reason Ljava/lang/String;
+	METHOD F getAH ()Ljava/util/UUID;
+	METHOD P getIQ ()Ljava/lang/String;
+	METHOD a handleServer (Lcom/boehmod/blockfront/IH;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V

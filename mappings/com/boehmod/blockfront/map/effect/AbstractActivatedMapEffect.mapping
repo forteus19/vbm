@@ -1,22 +1,27 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1389 com/boehmod/blockfront/map/effect/AbstractActivatedMapEffect
-	FIELD field_8239 isActivated Z
-	FIELD field_8240 activationDistance F
-	FIELD field_8243 checkTimer I
-	METHOD method_7563 onActivated (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+CLASS com/boehmod/blockfront/cr com/boehmod/blockfront/map/effect/AbstractActivatedMapEffect
+	FIELD aF isActivated Z
+	FIELD eD field_8241 I
+	FIELD eE field_8242 I
+	FIELD eF checkTimer I
+	METHOD S isActivated ()Z
+	METHOD a renderDebugRing (Lnet/minecraft/client/Camera;Lcom/mojang/blaze3d/vertex/PoseStack;ILnet/minecraft/core/Direction$Axis;)V
+	METHOD a onActivated (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
 		ARG 1 minecraft
 		ARG 2 manager
 		ARG 3 game
 		ARG 4 player
 		ARG 5 level
-	METHOD method_7564 onDeactivated (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	METHOD a renderDebug (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;Z)V
+	METHOD b onDeactivated (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
 		ARG 1 minecraft
 		ARG 2 manager
 		ARG 3 game
 		ARG 4 player
 		ARG 5 level
-	METHOD method_7565 isWithinActivationDistance (Lnet/minecraft/client/player/LocalPlayer;)Z
-		ARG 1 player
-	METHOD method_8156 updateClientActive (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD b updateClientActive (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
 		ARG 1 minecraft
 		ARG 2 manager
 		ARG 3 randomSource
@@ -24,3 +29,7 @@ CLASS com/boehmod/blockfront/unnamed/BF_1389 com/boehmod/blockfront/map/effect/A
 		ARG 5 player
 		ARG 6 level
 		ARG 7 renderTime
+	METHOD c isWithinActivationDistance (Lnet/minecraft/client/player/LocalPlayer;)Z
+		ARG 1 player
+	CLASS 1 1
+		FIELD p field_8244 [I

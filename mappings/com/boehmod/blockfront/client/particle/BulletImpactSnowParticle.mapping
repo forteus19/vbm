@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/ko com/boehmod/blockfront/client/particle/BulletImpactSnowParticle
+	FIELD Lt field_6998 F
+	FIELD Lu field_6999 F
+	FIELD Lv field_7000 F
+	FIELD uf field_7001 I
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	CLASS a Provider
+		FIELD b sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

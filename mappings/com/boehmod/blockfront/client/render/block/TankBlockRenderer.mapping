@@ -1,1 +1,26 @@
-CLASS com/boehmod/blockfront/unnamed/BF_362 com/boehmod/blockfront/client/render/block/TankBlockRenderer
+CLASS com/boehmod/blockfront/mj com/boehmod/blockfront/client/render/block/TankBlockRenderer
+	FIELD a steeredBones Lit/unimi/dsi/fastutil/objects/ReferenceSet;
+	FIELD a BODY_ROTATION Lnet/minecraft/world/level/block/state/properties/IntegerProperty;
+	FIELD b HEAD_ROTATION Lnet/minecraft/world/level/block/state/properties/IntegerProperty;
+	FIELD we field_1767 I
+	FIELD wf field_7918 I
+	FIELD wg cullingInflate I
+	METHOD a method_1281 (FFZLsoftware/bernie/geckolib/cache/object/GeoBone;)V
+	METHOD a cullingInflate (I)Lcom/boehmod/blockfront/mj;
+	METHOD a getInstanceId (Lcom/boehmod/blockfront/uQ;)J
+	METHOD a getRenderBoundingBox (Lcom/boehmod/blockfront/uQ;)Lnet/minecraft/world/phys/AABB;
+	METHOD a shouldAnimate (Lcom/boehmod/blockfront/uQ;)Z
+	METHOD a renderMuzzleFlash (Lcom/boehmod/blockfront/uQ;Lcom/boehmod/blockfront/wU;Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/client/renderer/MultiBufferSource;IF)Z
+	METHOD a shouldRender (Lcom/boehmod/blockfront/uQ;Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD a method_1287 (Lcom/boehmod/blockfront/xb;Lcom/boehmod/blockfront/wU;FLsoftware/bernie/geckolib/cache/object/GeoBone;)V
+	METHOD a preRender (Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/boehmod/blockfront/uQ;Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;Lnet/minecraft/client/renderer/MultiBufferSource;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)V
+	METHOD a renderRecursively (Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/boehmod/blockfront/uQ;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/client/renderer/RenderType;Lnet/minecraft/client/renderer/MultiBufferSource;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)V
+	METHOD a drawMuzzleFlashQuad (Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/uQ;Lnet/minecraft/client/renderer/MultiBufferSource;FI)V
+	METHOD a shouldAnimate (Lnet/minecraft/world/level/block/entity/BlockEntity;)Z
+	METHOD a applySteerAngle (Lsoftware/bernie/geckolib/cache/object/GeoBone;FFZ)V
+	METHOD a applyTurretRotation (Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/wU;F)V
+	METHOD a applyBarrelRecoil (Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/wU;IF)V
+	METHOD a applyWheelRotation (Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/xb;IF)V
+	METHOD a applyBoneTransforms (Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/xb;Lcom/boehmod/blockfront/wU;F)V
+	METHOD b shouldRenderOffScreen (Lcom/boehmod/blockfront/uQ;)Z
+	METHOD b extractPartName (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;

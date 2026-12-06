@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/zW com/boehmod/blockfront/map/effect/MusicMapEffect
+	FIELD ey musicSet Ljava/lang/String;
+	FIELD gr MUSIC_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD s codec Lcom/mojang/serialization/MapCodec;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD U lambda_setMusicSet (Ljava/lang/String;)V
+	METHOD a lambda_codecGetMusicSet (Lcom/boehmod/blockfront/zW;)Ljava/lang/String;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD ay lambda_getMusicSet ()Ljava/lang/String;
+	METHOD b applyToAsset (Lcom/boehmod/blockfront/Dl;)V
+	METHOD c lambda_makeCodec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD jL resetEnabledState ()V

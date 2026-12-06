@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/iH com/boehmod/blockfront/client/screen/prompt/text/FriendAddIntroScreen
+	FIELD b PROMPT_CONFIG Lcom/boehmod/blockfront/iC$b;
+	FIELD mS ADD_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mT ADD_PAR1_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mU ADD_PAR2_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mV EMPTY_FRIEND_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a onSubmit (Ljava/lang/String;Lcom/boehmod/blockfront/iC$a;)V

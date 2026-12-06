@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/KT com/boehmod/blockfront/util/TextSanitizer
+	METHOD L sanitize (Ljava/lang/String;)Ljava/lang/String;

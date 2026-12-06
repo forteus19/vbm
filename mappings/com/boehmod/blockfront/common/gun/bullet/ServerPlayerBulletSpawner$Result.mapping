@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/Fs$a com/boehmod/blockfront/common/gun/bullet/ServerPlayerBulletSpawner$Result
+	FIELD eC entityHits Ljava/util/List;
+	FIELD eD blockHits Ljava/util/List;
+	FIELD lX concluded Z
+	METHOD cb getEntityHits ()Ljava/util/List;
+	METHOD cc getBlockHits ()Ljava/util/List;
+	METHOD if concluded ()Z

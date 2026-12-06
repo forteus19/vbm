@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/lz com/boehmod/blockfront/client/render/FlashAfterimageRenderer
+	FIELD I captureIntervalMs J
+	FIELD J afterimageDurationMs J
+	FIELD K afterimageUntilMs J
+	FIELD L lastCaptureMs J
+	FIELD a captureTarget Lcom/mojang/blaze3d/pipeline/RenderTarget;
+	FIELD d flashGrenadeIds Lit/unimi/dsi/fastutil/ints/IntSet;
+	FIELD eq isLastFrameFlashActive Z
+	FIELD er isAfterimageVisible Z
+	FIELD es FLASH_AFTERIMAGE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a captureFrame (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;J)V
+	METHOD a updateAfterimage (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Z)V
+	METHOD a onFlashGrenadeJoinLevel (Lnet/neoforged/neoforge/event/entity/EntityJoinLevelEvent;)V
+	METHOD a onFlashGrenadeLeaveLevel (Lnet/neoforged/neoforge/event/entity/EntityLeaveLevelEvent;)V
+	METHOD bK isAfterimageVisible ()Z
+	CLASS a Texture

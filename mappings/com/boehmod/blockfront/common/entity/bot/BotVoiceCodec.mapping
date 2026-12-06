@@ -1,2 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1260 com/boehmod/blockfront/common/entity/bot/BotVoiceCodec
-	FIELD field_7412 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Be com/boehmod/blockfront/common/entity/bot/BotVoiceCodec
+	FIELD O CODEC Lcom/mojang/serialization/Codec;
+	FIELD eC key Ljava/lang/String;
+	FIELD gY goSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD gZ grenadeSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD ha hurtSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hb reloadingSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hc spottedSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hd tauntSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD he introSound Lnet/minecraft/resources/ResourceLocation;
+	METHOD C getKey ()Ljava/lang/String;
+	METHOD Q getGoSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD R getGrenadeSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD S getHurtSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD T getReloadingSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD U getSpottedSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD V getTauntSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD W getIntroSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_6467 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

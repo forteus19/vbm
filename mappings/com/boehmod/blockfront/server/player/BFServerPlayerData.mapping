@@ -1,11 +1,21 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1117 com/boehmod/blockfront/server/player/BFServerPlayerData
-	FIELD field_6271 afkTracker Lcom/boehmod/blockfront/unnamed/BF_1083;
-	FIELD field_6857 suspiciousShotManager Lcom/boehmod/blockfront/unnamed/BF_1197;
-	FIELD field_7345 inDiscordVc Z
-	FIELD field_8754 grenadeState Lcom/boehmod/blockfront/unnamed/BF_1467;
-	METHOD method_5456 getAfkTracker ()Lcom/boehmod/blockfront/unnamed/BF_1083;
-	METHOD method_5813 getSuspiciousShotManager ()Lcom/boehmod/blockfront/unnamed/BF_1197;
-	METHOD method_6192 setInDiscordVc (Z)V
+CLASS com/boehmod/blockfront/KO com/boehmod/blockfront/server/player/BFServerPlayerData
+	FIELD a afkTracker Lcom/boehmod/blockfront/KK;
+	FIELD a cutscene Lcom/boehmod/blockfront/KL;
+	FIELD a grenadeState Lcom/boehmod/blockfront/KN;
+	FIELD a suspiciousShotManager Lcom/boehmod/blockfront/Ku;
+	FIELD a gunCooldowns Lcom/boehmod/blockfront/Kv;
+	FIELD a bulletValidationCache Lcom/boehmod/blockfront/Ky;
+	FIELD oX inDiscordVc Z
+	METHOD a getAfkTracker ()Lcom/boehmod/blockfront/KK;
+	METHOD a getCutscene ()Lcom/boehmod/blockfront/KL;
+	METHOD a createBackpackManager ()Lcom/boehmod/blockfront/KM;
+	METHOD a getGrenadeState ()Lcom/boehmod/blockfront/KN;
+	METHOD a getSuspiciousShotManager ()Lcom/boehmod/blockfront/Ku;
+	METHOD a getGunCooldowns ()Lcom/boehmod/blockfront/Kv;
+	METHOD a getBulletValidationCache ()Lcom/boehmod/blockfront/Ky;
+	METHOD a createFlamethrowerState ()Lcom/boehmod/blockfront/common/player/a;
+	METHOD a tick (Lcom/boehmod/blockfront/Kg;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yk;)V
+	METHOD a tick (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/yk;)V
+	METHOD aZ setInDiscordVc (Z)V
 		ARG 1 inDiscordVc
-	METHOD method_6193 isInDiscordVc ()Z
-	METHOD method_8155 getGrenadeState ()Lcom/boehmod/blockfront/unnamed/BF_1467;
+	METHOD kr isInDiscordVc ()Z

@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1351 com/boehmod/blockfront/assets/impl/TemplateAssetFactory
+CLASS com/boehmod/blockfront/tc com/boehmod/blockfront/assets/impl/TemplateAssetFactory
+	METHOD a getCodec (Lcom/boehmod/blockfront/sw;)Lcom/mojang/serialization/Codec;
+	METHOD a create (ZLcom/boehmod/blockfront/sw;Ljava/lang/String;Ljava/lang/String;)Lcom/boehmod/blockfront/sR;
+	METHOD a create (ZLcom/boehmod/blockfront/sw;Ljava/lang/String;Ljava/lang/String;)Lcom/boehmod/blockfront/tf;

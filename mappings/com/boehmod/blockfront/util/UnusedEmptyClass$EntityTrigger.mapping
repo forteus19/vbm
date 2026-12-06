@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/yf$b com/boehmod/blockfront/util/UnusedEmptyClass$EntityTrigger
+	FIELD i entity Lnet/minecraft/world/entity/LivingEntity;
+	METHOD b method_2576 ()Lcom/boehmod/blockfront/EX;
+	METHOD b method_2577 ()Lnet/minecraft/world/item/ItemStack;
+	METHOD g getEntity ()Lnet/minecraft/world/entity/LivingEntity;

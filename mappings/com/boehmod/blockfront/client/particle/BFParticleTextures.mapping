@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/jA com/boehmod/blockfront/client/particle/BFParticleTextures
+	METHOD a textures ([Ljava/lang/String;)[Lnet/minecraft/resources/ResourceLocation;

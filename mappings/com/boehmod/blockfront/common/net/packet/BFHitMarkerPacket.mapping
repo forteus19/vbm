@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1033 com/boehmod/blockfront/common/net/packet/BFHitMarkerPacket
+CLASS com/boehmod/blockfront/IK com/boehmod/blockfront/common/net/packet/BFHitMarkerPacket
+	FIELD bB STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD bx TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD nI isKill Z
+	METHOD a handle (Lcom/boehmod/blockfront/IK;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD jx isKill ()Z

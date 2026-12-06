@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/yf$c com/boehmod/blockfront/util/UnusedEmptyClass$Snapshot
+	FIELD j entity Lnet/minecraft/world/entity/LivingEntity;
+	METHOD g getJ ()Lnet/minecraft/world/entity/LivingEntity;

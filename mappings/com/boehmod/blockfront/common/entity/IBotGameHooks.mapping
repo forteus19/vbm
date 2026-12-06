@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/AE com/boehmod/blockfront/common/entity/IBotGameHooks
+	METHOD a findNearestBot (Lcom/boehmod/blockfront/vP;)Lnet/minecraft/world/entity/LivingEntity;
+	METHOD a onBotDeath (Lcom/boehmod/blockfront/vP;)V
+	METHOD a canBotTakeDamage (Lcom/boehmod/blockfront/vP;Lnet/minecraft/world/damagesource/DamageSource;F)Z
+	METHOD a canAttackEntity (Lcom/boehmod/blockfront/vP;Lnet/minecraft/world/entity/LivingEntity;)Z
+	METHOD a onProjectileImpact (Lcom/boehmod/blockfront/vP;Lnet/minecraft/world/phys/Vec3;)V

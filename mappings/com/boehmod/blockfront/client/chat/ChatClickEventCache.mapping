@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/U com/boehmod/blockfront/client/chat/ChatClickEventCache
+	FIELD a entries Lit/unimi/dsi/fastutil/objects/Object2ObjectLinkedOpenHashMap;
+	FIELD aq MAX_ENTRIES I
+	METHOD a getEntry (Ljava/util/UUID;)Lcom/boehmod/blockfront/U$a;
+	METHOD a getRecentEntries (Ljava/util/UUID;)Ljava/util/List;
+	METHOD a findTargetComponent (Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/Component;
+	METHOD b record (Lnet/minecraft/network/chat/Component;)V
+	METHOD d hasRecentEntries (Ljava/util/UUID;)Z
+	METHOD q clear ()V
+	CLASS a Entry
+		FIELD H messageText Ljava/lang/String;
+		FIELD b messageId Ljava/util/UUID;
+		FIELD c senderId Ljava/util/UUID;
+		FIELD l timestamp J
+		METHOD a isExpired (J)Z
+		METHOD b timestamp ()J
+		METHOD d messageId ()Ljava/util/UUID;
+		METHOD e senderId ()Ljava/util/UUID;
+		METHOD p messageText ()Ljava/lang/String;

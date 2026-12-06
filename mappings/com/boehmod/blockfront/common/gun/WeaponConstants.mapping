@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/Ey com/boehmod/blockfront/common/gun/WeaponConstants
+	FIELD acA field_9385 F
+	FIELD acB field_9386 F
+	FIELD acC field_9387 F
+	FIELD acD field_9388 F
+	FIELD acE field_9389 F
+	FIELD acF field_9390 F
+	FIELD acy field_9383 F
+	FIELD acz field_9384 F

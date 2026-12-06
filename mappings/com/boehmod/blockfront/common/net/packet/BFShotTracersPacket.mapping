@@ -1,1 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1650 com/boehmod/blockfront/common/net/packet/BFShotTracersPacket
+CLASS com/boehmod/blockfront/HK com/boehmod/blockfront/common/net/packet/BFShotTracersPacket
+	FIELD PC entityId I
+	FIELD aA STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD ax TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bo rayOrigin Lnet/minecraft/world/phys/Vec3;
+	FIELD bp muzzlePos Lnet/minecraft/world/phys/Vec3;
+	FIELD eZ targets Ljava/util/List;
+	FIELD g gunItem Lnet/minecraft/core/Holder;
+	METHOD a readTargets (Lnet/minecraft/network/RegistryFriendlyByteBuf;)Ljava/util/List;
+	METHOD af getRayOrigin ()Lnet/minecraft/world/phys/Vec3;
+	METHOD ag getMuzzlePos ()Lnet/minecraft/world/phys/Vec3;
+	METHOD c gunItem ()Lnet/minecraft/core/Holder;
+	METHOD cy targets ()Ljava/util/List;
+	METHOD fs getEntityId ()I
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

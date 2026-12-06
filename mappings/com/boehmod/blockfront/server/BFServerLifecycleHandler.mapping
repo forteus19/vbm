@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/KI com/boehmod/blockfront/server/BFServerLifecycleHandler
+	METHOD a onServerAboutToStart (Lnet/neoforged/neoforge/event/server/ServerAboutToStartEvent;)V

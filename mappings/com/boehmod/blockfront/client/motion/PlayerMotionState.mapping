@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/rk com/boehmod/blockfront/client/motion/PlayerMotionState
+	FIELD UO swayLastXRot F
+	FIELD UP swayLastYRot F
+	FIELD UQ camLastXRot F
+	FIELD UR camLastHeadRot F
+	FIELD US wallTiltAmount F
+	FIELD UT nextStepSoundTime F
+	FIELD gx wasUnavailable Z
+	FIELD gy bipodActive Z
+	FIELD j lastHeldItem Lnet/minecraft/world/item/ItemStack;
+	FIELD zu lastSelectedSlot I
+	FIELD zv swayEntityId I
+	FIELD zw camEntityId I
+	FIELD zx wallCheckCounter I
+	FIELD zy healthEntityId I

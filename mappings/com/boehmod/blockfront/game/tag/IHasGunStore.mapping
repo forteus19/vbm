@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_819 com/boehmod/blockfront/game/tag/IHasGunStore
+CLASS com/boehmod/blockfront/AQ com/boehmod/blockfront/game/tag/IHasGunStore
+	METHOD a purchaseShopItem (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yP;)V
+	METHOD a canAffordShopItem (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/yP;)Z
+	METHOD a getShopItemForItem (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/Item;)Lcom/boehmod/blockfront/yP;

@@ -1,2 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_511 com/boehmod/blockfront/common/block/ShuttersBlock
-	FIELD field_2172 SHAPE Lcom/boehmod/blockfront/unnamed/BF_582;
+CLASS com/boehmod/blockfront/uw com/boehmod/blockfront/common/block/ShuttersBlock
+	FIELD F FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD I WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD a side Lcom/boehmod/blockfront/tW;
+	FIELD a generator Lcom/boehmod/blockfront/uM;
+	FIELD x SHAPE Lcom/boehmod/blockfront/uY;
+	METHOD a getSide ()Lcom/boehmod/blockfront/tW;
+	METHOD a getGenerator ()Lcom/boehmod/blockfront/uM;

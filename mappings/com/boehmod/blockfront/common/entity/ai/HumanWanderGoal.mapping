@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/vQ com/boehmod/blockfront/common/entity/ai/HumanWanderGoal
+	FIELD Bq retargetCooldown I
+	FIELD Br pathRecalcCooldown I
+	FIELD Bs burstShots I
+	FIELD Bt fireDelayTicks I
+	FIELD Bu reloadCooldown I
+	FIELD Bv sightLostTicks I
+	FIELD Bw searchCooldown I
+	FIELD c human Lcom/boehmod/blockfront/vP;
+	FIELD c target Lnet/minecraft/world/entity/LivingEntity;
+	METHOD b computeShotDirection (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/world/phys/Vec3;
+	METHOD c findBotTarget ()Lnet/minecraft/world/entity/LivingEntity;
+	METHOD d selectTarget ()Lnet/minecraft/world/entity/LivingEntity;

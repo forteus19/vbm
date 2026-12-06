@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/hz com/boehmod/blockfront/client/gui/social/SocialStatusRow
+	FIELD R statusBar Lcom/boehmod/blockfront/pH;
+	FIELD a slotInfo Lcom/boehmod/blockfront/gZ;
+	FIELD aV nameLabel Lcom/boehmod/blockfront/qb;
+	FIELD aW statusLabel Lcom/boehmod/blockfront/qb;
+	FIELD b onlineStatusSupplier Ljava/util/function/BooleanSupplier;
+	FIELD bN self Z
+	FIELD ju nameOverride Lnet/minecraft/network/chat/Component;
+	FIELD jv statusOverride Lnet/minecraft/network/chat/Component;
+	FIELD r uuid Ljava/util/UUID;
+	FIELD za nameLabelY F
+	FIELD zb statusLabelY F
+	METHOD a offsetLabels (FF)Lcom/boehmod/blockfront/hz;
+	METHOD a shouldShowOnlineStatus (Lcom/boehmod/blockfront/lp;Ljava/util/function/BooleanSupplier;)Z
+	METHOD a setName (Ljava/lang/String;)Lcom/boehmod/blockfront/hz;
+	METHOD a setOnlineStatusSupplier (Ljava/util/function/BooleanSupplier;)Lcom/boehmod/blockfront/hz;
+	METHOD a setName (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/hz;
+	METHOD a setSelf (Z)Lcom/boehmod/blockfront/hz;
+	METHOD ap refresh ()V
+	METHOD b setStatus (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/hz;

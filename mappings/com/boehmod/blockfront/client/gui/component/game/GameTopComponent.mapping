@@ -1,9 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_108 com/boehmod/blockfront/client/gui/component/game/GameTopComponent
-	METHOD <init> (I)V
-		ARG 1 width
-	METHOD method_489 update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_682;Lcom/boehmod/blockfront/unnamed/BF_679;Lnet/minecraft/client/player/LocalPlayer;)V
+CLASS com/boehmod/blockfront/ep com/boehmod/blockfront/client/gui/component/game/GameTopComponent
+	FIELD he field_482 I
+	FIELD hf field_7777 I
+	FIELD hg field_11757 I
+	FIELD hh field_11758 I
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
 		ARG 1 minecraft
 		ARG 2 game
 		ARG 3 playerManager
 		ARG 4 gameClient
 		ARG 5 player
+	METHOD <init> (I)V
+		ARG 1 width

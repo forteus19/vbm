@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1445 com/boehmod/blockfront/common/net/packet/BFCreateTemplateReferencePacket
+CLASS com/boehmod/blockfront/Gz com/boehmod/blockfront/common/net/packet/BFCreateTemplateReferencePacket
+	FIELD aZ anchorPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD iH templateName Ljava/lang/String;
+	FIELD n TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD q STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/Gz;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD ad anchorPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD af getTemplateName ()Ljava/lang/String;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V

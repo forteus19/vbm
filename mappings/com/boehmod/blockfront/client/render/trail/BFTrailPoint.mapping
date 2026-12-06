@@ -1,2 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1621 com/boehmod/blockfront/client/render/trail/BFTrailPoint
-	FIELD field_10034 age I
+CLASS com/boehmod/blockfront/nH com/boehmod/blockfront/client/render/trail/BFTrailPoint
+	FIELD Pb width F
+	FIELD bR x D
+	FIELD bS y D
+	FIELD bT z D
+	FIELD bU distance D
+	FIELD gl age I
+	FIELD wT color I

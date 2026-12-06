@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/tz com/boehmod/blockfront/common/block/GroundFireBlock
+	FIELD g shape Lnet/minecraft/world/phys/shapes/VoxelShape;

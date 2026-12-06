@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/cA com/boehmod/blockfront/map/effect/MapEffectFactory
+	FIELD j factories Ljava/util/Map;
+	METHOD a register (Ljava/lang/Class;Ljava/util/function/Function;)V
+	METHOD a lambda$createEffect (Ljava/util/function/Function;Lcom/boehmod/blockfront/zo;)Lcom/boehmod/blockfront/cz;
+	METHOD b create (Lcom/boehmod/blockfront/zo;)Lcom/boehmod/blockfront/cz;

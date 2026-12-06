@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/pr com/boehmod/blockfront/client/gui/ScreenRequestQueue
+	FIELD bI requests Ljava/util/List;
+	FIELD o lastShownScreen Lnet/minecraft/client/gui/screens/Screen;
+	METHOD B processQueue (Lnet/minecraft/client/Minecraft;)V
+	METHOD a enqueue (Lcom/boehmod/blockfront/pq;)V
+	METHOD a isQueued (Lcom/boehmod/blockfront/pq;)Z

@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/Dj com/boehmod/blockfront/game/GameTypeRegistry
+	FIELD aT DEFINITIONS Ljava/util/Map;
+	METHOD a getDefinition (Lcom/boehmod/bflib/cloud/common/mm/GameMode;)Lcom/boehmod/blockfront/Dj$a;
+	METHOD a register (Lcom/boehmod/bflib/cloud/common/mm/GameMode;Ljava/lang/Class;Lcom/mojang/serialization/Codec;Ljava/util/function/Supplier;Lcom/boehmod/blockfront/Ds;)V
+	CLASS a Definition
+		FIELD O selectSound Ljava/util/function/Supplier;
+		FIELD as configCodec Lcom/mojang/serialization/Codec;
+		FIELD d gameClass Ljava/lang/Class;
+		FIELD f gameRules Lcom/boehmod/blockfront/Ds;
+		METHOD a getGameRules ()Lcom/boehmod/blockfront/Ds;
+		METHOD b getConfigCodec ()Lcom/mojang/serialization/Codec;
+		METHOD b getGameClass ()Ljava/lang/Class;
+		METHOD h getSelectSound ()Ljava/util/function/Supplier;

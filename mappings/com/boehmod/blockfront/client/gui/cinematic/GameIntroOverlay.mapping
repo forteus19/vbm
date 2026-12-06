@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/as com/boehmod/blockfront/client/gui/cinematic/GameIntroOverlay
+	FIELD P mapNameText Lnet/minecraft/network/chat/Component;
+	FIELD Q subtitleText Lnet/minecraft/network/chat/Component;
+	FIELD W field_2290 F
+	FIELD X field_2291 F
+	FIELD Y BACKGROUND_FADE_SPEED F
+	FIELD Z field_2293 F
+	FIELD aZ textDelayTicks I
+	FIELD aa field_2294 F
+	FIELD ab backgroundAlpha F
+	FIELD ac prevBackgroundAlpha F
+	FIELD ad textAlpha F
+	FIELD ae prevTextAlpha F
+	FIELD ba textDurationTicks I
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD e getAlpha (F)F
+	METHOD j getTextAlpha (F)F

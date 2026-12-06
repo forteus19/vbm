@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/yd com/boehmod/blockfront/common/item/ItemUseEvents
+	CLASS a Use
+		FIELD e player Lnet/minecraft/server/level/ServerPlayer;
+		FIELD jo opened Z
+		FIELD l itemStack Lnet/minecraft/world/item/ItemStack;
+		METHOD b getItemStack ()Lnet/minecraft/world/item/ItemStack;
+		METHOD c getPlayer ()Lnet/minecraft/server/level/ServerPlayer;
+		METHOD p isOpened ()Z
+	CLASS b Consume
+		FIELD a item Lcom/boehmod/blockfront/EL;
+		FIELD f player Lnet/minecraft/server/level/ServerPlayer;
+		FIELD m itemStack Lnet/minecraft/world/item/ItemStack;
+		METHOD a getItem ()Lcom/boehmod/blockfront/EL;
+		METHOD b getItemStack ()Lnet/minecraft/world/item/ItemStack;
+		METHOD c getPlayer ()Lnet/minecraft/server/level/ServerPlayer;

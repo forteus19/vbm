@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/og com/boehmod/blockfront/client/voice/VoiceAudioUtils
+	FIELD wX FLOAT_SAMPLE_BITS I
+	METHOD a createFloatFormat (FI)Ljavax/sound/sampled/AudioFormat;
+	METHOD a getOpenAlFormat (Ljavax/sound/sampled/AudioFormat;)I
+	METHOD a toFloatFormat (Ljavax/sound/sampled/AudioFormat;)Ljavax/sound/sampled/AudioFormat;
+	METHOD a createSoundBuffer ([FII)Lcom/mojang/blaze3d/audio/SoundBuffer;
+	METHOD co isFloat32Supported ()Z
+	CLASS a ChunkCollector
+		FIELD bB fullChunks Ljava/util/List;
+		FIELD wZ currentSize I
+		FIELD x currentChunk [F
+		METHOD a toByteBuffer ()Ljava/nio/ByteBuffer;

@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_416 com/boehmod/blockfront/client/render/top/TopDebugRenderer
+CLASS com/boehmod/blockfront/nu com/boehmod/blockfront/client/render/top/TopDebugRenderer
+	FIELD F BOX_EDGES [I
+	FIELD fk VEHICLE_SEAT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD o scratchVector Lorg/joml/Vector3f;
+	FIELD wA LINE_WIDTH I
+	FIELD wB HULL_COLOR I
+	FIELD wC YAW_COLOR I
+	FIELD wD PITCH_COLOR I
+	METHOD a renderCollisionBoxes (Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/boehmod/blockfront/wU;F)V
+	METHOD a render (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/lp;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;Ljava/lang/Iterable;Ljava/util/Random;F)V

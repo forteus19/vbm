@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_286 com/boehmod/blockfront/client/render/block/BFBlockRenderer
+CLASS com/boehmod/blockfront/mi com/boehmod/blockfront/client/render/block/BFBlockRenderer
+	FIELD b warnedMissingModels Lit/unimi/dsi/fastutil/objects/ObjectOpenHashSet;
+	FIELD f flatRender Ljava/lang/ThreadLocal;
+	METHOD Q setFlatRender (Z)V
+	METHOD a lambda_createFlatRenderThreadLocal ()Ljava/lang/Boolean;
+	METHOD a getRenderPassCount (Lnet/minecraft/world/level/block/entity/BlockEntity;)I
+	METHOD a shouldAnimate (Lnet/minecraft/world/level/block/entity/BlockEntity;)Z
+	METHOD a getPassTextureLocation (Lnet/minecraft/world/level/block/entity/BlockEntity;I)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a configureRenderPass (Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;Lnet/minecraft/world/level/block/entity/BlockEntity;I)V
+	METHOD e getTextureLocation (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;

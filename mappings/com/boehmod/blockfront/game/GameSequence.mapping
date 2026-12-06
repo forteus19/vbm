@@ -1,21 +1,30 @@
-CLASS com/boehmod/blockfront/unnamed/BF_597 com/boehmod/blockfront/game/GameSequence
-	FIELD field_2497 cutscenePoints Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_2498 loop Z
-	FIELD field_2499 showUI Z
-	FIELD field_2500 allowSkip Z
-	FIELD field_2501 fadeWhenFinished Z
-	FIELD field_7371 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_2181 builder ()Lcom/boehmod/blockfront/unnamed/BF_597$BF_598;
-	CLASS BF_598 Builder
-		FIELD field_2502 sequence Lcom/boehmod/blockfront/unnamed/BF_597;
-		METHOD method_2186 build ()Lcom/boehmod/blockfront/unnamed/BF_597;
-		METHOD method_2187 cutscenePoint (Lcom/boehmod/blockfront/unnamed/BF_596;)Lcom/boehmod/blockfront/unnamed/BF_597$BF_598;
-			ARG 1 cutscenePoint
-		METHOD method_2188 showUI (Z)Lcom/boehmod/blockfront/unnamed/BF_597$BF_598;
-			ARG 1 showUI
-		METHOD method_2189 allowSkip (Z)Lcom/boehmod/blockfront/unnamed/BF_597$BF_598;
-			ARG 1 allowSkip
-		METHOD method_2190 loop (Z)Lcom/boehmod/blockfront/unnamed/BF_597$BF_598;
-			ARG 1 loop
-		METHOD method_2191 fadeWhenFinished (Z)Lcom/boehmod/blockfront/unnamed/BF_597$BF_598;
-			ARG 1 fadeWhenFinished
+CLASS com/boehmod/blockfront/vB com/boehmod/blockfront/game/GameSequence
+	FIELD U shots Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD hR loop Z
+	FIELD hS showUI Z
+	FIELD hT allowSkip Z
+	FIELD hU fadeWhenFinished Z
+	FIELD hV showPlayer Z
+	FIELD l CODEC Lcom/mojang/serialization/Codec;
+	METHOD a builder ()Lcom/boehmod/blockfront/vB$a;
+	METHOD a method_6291 (Ljava/util/List;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)Lcom/boehmod/blockfront/vB;
+	METHOD a read (Lnet/minecraft/network/RegistryFriendlyByteBuf;)Lcom/boehmod/blockfront/vB;
+	METHOD a readWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD aH getShots ()Ljava/util/List;
+	METHOD b writeWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD c method_6292 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD c read (Lio/netty/buffer/ByteBuf;)V
+	METHOD ee isShowUI ()Z
+	METHOD ef isLoop ()Z
+	METHOD eg isAllowSkip ()Z
+	METHOD eh isFadeWhenFinished ()Z
+	METHOD ei isShowPlayer ()Z
+	CLASS a Builder
+		FIELD b sequence Lcom/boehmod/blockfront/vB;
+		METHOD a addShot (Lcom/boehmod/blockfront/vA;)Lcom/boehmod/blockfront/vB$a;
+		METHOD a showUI (Z)Lcom/boehmod/blockfront/vB$a;
+		METHOD b build ()Lcom/boehmod/blockfront/vB;
+		METHOD b allowSkip (Z)Lcom/boehmod/blockfront/vB$a;
+		METHOD c loop (Z)Lcom/boehmod/blockfront/vB$a;
+		METHOD d fadeWhenFinished (Z)Lcom/boehmod/blockfront/vB$a;
+		METHOD e showPlayer (Z)Lcom/boehmod/blockfront/vB$a;

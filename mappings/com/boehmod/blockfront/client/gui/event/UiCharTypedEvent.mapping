@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1888 com/boehmod/blockfront/client/gui/event/UiCharTypedEvent
+CLASS com/boehmod/blockfront/qA com/boehmod/blockfront/client/gui/event/UiCharTypedEvent
+	FIELD b character C
+	FIELD yR keyCode I
+	FIELD yS scanCode I
+	FIELD yT modifiers I
+	METHOD a getCharacter ()C
+	METHOD bk getKeyCode ()I
+	METHOD bl getScanCode ()I
+	METHOD bm getModifiers ()I
+	METHOD dg hasCharacter ()Z

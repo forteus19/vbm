@@ -1,2 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1261 com/boehmod/blockfront/game/CapturePointCodec
-	FIELD field_7419 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Bf com/boehmod/blockfront/game/CapturePointCodec
+	FIELD GS captureTick I
+	FIELD GT flagHeight I
+	FIELD P CODEC Lcom/mojang/serialization/Codec;
+	FIELD b captureBox Ljava/util/Optional;
+	FIELD c flagPosition Ljava/util/Optional;
+	FIELD eD title Ljava/lang/String;
+	FIELD eE capturedBy Ljava/lang/String;
+	FIELD eF capturing Ljava/lang/String;
+	FIELD i position Lcom/boehmod/blockfront/yH;
+	FIELD kg flicker Z
+	FIELD kh flagHasBase Z
+	METHOD a method_6478 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD aD getTitle ()Ljava/lang/String;
+	METHOD aE getCapturedBy ()Ljava/lang/String;
+	METHOD aF getCapturing ()Ljava/lang/String;
+	METHOD aK getFlagHeight ()I
+	METHOD dr getCaptureTick ()I
+	METHOD e position ()Lcom/boehmod/blockfront/yH;
+	METHOD e getCaptureBox ()Ljava/util/Optional;
+	METHOD f getFlagPosition ()Ljava/util/Optional;
+	METHOD gq isFlicker ()Z
+	METHOD gr isFlagHasBase ()Z

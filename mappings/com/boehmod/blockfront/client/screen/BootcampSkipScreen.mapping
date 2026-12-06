@@ -1,1 +1,20 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1130 com/boehmod/blockfront/client/screen/BootcampSkipScreen
+CLASS com/boehmod/blockfront/hI com/boehmod/blockfront/client/screen/BootcampSkipScreen
+	FIELD Af field_12900 F
+	FIELD Ag field_12901 F
+	FIELD Ah field_12902 F
+	FIELD Ai field_12903 F
+	FIELD Aj field_12904 F
+	FIELD Ak field_12905 F
+	FIELD Al field_12906 F
+	FIELD Am field_12907 F
+	FIELD jL SKIP_BOOTCAMP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jM BOOTCAMP_PLAY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jN PLAY_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jO BOOTCAMP_SKIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jP SKIP_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jQ BOOTCAMP_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jR BOOTCAMP_MESSAGE_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD aH closesOnBackdropClick ()Z
+	METHOD dt method_11111_2 ()V
+	METHOD du method_11111_3 ()V
+	METHOD e buildUiContent (Lcom/boehmod/blockfront/pL;)V

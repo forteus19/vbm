@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/zu com/boehmod/blockfront/client/gun/IAimSensitivityProvider
+	METHOD df getAimSensitivity ()F

@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1035 com/boehmod/blockfront/common/net/packet/BFHornPacket
+CLASS com/boehmod/blockfront/GS com/boehmod/blockfront/common/net/packet/BFHornPacket
+	FIELD F TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD I STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/GS;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V

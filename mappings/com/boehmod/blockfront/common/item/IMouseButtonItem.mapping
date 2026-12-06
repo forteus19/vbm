@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/Ei com/boehmod/blockfront/common/item/IMouseButtonItem
+	METHOD a onMouseButtonPressed (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD b onMouseButtonReleased (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD c onMouseButtonPressed_2 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD d onMouseButtonReleased_2 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z

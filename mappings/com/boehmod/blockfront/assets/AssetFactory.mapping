@@ -1,7 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_465 com/boehmod/blockfront/assets/AssetFactory
-	METHOD method_1668 create (ZLcom/boehmod/blockfront/unnamed/BF_445;Ljava/lang/String;Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_460;
+CLASS com/boehmod/blockfront/ta com/boehmod/blockfront/assets/AssetFactory
+	METHOD a getCodec (Lcom/boehmod/blockfront/sw;)Lcom/mojang/serialization/Codec;
+		ARG 1 manager
+	METHOD a create (ZLcom/boehmod/blockfront/sw;Ljava/lang/String;Ljava/lang/String;)Lcom/boehmod/blockfront/sR;
 		ARG 2 manager
 		ARG 3 name
 		ARG 4 type
-	METHOD method_6274 getCodec (Lcom/boehmod/blockfront/unnamed/BF_445;)Lcom/mojang/serialization/Codec;
-		ARG 1 manager

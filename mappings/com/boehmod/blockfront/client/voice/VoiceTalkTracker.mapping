@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/ro com/boehmod/blockfront/client/voice/VoiceTalkTracker
+	FIELD S talkEntries Ljava/util/Map;
+	FIELD T lastSeenTimes Ljava/util/Map;
+	FIELD at talkTimeoutMs J
+	FIELD au presenceTimeoutMs J
+	METHOD a staleTalkFilter (JLcom/boehmod/blockfront/ro$a;)Z
+	METHOD a staleSeenFilter (JLjava/lang/Long;)Z
+	METHOD a entryStartKey (Lcom/boehmod/blockfront/ro$a;)J
+	METHOD a getTalkChannel (Ljava/util/UUID;)Lcom/boehmod/blockfront/JO;
+	METHOD a recordTalk (Ljava/util/UUID;Lcom/boehmod/blockfront/JO;J)V
+	METHOD aA getTalkEntries ()Ljava/util/List;
+	METHOD f isRecentlySeen (Ljava/util/UUID;)Z
+	METHOD g isTalking (Ljava/util/UUID;)Z
+	METHOD h pruneStale (J)V
+	METHOD q clear ()V
+	CLASS a Entry
+		FIELD D uuid Ljava/util/UUID;
+		FIELD av startMs J
+		FIELD aw lastUpdateMs J
+		FIELD b channel Lcom/boehmod/blockfront/JO;
+		METHOD a getChannel ()Lcom/boehmod/blockfront/JO;
+		METHOD k getUuid ()Ljava/util/UUID;

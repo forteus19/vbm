@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/kJ com/boehmod/blockfront/client/particle/OilSplatParticle
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;

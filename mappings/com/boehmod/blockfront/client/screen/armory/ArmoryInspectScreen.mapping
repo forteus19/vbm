@@ -1,1 +1,49 @@
-CLASS com/boehmod/blockfront/unnamed/BF_169 com/boehmod/blockfront/client/screen/armory/ArmoryInspectScreen
+CLASS com/boehmod/blockfront/hT com/boehmod/blockfront/client/screen/armory/ArmoryInspectScreen
+	FIELD BQ field_13566 F
+	FIELD BR field_13567 F
+	FIELD BS field_13568 F
+	FIELD BT field_13569 F
+	FIELD BU field_13570 F
+	FIELD BV field_13571 F
+	FIELD BW field_13572 F
+	FIELD BX field_13573 F
+	FIELD BY field_13574 F
+	FIELD BZ field_13575 F
+	FIELD Ca field_13576 F
+	FIELD Cb field_13577 F
+	FIELD Cc field_13578 F
+	FIELD Cd field_13579 F
+	FIELD Ce field_13580 F
+	FIELD Cf field_13581 F
+	FIELD Cg field_13582 F
+	FIELD Ch field_13583 F
+	FIELD Ci field_14924 F
+	FIELD Cj field_14925 F
+	FIELD Ck field_14926 F
+	FIELD Cl field_14927 F
+	FIELD Cm rotationZ F
+	FIELD Cn rotationY F
+	FIELD Co previousRotationZ F
+	FIELD Cp previousRotationY F
+	FIELD aS COLOR_PANEL Lcom/boehmod/blockfront/qM;
+	FIELD cN previewing Z
+	FIELD d itemStack Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	FIELD ka TITLE Lnet/minecraft/network/chat/Component;
+	FIELD kb CLOSE_TEXT Lnet/minecraft/network/chat/Component;
+	FIELD kc HINT_TEXT Lnet/minecraft/network/chat/Component;
+	FIELD kd MINT_TEXT Lnet/minecraft/network/chat/Component;
+	FIELD ke MINT_TOOLTIP Lnet/minecraft/network/chat/Component;
+	METHOD a method_11383 (Lcom/boehmod/blockfront/hT;)Lcom/boehmod/blockfront/k;
+	METHOD aL isPreviewing ()Z
+	METHOD c getItemStack ()Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	METHOD e buildUiContent (Lcom/boehmod/blockfront/pL;)V
+	CLASS a ItemPreview
+		FIELD Cq zoom F
+		FIELD Cr targetZoom F
+		FIELD a field_13584 Lcom/boehmod/blockfront/hT;
+		METHOD aM scissorArea ()Z
+		METHOD b handleMouseScroll_2 (Lcom/boehmod/blockfront/qC;)V
+		METHOD p renderPreview (Lcom/boehmod/blockfront/py;)V
+		CLASS a a
+			FIELD a field_14930 Lcom/boehmod/blockfront/hT$a;
+			METHOD h draw (Lcom/boehmod/blockfront/py;)V

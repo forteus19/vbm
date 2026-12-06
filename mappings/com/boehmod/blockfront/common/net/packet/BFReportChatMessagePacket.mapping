@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1583 com/boehmod/blockfront/common/net/packet/BFReportChatMessagePacket
+CLASS com/boehmod/blockfront/Hi com/boehmod/blockfront/common/net/packet/BFReportChatMessagePacket
+	FIELD V TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD Y STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD aB messageUUID Ljava/util/UUID;
+	FIELD iO comment Ljava/lang/String;
+	METHOD P getIc ()Ljava/lang/String;
+	METHOD a handle (Lcom/boehmod/blockfront/Hi;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD d messageUUID ()Ljava/util/UUID;

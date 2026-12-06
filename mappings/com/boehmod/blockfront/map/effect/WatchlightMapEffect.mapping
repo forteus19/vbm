@@ -1,2 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_747 com/boehmod/blockfront/map/effect/WatchlightMapEffect
-	FIELD field_7507 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/di com/boehmod/blockfront/map/effect/WatchlightMapEffect
+	FIELD ab WATCHLIGHT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ev slowWave F
+	FIELD ew prevSlowWave F
+	FIELD ex fastWave F
+	FIELD ey prevFastWave F
+	FIELD fj LIGHT_SIZE I
+	FIELD fk BEAM_SIZE I
+	FIELD fl randomPhaseOffset I
+	METHOD a getRenderStage ()Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent$Stage;
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Ljava/util/Random;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;FF)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V

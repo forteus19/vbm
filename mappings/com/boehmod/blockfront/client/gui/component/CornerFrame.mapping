@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/pM com/boehmod/blockfront/client/gui/component/CornerFrame
+	FIELD RA FRAME_OPACITY F
+	FIELD Rz CORNER_SIZE F
+	FIELD bS FRAME_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD fu CORNER_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createCorner (F)Lcom/boehmod/blockfront/pT;
+	METHOD b createEdge ()Lcom/boehmod/blockfront/pH;

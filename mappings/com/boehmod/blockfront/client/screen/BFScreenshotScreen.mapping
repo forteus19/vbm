@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_193 com/boehmod/blockfront/client/screen/BFScreenshotScreen
+CLASS com/boehmod/blockfront/gd com/boehmod/blockfront/client/screen/BFScreenshotScreen
+	FIELD G OVERLAY_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD a screenshot Lcom/mojang/blaze3d/platform/NativeImage;
+	FIELD cc SCREENSHOT Lnet/minecraft/resources/ResourceLocation;
+	FIELD fp SCREEN_SCREENSHOT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD j client Lnet/minecraft/client/Minecraft;
+	FIELD mV field_12114 F
+	FIELD mW field_12111 F
+	FIELD mX field_12112 F
+	FIELD mY field_12113 F
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V
+	CLASS a ImageLayout
+		FIELD a field_12116 Lcom/boehmod/blockfront/gd;

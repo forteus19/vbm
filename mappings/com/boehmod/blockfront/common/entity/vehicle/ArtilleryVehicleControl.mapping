@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_627 com/boehmod/blockfront/common/entity/vehicle/ArtilleryVehicleControl
+CLASS com/boehmod/blockfront/xd com/boehmod/blockfront/common/entity/vehicle/ArtilleryVehicleControl
+	FIELD Zi STEER_STEP F
+	FIELD Zj WHEEL_ROTATION_SCALE F
+	METHOD a getSteerAngles (Lcom/boehmod/blockfront/wU;)Lnet/minecraft/world/phys/Vec2;
+	METHOD a applyMotion (Lcom/boehmod/blockfront/wU;Z)V
+	METHOD a getSteerAngles (Lcom/boehmod/blockfront/wW;)Lnet/minecraft/world/phys/Vec2;
+	METHOD a tickControl_2 (Lcom/boehmod/blockfront/wW;)V
+	METHOD a handleDriverInput_2 (Lcom/boehmod/blockfront/wW;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a applyMotion_2 (Lcom/boehmod/blockfront/wW;Z)V
+	METHOD a getTurnAmount (Lcom/boehmod/blockfront/xb;)F
+	METHOD b getWheelRotationDeltas (Lcom/boehmod/blockfront/wU;)Lnet/minecraft/world/phys/Vec2;
+	METHOD b handleDriverInput (Lcom/boehmod/blockfront/wU;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD b getWheelRotationDeltas (Lcom/boehmod/blockfront/wW;)Lnet/minecraft/world/phys/Vec2;
+	METHOD f tickControl (Lcom/boehmod/blockfront/wU;)V

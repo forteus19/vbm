@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/in com/boehmod/blockfront/client/gui/profile/MatchesTab
+	FIELD FJ field_13782 F
+	FIELD FK field_13783 F
+	FIELD FL field_13784 F
+	FIELD FM field_13785 F
+	FIELD FN field_13786 F
+	FIELD FO field_13787 F
+	FIELD FP field_13788 F
+	FIELD FQ field_13789 F
+	FIELD FR field_13790 F
+	FIELD FS field_13791 F
+	FIELD FT field_13792 F
+	FIELD FU field_13793 F
+	FIELD FV field_13794 F
+	FIELD FW field_13795 F
+	FIELD FX field_13796 F
+	FIELD FY field_13797 F
+	FIELD bl TIME_LABEL_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD m hoverAnimation Lcom/boehmod/blockfront/pF;
+	METHOD J method_11428 ()D
+	METHOD a method_11425 (Ljava/util/List;)Ljava/util/List;
+	METHOD aY method_11424 ()V
+	METHOD ci method_11427 ()V
+	METHOD e method_11426 (Lcom/boehmod/blockfront/pH;Lcom/boehmod/blockfront/py;)V
+	CLASS a RightAlignedLayout

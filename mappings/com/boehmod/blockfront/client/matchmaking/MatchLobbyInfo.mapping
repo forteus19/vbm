@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/s com/boehmod/blockfront/client/matchmaking/MatchLobbyInfo
+	FIELD L localAccepted Z
+	FIELD M confirmed Z
+	FIELD a matchId Ljava/util/UUID;
+	FIELD t totalPlayers I
+	FIELD u acceptedCount I
+	METHOD a setAcceptedCount (I)V
+	METHOD c getMatchId ()Ljava/util/UUID;
+	METHOD f getTotalPlayers ()I
+	METHOD g getAcceptedCount ()I
+	METHOD j hasAccepted ()Z
+	METHOD k isConfirmed ()Z
+	METHOD u markAccepted ()V
+	METHOD v confirm ()V

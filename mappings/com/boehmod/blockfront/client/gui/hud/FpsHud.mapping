@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/eA com/boehmod/blockfront/client/gui/hud/FpsHud
+	FIELD id UPDATE_INTERVAL_TICKS I
+	FIELD ie field_11843 I
+	FIELD if updateTimerTicks I
+	FIELD w label Lcom/boehmod/blockfront/qb;
+	METHOD B updateFps (Lnet/minecraft/client/Minecraft;)V

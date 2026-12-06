@@ -1,2 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_42 com/boehmod/blockfront/client/event/tick/GunSpreadTickListener
-	FIELD field_6608 target Lcom/boehmod/blockfront/unnamed/BF_1185;
+CLASS com/boehmod/blockfront/bT com/boehmod/blockfront/client/event/tick/GunSpreadTickListener
+	METHOD a updateSpread (Lcom/boehmod/blockfront/Fv;Lcom/boehmod/blockfront/Ek;)V

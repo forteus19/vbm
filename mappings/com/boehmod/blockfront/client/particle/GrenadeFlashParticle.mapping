@@ -1,2 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_319 com/boehmod/blockfront/client/particle/GrenadeFlashParticle
-	CLASS BF_320 Provider
+CLASS com/boehmod/blockfront/kD com/boehmod/blockfront/client/particle/GrenadeFlashParticle
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD aq getLightColor ()I

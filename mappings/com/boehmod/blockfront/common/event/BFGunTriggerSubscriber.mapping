@@ -1,3 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_715 com/boehmod/blockfront/common/event/BFGunTriggerSubscriber
-	METHOD method_3058 onEntityTriggerGun (Lcom/boehmod/blockfront/unnamed/BF_669$BF_672;)V
-		ARG 0 event
+CLASS com/boehmod/blockfront/xO com/boehmod/blockfront/common/event/BFGunTriggerSubscriber
+	METHOD a onEntityTriggerGun (Lcom/boehmod/blockfront/yf$c;)V

@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/CQ com/boehmod/blockfront/game/impl/ttt/TroubleTownInteractionRules
+	FIELD c INTERACTION_RULE Lcom/boehmod/blockfront/Dt;
+	FIELD e DROP_LISTENER Lcom/boehmod/blockfront/Dq;
+	FIELD e GAME_RULES Lcom/boehmod/blockfront/Ds;
+	METHOD a lambda$interactionRule (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/entity/Entity;)Z
+	CLASS 1 1
+		METHOD a filterDroppedItems (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Ljava/util/List;)Ljava/util/List;
+		METHOD a onItemEntityDropped (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/item/ItemEntity;Lnet/minecraft/world/item/ItemStack;)Z
+		METHOD a onItemDropped (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/ItemStack;)Z

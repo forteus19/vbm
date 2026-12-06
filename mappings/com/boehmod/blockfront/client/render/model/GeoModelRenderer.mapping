@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/lV com/boehmod/blockfront/client/render/model/GeoModelRenderer
+	FIELD a warnedModels Lit/unimi/dsi/fastutil/objects/ObjectOpenHashSet;
+	FIELD wa field_9967 I
+	METHOD a renderBone (Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/mojang/blaze3d/vertex/VertexConsumer;II)V
+	METHOD a renderCube (Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoCube;Lcom/mojang/blaze3d/vertex/VertexConsumer;II)V
+	METHOD a renderModel (Lnet/minecraft/resources/ResourceLocation;Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/mojang/blaze3d/vertex/VertexConsumer;II)V

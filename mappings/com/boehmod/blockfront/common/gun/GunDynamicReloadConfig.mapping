@@ -1,1 +1,31 @@
-CLASS com/boehmod/blockfront/unnamed/BF_954 com/boehmod/blockfront/common/gun/GunDynamicReloadConfig
+CLASS com/boehmod/blockfront/FF com/boehmod/blockfront/common/gun/GunDynamicReloadConfig
+	FIELD NO maxRoundsPerInsert I
+	FIELD NP roundsPerInsert I
+	FIELD adA roundCommitDuration F
+	FIELD adw startDuration F
+	FIELD adx perRoundDuration F
+	FIELD ady endDuration F
+	FIELD adz startCommitDuration F
+	FIELD ag START Lcom/mojang/serialization/MapCodec;
+	FIELD hf DYNAMIC Ljava/lang/String;
+	FIELD hg RELOAD_START Ljava/lang/String;
+	FIELD hh RELOAD Ljava/lang/String;
+	FIELD hi RELOAD_STOP Ljava/lang/String;
+	FIELD hj IDLE Ljava/lang/String;
+	FIELD mb unloads Z
+	FIELD mc numberedInserts Z
+	METHOD a appendReloadSequence (IZLjava/util/List;)V
+	METHOD a createReloadPlan (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;II)Lcom/boehmod/blockfront/Fb;
+	METHOD a appendReloadStagesResumed (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;IIILjava/util/List;)V
+	METHOD a appendReloadStages (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;IILjava/util/List;)V
+	METHOD a codecGetUnloads (Lcom/boehmod/blockfront/FF;)Ljava/lang/Boolean;
+	METHOD a method_10386 (Lcom/boehmod/blockfront/FF;)Ljava/lang/Float;
+	METHOD a codecGetRoundsPerInsert (Lcom/boehmod/blockfront/FF;)Ljava/lang/Integer;
+	METHOD b appendReloadStages_2 (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;IILjava/util/List;)V
+	METHOD b codecGetNumberedInserts (Lcom/boehmod/blockfront/FF;)Ljava/lang/Boolean;
+	METHOD b method_10387 (Lcom/boehmod/blockfront/FF;)Ljava/lang/Float;
+	METHOD bK getTypeId ()Ljava/lang/String;
+	METHOD c appendReloadStages_3 (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;IILjava/util/List;)V
+	METHOD c method_10388 (Lcom/boehmod/blockfront/FF;)Ljava/lang/Float;
+	METHOD ih hasEmptyDuration ()Z
+	METHOD k codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

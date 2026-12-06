@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_965 com/boehmod/blockfront/common/net/packet/BFChatGraphicPacket
+CLASS com/boehmod/blockfront/Gr com/boehmod/blockfront/common/net/packet/BFChatGraphicPacket
+	FIELD a graphic Lcom/boehmod/bflib/cloud/common/ChatGraphic;
+	FIELD f TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD i STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD qy component Lnet/minecraft/network/chat/Component;
+	METHOD N component ()Lnet/minecraft/network/chat/Component;
+	METHOD a getGraphic ()Lcom/boehmod/bflib/cloud/common/ChatGraphic;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1173 com/boehmod/blockfront/common/block/RafterTailBlock
+CLASS com/boehmod/blockfront/tQ com/boehmod/blockfront/common/block/RafterTailBlock
+	FIELD g shape Lcom/boehmod/blockfront/uY;
+	FIELD o FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD r WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;

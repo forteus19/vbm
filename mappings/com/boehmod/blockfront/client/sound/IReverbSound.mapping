@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/AV com/boehmod/blockfront/client/sound/IReverbSound
+	METHOD go hasReverb ()Z

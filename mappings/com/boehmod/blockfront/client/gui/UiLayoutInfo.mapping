@@ -1,4 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1933 com/boehmod/blockfront/client/gui/UiLayoutInfo
+CLASS com/boehmod/blockfront/qh com/boehmod/blockfront/client/gui/UiLayoutInfo
+	FIELD SD origin F
+	FIELD SE reach F
+	FIELD ch label Ljava/lang/String;
+	METHOD T getLabel ()Ljava/lang/String;
+	METHOD bO getOrigin ()F
+	METHOD bP getReach ()F
 	METHOD <init> (FFLjava/lang/String;)V
 		ARG 1 origin
 		ARG 2 reach

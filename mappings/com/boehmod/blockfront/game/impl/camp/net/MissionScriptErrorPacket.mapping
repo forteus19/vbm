@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/Iv com/boehmod/blockfront/game/impl/camp/net/MissionScriptErrorPacket
+	FIELD bi TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bl STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD jh missionId Ljava/lang/String;
+	FIELD ji threadName Ljava/lang/String;
+	FIELD jj errorMessage Ljava/lang/String;
+	FIELD nw halted Z
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD bb getIb ()Ljava/lang/String;
+	METHOD cc getIe ()Ljava/lang/String;
+	METHOD ck getIc ()Ljava/lang/String;
+	METHOD jo getOM ()Z

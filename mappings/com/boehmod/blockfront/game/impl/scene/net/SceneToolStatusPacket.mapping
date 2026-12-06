@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/IC com/boehmod/blockfront/game/impl/scene/net/SceneToolStatusPacket
+	FIELD Qx currentTick I
+	FIELD Qy totalTicks I
+	FIELD Qz actorCount I
+	FIELD ar mode B
+	FIELD bp TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bt STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD jA sceneName Ljava/lang/String;
+	FIELD nE looping Z
+	FIELD nF mapMismatch Z
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD c getAp ()B
+	METHOD cq getIv ()Ljava/lang/String;
+	METHOD gK getMP ()I
+	METHOD gO getMO ()I
+	METHOD gP getMQ ()I
+	METHOD jp getOU ()Z
+	METHOD ju getOV ()Z

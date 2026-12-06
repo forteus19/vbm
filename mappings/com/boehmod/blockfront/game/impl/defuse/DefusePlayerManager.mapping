@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/BN com/boehmod/blockfront/game/impl/defuse/DefusePlayerManager
+	FIELD Iu field_15079 I
+	METHOD a onPlayerRespawn (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a onPlayerJoin (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lcom/boehmod/blockfront/ys;)V
+	METHOD a getWinningTeam (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yt;)Lcom/boehmod/blockfront/yQ;
+	METHOD a getRespawnTime (Lnet/minecraft/server/level/ServerPlayer;)I
+	METHOD b onPlayerKilled (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/world/damagesource/DamageSource;Ljava/util/Set;)V
+	METHOD e onRemovePlayer (Lnet/minecraft/server/level/ServerPlayer;)V

@@ -1,3 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_897 com/boehmod/blockfront/common/item/base/IHasWeight
-	METHOD method_3727 getWeight (Lnet/minecraft/world/item/ItemStack;)F
+CLASS com/boehmod/blockfront/Eg com/boehmod/blockfront/common/item/base/IHasWeight
+	METHOD a getWeight (Lnet/minecraft/world/item/ItemStack;)F
 		ARG 1 itemStack
+	METHOD b hasWeight (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/ItemStack;)Z

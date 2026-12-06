@@ -1,9 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_780 com/boehmod/blockfront/client/player/ClientFriendManager
-	FIELD field_3320 friends Ljava/util/Set;
-	FIELD field_3324 requestTimer I
-	METHOD method_3229 getFriends ()Ljava/util/Set;
-	METHOD method_3230 update (Lcom/boehmod/blockfront/unnamed/BF_388;Lcom/boehmod/blockfront/unnamed/BF_476;)V
-		ARG 1 connectionManager
-		ARG 2 cloudData
-	METHOD method_3232 hasFriend (Ljava/util/UUID;)Z
+CLASS com/boehmod/blockfront/q com/boehmod/blockfront/client/player/ClientFriendManager
+	FIELD a friends Ljava/util/Set;
+	METHOD a handleDisconnect (Lcom/boehmod/blockfront/f;)V
+	METHOD a setFriends (Ljava/util/Set;)V
+	METHOD b getFriends ()Ljava/util/Set;
+	METHOD c hasFriend (Ljava/util/UUID;)Z
 		ARG 1 uuid

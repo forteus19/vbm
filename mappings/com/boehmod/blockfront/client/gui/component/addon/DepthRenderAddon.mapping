@@ -1,4 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1959 com/boehmod/blockfront/client/gui/component/addon/DepthRenderAddon
-	FIELD field_14426 z F
+CLASS com/boehmod/blockfront/qq com/boehmod/blockfront/client/gui/component/addon/DepthRenderAddon
+	FIELD SX z F
+	METHOD b postScissor (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+	METHOD d preDraw (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
 	METHOD <init> (F)V
 		ARG 1 z

@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/eV com/boehmod/blockfront/client/gui/menu/lobby/SearchingIndicator
+	FIELD K searchLabel Lcom/boehmod/blockfront/qb;
+	FIELD Z playerIds Ljava/util/List;
+	FIELD a searchPanel Lcom/boehmod/blockfront/px;
+	FIELD bw INDICATOR_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD cI LOBBY_SEARCHING_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD e playerRow Lcom/boehmod/blockfront/pX;
+	FIELD iL HEAD_OPACITY F
+	FIELD jV ROW_OFFSET I
+	FIELD jW field_11561 I
+	FIELD jX HEAD_WIDTH I
+	FIELD jY HOST_ICON_SIZE I
+	FIELD jZ field_11564 I
+	FIELD ka LABEL_WIDTH_PADDING I
+	METHOD a updateParty (Lcom/boehmod/blockfront/k;Lcom/boehmod/bflib/cloud/common/mm/MatchParty;Lnet/minecraft/client/gui/Font;)V
+	METHOD j updateSearchingLabel (Lcom/boehmod/blockfront/k;)V

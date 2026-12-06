@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/CS com/boehmod/blockfront/game/impl/ttt/TTTRadarShopItem
+	FIELD KI field_10929 I
+	FIELD KJ cooldownTicks I
+	FIELD fV RADAR Ljava/lang/String;
+	METHOD d tick (Lnet/minecraft/server/level/ServerPlayer;)Z
+	METHOD y sendRadarScan (Lnet/minecraft/server/level/ServerPlayer;)V

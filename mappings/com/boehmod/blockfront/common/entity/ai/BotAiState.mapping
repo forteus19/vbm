@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/vX com/boehmod/blockfront/common/entity/ai/BotAiState
+	FIELD Cf spottedTicks I
+	FIELD Cg moveTicks I
+	FIELD Ch cooldownTicks I
+	FIELD Y spottedTarget Lnet/minecraft/world/phys/Vec3;
+	FIELD Z moveTarget Lnet/minecraft/world/phys/Vec3;
+	METHOD a tick (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Z)V
+	METHOD a setSpottedTarget (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;ZLnet/minecraft/util/RandomSource;)V
+	METHOD ag reset ()V
+	METHOD eL isCoolingDown ()Z
+	METHOD o setMoveTarget (Lnet/minecraft/world/phys/Vec3;)V
+	METHOD t getAg ()Lnet/minecraft/world/phys/Vec3;
+	METHOD u getAh ()Lnet/minecraft/world/phys/Vec3;

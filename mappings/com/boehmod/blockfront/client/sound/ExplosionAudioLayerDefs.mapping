@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/ow com/boehmod/blockfront/client/sound/ExplosionAudioLayerDefs
+	FIELD PD CLOSE_MAX_DISTANCE F
+	FIELD PE DISTANT_MAX_DISTANCE F
+	FIELD PF BASS_MAX_DISTANCE F
+	FIELD PG DEBRIS_MAX_DISTANCE F
+	FIELD bE LAYERS Ljava/util/List;
+	FIELD d INDOORS_PREDICATE Ljava/util/function/Predicate;
+	FIELD e OUTDOORS_PREDICATE Ljava/util/function/Predicate;
+	METHOD b debrisSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD c noseDistantSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD c isIndoorsAndDistant (Lcom/boehmod/blockfront/ou;)Z
+	METHOD d noseSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD d isFar (Lcom/boehmod/blockfront/ou;)Z
+	METHOD e ambienceDistantSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD e isOutdoor (Lcom/boehmod/blockfront/ou;)Z
+	METHOD f ambienceCloseSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD g bangDistantSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD h bangCloseStereoSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD i bangCloseSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD j bassSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;

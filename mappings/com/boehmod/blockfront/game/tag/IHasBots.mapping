@@ -1,9 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_810 com/boehmod/blockfront/game/tag/IHasBots
-	METHOD method_3387 onBotDeath (Lcom/boehmod/blockfront/unnamed/BF_445;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_565;Lnet/minecraft/world/damagesource/DamageSource;)V
+CLASS com/boehmod/blockfront/AH com/boehmod/blockfront/game/tag/IHasBots
+	METHOD a onBotDeath (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/vV;Lnet/minecraft/world/damagesource/DamageSource;)V
 		ARG 1 manager
 		ARG 2 level
 		ARG 3 entity
 		ARG 4 source
-	METHOD method_3392 onBotSpawn (Lcom/boehmod/blockfront/unnamed/BF_565;Lnet/minecraft/world/level/Level;)V
+	METHOD a getBotSpeedMultiplier (Lcom/boehmod/blockfront/vV;)D
+	METHOD a getBotMoveTarget (Lcom/boehmod/blockfront/vV;)Lnet/minecraft/core/BlockPos;
+	METHOD a onBotLoaded (Lcom/boehmod/blockfront/vV;)V
+	METHOD a isScriptedBot (Lcom/boehmod/blockfront/vV;)Z
+	METHOD a allowsDamage (Lcom/boehmod/blockfront/vV;Lnet/minecraft/world/damagesource/DamageSource;)Z
+	METHOD a onBotKilledByPlayer (Lcom/boehmod/blockfront/vV;Lnet/minecraft/world/entity/player/Player;)V
+	METHOD a onBotSpawn (Lcom/boehmod/blockfront/vV;Lnet/minecraft/world/level/Level;)V
 		ARG 1 entity
 		ARG 2 level
+	METHOD b movesTowardObjective (Lcom/boehmod/blockfront/vV;)Z
+	METHOD d getBotLimit (Lcom/boehmod/blockfront/ys;)I
+	METHOD i tickBots (Lnet/minecraft/server/level/ServerLevel;)V

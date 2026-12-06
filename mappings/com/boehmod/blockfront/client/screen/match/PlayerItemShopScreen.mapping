@@ -1,6 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_158 com/boehmod/blockfront/client/screen/match/PlayerItemShopScreen
-	FIELD field_819 game Lcom/boehmod/blockfront/unnamed/BF_818;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_818;)V
-		ARG 1 game
-	METHOD method_652 buyItem (I)V
+CLASS com/boehmod/blockfront/gI com/boehmod/blockfront/client/screen/match/PlayerItemShopScreen
+	FIELD a game Lcom/boehmod/blockfront/AP;
+	FIELD gz BUY_MENU_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD p minecraft Lnet/minecraft/client/Minecraft;
+	FIELD s clientManager Lcom/boehmod/blockfront/k;
+	FIELD te GRID_OFFSET F
+	FIELD tf CELL_SIZE F
+	METHOD a lambda$eventActiveSupplier (Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/yO;)Z
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V
+	METHOD k buyItem (I)V
 		ARG 1 index
+	METHOD l lambda$buyItem (I)V
+	METHOD <init> (Lcom/boehmod/blockfront/AP;)V
+		ARG 1 game

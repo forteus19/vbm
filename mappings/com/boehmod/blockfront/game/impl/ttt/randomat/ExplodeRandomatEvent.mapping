@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_854 com/boehmod/blockfront/game/impl/ttt/randomat/ExplodeRandomatEvent
+CLASS com/boehmod/blockfront/CV com/boehmod/blockfront/game/impl/ttt/randomat/ExplodeRandomatEvent
+	FIELD CX explodeDelayTicks I
+	METHOD L getDescriptionKey ()Ljava/lang/String;
+	METHOD a explodeRandomPlayer (Lcom/boehmod/blockfront/CO;Lcom/boehmod/blockfront/common/player/c;Ljava/util/Set;)V
+	METHOD a update (Lcom/boehmod/blockfront/CO;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/level/Level;Ljava/util/Set;)V
+	METHOD a activate (Lcom/boehmod/blockfront/CO;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/level/Level;Ljava/util/Set;)V
+	METHOD a finish (Lcom/boehmod/blockfront/CO;Lnet/minecraft/world/level/Level;Ljava/util/Set;)V
+	METHOD a method_3543 (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;)Z

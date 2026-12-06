@@ -1,8 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_545 com/boehmod/blockfront/common/block/RadioBlock
-	FIELD field_2267 shape Lcom/boehmod/blockfront/unnamed/BF_582;
-	FIELD field_2268 chatterSound Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_6533 HORIZONTAL_FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
-	FIELD field_6534 WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+CLASS com/boehmod/blockfront/tP com/boehmod/blockfront/common/block/RadioBlock
+	FIELD f shape Lcom/boehmod/blockfront/uY;
+	FIELD f chatterSound Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD n HORIZONTAL_FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD q WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	METHOD a onShotClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)V
+	METHOD dS showParticle ()Z
 	METHOD animateTick (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
 		ARG 2 level
 		ARG 4 random

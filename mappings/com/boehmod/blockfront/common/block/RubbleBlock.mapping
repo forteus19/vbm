@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_547 com/boehmod/blockfront/common/block/RubbleBlock
+CLASS com/boehmod/blockfront/tT com/boehmod/blockfront/common/block/RubbleBlock
+	METHOD d getStepSound ()Lnet/minecraft/sounds/SoundEvent;

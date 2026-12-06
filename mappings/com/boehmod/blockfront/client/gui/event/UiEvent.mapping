@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1887 com/boehmod/blockfront/client/gui/event/UiEvent
+CLASS com/boehmod/blockfront/qz com/boehmod/blockfront/client/gui/event/UiEvent
+	FIELD gp consumed Z
+	FIELD gq handled Z
+	FIELD l source Lcom/boehmod/blockfront/px;
+	METHOD de isConsumed ()Z
+	METHOD df isHandled ()Z
+	METHOD hh consume ()V
+	METHOD hi markHandled ()V
+	METHOD hj resetHandled ()V
+	METHOD o getSource ()Lcom/boehmod/blockfront/px;

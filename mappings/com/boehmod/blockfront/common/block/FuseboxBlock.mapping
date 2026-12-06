@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1158 com/boehmod/blockfront/common/block/FuseboxBlock
+CLASS com/boehmod/blockfront/ty com/boehmod/blockfront/common/block/FuseboxBlock
+	FIELD c WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD d SHAPE Lcom/boehmod/blockfront/uY;
+	FIELD d SPARKING Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD h FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	METHOD a onShotClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)V
+	METHOD dS showParticle ()Z

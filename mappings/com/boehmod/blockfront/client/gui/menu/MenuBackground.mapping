@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/hk com/boehmod/blockfront/client/gui/menu/MenuBackground
+	FIELD Q menuPanel Lcom/boehmod/blockfront/pL;
+	FIELD R levelPanel Lcom/boehmod/blockfront/pL;
+	FIELD da BACKGROUND_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD qn BACKGROUND_COUNT I
+	FIELD qo SELECTED_BACKGROUND_INDEX I
+	FIELD qp BLUR_RADIUS I
+	FIELD wX BACKGROUND_ASPECT_RATIO F
+	FIELD wY BACKGROUND_TEXTURE_OPACITY F
+	FIELD wZ SEARCH_FADE_MAX_OPACITY F
+	FIELD xa BACKSHADOW_OPACITY F
+	METHOD ap updateVisibility ()V
+	METHOD b method_11096 (Lcom/boehmod/blockfront/pH;Lcom/boehmod/blockfront/py;)V

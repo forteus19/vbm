@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_652 com/boehmod/blockfront/common/entity/PrecisionAirstrikeRocketEntity
+CLASS com/boehmod/blockfront/wz com/boehmod/blockfront/common/entity/PrecisionAirstrikeRocketEntity
+	FIELD XQ field_2762 F
+	METHOD bU getFallingSpeed ()I
+	METHOD cE getVehicleDamage ()F
+	METHOD cG getExplosionPower ()F

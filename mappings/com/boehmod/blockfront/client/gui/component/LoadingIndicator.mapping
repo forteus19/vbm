@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/hh com/boehmod/blockfront/client/gui/component/LoadingIndicator
+	FIELD a spinner Lcom/boehmod/blockfront/jr;
+	FIELD aM label Lcom/boehmod/blockfront/qb;
+	FIELD wk SPACING F
+	METHOD e setLabel (Lnet/minecraft/network/chat/Component;)V
+	METHOD v setSpinnerVisible (Z)V

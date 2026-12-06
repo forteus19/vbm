@@ -1,2 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1350 com/boehmod/blockfront/common/data/GunSpreadPatternLoader
-	METHOD method_7133 bootstrap ()V
+CLASS com/boehmod/blockfront/sV com/boehmod/blockfront/common/data/GunSpreadPatternLoader
+	FIELD da field_7971 Ljava/lang/String;
+	METHOD F bootstrap ()V
+	METHOD a method_7129 (Lcom/google/gson/Gson;Ljava/nio/file/Path;)V
+	METHOD a method_7130 (Ljava/util/Map$Entry;Ljava/lang/String;)Ljava/lang/RuntimeException;
+	METHOD a apply (Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
+	METHOD a prepare (Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)Ljava/util/Map;
+	METHOD d method_7135 (Ljava/nio/file/Path;Ljava/lang/String;)Ljava/lang/RuntimeException;
+	METHOD e createKey (Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD e method_7134 (Lnet/minecraft/resources/ResourceLocation;)Z
+	METHOD g method_7137 (Ljava/nio/file/Path;)Z

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/bO com/boehmod/blockfront/client/event/tick/HealthEffectsTickListener
+	FIELD cH MAX_OVERLAY_INTENSITY F
+	FIELD cI OVERLAY_DECAY F
+	FIELD cJ OVERLAY_DAMAGE_FACTOR F

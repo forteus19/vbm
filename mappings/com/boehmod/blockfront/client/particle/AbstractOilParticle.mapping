@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/ke com/boehmod/blockfront/client/particle/AbstractOilParticle
+	FIELD Le xRotO F
+	FIELD Lf yRotO F
+	FIELD Lg zRotO F
+	FIELD Ln brightness F
+	FIELD Lo xRotSpeed F
+	FIELD Lp yRotSpeed F
+	FIELD Lq zRotSpeed F
+	FIELD Lr rotDamping F
+	FIELD Ls minRotSpeed F
+	FIELD bO xRot F
+	FIELD bP yRot F
+	FIELD bQ zRot F
+	FIELD c rotation Lorg/joml/Quaternionf;
+	FIELD kJ fadeOutTicks I
+	METHOD S randomRotSpeed (F)F
+	METHOD T dampen (F)F
+	METHOD V getAlphaMultiplier ()F
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD a getRotation (F)Lorg/joml/Quaternionf;
+	METHOD bD hasMoved ()Z
+	METHOD y applyColor (I)V
+	METHOD z setColor (I)V

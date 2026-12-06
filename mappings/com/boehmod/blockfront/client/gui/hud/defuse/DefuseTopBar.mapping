@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/ed com/boehmod/blockfront/client/gui/hud/defuse/DefuseTopBar
+	FIELD bm attacking Z
+	FIELD g scoreLabel Lcom/boehmod/blockfront/qb;
+	FIELD gI UPDATE_INTERVAL_TICKS I
+	FIELD gJ lastScore I
+	FIELD gK lastAliveCount I
+	FIELD gT SCORE_LABEL_X F
+	FIELD gU ALIVE_LABEL_X F
+	FIELD gV ALIVE_ICON_X F
+	FIELD gW ALIVE_ICON_Y F
+	FIELD gX ALIVE_ICON_2_Y F
+	FIELD gY DIVIDER_ALPHA F
+	FIELD h aliveCountLabel Lcom/boehmod/blockfront/qb;
+	METHOD a updateHud (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/BK;Lcom/boehmod/blockfront/BN;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V

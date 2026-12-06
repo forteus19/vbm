@@ -1,0 +1,26 @@
+CLASS com/boehmod/blockfront/Gg com/boehmod/blockfront/game/impl/camp/MissionWorldInstaller
+	FIELD R SKIP_COPY_ENTRIES Ljava/util/Set;
+	FIELD h GSON Lcom/google/gson/Gson;
+	METHOD a extractWorld (Lcom/boehmod/blockfront/Ge;Ljava/lang/String;Ljava/nio/file/Path;Z)Lcom/boehmod/blockfront/Gg$a;
+	METHOD a readWorldMetadata (Ljava/nio/file/Path;)Lcom/boehmod/blockfront/Gg$b;
+	METHOD a deleteQuietly (Ljava/nio/file/Path;)V
+	METHOD a writeWorldMetadata (Ljava/nio/file/Path;Lcom/boehmod/blockfront/Gg$b;)V
+	METHOD a copyDirectory (Ljava/nio/file/Path;Ljava/nio/file/Path;Z)V
+	METHOD a removeDimensions (Ljava/nio/file/Path;Ljava/util/Set;)Z
+	METHOD b findWorldDirectory (Lcom/boehmod/blockfront/Ge;Ljava/lang/String;)Ljava/nio/file/Path;
+	METHOD c copyServerAssets (Lcom/boehmod/blockfront/Ge;Ljava/nio/file/Path;)Z
+	METHOD i deleteRecursively (Ljava/nio/file/Path;)V
+	METHOD r enableCommands (Ljava/nio/file/Path;)Z
+	METHOD s isEmptyDirectory (Ljava/nio/file/Path;)Z
+	METHOD t isExcludedEntry (Ljava/nio/file/Path;)Z
+	CLASS 1 1
+		METHOD a visitFile (Ljava/nio/file/Path;Ljava/nio/file/attribute/BasicFileAttributes;)Ljava/nio/file/FileVisitResult;
+		METHOD b visitFileFailed (Ljava/nio/file/Path;Ljava/io/IOException;)Ljava/nio/file/FileVisitResult;
+	CLASS a ExtractResult
+	CLASS b WorldMetadata
+		FIELD in packId Ljava/lang/String;
+		FIELD io packVersion Ljava/lang/String;
+		FIELD ip missionId Ljava/lang/String;
+		METHOD aW getPackId ()Ljava/lang/String;
+		METHOD aY getPackVersion ()Ljava/lang/String;
+		METHOD ba getMissionId ()Ljava/lang/String;

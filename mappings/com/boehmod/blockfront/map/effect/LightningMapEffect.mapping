@@ -1,4 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_730 com/boehmod/blockfront/map/effect/LightningMapEffect
-	FIELD field_3100 startPos Lnet/minecraft/world/phys/Vec2;
-	FIELD field_3101 endPos Lnet/minecraft/world/phys/Vec2;
-	FIELD field_7382 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/cG com/boehmod/blockfront/map/effect/LightningMapEffect
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a renderDebug (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;Z)V

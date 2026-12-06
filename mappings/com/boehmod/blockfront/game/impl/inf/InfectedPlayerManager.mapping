@@ -1,2 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_880 com/boehmod/blockfront/game/impl/inf/InfectedPlayerManager
-	FIELD field_3544 LOADOUT Lcom/boehmod/blockfront/unnamed/BF_759;
+CLASS com/boehmod/blockfront/Cn com/boehmod/blockfront/game/impl/inf/InfectedPlayerManager
+	FIELD JT field_3547 I
+	FIELD JU field_3548 I
+	FIELD K reimbursedPlayers Ljava/util/Set;
+	FIELD c LOADOUT Lcom/boehmod/blockfront/yS;
+	FIELD dN lobbySpawns Ljava/util/List;
+	FIELD fR SURVIVORS Ljava/lang/String;
+	METHOD a canInteractWithBlock (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Ljava/util/UUID;Lnet/minecraft/world/level/block/Block;Lnet/minecraft/core/BlockPos;)Z
+	METHOD a onPlayerRespawn (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a onPlayerJoin (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lcom/boehmod/blockfront/ys;)V
+	METHOD a getWinningTeam (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yt;)Lcom/boehmod/blockfront/yQ;
+	METHOD a purchaseDoor (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/Cu;Ljava/util/UUID;Ljava/lang/String;Ljava/util/Set;)V
+	METHOD ag reset ()V
+	METHOD b onPlayerKilled (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/world/damagesource/DamageSource;Ljava/util/Set;)V
+	METHOD bO getTeamsView ()Ljava/util/List;
+	METHOD c getNextJoiningTeam ()Lcom/boehmod/blockfront/ys;
+	METHOD d addLobbySpawn (Lcom/boehmod/blockfront/yH;)V
+	METHOD kH clearLobbySpawns ()V

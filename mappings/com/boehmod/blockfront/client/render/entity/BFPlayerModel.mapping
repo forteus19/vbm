@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/jT com/boehmod/blockfront/client/render/entity/BFPlayerModel
+	FIELD dZ slim Z
+	METHOD a setupAnim (Lnet/minecraft/client/player/AbstractClientPlayer;FFFFF)V
+	METHOD bB isSlim ()Z

@@ -1,0 +1,36 @@
+CLASS com/boehmod/blockfront/xl com/boehmod/blockfront/common/entity/vehicle/VehicleCollisionShape
+	FIELD a parts [Lcom/boehmod/blockfront/xl$b;
+	FIELD ek radius D
+	FIELD el centerY D
+	METHOD a getPart (I)Lcom/boehmod/blockfront/xl$b;
+	METHOD aI getRadius ()D
+	METHOD aJ getCenterY ()D
+	METHOD cg getPartCount ()I
+	METHOD e findPartIndex (Ljava/lang/String;)I
+	CLASS a OrientedBox
+		FIELD em centerX D
+		FIELD en centerY D
+		FIELD eo centerZ D
+		FIELD m matrix [D
+		FIELD n inverseMatrix [D
+		METHOD a invert ([D)[D
+	CLASS b Part
+		FIELD a rotationMode Lcom/boehmod/blockfront/xl$c;
+		FIELD a boxes [Lcom/boehmod/blockfront/xl$a;
+		FIELD dW name Ljava/lang/String;
+		FIELD dX boneName Ljava/lang/String;
+		FIELD eA maxY D
+		FIELD eB maxZ D
+		FIELD ep pivotX D
+		FIELD eq pivotY D
+		FIELD er pivotZ D
+		FIELD es axisX D
+		FIELD et axisY D
+		FIELD eu axisZ D
+		FIELD ev angle D
+		FIELD ew minX D
+		FIELD ex minY D
+		FIELD ey minZ D
+		FIELD ez maxX D
+		FIELD o muzzlePivot [D
+	CLASS c RotationMode

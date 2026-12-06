@@ -1,16 +1,24 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1358 com/boehmod/blockfront/common/data/BlockAttributeLoader
-	FIELD field_7998 TRAVERSABLE_DIRECTORY Ljava/lang/String;
-	FIELD field_7999 IMPACT_DIRECTORY Ljava/lang/String;
-	FIELD field_8000 ATTRIBUTE_DIRECTORY Ljava/lang/String;
-	METHOD method_7177 populate (Lcom/boehmod/blockfront/unnamed/BF_1358$BF_1359;)V
+CLASS com/boehmod/blockfront/sL com/boehmod/blockfront/common/data/BlockAttributeLoader
+	FIELD c bootstrapped Ljava/util/concurrent/atomic/AtomicBoolean;
+	FIELD cQ TRAVERSABLE_DIRECTORY Ljava/lang/String;
+	FIELD cR IMPACT_DIRECTORY Ljava/lang/String;
+	FIELD cS ATTRIBUTE_DIRECTORY Ljava/lang/String;
+	METHOD F bootstrap ()V
+	METHOD a populate (Lcom/boehmod/blockfront/sL$a;)V
 		ARG 0 codec
-	METHOD method_7185 (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_1429;
+	METHOD a loadCodecMap (Lcom/google/gson/Gson;Ljava/lang/String;Lcom/mojang/serialization/Codec;)Ljava/util/Map;
+	METHOD a method_7182 (Lcom/mojang/serialization/Codec;Lcom/google/gson/Gson;Ljava/util/Map;Ljava/nio/file/Path;)V
+	METHOD a method_7185 (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Fj;
 		ARG 1 location
-	METHOD method_7186 (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_1431;
+	METHOD a method_7186 (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Fk;
 		ARG 1 location
-	METHOD method_7188 bootstrap ()V
-	CLASS BF_1359 Codec
-		METHOD <init> (Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)V
-			ARG 1 traversable
-			ARG 2 impact
-			ARG 3 attributes
+	METHOD b method_7189 (Ljava/nio/file/Path;Ljava/lang/String;)Ljava/lang/RuntimeException;
+	METHOD e method_7190 (Ljava/nio/file/Path;)Z
+	METHOD ib ensureBootstrapped ()V
+	CLASS a BlockAttributes
+		FIELD af traversable Ljava/util/Map;
+		FIELD ag impact Ljava/util/Map;
+		FIELD ah attributes Ljava/util/Map;
+		METHOD f getTraversable ()Ljava/util/Map;
+		METHOD g getImpact ()Ljava/util/Map;
+		METHOD h getAttributes ()Ljava/util/Map;

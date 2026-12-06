@@ -1,12 +1,33 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1727 com/boehmod/blockfront/common/data/BFCodecs
-	FIELD field_11184 COLOR Lcom/mojang/serialization/Codec;
-	FIELD field_11185 COMPONENT Lcom/mojang/serialization/Codec;
-	FIELD field_11186 VEC3 Lcom/mojang/serialization/Codec;
-	METHOD method_10618 enumName (Ljava/lang/Class;)Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/JM com/boehmod/blockfront/common/data/BFCodecs
+	FIELD bH COLOR Lcom/mojang/serialization/Codec;
+	FIELD bI COMPONENT Lcom/mojang/serialization/Codec;
+	FIELD bJ VEC3 Lcom/mojang/serialization/Codec;
+	FIELD kG NONE Ljava/lang/String;
+	METHOD J method_10640 (Ljava/lang/String;)Ljava/lang/String;
+	METHOD K method_10641 (Ljava/lang/String;)Ljava/lang/String;
+	METHOD a method_10617 (Lcom/mojang/datafixers/util/Either;)Lcom/mojang/serialization/DataResult;
+	METHOD a enumName (Ljava/lang/Class;)Lcom/mojang/serialization/Codec;
 		ARG 0 enumClass
-	METHOD method_10625 preset (Ljava/util/Map;Lcom/mojang/serialization/Codec;)Lcom/mojang/serialization/Codec;
-	METHOD method_10629 registryEntry (Lnet/minecraft/resources/ResourceKey;)Lcom/mojang/serialization/Codec;
+	METHOD a method_10619 (Ljava/lang/Class;Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
+	METHOD a method_10620 (Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+	METHOD a method_10621 (Ljava/lang/Enum;)Ljava/lang/String;
+	METHOD a method_10622 (Ljava/lang/Integer;)Lcom/mojang/datafixers/util/Either;
+	METHOD a method_10623 (Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;
+	METHOD a method_10624 (Ljava/util/Map;Lcom/mojang/datafixers/util/Either;)Lcom/mojang/serialization/DataResult;
+	METHOD a preset (Ljava/util/Map;Lcom/mojang/serialization/Codec;)Lcom/mojang/serialization/Codec;
+	METHOD a method_10626 (Ljava/util/Map;Ljava/lang/Object;)Lcom/mojang/datafixers/util/Either;
+	METHOD a method_10627 (Ljava/util/Map;Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
+	METHOD a method_10628 (Ljava/util/Optional;)Ljava/lang/String;
+	METHOD a registryEntry (Lnet/minecraft/resources/ResourceKey;)Lcom/mojang/serialization/Codec;
 		ARG 0 registryKey
-	METHOD method_10637 optionalRegistryEntry (Lnet/minecraft/resources/ResourceKey;)Lcom/mojang/serialization/Codec;
+	METHOD a method_10630 (Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
+	METHOD a method_10631 (Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/ResourceLocation;)Ljava/util/Optional;
+	METHOD a method_10632 (Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/ResourceLocation;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a method_10633 (Lnet/minecraft/world/phys/Vec3;)Ljava/util/List;
+	METHOD a method_10634 (Lnet/neoforged/neoforge/registries/DeferredHolder;)Ljava/lang/String;
+	METHOD b method_10635 (Ljava/util/List;)Lnet/minecraft/world/phys/Vec3;
+	METHOD b method_10636 (Lnet/minecraft/network/chat/Component;)Ljava/lang/String;
+	METHOD b optionalRegistryEntry (Lnet/minecraft/resources/ResourceKey;)Lcom/mojang/serialization/Codec;
 		ARG 0 registryKey
-	METHOD method_10639 parseColor (Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
+	METHOD c method_10638 (Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
+	METHOD d parseColor (Ljava/lang/String;)Lcom/mojang/serialization/DataResult;

@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_375 com/boehmod/blockfront/client/render/nameplate/BFBotNameplateRenderer
+CLASS com/boehmod/blockfront/mx com/boehmod/blockfront/client/render/nameplate/BFBotNameplateRenderer
+	METHOD a getClassType (Lcom/boehmod/blockfront/vV;Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/Di;
+	METHOD a getTeamName (Lcom/boehmod/blockfront/vV;Lcom/boehmod/blockfront/yk;)Ljava/lang/String;
+	METHOD a getBotName (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lcom/boehmod/blockfront/vV;Lcom/boehmod/blockfront/yk;)Lnet/minecraft/network/chat/Component;
+	METHOD a shouldRenderNameTag (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/vV;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/ys;)Z

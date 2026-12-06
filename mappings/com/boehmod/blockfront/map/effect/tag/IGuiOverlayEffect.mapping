@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/cw com/boehmod/blockfront/map/effect/tag/IGuiOverlayEffect
+	METHOD a renderOverlay (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/gui/GuiGraphics;IIF)V

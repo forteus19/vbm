@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1003 com/boehmod/blockfront/common/net/packet/BFVictoryPacket
+CLASS com/boehmod/blockfront/Hz com/boehmod/blockfront/common/net/packet/BFVictoryPacket
+	FIELD a result Lcom/boehmod/bflib/cloud/common/mm/report/MatchResult;
+	FIELD am TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ap STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD qD subtitle Lnet/minecraft/network/chat/Component;
+	METHOD O subtitle ()Lnet/minecraft/network/chat/Component;
+	METHOD a getResult ()Lcom/boehmod/bflib/cloud/common/mm/report/MatchResult;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

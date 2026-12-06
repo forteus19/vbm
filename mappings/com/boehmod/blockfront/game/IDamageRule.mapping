@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/Dr com/boehmod/blockfront/game/IDamageRule
+	FIELD bd DEFAULT_RULES Ljava/util/Map;
+	FIELD c ALLOW_ALL Lcom/boehmod/blockfront/Dr;
+	FIELD d ALLOW_NONE Lcom/boehmod/blockfront/Dr;
+	FIELD e ALLOW_NON_HUMANS Lcom/boehmod/blockfront/Dr;
+	METHOD a lambda_allowAll (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/damagesource/DamageSource;)Z
+	METHOD a resolve (Ljava/lang/String;Lcom/boehmod/blockfront/Ds;Ljava/lang/String;)Lcom/boehmod/blockfront/Dr;
+	METHOD b lambda_allowNonHumans (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/damagesource/DamageSource;)Z
+	METHOD c lambda_allowNone (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/damagesource/DamageSource;)Z

@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/jX com/boehmod/blockfront/client/geo/model/CorpseGeoModel
+	METHOD a getTextureId (Lcom/boehmod/blockfront/uS;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getTextureId (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getTextureResource (Lcom/boehmod/blockfront/uS;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getTextureResource (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD c getSkinTextureId (Lcom/boehmod/blockfront/uS;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD c getSkinTextureId (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD d getSkinTexture (Lcom/boehmod/blockfront/uS;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD d getSkinTexture (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;

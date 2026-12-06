@@ -1,2 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_377 com/boehmod/blockfront/client/render/nameplate/BFAbstractNameplateRenderer
-	METHOD method_1339 register (Lnet/minecraft/world/entity/EntityType;Lcom/boehmod/blockfront/unnamed/BF_377;)V
+CLASS com/boehmod/blockfront/mz com/boehmod/blockfront/client/render/nameplate/BFAbstractNameplateRenderer
+	FIELD F RENDERERS Ljava/util/Map;
+	METHOD a renderNameTag (Lcom/boehmod/blockfront/k;Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/client/gui/GuiGraphics;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/ys;IFF)V
+	METHOD a drawNameplate (Lnet/minecraft/client/gui/GuiGraphics;IIIFLnet/minecraft/world/phys/Vec2;FFFLnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;F)V
+	METHOD a getRenderer (Lnet/minecraft/world/entity/EntityType;)Lcom/boehmod/blockfront/mz;
+	METHOD a register (Lnet/minecraft/world/entity/EntityType;Lcom/boehmod/blockfront/mz;)V
+	METHOD a shouldRenderNameTag (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/ys;)Z

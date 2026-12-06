@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/JK com/boehmod/blockfront/client/render/camera/BobbingWave
+	FIELD afE frequency F
+	FIELD afF amplitude F
+	FIELD afG phaseShift F
+	FIELD bF FREQUENCY Lcom/mojang/serialization/Codec;
+	METHOD a method_7022 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD fK getFrequency ()F
+	METHOD fL getAmplitude ()F
+	METHOD fM getPhaseShift ()F

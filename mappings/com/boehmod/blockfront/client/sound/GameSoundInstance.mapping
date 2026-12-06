@@ -1,5 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1171 com/boehmod/blockfront/client/sound/GameSoundInstance
-	FIELD field_6677 gameUuid Ljava/util/UUID;
+CLASS com/boehmod/blockfront/oL com/boehmod/blockfront/client/sound/GameSoundInstance
+	FIELD z gameUuid Ljava/util/UUID;
 	METHOD <init> (Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/world/phys/Vec3;FFLjava/util/UUID;)V
 		ARG 1 soundEvent
 		ARG 2 position

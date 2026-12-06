@@ -1,14 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1741 com/boehmod/blockfront/client/gui/UiUtils
-	FIELD field_11456 TRANSLUCENT_BLACK Lcom/boehmod/blockfront/unnamed/BF_1911;
-	FIELD field_11457 SOLID_WHITE Lcom/boehmod/blockfront/unnamed/BF_1911;
-	FIELD field_11458 WHITE Lcom/boehmod/blockfront/unnamed/BF_1911;
-	METHOD method_10718 backgroundRectangle ()Lcom/boehmod/blockfront/unnamed/BF_1867;
-	METHOD method_10719 solidColor (I)Lcom/boehmod/blockfront/unnamed/BF_1911;
+CLASS com/boehmod/blockfront/eI com/boehmod/blockfront/client/gui/UiUtils
+	FIELD je field_11453 I
+	FIELD jf field_11454 I
+	FIELD jg field_11455 I
+	METHOD a backgroundRectangle ()Lcom/boehmod/blockfront/pG;
+	METHOD a solidColor (I)Lcom/boehmod/blockfront/qM;
 		ARG 0 rawColor
-	METHOD method_10720 colorWithAlpha (IF)Lcom/boehmod/blockfront/unnamed/BF_1911;
+	METHOD a colorWithAlpha (IF)Lcom/boehmod/blockfront/qM;
 		ARG 0 rawColor
 		ARG 1 alpha
-	METHOD method_10722 textComponentWithShadow (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/unnamed/BF_1925;
-		ARG 0 text
-	METHOD method_10723 textComponent (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/unnamed/BF_1925;
-		ARG 0 text
+	METHOD a createLabel (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/qb;
+	METHOD b createLabelNoShadow (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/qb;

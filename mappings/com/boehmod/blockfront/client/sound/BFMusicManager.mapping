@@ -1,3 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_438 com/boehmod/blockfront/client/sound/BFMusicManager
-	METHOD method_1529 update (Lcom/boehmod/blockfront/unnamed/BF_606;)V
-	METHOD method_1532 stopCurrent ()V
+CLASS com/boehmod/blockfront/oh com/boehmod/blockfront/client/sound/BFMusicManager
+	FIELD J activeInstances Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD a currentEntry Lcom/boehmod/blockfront/Go$a;
+	FIELD a currentMusic Lcom/boehmod/blockfront/oM;
+	FIELD a playQueue Ljava/util/Queue;
+	FIELD fc musicMuted Z
+	FIELD xa delayTicks I
+	METHOD a setMusic (Lcom/boehmod/blockfront/Go;Lnet/minecraft/client/Minecraft;)V
+	METHOD a setQueue (Ljava/util/Queue;)V
+	METHOD a queueMusic (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Gl;ZZ)V
+	METHOD a playEntry (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Gm;Lcom/boehmod/blockfront/Go$a;Z)V
+	METHOD aj playNext (Lnet/minecraft/client/Minecraft;)V
+	METHOD d update (Lcom/boehmod/blockfront/k;)V
+	METHOD d restartIfMuted (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;)V
+	METHOD gx stopCurrent ()V
+	METHOD h isVolumeMuted (Lnet/minecraft/client/Minecraft;)Z
+	METHOD r updateGameMusic (Lcom/boehmod/blockfront/k;)V

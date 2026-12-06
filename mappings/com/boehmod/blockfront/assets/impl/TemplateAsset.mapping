@@ -1,7 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1352 com/boehmod/blockfront/assets/impl/TemplateAsset
-	FIELD field_7972 assetCommand Lcom/boehmod/blockfront/unnamed/BF_462;
-	FIELD field_7973 mapEffect Lcom/boehmod/blockfront/unnamed/BF_1391;
-	FIELD field_7974 CODEC Lcom/mojang/serialization/Codec;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1391;)V
-		ARG 1 mapEffect
-	METHOD method_7143 getMapEffect ()Lcom/boehmod/blockfront/unnamed/BF_1391;
+CLASS com/boehmod/blockfront/tf com/boehmod/blockfront/assets/impl/TemplateAsset
+	FIELD a assetCommand Lcom/boehmod/blockfront/sX;
+	FIELD e mapEffect Lcom/boehmod/blockfront/zo;
+	FIELD h CODEC Lcom/mojang/serialization/Codec;
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD a getCommand_2 ()Lcom/boehmod/blockfront/zo;
+	METHOD a method_7145 (Lcom/boehmod/blockfront/tf;)Ljava/lang/String;
+	METHOD c sendErrorMessages (Lnet/minecraft/commands/CommandSource;)V
+	METHOD d method_7147 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD ic resetState ()V

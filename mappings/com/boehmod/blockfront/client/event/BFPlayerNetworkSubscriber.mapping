@@ -1,3 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_67 com/boehmod/blockfront/client/event/BFPlayerNetworkSubscriber
-	METHOD method_417 onLoggingIn (Lnet/neoforged/neoforge/client/event/ClientPlayerNetworkEvent$LoggingIn;)V
+CLASS com/boehmod/blockfront/bc com/boehmod/blockfront/client/event/BFPlayerNetworkSubscriber
+	METHOD a onClientPlayerNetworkLoggingIn (Lnet/neoforged/neoforge/client/event/ClientPlayerNetworkEvent$LoggingIn;)V
 		ARG 0 event
+	METHOD b onLoggingOut (Lnet/neoforged/neoforge/client/event/ClientPlayerNetworkEvent$LoggingOut;)V

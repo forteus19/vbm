@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/wB com/boehmod/blockfront/common/entity/SmokeStrikeRocketEntity
+	FIELD Dh field_9162 I
+	FIELD Di field_9163 I
+	FIELD Dj field_9164 I
+	FIELD Dk smokeDurationTicks I
+	METHOD ab setSmokeDurationTicks (I)V
+	METHOD bU getFallSpeed ()I
+	METHOD bV getMaxAgeTicks ()I
+	METHOD cE getVehicleDamage ()F
+	METHOD d spawnSmokeCloud (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD eR canWobble ()Z
+	METHOD ik explode ()V

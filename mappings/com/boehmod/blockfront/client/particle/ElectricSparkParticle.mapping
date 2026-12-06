@@ -1,2 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_311 com/boehmod/blockfront/client/particle/ElectricSparkParticle
-	CLASS BF_312 Provider
+CLASS com/boehmod/blockfront/kX com/boehmod/blockfront/client/particle/ElectricSparkParticle
+	METHOD a getImpactEffect ()Lcom/boehmod/blockfront/lR;

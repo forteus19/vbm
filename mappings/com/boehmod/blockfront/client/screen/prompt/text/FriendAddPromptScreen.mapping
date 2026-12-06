@@ -1,1 +1,52 @@
-CLASS com/boehmod/blockfront/unnamed/BF_253 com/boehmod/blockfront/client/screen/prompt/text/FriendAddPromptScreen
+CLASS com/boehmod/blockfront/iC com/boehmod/blockfront/client/screen/prompt/text/FriendAddPromptScreen
+	FIELD B lastClickTime J
+	FIELD a config Lcom/boehmod/blockfront/iC$b;
+	FIELD a scrollbar Lcom/boehmod/blockfront/pY;
+	FIELD aS searchFilter Ljava/lang/String;
+	FIELD aY entries Ljava/util/List;
+	FIELD aZ rows Ljava/util/List;
+	FIELD bp PANEL_BACKGROUND_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD bq HINT_TEXT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD h hintLabel Lcom/boehmod/blockfront/qg;
+	FIELD m listContainer Lcom/boehmod/blockfront/pK;
+	FIELD mx ADD_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD rs layoutHash I
+	FIELD rt clanRefreshTicks I
+	FIELD w lastClickedId Ljava/util/UUID;
+	METHOD V getExtraHeight ()I
+	METHOD a buildRow (Lcom/boehmod/blockfront/iC$a;)Lcom/boehmod/blockfront/ji;
+	METHOD a addContent (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+	METHOD a findEntry (Ljava/lang/String;)Lcom/boehmod/blockfront/iC$a;
+	METHOD a onSubmit (Ljava/lang/String;Lcom/boehmod/blockfront/iC$a;)V
+	METHOD ap rebuildList ()V
+	METHOD co confirm ()V
+	METHOD e getValidationError (Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD eq tickClanRefresh ()V
+	METHOD er collectEntries ()V
+	METHOD es updateRowHighlights ()V
+	METHOD l onTextChanged (Ljava/lang/String;)V
+	CLASS a Entry
+		FIELD a clanMember Lcom/boehmod/bflib/cloud/common/AbstractClanData$Member;
+		FIELD aT username Ljava/lang/String;
+		FIELD db friend Z
+		FIELD dc online Z
+		FIELD h playerData Lcom/boehmod/blockfront/rP;
+		FIELD x uuid Ljava/util/UUID;
+		METHOD a getClanMember ()Lcom/boehmod/bflib/cloud/common/AbstractClanData$Member;
+		METHOD aR hasClanMember ()Z
+		METHOD aS isFriend ()Z
+		METHOD aT isOnline ()Z
+		METHOD d getPlayerData ()Lcom/boehmod/blockfront/rP;
+		METHOD h getUuid ()Ljava/util/UUID;
+		METHOD y getUsername ()Ljava/lang/String;
+	CLASS b Config
+		FIELD a entryFilter Ljava/util/function/Predicate;
+		FIELD dd includeFriends Z
+		FIELD de includeClanMembers Z
+		FIELD df requireExistingEntry Z
+		FIELD my hint Lnet/minecraft/network/chat/Component;
+		METHOD a entryFilter ()Ljava/util/function/Predicate;
+		METHOD aU includeFriends ()Z
+		METHOD aV includeClanMembers ()Z
+		METHOD aW requireExistingEntry ()Z
+		METHOD x hint ()Lnet/minecraft/network/chat/Component;

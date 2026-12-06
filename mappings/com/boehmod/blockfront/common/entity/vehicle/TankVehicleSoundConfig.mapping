@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/xo com/boehmod/blockfront/common/entity/vehicle/TankVehicleSoundConfig
+	FIELD Y turretMoveStart Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD Z turretMoveStop Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD a tiltSound Lcom/boehmod/blockfront/pe;
+	FIELD aa turretReload Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD ab engineDistant Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD ac turretFireAdd Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD ad turretFireDistant Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD ae turretFireHifi Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD af engineForward Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD ag turretFire Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD ah zoomOut Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD ai alarm Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD aj tracksTurn Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD ak turretMove Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD al tilt Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD b tracksTurnSound Lcom/boehmod/blockfront/pd;
+	FIELD c turretMoveSound Lcom/boehmod/blockfront/pd;
+	METHOD a turretFire (Lnet/neoforged/neoforge/registries/DeferredHolder;)Lcom/boehmod/blockfront/xo;
+	METHOD a movement (Lnet/neoforged/neoforge/registries/DeferredHolder;Lnet/neoforged/neoforge/registries/DeferredHolder;)Lcom/boehmod/blockfront/xo;
+	METHOD a fire (Lnet/neoforged/neoforge/registries/DeferredHolder;Lnet/neoforged/neoforge/registries/DeferredHolder;Lnet/neoforged/neoforge/registries/DeferredHolder;Lnet/neoforged/neoforge/registries/DeferredHolder;)Lcom/boehmod/blockfront/xo;
+	METHOD ap updateLoopSounds (Lnet/minecraft/client/Minecraft;)V
+	METHOD b turret (Lnet/neoforged/neoforge/registries/DeferredHolder;Lnet/neoforged/neoforge/registries/DeferredHolder;Lnet/neoforged/neoforge/registries/DeferredHolder;Lnet/neoforged/neoforge/registries/DeferredHolder;)Lcom/boehmod/blockfront/xo;

@@ -1,5 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_447 com/boehmod/blockfront/util/BFStyles
-	FIELD field_2040 BOLD Lnet/minecraft/network/chat/Style;
-	FIELD field_2041 BLUE Lnet/minecraft/network/chat/Style;
-	FIELD field_2042 GREEN Lnet/minecraft/network/chat/Style;
-	FIELD field_2043 LIME Lnet/minecraft/network/chat/Style;
+CLASS com/boehmod/blockfront/sy com/boehmod/blockfront/util/BFStyles
+	FIELD h BOLD Lnet/minecraft/network/chat/Style;
+	FIELD i BLUE Lnet/minecraft/network/chat/Style;
+	FIELD j GREEN Lnet/minecraft/network/chat/Style;
+	FIELD k LIME Lnet/minecraft/network/chat/Style;

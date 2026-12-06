@@ -1,5 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_92 com/boehmod/blockfront/client/env/FakeLevel
-	FIELD field_437 DIMENSION_TYPE Lnet/minecraft/world/level/dimension/DimensionType;
+CLASS com/boehmod/blockfront/dS com/boehmod/blockfront/client/env/FakeLevel
+	FIELD a DIMENSION_TYPE Lnet/minecraft/world/level/dimension/DimensionType;
+	METHOD a fakeLevelData ()Lnet/minecraft/client/multiplayer/ClientLevel$ClientLevelData;
+	METHOD a method_466 ()Lnet/minecraft/util/profiling/ProfilerFiller;
 	METHOD <init> (Lnet/minecraft/client/Minecraft;)V
 		ARG 1 minecraft
-	METHOD method_465 getLevelData ()Lnet/minecraft/client/multiplayer/ClientLevel$ClientLevelData;

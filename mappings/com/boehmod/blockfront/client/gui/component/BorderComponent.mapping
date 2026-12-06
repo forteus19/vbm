@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/pQ com/boehmod/blockfront/client/gui/component/BorderComponent
+	FIELD MM thickness F
+	METHOD a thickness (F)Lcom/boehmod/blockfront/pQ;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

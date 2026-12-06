@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/yg$b com/boehmod/blockfront/util/UnusedEmptyClass3$Task
+	FIELD h player Lnet/minecraft/server/level/ServerPlayer;
+	METHOD c getF ()Lnet/minecraft/server/level/ServerPlayer;

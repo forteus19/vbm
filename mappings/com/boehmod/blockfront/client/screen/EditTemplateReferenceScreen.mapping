@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/gn com/boehmod/blockfront/client/screen/EditTemplateReferenceScreen
+	FIELD at templateFields Ljava/util/List;
+	FIELD d templateEffect Lcom/boehmod/blockfront/zo;
+	FIELD fZ TEMPLATE_OVERRIDE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ga TEMPLATE_REFERENCE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD z templatePosition Lnet/minecraft/world/phys/Vec3;
+	METHOD a collectChangedProperties ()Lcom/google/gson/JsonObject;
+	METHOD a isFieldOverridden (I)Z
+	METHOD a handleFieldClick (II)Z
+	METHOD a getFieldDisplayName (Lcom/boehmod/blockfront/zF;I)Lnet/minecraft/network/chat/Component;
+	METHOD ck applyChanges ()V
+	METHOD h resetFieldToTemplate (I)V

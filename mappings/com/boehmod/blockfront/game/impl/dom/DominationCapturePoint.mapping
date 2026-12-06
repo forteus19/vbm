@@ -1,6 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1132 com/boehmod/blockfront/game/impl/dom/DominationCapturePoint
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_804;)V
-		ARG 1 playerHandler
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_804;Lio/netty/buffer/ByteBuf;)V
+CLASS com/boehmod/blockfront/BY com/boehmod/blockfront/game/impl/dom/DominationCapturePoint
+	FIELD JE field_9801 I
+	FIELD JF decayTickCounter I
+	METHOD d resetCaptureProgress (Lcom/boehmod/blockfront/ys;)V
+	METHOD e getCpTeam_2 ()Lcom/boehmod/blockfront/ys;
+	METHOD e canContribute (Lnet/minecraft/world/entity/LivingEntity;)Z
+	METHOD <init> (Lcom/boehmod/blockfront/BZ;)V
 		ARG 1 playerHandler
 		ARG 2 buf

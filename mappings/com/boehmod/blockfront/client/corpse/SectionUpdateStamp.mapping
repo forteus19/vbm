@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/W com/boehmod/blockfront/client/corpse/SectionUpdateStamp
+	FIELD m stamp J
+	METHOD a setStamp (J)V
+	METHOD c getStamp ()J

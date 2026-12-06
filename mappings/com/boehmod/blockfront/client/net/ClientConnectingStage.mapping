@@ -1,7 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1206 com/boehmod/blockfront/client/net/ClientConnectingStage
+CLASS com/boehmod/blockfront/gR com/boehmod/blockfront/client/net/ClientConnectingStage
 	METHOD <init> (Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 		ARG 3 titleKey
 		ARG 4 tipKey
 		ARG 5 iconTexture
-	METHOD getCurrentStage (Lcom/boehmod/bflib/cloud/connection/ConnectionStatus;)Lcom/boehmod/blockfront/unnamed/BF_1206;
+	METHOD getCurrentStage (Lcom/boehmod/bflib/cloud/connection/ConnectionStatus;)Lcom/boehmod/blockfront/gR;
 		ARG 0 status
+	CLASS 1 1
+	CLASS 2 2
+	CLASS 3 3
+	CLASS 4 4
+	CLASS 5 5
+		FIELD y field_890 [I

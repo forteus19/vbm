@@ -1,4 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_96 com/boehmod/blockfront/client/env/FakeRegistry
+CLASS com/boehmod/blockfront/dX com/boehmod/blockfront/client/env/FakeRegistry
 	METHOD <init> (Lnet/minecraft/resources/ResourceKey;)V
 		ARG 1 resourceKey
 	METHOD getHolderOrThrow (Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/core/Holder$Reference;

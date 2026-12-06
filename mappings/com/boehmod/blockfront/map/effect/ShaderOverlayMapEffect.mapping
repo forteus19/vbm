@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/Ao com/boehmod/blockfront/map/effect/ShaderOverlayMapEffect
+	FIELD K codec Lcom/mojang/serialization/MapCodec;
+	FIELD gL SHADER_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD gM SHADER_TEXTURE_2 Lnet/minecraft/resources/ResourceLocation;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD X lambda_setShader (Ljava/lang/String;)V
+	METHOD a lambda_codecGetShader (Lcom/boehmod/blockfront/Ao;)Ljava/util/Optional;
+	METHOD a lambda_codecCreate (Ljava/util/Optional;)Lcom/boehmod/blockfront/Ao;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD aC lambda_getShader ()Ljava/lang/String;
+	METHOD jL resetEnabledState ()V
+	METHOD r lambda_makeCodec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

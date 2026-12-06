@@ -1,3 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1690 com/boehmod/blockfront/common/gun/bullet/BulletHoleSize
-	METHOD fromGunType (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)Lcom/boehmod/blockfront/unnamed/BF_1690;
+CLASS com/boehmod/blockfront/Fm com/boehmod/blockfront/common/gun/bullet/BulletHoleSize
+	METHOD fromGunType (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)Lcom/boehmod/blockfront/Fm;
 		ARG 0 gunType
+	CLASS 1 1
+		FIELD ap field_10811 [I

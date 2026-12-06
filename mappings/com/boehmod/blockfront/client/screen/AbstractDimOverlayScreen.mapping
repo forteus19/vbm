@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/dC com/boehmod/blockfront/client/screen/AbstractDimOverlayScreen
+	FIELD a returnScreen Lnet/minecraft/client/gui/screens/Screen;
+	FIELD b playerDataHandler Lcom/boehmod/blockfront/lp;
+	FIELD c minecraft Lnet/minecraft/client/Minecraft;
+	FIELD fB DIM_OPACITY F
+	FIELD i clientManager Lcom/boehmod/blockfront/k;
+	METHOD an returnToParent ()V
+	METHOD f buildContent (Lcom/boehmod/blockfront/pL;)V
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V

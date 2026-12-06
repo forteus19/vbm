@@ -1,2 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_236 com/boehmod/blockfront/client/screen/title/ScoreboardTitleScreen
-	METHOD method_1035 getType ()Lcom/boehmod/blockfront/unnamed/BF_216$BF_217;
+CLASS com/boehmod/blockfront/ic com/boehmod/blockfront/client/screen/title/ScoreboardTitleScreen
+	FIELD DX field_13636 F
+	FIELD ba ICON_DIM_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD dx ARMORY_FILTER_ARMOR_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD dy ARMORY_FILTER_CARD_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ku MENU_SCOREBOARD_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD kv TEXT_SCOREBOARD_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD kw SCOREBOARD_PLAYERS_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD kx SCOREBOARD_CLANS_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qR field_1417 I
+	METHOD a getType ()Lcom/boehmod/blockfront/ig$a;
+	METHOD a getScores ()Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	METHOD a addProfileWidgets (Lcom/boehmod/blockfront/pX;)V
+	METHOD c createNavIcon (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/ql;
+	METHOD dM method_11798_2 ()V
+	METHOD dN method_117982_2 ()V

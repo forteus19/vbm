@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/jB com/boehmod/blockfront/client/gui/component/CallingCardEffectCatalog
+	FIELD z EFFECTS Ljava/util/Map;
+	METHOD a smokeSpec (FFFFFFFF)Lcom/boehmod/blockfront/qK;
+	METHOD a addLayer (Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/px;)V
+	METHOD a addParticles (Lcom/boehmod/blockfront/px;[Lcom/boehmod/blockfront/qK;)V
+	METHOD a apply (Ljava/lang/String;Lcom/boehmod/blockfront/px;)Z
+	METHOD a leafSpec ([I)Lcom/boehmod/blockfront/qK;
+	METHOD c snow (Lcom/boehmod/blockfront/px;)V
+	METHOD d rain (Lcom/boehmod/blockfront/px;)V
+	METHOD e leaves (Lcom/boehmod/blockfront/px;)V
+	METHOD f autumnLeaves (Lcom/boehmod/blockfront/px;)V
+	METHOD g leaflets (Lcom/boehmod/blockfront/px;)V
+	METHOD h fog (Lcom/boehmod/blockfront/px;)V
+	METHOD i blizzard (Lcom/boehmod/blockfront/px;)V
+	METHOD j tracers (Lcom/boehmod/blockfront/px;)V
+	METHOD k sunbeams (Lcom/boehmod/blockfront/px;)V
+	METHOD l fireflies (Lcom/boehmod/blockfront/px;)V
+	METHOD m sandstorm (Lcom/boehmod/blockfront/px;)V
+	METHOD n shootingStars (Lcom/boehmod/blockfront/px;)V
+	METHOD o ash (Lcom/boehmod/blockfront/px;)V
+	METHOD p confetti (Lcom/boehmod/blockfront/px;)V
+	METHOD q cherryBlossom (Lcom/boehmod/blockfront/px;)V

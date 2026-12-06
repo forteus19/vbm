@@ -1,0 +1,41 @@
+CLASS com/boehmod/blockfront/x com/boehmod/blockfront/client/anticheat/MouseMovementTracker
+	FIELD M field_9640 I
+	FIELD N field_9641 I
+	FIELD O field_9642 I
+	FIELD P packetGraceTicks I
+	FIELD Q playerGraceTicks I
+	FIELD R trackedPlayerHash I
+	FIELD S mismatchTicks I
+	FIELD S hasLastSample Z
+	FIELD T currentRun I
+	FIELD T skipNextSample Z
+	FIELD U longestRun I
+	FIELD V magnitudeSamples I
+	FIELD a magnitudeHistory [F
+	FIELD b LOCK Ljava/lang/Object;
+	FIELD c MISMATCH_THRESHOLD D
+	FIELD c skipCounts [I
+	FIELD d pendingYawDelta D
+	FIELD e pendingPitchDelta D
+	FIELD f maxMagnitude D
+	FIELD f sampledTicks J
+	FIELD k lastYaw F
+	FIELD l lastPitch F
+	METHOD D suspendTracking ()V
+	METHOD a collectStats ()Lcom/boehmod/blockfront/x$b;
+	METHOD a recordMouseDelta (DD)V
+	METHOD a sample (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)V
+	CLASS a SkipReason
+	CLASS b Stats
+		FIELD W mismatchTicks I
+		FIELD X longestRun I
+		FIELD d skipCounts [I
+		FIELD g medianMagnitude D
+		FIELD g sampledTicks J
+		FIELD h maxMagnitude D
+		METHOD a getMedianMagnitude ()D
+		METHOD a sampledTicks ()J
+		METHOD a skipCounts ()[I
+		METHOD b getMaxMagnitude ()D
+		METHOD j getMismatchTicks ()I
+		METHOD k getLongestRun ()I

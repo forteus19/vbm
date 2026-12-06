@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/om com/boehmod/blockfront/client/sound/GameSummaryIntroSounds
+	FIELD Pr ambienceVolume F
+	FIELD Ps uiSoundVolume F
+	FIELD a ambienceLoop Lcom/boehmod/blockfront/oZ;
+	FIELD fd isFinalPhaseStarted Z
+	FIELD kH remainingTicks I
+	FIELD xc finalPhaseTicks I
+	METHOD S isCountdownActive ()Z
+	METHOD a playUiSound (Lnet/minecraft/client/Minecraft;Lnet/minecraft/sounds/SoundEvent;)V
+	METHOD ak stop (Lnet/minecraft/client/Minecraft;)V
+	METHOD c startCountdown (Lnet/minecraft/client/Minecraft;F)V
+	METHOD gy updateSoundDucking ()V
+	METHOD y tick (Lnet/minecraft/client/Minecraft;)V

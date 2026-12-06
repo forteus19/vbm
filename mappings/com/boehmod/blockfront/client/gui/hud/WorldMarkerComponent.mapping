@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/jy com/boehmod/blockfront/client/gui/hud/WorldMarkerComponent
+	FIELD aG distance D
+	FIELD dA behindCamera Z
+	FIELD dz onScreen Z
+	FIELD fj screenX F
+	FIELD fk screenY F
+	FIELD fl directionAngle F
+	FIELD gB translateX F
+	FIELD gC translateY F
+	FIELD p positionSupplier Ljava/util/function/Supplier;
+	FIELD tx field_14193 I
+	FIELD ty screenMargin I
+	METHOD I method_11790 ()D
+	METHOD J method_11791 ()D
+	METHOD R getScreenX ()F
+	METHOD S getScreenY ()F
+	METHOD T getDirectionAngle ()F
+	METHOD W isOnScreen ()Z
+	METHOD X isBehindCamera ()Z
+	METHOD a setScreenMargin (I)Lcom/boehmod/blockfront/jy;
+	METHOD a setPositionSupplier (Ljava/util/function/Supplier;)Lcom/boehmod/blockfront/jy;
+	METHOD an getDistance ()D
+	METHOD r render_2 (Lcom/boehmod/blockfront/py;)V

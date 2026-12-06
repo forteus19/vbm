@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/bI com/boehmod/blockfront/client/event/tick/LowHealthTickListener
+	FIELD cw LOW_HEALTH_THRESHOLD F
+	FIELD dc HEARTBEAT_INTERVAL_TICKS I
+	FIELD dd intervalTimer I

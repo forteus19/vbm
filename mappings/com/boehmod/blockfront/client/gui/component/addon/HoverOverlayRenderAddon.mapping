@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/qs com/boehmod/blockfront/client/gui/component/addon/HoverOverlayRenderAddon
+	FIELD SZ OVERLAY_ALPHA F
+	FIELD ck OVERLAY_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD o hoverProgress Lcom/boehmod/blockfront/pF;
+	METHOD b postScissor (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V

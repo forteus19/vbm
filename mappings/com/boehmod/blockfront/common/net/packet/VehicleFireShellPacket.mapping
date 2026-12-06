@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/Hx com/boehmod/blockfront/common/net/packet/VehicleFireShellPacket
+	FIELD aev yaw F
+	FIELD aew pitch F
+	FIELD ak TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD an STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handleServer (Lcom/boehmod/blockfront/Hx;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD ae getAev ()F
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cc getAew ()F

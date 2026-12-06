@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/II com/boehmod/blockfront/common/net/packet/VoiceRosterPacket
+	FIELD QB MAX_ENTRIES I
+	FIELD bv TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bz STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD fr entries Ljava/util/List;
+	FIELD nG clearFirst Z
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cJ getFe ()Ljava/util/List;
+	METHOD h readEntries (Lnet/minecraft/network/FriendlyByteBuf;)Ljava/util/List;
+	METHOD jv getNm ()Z
+	CLASS a Entry
+		FIELD aJ uuid Ljava/util/UUID;
+		FIELD f sessionId S
+		FIELD nH removed Z
+		METHOD f getSessionId ()S
+		METHOD jw isRemoved ()Z
+		METHOD l getUuid ()Ljava/util/UUID;

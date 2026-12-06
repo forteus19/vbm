@@ -1,4 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1659 com/boehmod/blockfront/client/gui/notification/BFNotificationAction
+CLASS com/boehmod/blockfront/fM com/boehmod/blockfront/client/gui/notification/BFNotificationAction
+	FIELD c action Ljava/lang/Runnable;
+	FIELD dq label Lnet/minecraft/network/chat/Component;
+	METHOD c getAction ()Ljava/lang/Runnable;
+	METHOD g label ()Lnet/minecraft/network/chat/Component;
 	METHOD <init> (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)V
 		ARG 1 label
 		ARG 2 action

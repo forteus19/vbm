@@ -1,8 +1,26 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1280 com/boehmod/blockfront/server/BFServerConfig
-	FIELD field_7566 GSON Lcom/google/gson/Gson;
-	METHOD method_6767 createDefault ()Lcom/boehmod/blockfront/unnamed/BF_1280;
-	METHOD method_6768 read (Ljava/io/File;)Lcom/boehmod/blockfront/unnamed/BF_1280;
+CLASS com/boehmod/blockfront/JZ com/boehmod/blockfront/server/BFServerConfig
+	FIELD SV maxMatches I
+	FIELD SW DEFAULT_MAX_MATCHES I
+	FIELD k GSON Lcom/google/gson/Gson;
+	FIELD kL cloudIp Ljava/lang/String;
+	FIELD kM matchmakingPassword Ljava/lang/String;
+	FIELD kN matchmakingRegion Ljava/lang/String;
+	FIELD kO cloudIp_2 Ljava/lang/String;
+	FIELD kP PASSWORD Ljava/lang/String;
+	FIELD oi matchmaking Z
+	FIELD oj restartAfterMatch Z
+	FIELD ok autoUpdate Z
+	METHOD a createDefault ()Lcom/boehmod/blockfront/JZ;
+	METHOD a read (Ljava/io/File;)Lcom/boehmod/blockfront/JZ;
 		ARG 0 file
-	METHOD method_6769 write (Ljava/io/File;)V
+	METHOD a write (Ljava/io/File;)V
 		ARG 1 file
-	METHOD method_6773 getSearchRegion ()Lcom/boehmod/bflib/cloud/common/mm/SearchRegion;
+	METHOD b getSearchRegion ()Lcom/boehmod/bflib/cloud/common/mm/SearchRegion;
+	METHOD cA getMatchmakingRegion ()Ljava/lang/String;
+	METHOD cB getJW ()Ljava/lang/String;
+	METHOD cy getCloudIp ()Ljava/lang/String;
+	METHOD cz getMatchmakingPassword ()Ljava/lang/String;
+	METHOD ho getRd ()I
+	METHOD jP isMatchmaking ()Z
+	METHOD jQ isRestartAfterMatch ()Z
+	METHOD jR isAutoUpdate ()Z

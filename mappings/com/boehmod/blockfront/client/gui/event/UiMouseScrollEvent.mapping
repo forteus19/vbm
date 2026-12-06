@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1890 com/boehmod/blockfront/client/gui/event/UiMouseScrollEvent
+CLASS com/boehmod/blockfront/qC com/boehmod/blockfront/client/gui/event/UiMouseScrollEvent
+	FIELD cb mouseX D
+	FIELD cc mouseY D
+	FIELD cd scrollDelta D
+	METHOD aA scrollDelta ()D
+	METHOD ay mouseX ()D
+	METHOD az mouseY ()D

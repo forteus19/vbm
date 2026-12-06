@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_790 com/boehmod/blockfront/game/impl/boot/BootcampPlayerManager
+CLASS com/boehmod/blockfront/Bt com/boehmod/blockfront/game/impl/boot/BootcampPlayerManager
+	FIELD eW TEAM_NAME Ljava/lang/String;
+	METHOD a onPlayerRespawn (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a onPlayerJoin (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lcom/boehmod/blockfront/ys;)V
+	METHOD a getWinningTeam (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yt;)Lcom/boehmod/blockfront/yQ;

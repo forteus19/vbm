@@ -1,3 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1100 com/boehmod/blockfront/client/setup/BFParticleProvidersSetup
-	METHOD method_5132 register (Lnet/neoforged/neoforge/client/event/RegisterParticleProvidersEvent;)V
+CLASS com/boehmod/blockfront/lv com/boehmod/blockfront/client/setup/BFParticleProvidersSetup
+	METHOD a method_9719 (Lnet/minecraft/client/particle/SpriteSet;)Lnet/minecraft/client/particle/ParticleProvider;
+	METHOD b method_9720 (Lnet/minecraft/client/particle/SpriteSet;)Lnet/minecraft/client/particle/ParticleProvider;
+	METHOD b register (Lnet/neoforged/neoforge/client/event/RegisterParticleProvidersEvent;)V
 		ARG 0 event

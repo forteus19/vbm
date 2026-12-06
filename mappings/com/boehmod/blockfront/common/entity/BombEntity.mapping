@@ -1,1 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_562 com/boehmod/blockfront/common/entity/BombEntity
+CLASS com/boehmod/blockfront/vN com/boehmod/blockfront/common/entity/BombEntity
+	FIELD AV fuseDuration I
+	FIELD b FUSE_END Lnet/minecraft/network/syncher/EntityDataAccessor;
+	FIELD c DEFUSED Lnet/minecraft/network/syncher/EntityDataAccessor;
+	FIELD fA exploded Z
+	FIELD gD beepInterval I
+	FIELD ib finalPhaseStarted Z
+	METHOD P setFuseTicks (I)V
+	METHOD a playBeep (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD ag setDefused (Z)V
+	METHOD bE getRemainingTicks ()I
+	METHOD cH getFuseProgress ()F
+	METHOD eo isDefused ()Z
+	METHOD h beepIntervalFor (I)I
+	METHOD im onDefuse ()V
+	METHOD in spawnSparks ()V
+	METHOD io explode ()V

@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/mq com/boehmod/blockfront/client/render/entity/BotEntityRenderer
+	METHOD a createCorpseParts (Lcom/boehmod/blockfront/Y;Lcom/boehmod/blockfront/Hr$a;Lcom/boehmod/blockfront/vP;Lcom/boehmod/blockfront/al;)Ljava/util/Collection;
+	METHOD a createCorpsePart (Lcom/boehmod/blockfront/ab;Lcom/boehmod/blockfront/al;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/client/model/geom/ModelPart;Lnet/minecraft/client/model/geom/ModelPart;D)Lcom/boehmod/blockfront/Z;
+	METHOD a getShadowRadius (Lcom/boehmod/blockfront/vP;)F
+	METHOD a getTextureLocation (Lcom/boehmod/blockfront/vP;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lcom/boehmod/blockfront/vP;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V
+	METHOD a setupRotations (Lcom/boehmod/blockfront/vP;Lcom/mojang/blaze3d/vertex/PoseStack;FFFF)V
+	METHOD b getCorpseTexture (Lcom/boehmod/blockfront/vP;)Lnet/minecraft/resources/ResourceLocation;

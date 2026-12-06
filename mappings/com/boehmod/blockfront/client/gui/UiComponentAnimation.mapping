@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/pC com/boehmod/blockfront/client/gui/UiComponentAnimation
+	FIELD QT delay F
+	FIELD QZ opacity F
+	FIELD Rk duration F
+	FIELD b easing Lcom/boehmod/blockfront/pE;
+	FIELD b layouts [Lcom/boehmod/blockfront/qi;
+	FIELD bR color Lcom/boehmod/blockfront/qM;
+	FIELD f component Lcom/boehmod/blockfront/px;
+	FIELD k onComplete Ljava/lang/Runnable;
+	METHOD a x (F)Lcom/boehmod/blockfront/pC;
+	METHOD a color (Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/pC;
+	METHOD a themeColor (Lcom/boehmod/blockfront/qN;)Lcom/boehmod/blockfront/pC;
+	METHOD a x (Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/pC;
+	METHOD a layout (Lcom/boehmod/blockfront/qk;Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/pC;
+	METHOD a onComplete (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/pC;
+	METHOD b y (F)Lcom/boehmod/blockfront/pC;
+	METHOD b y (Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/pC;
+	METHOD c width (F)Lcom/boehmod/blockfront/pC;
+	METHOD c width (Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/pC;
+	METHOD d height (F)Lcom/boehmod/blockfront/pC;
+	METHOD d height (Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/pC;
+	METHOD e opacity (F)Lcom/boehmod/blockfront/pC;
+	METHOD f delay (F)Lcom/boehmod/blockfront/pC;

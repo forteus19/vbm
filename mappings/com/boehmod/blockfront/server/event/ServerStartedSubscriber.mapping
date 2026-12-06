@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/xY com/boehmod/blockfront/server/event/ServerStartedSubscriber
+	METHOD a onServerTick (Lnet/neoforged/neoforge/event/tick/ServerTickEvent$Post;)V

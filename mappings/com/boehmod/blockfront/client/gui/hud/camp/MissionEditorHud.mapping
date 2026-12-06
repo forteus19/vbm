@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/aX com/boehmod/blockfront/client/gui/hud/camp/MissionEditorHud
+	FIELD b panel Lcom/boehmod/blockfront/fo;
+	FIELD h toolPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD p ACTION_COOLDOWN_MS J
+	FIELD p lastLines Ljava/util/List;
+	FIELD q lastActionTime J
+	METHOD a pickTarget (Lcom/boehmod/blockfront/FW;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/jL$c;
+	METHOD a updateHud (Lcom/boehmod/blockfront/bD;)V
+	METHOD a targetBox (Lcom/boehmod/blockfront/jL$c;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/AABB;
+	METHOD a renderTool (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lcom/boehmod/blockfront/jL$a;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a renderBox (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lnet/minecraft/world/phys/AABB;DI)V
+	METHOD a computeHitPosition (Lnet/minecraft/client/Minecraft;F)Lnet/minecraft/world/phys/Vec3;
+	METHOD a placeTool (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/jL$a;)V
+	METHOD a triggerBox (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/AABB;
+	METHOD a onInteractionKey (Lnet/neoforged/neoforge/client/event/InputEvent$InteractionKeyMappingTriggered;)V
+	METHOD a onMouseScroll (Lnet/neoforged/neoforge/client/event/InputEvent$MouseScrollingEvent;)V
+	METHOD a onRenderGui (Lnet/neoforged/neoforge/client/event/RenderGuiEvent$Post;)V
+	METHOD a onRenderLevel (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;)V
+	METHOD b updatePanel (Ljava/util/List;)V
+	METHOD b onKey (Lnet/neoforged/neoforge/client/event/InputEvent$Key;)V
+	METHOD o moveTarget (Lnet/minecraft/client/Minecraft;)V

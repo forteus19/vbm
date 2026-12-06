@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_383 com/boehmod/blockfront/client/render/entity/AcidBallEntityRenderer
+CLASS com/boehmod/blockfront/mE com/boehmod/blockfront/client/render/entity/AcidBallEntityRenderer
+	FIELD c itemRenderer Lnet/minecraft/client/renderer/entity/ItemRenderer;
+	METHOD a getTextureLocation (Lcom/boehmod/blockfront/wD;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lcom/boehmod/blockfront/wD;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V
+	METHOD a getBlockLightLevel (Lcom/boehmod/blockfront/wD;Lnet/minecraft/core/BlockPos;)I

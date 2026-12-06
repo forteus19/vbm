@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/pN com/boehmod/blockfront/client/gui/component/CrossIcon
+	FIELD RB field_14076 F
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/ak com/boehmod/blockfront/common/math/Transform
+	METHOD a rotation ()Lorg/joml/Quaterniondc;
+	METHOD a isCloseTo (Lcom/boehmod/blockfront/aj;DD)Z
+	METHOD a toMatrix (Lorg/joml/Matrix4d;)Lorg/joml/Matrix4d;
+	METHOD a transformPoint (Lorg/joml/Vector3dc;Lorg/joml/Vector3d;)Lorg/joml/Vector3dc;
+	METHOD b scale ()Lorg/joml/Vector3dc;
+	METHOD b inverseTransformPoint (Lorg/joml/Vector3dc;Lorg/joml/Vector3d;)Lorg/joml/Vector3dc;
+	METHOD c pivot ()Lorg/joml/Vector3dc;
+	METHOD c transformDirection (Lorg/joml/Vector3dc;Lorg/joml/Vector3d;)Lorg/joml/Vector3dc;
+	METHOD d position ()Lorg/joml/Vector3dc;
+	METHOD d inverseTransformDirection (Lorg/joml/Vector3dc;Lorg/joml/Vector3d;)Lorg/joml/Vector3dc;

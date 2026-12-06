@@ -1,0 +1,31 @@
+CLASS com/boehmod/blockfront/yy com/boehmod/blockfront/game/GameStateSyncer
+	FIELD av playerSyncStates Ljava/util/Map;
+	FIELD aw playerStatData Ljava/util/Map;
+	FIELD j EMPTY_BYTES [B
+	FIELD jy dirty Z
+	FIELD k mapState [B
+	FIELD l coreState [B
+	FIELD m allState [B
+	FIELD n stageTimerState [B
+	FIELD p game Lcom/boehmod/blockfront/yk;
+	FIELD z lastGameUuid Ljava/util/UUID;
+	METHOD a writeBlob (Lcom/boehmod/blockfront/yy$a;)[B
+	METHOD a invalidatePlayerStats (Ljava/util/UUID;Ljava/util/UUID;)V
+	METHOD a syncPlayer (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yv;)V
+	METHOD ap captureState ()Z
+	METHOD b sendUpdate (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yv;)V
+	METHOD b keepIfEqual ([B[B)[B
+	METHOD g resyncPlayer (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD gO syncNow ()V
+	METHOD jF markDirty ()V
+	METHOD jG invalidateMapState ()V
+	METHOD u removePlayer (Ljava/util/UUID;)V
+	CLASS a BlobWriter
+	CLASS b PlayerSyncState
+		FIELD Ek lastEnvVersion I
+		FIELD ax lastPlayerStats Ljava/util/Map;
+		FIELD bf lastSyncTime J
+		FIELD l lastCoreState [B
+		FIELD m lastStatusState [B
+		FIELD n lastStageTimerState [B
+		FIELD o lastJoinStats [B

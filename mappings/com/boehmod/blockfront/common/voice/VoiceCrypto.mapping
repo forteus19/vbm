@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/JP com/boehmod/blockfront/common/voice/VoiceCrypto
+	FIELD Sh streamId I
+	FIELD a RANDOM Ljava/security/SecureRandom;
+	FIELD a counter Ljava/util/concurrent/atomic/AtomicLong;
+	FIELD a encryptCipher Ljavax/crypto/Cipher;
+	FIELD a key Ljavax/crypto/SecretKey;
+	FIELD aG sideId B
+	FIELD b decryptCipher Ljavax/crypto/Cipher;
+	METHOD a encrypt ([BII[B)[B
+	METHOD b decrypt ([BII[B)[B
+	METHOD k generateKey ()[B
+	METHOD l nextNonce ()[B

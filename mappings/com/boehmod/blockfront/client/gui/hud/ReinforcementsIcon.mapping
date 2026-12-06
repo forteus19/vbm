@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/fc com/boehmod/blockfront/client/gui/hud/ReinforcementsIcon
+	FIELD bA REINFORCEMENTS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD je field_11642 F
+	FIELD kF field_11643 I
+	FIELD kG field_11644 I
+	METHOD a method_11788_2 (Lcom/boehmod/blockfront/py;)V

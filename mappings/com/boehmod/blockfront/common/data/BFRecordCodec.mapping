@@ -1,9 +1,32 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1724 com/boehmod/blockfront/common/data/BFRecordCodec
-	METHOD method_10603 builder (Ljava/util/function/Supplier;Ljava/util/function/Function;)Lcom/boehmod/blockfront/unnamed/BF_1724$BF_1725;
+CLASS com/boehmod/blockfront/JL com/boehmod/blockfront/common/data/BFRecordCodec
+	FIELD aA constructor Ljava/util/function/Supplier;
+	FIELD aB defaultInstance Ljava/util/function/Supplier;
+	FIELD cg fields Ljava/util/Map;
+	FIELD r buildFunction Ljava/util/function/Function;
+	METHOD a method_10600 (Lcom/mojang/serialization/DynamicOps;Ljava/util/List;Ljava/lang/Object;Lcom/mojang/datafixers/util/Pair;)V
+	METHOD a method_10602 (Ljava/util/function/Function;Ljava/util/function/Supplier;)Ljava/lang/Object;
+	METHOD a builder (Ljava/util/function/Supplier;Ljava/util/function/Function;)Lcom/boehmod/blockfront/JL$a;
 		ARG 0 constructor
-	CLASS BF_1725 Builder
-		METHOD method_10605 build ()Lcom/boehmod/blockfront/unnamed/BF_1724;
-		METHOD method_10607 field (Ljava/lang/String;Lcom/mojang/serialization/Codec;Ljava/util/function/Function;Ljava/util/function/BiConsumer;)Lcom/boehmod/blockfront/unnamed/BF_1724$BF_1725;
-		METHOD method_10608 defaultValues (Ljava/util/function/Function;)Lcom/boehmod/blockfront/unnamed/BF_1724$BF_1725;
-		METHOD method_10609 fieldAlways (Ljava/lang/String;Lcom/mojang/serialization/Codec;Ljava/util/function/Function;Ljava/util/function/BiConsumer;)Lcom/boehmod/blockfront/unnamed/BF_1724$BF_1725;
-	CLASS BF_1726 Field
+	METHOD e method_10604 (Ljava/util/List;)Ljava/lang/String;
+	CLASS a Builder
+		FIELD aC constructor Ljava/util/function/Supplier;
+		FIELD ch fields Ljava/util/Map;
+		FIELD s buildFunction Ljava/util/function/Function;
+		FIELD t encodeFunction Ljava/util/function/Function;
+		METHOD a build ()Lcom/boehmod/blockfront/JL;
+		METHOD a addField (Lcom/boehmod/blockfront/JL$b;)Lcom/boehmod/blockfront/JL$a;
+		METHOD a field (Ljava/lang/String;Lcom/mojang/serialization/Codec;Ljava/util/function/Function;Ljava/util/function/BiConsumer;)Lcom/boehmod/blockfront/JL$a;
+		METHOD a withEncodeFunction (Ljava/util/function/Function;)Lcom/boehmod/blockfront/JL$a;
+		METHOD b alwaysWriteField (Ljava/lang/String;Lcom/mojang/serialization/Codec;Ljava/util/function/Function;Ljava/util/function/BiConsumer;)Lcom/boehmod/blockfront/JL$a;
+	CLASS b Field
+		FIELD bG codec Lcom/mojang/serialization/Codec;
+		FIELD d setter Ljava/util/function/BiConsumer;
+		FIELD kF name Ljava/lang/String;
+		FIELD og alwaysWrite Z
+		FIELD u getter Ljava/util/function/Function;
+		METHOD a codec ()Lcom/mojang/serialization/Codec;
+		METHOD a setter ()Ljava/util/function/BiConsumer;
+		METHOD a getter ()Ljava/util/function/Function;
+		METHOD a decodeField (Lcom/mojang/serialization/DynamicOps;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/String;
+		METHOD a encodeField (Ljava/lang/Object;Ljava/lang/Object;Lcom/mojang/serialization/DynamicOps;Lcom/mojang/serialization/RecordBuilder;)V
+		METHOD jN alwaysWrite ()Z

@@ -1,0 +1,43 @@
+CLASS com/boehmod/blockfront/xm com/boehmod/blockfront/common/entity/vehicle/VehicleModelShapeLoader
+	FIELD as shapeCache Ljava/util/Map;
+	FIELD eC MODEL_UNIT_SCALE D
+	FIELD eD MIN_BOX_HALF_SIZE D
+	METHOD a createEntityBoxShape (FF)Lcom/boehmod/blockfront/xl;
+	METHOD a computeShape (Lcom/boehmod/blockfront/uU;Ljava/util/List;)Lcom/boehmod/blockfront/xl;
+	METHOD a getOrCreate (Lcom/boehmod/blockfront/uU;Ljava/util/List;FF)Lcom/boehmod/blockfront/xl;
+	METHOD a applyIdleAnimation (Lcom/boehmod/blockfront/uU;Ljava/util/Map;)V
+	METHOD a boxCornerRadius (Lcom/boehmod/blockfront/xl$a;)D
+	METHOD a parseNumber (Lcom/google/gson/JsonElement;D)D
+	METHOD a parseVector (Lcom/google/gson/JsonElement;D)[D
+	METHOD a buildShape (Ljava/util/List;)Lcom/boehmod/blockfront/xl;
+	METHOD a readJsonAsset (Lnet/minecraft/resources/ResourceLocation;)Lcom/google/gson/JsonObject;
+	METHOD a toCollisionArray (Lorg/joml/Vector3d;)[D
+	METHOD a distanceFromRoot ([Lcom/boehmod/blockfront/xl$b;Lcom/boehmod/blockfront/xl$b;D)D
+	METHOD b length (DDD)D
+	CLASS a Bone
+		FIELD a partBuilder Lcom/boehmod/blockfront/xm$b;
+		FIELD a transform Lorg/joml/Matrix4d;
+		FIELD cx cubes Ljava/util/List;
+		FIELD dY name Ljava/lang/String;
+		FIELD dZ parentName Ljava/lang/String;
+		FIELD eE inflate D
+		FIELD jj neverRender Z
+		FIELD p pivot [D
+		FIELD q rotation [D
+		FIELD r animPosition [D
+		FIELD s animScale [D
+		METHOD E computeTransform ()V
+		METHOD a computeBaseTransform ()Lorg/joml/Matrix4d;
+		METHOD a resolvePartBuilder (Lcom/boehmod/blockfront/xm$b;)Lcom/boehmod/blockfront/xm$b;
+		METHOD a parseCube (Lcom/google/gson/JsonObject;)Lcom/boehmod/blockfront/xl$a;
+		METHOD d computePivotPosition ()Lorg/joml/Vector3d;
+		METHOD d getCollisionPivot ()[D
+		METHOD fg isMuzzleflash ()Z
+		METHOD fh isInMuzzleflash ()Z
+	CLASS b PartBuilder
+		FIELD b rotationMode Lcom/boehmod/blockfront/xl$c;
+		FIELD b bone Lcom/boehmod/blockfront/xm$a;
+		FIELD cy boxes Ljava/util/List;
+		FIELD ea partName Ljava/lang/String;
+		FIELD o muzzlePosition [D
+		METHOD a build ()Lcom/boehmod/blockfront/xl$b;

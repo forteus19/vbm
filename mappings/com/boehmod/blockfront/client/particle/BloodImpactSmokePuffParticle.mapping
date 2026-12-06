@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/ki com/boehmod/blockfront/client/particle/BloodImpactSmokePuffParticle
+	METHOD W getFadeRate ()F

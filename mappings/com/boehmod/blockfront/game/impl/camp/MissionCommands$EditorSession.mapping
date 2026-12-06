@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/eH com/boehmod/blockfront/game/impl/camp/MissionCommands$EditorSession
+	FIELD e topRightColumn Lcom/boehmod/blockfront/pK;
+	FIELD f bottomLeftColumn Lcom/boehmod/blockfront/pK;
+	FIELD q topPanel Lcom/boehmod/blockfront/pL;
+	FIELD r hudPanel Lcom/boehmod/blockfront/pL;
+	METHOD a getE ()Lcom/boehmod/blockfront/pK;
+	METHOD a getQ ()Lcom/boehmod/blockfront/pL;
+	METHOD b getF ()Lcom/boehmod/blockfront/pK;
+	METHOD b getR ()Lcom/boehmod/blockfront/pL;

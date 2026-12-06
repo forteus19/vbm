@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/Eb com/boehmod/blockfront/common/item/ClapperboardItem
+	FIELD gR OPEN_FLAG_KEY Ljava/lang/String;
+	METHOD a modifyPlayerModel (Lnet/minecraft/client/Minecraft;ZLnet/minecraft/client/model/PlayerModel;Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/player/AbstractClientPlayer;FF)V
+	METHOD a lambda_openProperty (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/entity/LivingEntity;I)F
+	METHOD a setOpen (Lnet/minecraft/world/item/ItemStack;Z)V
+	METHOD a lambda_setOpenFlag (ZLnet/minecraft/nbt/CompoundTag;)V
+	METHOD g isOpen (Lnet/minecraft/world/item/ItemStack;)Z

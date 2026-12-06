@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/ru com/boehmod/blockfront/client/voice/VoiceCodecFactory
+	METHOD a createDecoder ()Lcom/boehmod/blockfront/ru$a;
+	METHOD a createEncoder ()Lcom/boehmod/blockfront/ru$b;
+	CLASS a Decoder
+		METHOD a decode ([BI[S)I
+		METHOD ag reset ()V
+	CLASS b Encoder
+		METHOD a encode ([S[B)I
+		METHOD ag reset ()V

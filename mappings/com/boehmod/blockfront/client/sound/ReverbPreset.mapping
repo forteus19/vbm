@@ -1,1 +1,25 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1503 com/boehmod/blockfront/client/sound/ReverbPreset
+CLASS com/boehmod/blockfront/pn com/boehmod/blockfront/client/sound/ReverbPreset
+	FIELD B earlyDelays [F
+	FIELD C earlyGains [F
+	FIELD D combDelays [F
+	FIELD E allpassDelays [F
+	FIELD QK tailSeconds F
+	FIELD QL predelaySeconds F
+	FIELD QM combFeedback F
+	FIELD QN combDamp F
+	FIELD QO allpassGain F
+	FIELD QP dry F
+	FIELD QQ wet F
+	FIELD QR peakCeiling F
+	METHOD aY getTailSeconds ()F
+	METHOD aZ getPredelaySeconds ()F
+	METHOD ba getCombFeedback ()F
+	METHOD bb getCombDamp ()F
+	METHOD bc getAllpassGain ()F
+	METHOD bd getDry ()F
+	METHOD be getWet ()F
+	METHOD bf getPeakCeiling ()F
+	METHOD g getEarlyDelays ()[F
+	METHOD h getEarlyGains ()[F
+	METHOD i getCombDelays ()[F
+	METHOD j getAllpassDelays ()[F

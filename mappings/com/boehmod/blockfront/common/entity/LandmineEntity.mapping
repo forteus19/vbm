@@ -1,1 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_659 com/boehmod/blockfront/common/entity/LandmineEntity
+CLASS com/boehmod/blockfront/wI com/boehmod/blockfront/common/entity/LandmineEntity
+	FIELD Dn despawnTicks I
+	FIELD ab vehicleCheckTimer I
+	FIELD iJ field_2793 Z
+	METHOD a getNearbyEntities (F)Ljava/util/List;
+	METHOD a isValidVehicleTarget (Lcom/boehmod/blockfront/wU;)Z
+	METHOD a getBounceSound (Lnet/minecraft/world/level/block/SoundType;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD b getNearbyVehicles (F)Ljava/util/List;
+	METHOD bX getMaxBounces ()I
+	METHOD bY getCookDuration ()I
+	METHOD cC getMaxThrowPower ()F
+	METHOD cD getMaxThrowPitch ()F
+	METHOD iX tickClient ()V
+	METHOD ik explode ()V
+	METHOD jb checkVehicleTrigger ()V
+	METHOD jc damageNearbyVehicles ()V

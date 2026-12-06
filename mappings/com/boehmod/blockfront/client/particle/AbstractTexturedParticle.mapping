@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/kc com/boehmod/blockfront/client/particle/AbstractTexturedParticle
+	FIELD Lh initialQuadSize F
+	FIELD b lightSamplePos Lnet/minecraft/core/BlockPos$MutableBlockPos;
+	FIELD d interpolatedPos Lorg/joml/Vector3d;
+	FIELD eb lightInitialized Z
+	FIELD ub field_1687 I
+	FIELD uc packedLight I
+	FIELD ud packedColor I
+	METHOD R getInterpolatedQuadSize (F)F
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD a getSprite (F)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+	METHOD a getPosition (F)Lorg/joml/Vector3dc;
+	METHOD aq getLightColor ()I
+	METHOD bC isExpired ()Z
+	METHOD c getPackedColor (F)I
+	METHOD d getPackedLight (F)I
+	METHOD fN update ()V
+	METHOD fO preTick ()V
+	METHOD fP updatePackedColor ()V
+	METHOD fQ updatePackedLight ()V

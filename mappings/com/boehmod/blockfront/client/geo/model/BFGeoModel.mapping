@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_232 com/boehmod/blockfront/client/geo/model/BFGeoModel
+CLASS com/boehmod/blockfront/jZ com/boehmod/blockfront/client/geo/model/BFGeoModel
+	FIELD ej cachedAnimationPath Lnet/minecraft/resources/ResourceLocation;
+	FIELD ek cachedModelPath Lnet/minecraft/resources/ResourceLocation;
+	FIELD g renderLock Ljava/lang/Object;
+	METHOD a getTextureKey (Lnet/minecraft/world/level/block/entity/BlockEntity;)Ljava/lang/String;
+	METHOD a getTextureId (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getRenderLock ()Ljava/lang/Object;
+	METHOD b getTextureResource (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD c getSkinTextureId (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD d getSkinTexture (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;

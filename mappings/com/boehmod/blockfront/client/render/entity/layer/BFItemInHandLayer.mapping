@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_358 com/boehmod/blockfront/client/render/entity/layer/BFItemInHandLayer
+CLASS com/boehmod/blockfront/no com/boehmod/blockfront/client/render/entity/layer/BFItemInHandLayer
+	FIELD Oq field_1759 F
+	FIELD Or field_1760 F
+	FIELD a itemInHandRenderer Lnet/minecraft/client/renderer/ItemInHandRenderer;
+	METHOD a renderBinocularsOnHead (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V

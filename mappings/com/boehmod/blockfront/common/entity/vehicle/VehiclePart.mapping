@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/xj com/boehmod/blockfront/common/entity/vehicle/VehiclePart
+	FIELD DT passengerIndex I
+	FIELD a vehicle Lcom/boehmod/blockfront/wU;
+	FIELD b extraSeatIds Lit/unimi/dsi/fastutil/ints/IntList;
+	FIELD dV name Ljava/lang/String;
+	FIELD t localOffset Lorg/joml/Vector3f;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a withPassengerIndex (I)Lcom/boehmod/blockfront/xj;
+	METHOD ap getInterpolatedPitch (F)F
+	METHOD ap renderPart (Lnet/minecraft/client/Minecraft;)V
+	METHOD ar getInterpolatedRotation (F)F
+	METHOD b addSeat (I)Lcom/boehmod/blockfront/xj;
+	METHOD cX getRotation ()F
+	METHOD cY getPitch ()F
+	METHOD f tickPart (Lcom/boehmod/blockfront/wU;)V
+	METHOD g getPassenger ()Lnet/minecraft/world/entity/Entity;
+	METHOD i tickPartClient (Lcom/boehmod/blockfront/wU;)V

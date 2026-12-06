@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_168 com/boehmod/blockfront/client/screen/title/ArmoryTitleScreen
+CLASS com/boehmod/blockfront/hS com/boehmod/blockfront/client/screen/title/ArmoryTitleScreen
+	FIELD BP field_13557 F
+	FIELD a selectedFilter Lcom/boehmod/bflib/cloud/common/item/CloudItemType;
+	FIELD a newItemWidget Lcom/boehmod/blockfront/hP;
+	FIELD aR ICON_HOVER_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD jY MENU_ARMORY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jZ TEXT_ARMORY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qL ICON_WIDTH I
+	FIELD qM ICON_HEIGHT I
+	METHOD a setFilter (Lcom/boehmod/bflib/cloud/common/item/CloudItemType;)V
+	METHOD a addProfileWidgets (Lcom/boehmod/blockfront/pX;)V
+	METHOD a method_11381 (Lcom/boehmod/blockfront/ql;Lcom/boehmod/bflib/cloud/common/item/CloudItemType;)V
+	METHOD b method_714 (Lcom/boehmod/bflib/cloud/common/item/CloudItemType;)V

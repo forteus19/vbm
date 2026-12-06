@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_703 com/boehmod/blockfront/common/entity/ShermanTankEntity
+CLASS com/boehmod/blockfront/xA com/boehmod/blockfront/common/entity/ShermanTankEntity
+	FIELD a soundConfig Lcom/boehmod/blockfront/xo;
+	METHOD a createConfig ()Lcom/boehmod/blockfront/xb;
+	METHOD a getSoundConfig ()Lcom/boehmod/blockfront/xo;
+	METHOD a getSoundConfig ()Lcom/boehmod/blockfront/xp;
+	METHOD a createAddEntityPacket (Lnet/minecraft/server/level/ServerEntity;)Lnet/minecraft/network/protocol/Packet;

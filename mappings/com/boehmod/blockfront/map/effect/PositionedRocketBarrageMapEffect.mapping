@@ -1,10 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_741 com/boehmod/blockfront/map/effect/PositionedRocketBarrageMapEffect
-	FIELD field_3171 pitch F
-	FIELD field_3172 yaw F
-	FIELD field_3173 pitchWitch F
-	FIELD field_3174 yawWitch F
-	FIELD field_3175 interval I
-	FIELD field_3176 fireRate I
-	FIELD field_3180 amount I
-	FIELD field_3181 fireSound Ljava/util/function/Supplier;
-	FIELD field_7501 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/cT com/boehmod/blockfront/map/effect/PositionedRocketBarrageMapEffect
+	FIELD a fireItem Lnet/minecraft/world/item/ItemStack;
+	FIELD eY fireTimerTicks I
+	FIELD eZ shotTimerTicks I
+	FIELD fa rocketsRemaining I
+	METHOD a tickBarrage (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V

@@ -1,4 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_243 com/boehmod/blockfront/client/screen/profile/ProfileStatsScreen
-	METHOD <init> (Lnet/minecraft/client/gui/screens/Screen;Lcom/boehmod/blockfront/unnamed/BF_476;)V
+CLASS com/boehmod/blockfront/ix com/boehmod/blockfront/client/screen/profile/ProfileStatsScreen
+	FIELD a list Lcom/boehmod/blockfront/hD;
+	FIELD mo MESSAGE_NONE_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a getStatLine (Lcom/boehmod/bflib/cloud/common/player/display/PlayerStatDisplay;)Lnet/minecraft/network/chat/Component;
+	METHOD ah buildStatLines ()Ljava/util/List;
+	METHOD ap refreshStats ()V
+	METHOD d setFilter_2 (Lcom/boehmod/blockfront/pK;)V
+	METHOD d legacyText (Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD <init> (Lnet/minecraft/client/gui/screens/Screen;Lcom/boehmod/blockfront/rP;)V
 		ARG 1 screen
 		ARG 2 profile

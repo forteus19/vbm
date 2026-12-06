@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/sn com/boehmod/blockfront/client/gui/reward/RarityFrame
+	FIELD Wp field_14442 F
+	FIELD Wq field_14443 F
+	FIELD Wr field_14444 F

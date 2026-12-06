@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/Jy com/boehmod/blockfront/client/gui/chat/ChatMarkdownParser
+	FIELD f LINK_PATTERN Ljava/util/regex/Pattern;
+	FIELD o ITALIC_STYLE Lnet/minecraft/network/chat/Style;
+	FIELD p BOLD_STYLE Lnet/minecraft/network/chat/Style;
+	FIELD q BOLD_ITALIC_STYLE Lnet/minecraft/network/chat/Style;
+	FIELD r LINK_STYLE Lnet/minecraft/network/chat/Style;
+	METHOD a emphasisStyle (I)Lnet/minecraft/network/chat/Style;
+	METHOD a asteriskRunEnd (Ljava/lang/String;II)I
+	METHOD a isBlank (Ljava/lang/String;II)Z
+	METHOD a flushText (Lnet/minecraft/network/chat/MutableComponent;Ljava/lang/StringBuilder;)V
+	METHOD f parseEmphasis (Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD g parse (Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;

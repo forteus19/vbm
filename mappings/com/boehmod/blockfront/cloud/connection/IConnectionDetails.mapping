@@ -1,9 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_475 com/boehmod/blockfront/cloud/connection/IConnectionDetails
-	METHOD method_1701 getLocation ()Ljava/lang/String;
-	METHOD method_1702 getUUID ()Ljava/util/UUID;
-	METHOD method_1703 updateMatchMaking ()Z
-	METHOD method_1704 disconnect (Ljava/lang/String;)V
+CLASS com/boehmod/blockfront/rN com/boehmod/blockfront/cloud/connection/IConnectionDetails
+	METHOD a getMinecraftPort ()I
+	METHOD a getLoginIntent ()Lcom/boehmod/bflib/cloud/common/LoginIntent;
+	METHOD a getLocation ()Ljava/lang/String;
+	METHOD a getUUID ()Ljava/util/UUID;
+	METHOD a updateMatchMaking ()Z
+	METHOD a getResumeProof (Lcom/boehmod/blockfront/cloud/connection/ModConnection;)[B
+	METHOD a registerServerId (Lcom/boehmod/blockfront/cloud/connection/ModConnection;Ljava/lang/String;)V
+	METHOD b getCloudPort ()I
+	METHOD b getServerId ()Ljava/lang/String;
+	METHOD b disconnect (Ljava/lang/String;)V
 		ARG 1 reason
-	METHOD method_1705 getMinecraftPort ()I
-	METHOD method_1706 getServerId ()Ljava/lang/String;
-	METHOD method_1707 getCloudPort ()I

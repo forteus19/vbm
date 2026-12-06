@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_23 com/boehmod/blockfront/client/world/weather/FallingLeavesWeatherEffect
+CLASS com/boehmod/blockfront/aC com/boehmod/blockfront/client/world/weather/FallingLeavesWeatherEffect
+	FIELD at field_7597 F
+	FIELD bv field_7594 I
+	FIELD bw field_7595 I
+	FIELD bx field_7596 I
+	METHOD a tick (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;F)V

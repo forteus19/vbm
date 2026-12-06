@@ -1,13 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_226 com/boehmod/blockfront/client/render/model/InfectedDogModel
-	FIELD field_1383 head Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1384 realHead Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1385 body Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1386 rightHindLeg Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1387 leftHindLeg Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1388 rightFrontLeg Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1389 leftFrontLeg Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1390 tail Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1391 realTail Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1392 upperBody Lnet/minecraft/client/model/geom/ModelPart;
+CLASS com/boehmod/blockfront/jQ com/boehmod/blockfront/client/render/model/InfectedDogModel
+	FIELD o head Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD p realHead Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD q body Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD r rightHindLeg Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD s leftHindLeg Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD t rightFrontLeg Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD u leftFrontLeg Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD v tail Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD w realTail Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD x upperBody Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD a setupWalkAnimation (Lcom/boehmod/blockfront/wo;FFF)V
+	METHOD a setupAnim (Lcom/boehmod/blockfront/wo;FFFFF)V
+	METHOD a method_1016 (Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/mojang/blaze3d/vertex/VertexConsumer;IIILnet/minecraft/client/model/geom/ModelPart;)V
+	METHOD b method_1015 (Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/mojang/blaze3d/vertex/VertexConsumer;IIILnet/minecraft/client/model/geom/ModelPart;)V
 	METHOD <init> (Lnet/minecraft/client/model/geom/ModelPart;)V
 		ARG 1 modelPart

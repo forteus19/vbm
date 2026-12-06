@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/qX com/boehmod/blockfront/client/gui/TextInputScreenCheck
+	METHOD b isTextInputScreen (Lnet/minecraft/client/gui/screens/Screen;)Z

@@ -1,3 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_894 com/boehmod/blockfront/common/item/BinocularsItem
-	CLASS BF_1211 ClientExtension
-		FIELD field_7015 SCOPE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+CLASS com/boehmod/blockfront/DZ com/boehmod/blockfront/common/item/BinocularsItem
+	METHOD e playStopUsingSound (Lnet/minecraft/world/entity/LivingEntity;)V
+	CLASS a ClientExtensions
+		FIELD hz SCOPE_OVERLAY_TEXTURE Lnet/minecraft/resources/ResourceLocation;

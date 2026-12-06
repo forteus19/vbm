@@ -1,12 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_586 com/boehmod/blockfront/util/CommandUtils
-	METHOD method_2129 sendBfaWarn (Lnet/minecraft/commands/CommandSource;Lnet/minecraft/network/chat/Component;)V
+CLASS com/boehmod/blockfront/vf com/boehmod/blockfront/util/CommandUtils
+	METHOD a execute (Ljava/lang/Object;Ljava/util/function/Consumer;)I
+	METHOD a sendBfaWarn (Lnet/minecraft/commands/CommandSource;Lnet/minecraft/network/chat/Component;)V
 		ARG 0 source
 		ARG 1 message
-	METHOD method_2130 sendBf (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
+	METHOD a sendBf (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
 		ARG 0 player
 		ARG 1 message
-	METHOD method_2131 sendBfa (Lnet/minecraft/commands/CommandSource;Lnet/minecraft/network/chat/Component;)V
+	METHOD b sendBfa (Lnet/minecraft/commands/CommandSource;Lnet/minecraft/network/chat/Component;)V
 		ARG 0 source
 		ARG 1 component
-	METHOD method_2132 isAdmin (Lnet/minecraft/commands/CommandSourceStack;)Z
+	METHOD b isAdmin (Lnet/minecraft/commands/CommandSourceStack;)Z
 		ARG 0 source

@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/N com/boehmod/blockfront/client/gun/bullet/ClientBulletShotManager
+	FIELD a pelletCountsByShot Lit/unimi/dsi/fastutil/ints/Int2IntMap;
+	FIELD a shotIds Lit/unimi/dsi/fastutil/objects/Reference2IntMap;
+	FIELD a tracersByShot Lit/unimi/dsi/fastutil/objects/Reference2ObjectMap;
+	FIELD an shotIdCounter I
+	FIELD b pelletEntriesByShot Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
+	METHOD a createPelletList (I)Ljava/util/List;
+	METHOD a releaseSpawner_2 (Lcom/boehmod/blockfront/Fl$a;)V
+	METHOD a sendShotSegments (Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;J)V
+	METHOD a startShot (Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/Fl$a;)V
+	METHOD a recordShotSegment (Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/Fl$a;JLjava/util/List;Ljava/util/List;Z)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD l nextShotId ()I

@@ -1,30 +1,39 @@
-CLASS com/boehmod/blockfront/unnamed/BF_459 com/boehmod/blockfront/assets/AssetStore
-	FIELD field_2080 watcher Lcom/boehmod/blockfront/unnamed/BF_456;
-	FIELD field_2081 INSTANCE Lcom/boehmod/blockfront/unnamed/BF_459;
-	FIELD field_2082 isClient Z
-	FIELD field_2083 manager Lcom/boehmod/blockfront/unnamed/BF_445;
-	FIELD field_2084 timesLoaded I
-	FIELD field_2085 registeredAssets Ljava/util/Map;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_445;Z)V
-		ARG 1 manager
-		ARG 2 isClient
-	METHOD method_1627 isClient ()Z
-	METHOD method_1628 assetCount ()I
-	METHOD method_1629 numRegistered ()I
-	METHOD method_1630 getTimesLoaded ()I
-	METHOD method_1631 getWatcher ()Lcom/boehmod/blockfront/unnamed/BF_456;
-	METHOD method_1632 (Lcom/boehmod/blockfront/unnamed/BF_458;)I
+CLASS com/boehmod/blockfront/sK com/boehmod/blockfront/assets/AssetStore
+	FIELD ae registeredAssets Ljava/util/Map;
+	FIELD b watcher Lcom/boehmod/blockfront/sG;
+	FIELD c INSTANCE Lcom/boehmod/blockfront/sK;
+	FIELD cP basePathOverride Ljava/lang/String;
+	FIELD ch searchPaths Ljava/util/List;
+	FIELD d manager Lcom/boehmod/blockfront/sw;
+	FIELD g threadInstance Ljava/lang/ThreadLocal;
+	FIELD ho isClient Z
+	FIELD kO timesLoaded I
+	METHOD E getTimesLoaded ()I
+	METHOD a getWatcher ()Lcom/boehmod/blockfront/sG;
+	METHOD a lambda_countRegistryAssets (Lcom/boehmod/blockfront/sI;)I
 		ARG 0 store
-	METHOD method_1633 getRegistry (Ljava/lang/Class;)Lcom/boehmod/blockfront/unnamed/BF_458;
-	METHOD method_1634 registerAssetType (Ljava/lang/Class;Ljava/lang/String;Ljava/util/function/Supplier;)V
+	METHOD a setThreadInstance (Lcom/boehmod/blockfront/sK;)V
+	METHOD a getRegistry (Ljava/lang/Class;)Lcom/boehmod/blockfront/sI;
+	METHOD a registerAssetType (Ljava/lang/Class;Ljava/lang/String;Ljava/util/function/Supplier;)V
 		ARG 1 assetClass
 		ARG 2 name
 		ARG 3 factory
-	METHOD method_1636 testAll (Lnet/minecraft/commands/CommandSource;)V
+	METHOD a getRegistryByTypeName (Ljava/lang/String;)Lcom/boehmod/blockfront/sI;
+	METHOD a testAll (Lnet/minecraft/commands/CommandSource;)V
 		ARG 1 source
-	METHOD method_1637 loadFromDisk ()V
-	METHOD method_1638 saveAll (Lnet/minecraft/commands/CommandSource;)V
+	METHOD aD getSearchPaths ()Ljava/util/List;
+	METHOD ad getBasePath ()Ljava/lang/String;
+	METHOD b loadRegistry (Ljava/lang/String;)Lcom/boehmod/blockfront/sI;
+	METHOD b saveAll (Lnet/minecraft/commands/CommandSource;)V
 		ARG 1 source
-	METHOD method_1639 getInstance ()Lcom/boehmod/blockfront/unnamed/BF_459;
-	METHOD method_1640 getTypes ()Ljava/util/Set;
-	METHOD method_1641 getBasePath ()Ljava/lang/String;
+	METHOD by assetCount ()I
+	METHOD bz numRegistered ()I
+	METHOD c getInstance ()Lcom/boehmod/blockfront/sK;
+	METHOD d addSearchPath (Ljava/nio/file/Path;)V
+	METHOD dJ isClient ()Z
+	METHOD h getTypes ()Ljava/util/Set;
+	METHOD hZ loadFromDisk_2 ()V
+	METHOD ia loadFromDisk ()V
+	METHOD <init> (Lcom/boehmod/blockfront/sw;Z)V
+		ARG 1 manager
+		ARG 2 isClient

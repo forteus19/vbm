@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/Kf com/boehmod/blockfront/server/ServerGameLifecycleHook
+	FIELD d serverManager Lcom/boehmod/blockfront/Kg;
+	METHOD a openLevel (Lcom/boehmod/blockfront/yk;)Z
+	METHOD a prepareGameForLobby (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yk;)V
+	METHOD a isReadyForLobbyMove (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yk;)Z
+	METHOD a onGameReset (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD a canHostAsset (Lcom/boehmod/blockfront/yn;)Z
+	METHOD a getWorldCommit (Lnet/minecraft/server/level/ServerLevel;)Ljava/lang/String;
+	METHOD an canHostMap (Ljava/lang/String;)Z
+	METHOD au getAssetsCommit ()Ljava/lang/String;
+	METHOD b isGameReady (Lcom/boehmod/blockfront/yk;)Z
+	METHOD b canOpenLevel (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yk;)Z
+	METHOD c isGameIdle (Lcom/boehmod/blockfront/yk;)Z
+	METHOD c transferLobbyToCloud (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yk;)Z
+	METHOD d isCloudHostedMap (Lcom/boehmod/blockfront/yk;)Z
+	METHOD e isFeaturedMap (Lcom/boehmod/blockfront/yk;)Z
+	METHOD f holdPlayer (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD h onGameAborted (Lcom/boehmod/blockfront/yk;)V
+	METHOD h onPlayersLeftBehind (Ljava/util/Set;)V

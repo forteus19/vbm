@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/In com/boehmod/blockfront/game/impl/camp/net/ActorSuspicionPacket
+	FIELD Qa actorId I
+	FIELD aeF suspicionLevel F
+	FIELD ba TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bd STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD np detected Z
+	FIELD nq unaware Z
+	METHOD fr getZI ()F
+	METHOD fs getMr ()I
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD jj getOF ()Z
+	METHOD jk getOG ()Z

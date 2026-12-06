@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1048 com/boehmod/blockfront/common/net/packet/BFSoundPositionPacket
+CLASS com/boehmod/blockfront/Hq com/boehmod/blockfront/common/net/packet/BFSoundPositionPacket
+	FIELD ad TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aes volume F
+	FIELD aet pitch F
+	FIELD ag STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD bj position Lnet/minecraft/world/phys/Vec3;
+	FIELD d soundSource Lnet/minecraft/sounds/SoundSource;
+	FIELD f sound Lnet/minecraft/core/Holder;
+	METHOD aJ getVolume ()F
+	METHOD b soundSource ()Lnet/minecraft/sounds/SoundSource;
+	METHOD cc getPitch ()F
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD e sound ()Lnet/minecraft/core/Holder;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/rw com/boehmod/blockfront/client/voice/BiquadFilter
+	FIELD VA a1 F
+	FIELD VB a2 F
+	FIELD VC x1 F
+	FIELD VD x2 F
+	FIELD VE y1 F
+	FIELD VF y2 F
+	FIELD Vx b0 F
+	FIELD Vy b1 F
+	FIELD Vz b2 F
+	METHOD a highPass (ID)Lcom/boehmod/blockfront/rw;
+	METHOD a peakingEq (IDD)Lcom/boehmod/blockfront/rw;
+	METHOD a process ([FI)V
+	METHOD ag reset ()V
+	METHOD b lowPass (ID)Lcom/boehmod/blockfront/rw;

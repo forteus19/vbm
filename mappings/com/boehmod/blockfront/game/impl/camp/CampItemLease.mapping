@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/Fp com/boehmod/blockfront/game/impl/camp/CampItemLease
+	FIELD NG LEASE_EXTRA_TICKS I
+	FIELD adc MIN_BULLET_VELOCITY F
+	FIELD g grants Lit/unimi/dsi/fastutil/ints/Int2ObjectOpenHashMap;
+	METHOD a getLeasedItem (II)Lnet/minecraft/world/item/ItemStack;
+	METHOD a lambda_isExpired (ILcom/boehmod/blockfront/Fp$a;)Z
+	METHOD a grantLease (ILnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/EX;I)V
+	CLASS a Grant
+		FIELD A stack Lnet/minecraft/world/item/ItemStack;
+		METHOD fR getExpiryTick ()I
+		METHOD p getStack ()Lnet/minecraft/world/item/ItemStack;

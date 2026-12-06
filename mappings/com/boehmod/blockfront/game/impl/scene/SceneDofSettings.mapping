@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/aN com/boehmod/blockfront/game/impl/scene/SceneDofSettings
+	FIELD aY NEAR_PLANE F
+	FIELD p DOF_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a updateDof (Lcom/boehmod/blockfront/bD;)V

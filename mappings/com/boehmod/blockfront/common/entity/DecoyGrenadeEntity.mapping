@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_609 com/boehmod/blockfront/common/entity/DecoyGrenadeEntity
+CLASS com/boehmod/blockfront/wL com/boehmod/blockfront/common/entity/DecoyGrenadeEntity
+	FIELD Dr lifetimeTicks I
+	FIELD f decoyGun Lcom/boehmod/blockfront/EX;
+	FIELD iL hasStopped Z
+	METHOD a withDecoyGun (Lcom/boehmod/blockfront/EX;)Lcom/boehmod/blockfront/wL;
+	METHOD a throwFromPlayer (Lnet/minecraft/server/level/ServerPlayer;FLnet/minecraft/world/item/ItemStack;)V
+	METHOD b getDecoyGun ()Lcom/boehmod/blockfront/EX;
+	METHOD iY onStoppedMoving ()V
+	METHOD ik explode ()V

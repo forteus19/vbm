@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_489 com/boehmod/blockfront/client/render/item/CloudItemGunRenderer
+CLASS com/boehmod/blockfront/sc com/boehmod/blockfront/client/render/item/CloudItemGunRenderer
+	FIELD Wj GUN_Z_OFFSET F
+	METHOD a renderGuiItem (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemGun;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;IIIIF)V
+	METHOD co getZOffset ()F
+	METHOD cp getItemScale ()F
+	METHOD cq getFixedItemScale ()F
+	METHOD dG showInspectHint ()Z

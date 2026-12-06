@@ -1,5 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_86 com/boehmod/blockfront/client/event/BFCameraSubscriber
-	METHOD method_454 onComputeFovModifier (Lnet/neoforged/neoforge/client/event/ComputeFovModifierEvent;)V
+CLASS com/boehmod/blockfront/bC com/boehmod/blockfront/client/event/BFCameraSubscriber
+	FIELD b TEMP_VECTOR Lorg/joml/Vector3f;
+	FIELD bY BIPOD_FOV_MODIFIER F
+	FIELD bZ BOBBING_RATE_DEFAULT F
+	FIELD ca BOBBING_RATE_AIMING F
+	FIELD cb BOBBING_PERIOD_DEFAULT F
+	FIELD cc BOBBING_PERIOD_SNEAKING F
+	FIELD cd BOBBING_PERIOD_SPRINTING F
+	METHOD a getFieldOfViewModifier (Lnet/minecraft/world/entity/player/Player;F)F
+	METHOD a onComputeFovModifier (Lnet/neoforged/neoforge/client/event/ComputeFovModifierEvent;)V
 		ARG 0 event
-	METHOD method_455 onComputeCameraAngles (Lnet/neoforged/neoforge/client/event/ViewportEvent$ComputeCameraAngles;)V
+	METHOD a onViewportComputeCameraAngles (Lnet/neoforged/neoforge/client/event/ViewportEvent$ComputeCameraAngles;)V
 		ARG 0 event
+	METHOD a applyShootBackPitch (Lnet/neoforged/neoforge/client/event/ViewportEvent$ComputeCameraAngles;Lorg/joml/Vector3f;FF)V
+	METHOD a onViewportComputeFov (Lnet/neoforged/neoforge/client/event/ViewportEvent$ComputeFov;)V
+	METHOD b applyVehicleBobbing (Lnet/neoforged/neoforge/client/event/ViewportEvent$ComputeCameraAngles;Lorg/joml/Vector3f;FF)V

@@ -1,26 +1,38 @@
-CLASS com/boehmod/blockfront/unnamed/BF_939 com/boehmod/blockfront/game/GameStageManager
-	FIELD field_3778 currentStage Lcom/boehmod/blockfront/unnamed/BF_938;
-	FIELD field_3779 forceAdvance Z
-	FIELD field_3780 game Lcom/boehmod/blockfront/unnamed/BF_677;
-	FIELD field_8356 currentContext Lcom/boehmod/blockfront/unnamed/BF_1426;
-	FIELD field_8357 secondTimer I
-	FIELD field_8358 TICKS_PER_SECOND I
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_677;)V
-		ARG 1 game
-	METHOD method_3914 update (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;)V
-		ARG 1 manager
-		ARG 2 dataHandler
-		ARG 3 level
-	METHOD method_3915 getCurrentStage ()Lcom/boehmod/blockfront/unnamed/BF_938;
-	METHOD method_3916 forceAdvance ()V
-	METHOD method_3917 initFirstStage ()V
-	METHOD method_7773 onPlayerInit (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/unnamed/BF_690;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V
+CLASS com/boehmod/blockfront/DE com/boehmod/blockfront/game/GameStageManager
+	FIELD Ah TICKS_PER_SECOND_2 I
+	FIELD Lb TICKS_PER_SECOND I
+	FIELD Lc secondTimer I
+	FIELD a currentStage Lcom/boehmod/blockfront/DB;
+	FIELD a currentContext Lcom/boehmod/blockfront/DC;
+	FIELD cn forceAdvance_2 Z
+	FIELD ek lifecycleListeners Ljava/util/List;
+	FIELD ll forceAdvance Z
+	FIELD lm forceAdvance_3 Z
+	FIELD v game Lcom/boehmod/blockfront/yk;
+	METHOD C invalidateContext (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD a runStageCallback (Lcom/boehmod/blockfront/DC;Ljava/lang/Runnable;)V
+	METHOD a addLifecycleListener (Lcom/boehmod/blockfront/DD;)V
+	METHOD a onPlayerInit (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/yB;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V
 		ARG 1 manager
 		ARG 2 dataHandler
 		ARG 3 joinType
 		ARG 4 level
 		ARG 5 player
-	METHOD method_7774 getOrCreateContext (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;)Lcom/boehmod/blockfront/unnamed/BF_1426;
+	METHOD a getOrCreateContext (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;)Lcom/boehmod/blockfront/DC;
 		ARG 1 manager
 		ARG 2 dataHandler
 		ARG 3 level
+	METHOD a lambda_endStage (ZLcom/boehmod/blockfront/DB;Lcom/boehmod/blockfront/DC;)V
+	METHOD ag initFirstStage ()V
+	METHOD c update (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;)V
+		ARG 1 manager
+		ARG 2 dataHandler
+		ARG 3 level
+	METHOD hs getNk ()Z
+	METHOD k getCurrentStage ()Lcom/boehmod/blockfront/DB;
+	METHOD lh forceAdvance ()V
+	METHOD q startStage (Lcom/boehmod/blockfront/DC;)V
+	METHOD r lambda_onSecond (Lcom/boehmod/blockfront/DC;)V
+	METHOD s lambda_onStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD <init> (Lcom/boehmod/blockfront/yk;)V
+		ARG 1 game

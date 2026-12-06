@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/Ix com/boehmod/blockfront/game/impl/camp/net/MissionSubtitlePacket
+	FIELD Ql displayTicks I
+	FIELD bk TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bo STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD qG speaker Lnet/minecraft/network/chat/Component;
+	FIELD qH text Lnet/minecraft/network/chat/Component;
+	METHOD Q getPL ()Lnet/minecraft/network/chat/Component;
+	METHOD b getPM ()Lnet/minecraft/network/chat/Component;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD gH getMC ()I

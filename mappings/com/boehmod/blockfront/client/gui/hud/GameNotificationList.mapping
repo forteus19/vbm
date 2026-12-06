@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/eD com/boehmod/blockfront/client/gui/hud/GameNotificationList
+	FIELD V notifications Ljava/util/List;
+	FIELD iy field_11907 I
+	FIELD l entries Ljava/util/Map;
+	METHOD a update (Ljava/util/List;Ljava/util/List;Lnet/minecraft/client/gui/Font;)V
+	METHOD a method_10848 (Lnet/minecraft/client/gui/Font;Lcom/boehmod/blockfront/yM;)Lcom/boehmod/blockfront/eC;
+	METHOD d updateProgress (F)V

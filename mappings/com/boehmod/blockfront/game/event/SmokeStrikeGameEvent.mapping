@@ -1,1 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1522 com/boehmod/blockfront/game/event/SmokeStrikeGameEvent
+CLASS com/boehmod/blockfront/Bp com/boehmod/blockfront/game/event/SmokeStrikeGameEvent
+	FIELD GX startDelayTicks I
+	FIELD He nextRocketTicks I
+	FIELD Hf field_14533 I
+	FIELD Hg field_9171 I
+	FIELD Hh field_14534 I
+	FIELD Hi field_9173 I
+	FIELD Hj field_9174 I
+	METHOD J getMessage ()Lnet/minecraft/network/chat/Component;
+	METHOD a onEnd (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD c begin (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD d tick (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V

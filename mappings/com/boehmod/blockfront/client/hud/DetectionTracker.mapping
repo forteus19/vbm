@@ -1,0 +1,33 @@
+CLASS com/boehmod/blockfront/aK com/boehmod/blockfront/client/hud/DetectionTracker
+	FIELD a statesByEntityId Lit/unimi/dsi/fastutil/ints/Int2ObjectOpenHashMap;
+	FIELD aL PROGRESS_SMOOTHING F
+	FIELD aM SPOTTED_SMOOTHING F
+	FIELD aN ALERT_SMOOTHING F
+	FIELD aO HEIGHT_SMOOTHING F
+	FIELD cc ALERT_BLINK_PERIOD I
+	FIELD ce ALERT_FLASH_TICKS I
+	METHOD a updateDetection (IFZZ)V
+	METHOD a tick (Lcom/boehmod/blockfront/bD;)V
+	METHOD a onLoggingOut (Lnet/neoforged/neoforge/client/event/ClientPlayerNetworkEvent$LoggingOut;)V
+	METHOD d getStates ()Ljava/util/Collection;
+	METHOD q clear ()V
+	CLASS a State
+		FIELD aP progressTarget F
+		FIELD aQ progress F
+		FIELD aR prevProgress F
+		FIELD aS alertLevel F
+		FIELD aT prevAlertLevel F
+		FIELD aU height F
+		FIELD aV prevHeight F
+		FIELD aW spottedLevel F
+		FIELD aX prevSpottedLevel F
+		FIELD al spotted Z
+		FIELD cf entityId I
+		FIELD cg flashTicks I
+		FIELD ch prevFlashTicks I
+		METHOD l getFlash (F)F
+		METHOD m getSpotted (F)F
+		METHOD n getProgress (F)F
+		METHOD o getAlert (F)F
+		METHOD p getHeight (F)F
+		METHOD r getEntityId ()I

@@ -1,2 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_329 com/boehmod/blockfront/client/particle/PoofParticle
-	CLASS BF_330 Provider
+CLASS com/boehmod/blockfront/kv com/boehmod/blockfront/client/particle/PoofParticle
+	FIELD LN FADE_SPEED F
+	FIELD ed landed Z
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD aq getLightColor ()I

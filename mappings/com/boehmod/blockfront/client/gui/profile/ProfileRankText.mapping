@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/jj com/boehmod/blockfront/client/gui/profile/ProfileRankText
+	METHOD b rankTooltip (Lcom/boehmod/blockfront/rP;)Ljava/util/List;
+	METHOD c skillTooltip (Lcom/boehmod/blockfront/rP;)Ljava/util/List;

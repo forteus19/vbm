@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/ap com/boehmod/blockfront/client/screen/cinematic/CinematicElement
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD e getAlpha (F)F

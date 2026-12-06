@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/lq com/boehmod/blockfront/client/render/entity/GunCullState
+	FIELD bd MAX_RANGE_SQR D
+	FIELD be LINE_OF_SIGHT_RANGE_SQR D
+	FIELD bl REASON_IN_RANGE Ljava/lang/String;
+	FIELD bm REASON_LINE_OF_SIGHT Ljava/lang/String;
+	FIELD el DEBUG_LOGGING Z
+	FIELD em visible Z
+	FIELD en losCheckPending Z
+	FIELD uN RECHECK_INTERVAL_TICKS I
+	FIELD uO recheckTimer I
+	FIELD uP raycastCount I
+	FIELD uQ logTimer I
+	METHOD a distanceToCameraSqr (Lnet/minecraft/world/entity/LivingEntity;)D
+	METHOD a hasLineOfSight (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/LivingEntity;)Z
+	METHOD a setVisible (ZLnet/minecraft/world/entity/LivingEntity;Ljava/lang/String;)V
+	METHOD a update (ZLnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD b logDebugStats (Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD bH isVisible ()Z
+	METHOD fX requestCheck ()V

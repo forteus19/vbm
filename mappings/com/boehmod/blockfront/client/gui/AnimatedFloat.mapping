@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/pF com/boehmod/blockfront/client/gui/AnimatedFloat
+	FIELD Pi currentValue F
+	FIELD QU elapsed F
+	FIELD Rk duration F
+	FIELD Rr startValue F
+	FIELD Rs targetValue F
+	FIELD a easing Lcom/boehmod/blockfront/pE;
+	METHOD a animateTo (FLcom/boehmod/blockfront/pE;F)Lcom/boehmod/blockfront/pF;
+	METHOD af update (F)F
+	METHOD bw getValue ()F
+	METHOD bx getTarget ()F
+	METHOD y snapTo (F)V

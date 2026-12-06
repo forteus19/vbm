@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/pP com/boehmod/blockfront/client/gui/component/FlexContainer
+	FIELD Ko gap F
+	FIELD a horizontalAlign Lcom/boehmod/blockfront/pP$a;
+	FIELD a justifyContent Lcom/boehmod/blockfront/pP$f;
+	FIELD a mainAxis Lcom/boehmod/blockfront/qk;
+	FIELD c mainAxisLayout Lcom/boehmod/blockfront/qi;
+	FIELD d crossAxisLayout Lcom/boehmod/blockfront/qi;
+	METHOD L getSpaceBetweenGap ()F
+	METHOD a gap (F)Lcom/boehmod/blockfront/pP;
+	METHOD a padding (FF)Lcom/boehmod/blockfront/pP;
+	METHOD a horizontalAlign (Lcom/boehmod/blockfront/pP$a;)Lcom/boehmod/blockfront/pP;
+	METHOD a justifyContent (Lcom/boehmod/blockfront/pP$f;)Lcom/boehmod/blockfront/pP;
+	METHOD b padding (F)Lcom/boehmod/blockfront/pP;
+	METHOD bA measureMainContent ()F
+	METHOD bB getFreeMainSpace ()F
+	METHOD bf countFlowChildren ()I
+	METHOD s onChildAdded (Lcom/boehmod/blockfront/px;)V
+	CLASS a HorizontalAlign
+	CLASS b CrossAxisAlignmentLayout
+	CLASS c MainAxisAlignmentLayout
+	CLASS d CrossAxisFitContentLayout
+	CLASS e MainAxisFitContentLayout
+	CLASS f JustifyContent

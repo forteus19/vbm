@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/gx com/boehmod/blockfront/client/gui/widget/RatingStarsWidget
+	FIELD a stars [Lcom/boehmod/blockfront/pT;
+	FIELD cf isInitialTickDone Z
+	FIELD ck STAR_EMPTY_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD cl STAR_FULL_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD oJ starCount I
+	FIELD qr starCountFloat F
+	FIELD qs rating F
+	FIELD qt displayRating F
+	FIELD qu lastSoundRating F
+	METHOD a starFromMouseX (D)F
+	METHOD a updateStarDisplay (Lcom/boehmod/blockfront/py;)V
+	METHOD az canRate ()Z
+	METHOD c getGameClient ()Lcom/boehmod/blockfront/bX;
+	METHOD c handleMouseClick (Lcom/boehmod/blockfront/qB;)V
+	METHOD ct animateTick ()V
+	METHOD j submitRating (F)V

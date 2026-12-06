@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/Cp com/boehmod/blockfront/game/impl/inf/InfectedRoundConfig
+	FIELD JZ rounds I
+	FIELD ak CODEC Lcom/mojang/serialization/Codec;
+	METHOD ex getRounds ()I

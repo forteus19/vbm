@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/CM com/boehmod/blockfront/game/impl/ffa/FreeForAllScoreConfig
+	FIELD KB scoreLimit I
+	FIELD ap CODEC Lcom/mojang/serialization/Codec;
+	METHOD et getScoreLimit ()I

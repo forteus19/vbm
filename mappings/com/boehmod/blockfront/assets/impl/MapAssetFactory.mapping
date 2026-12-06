@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_467 com/boehmod/blockfront/assets/impl/MapAssetFactory
+CLASS com/boehmod/blockfront/td com/boehmod/blockfront/assets/impl/MapAssetFactory
+	METHOD a method_7142 (Lcom/boehmod/blockfront/Dl;)Lcom/boehmod/blockfront/Dl;
+	METHOD a method_7141 (Lcom/boehmod/blockfront/sK;Lcom/boehmod/blockfront/Dl;)Lcom/boehmod/blockfront/Dl;
+	METHOD a getCodec (Lcom/boehmod/blockfront/sw;)Lcom/mojang/serialization/Codec;
+	METHOD a createAsset (ZLcom/boehmod/blockfront/sw;Ljava/lang/String;Ljava/lang/String;)Lcom/boehmod/blockfront/Dl;
+	METHOD a create (ZLcom/boehmod/blockfront/sw;Ljava/lang/String;Ljava/lang/String;)Lcom/boehmod/blockfront/sR;

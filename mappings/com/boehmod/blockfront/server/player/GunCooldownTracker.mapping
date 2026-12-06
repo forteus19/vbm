@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/Kv com/boehmod/blockfront/server/player/GunCooldownTracker
+	FIELD c lastShotTicks Lit/unimi/dsi/fastutil/objects/Object2LongMap;
+	FIELD cF NO_COOLDOWN J
+	FIELD cG FIRE_RATE_TOLERANCE J
+	FIELD cH PACKET_TOLERANCE J
+	FIELD cI ACTION_COOLDOWN_TICKS J
+	FIELD cJ ACTION_INTERVAL_TICKS J
+	FIELD d lastShotArrivalTicks Lit/unimi/dsi/fastutil/objects/Object2LongMap;
+	FIELD e actionCreditTicks Lit/unimi/dsi/fastutil/objects/Object2LongMap;
+	FIELD f lastActionTicks Lit/unimi/dsi/fastutil/objects/Object2LongMap;
+	METHOD a checkActionTiming (Lnet/minecraft/world/item/Item;JJ)Z
+	METHOD a getLastShotTicks (Lnet/minecraft/world/item/ItemStack;)J
+	METHOD a validateShot (Lnet/minecraft/world/item/ItemStack;J)Z
+	METHOD a validateShotTiming (Lnet/minecraft/world/item/ItemStack;JJZ)Z
+	METHOD ag clear ()V
+	METHOD b validateAction (Lnet/minecraft/world/item/ItemStack;J)Z

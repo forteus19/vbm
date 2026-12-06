@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/oN com/boehmod/blockfront/client/sound/instance/PositionedSoundInstance
+	FIELD PY damageMultiplier F
+	FIELD PZ distance F
+	FIELD Qa lowpassFactor F
+	FIELD Qb volumeFadeStep F
+	FIELD ah startDeviceTime J
+	FIELD ai fadeDeviceTime J
+	FIELD b soundChannel Lcom/boehmod/blockfront/pj;
+	FIELD e distanceBand Lcom/boehmod/blockfront/oy;
+	FIELD fv isFadeOutPending Z
+	FIELD fw isPositioned Z
+	FIELD xz field_7027 I
+	METHOD a getChannel ()Lcom/boehmod/blockfront/pj;
+	METHOD aE getDamageMultiplier ()F
+	METHOD aF getAudibleDistance ()F
+	METHOD aR getPZ ()F
+	METHOD aS getQa ()F
+	METHOD b getE ()Lcom/boehmod/blockfront/oy;
+	METHOD cF isPositioned ()Z
+	METHOD f fadeOutAt (J)V
+	METHOD g setStartDeviceTime (J)V
+	METHOD gB requestFadeOut ()V
+	METHOD j getAh ()J

@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1038 com/boehmod/blockfront/common/net/packet/BFPositionedShakeNodePacket
+CLASS com/boehmod/blockfront/GZ com/boehmod/blockfront/common/net/packet/BFPositionedShakeNodePacket
+	FIELD M TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD P STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD aek radius F
+	FIELD g data Lcom/boehmod/blockfront/Jr;
+	FIELD w position Lorg/joml/Vector3f;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD d data ()Lcom/boehmod/blockfront/Jr;
+	METHOD d position ()Lorg/joml/Vector3f;
+	METHOD ff radius ()F

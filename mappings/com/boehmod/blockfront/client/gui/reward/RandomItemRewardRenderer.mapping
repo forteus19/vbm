@@ -1,1 +1,1 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1244 com/boehmod/blockfront/client/gui/reward/RandomItemRewardRenderer
+CLASS com/boehmod/blockfront/sm com/boehmod/blockfront/client/gui/reward/RandomItemRewardRenderer

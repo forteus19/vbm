@@ -1,13 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1136 com/boehmod/blockfront/common/gun/GunEffectConfig
-	FIELD field_10812 bulletHoleSize Lcom/boehmod/blockfront/unnamed/BF_1690;
-	FIELD field_11038 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_6375 IMPACT_FLASH Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_10133 getBulletHoleSize (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)Lcom/boehmod/blockfront/unnamed/BF_1690;
+CLASS com/boehmod/blockfront/Fy com/boehmod/blockfront/common/gun/GunEffectConfig
+	FIELD a bulletHoleSize Lcom/boehmod/blockfront/Fm;
+	FIELD aL CODEC Lcom/mojang/serialization/Codec;
+	FIELD aV IMPACT_FLASH Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD adr impactFlashBrightness F
+	METHOD a impactFlashBrightness (F)Lcom/boehmod/blockfront/Fy;
+	METHOD a getBulletHoleSize (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)Lcom/boehmod/blockfront/Fm;
 		ARG 1 gunType
-	METHOD method_10134 bulletHoleSize (Lcom/boehmod/blockfront/unnamed/BF_1690;)Lcom/boehmod/blockfront/unnamed/BF_1136;
-	METHOD method_10379 getImpactFlashParticle ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_5523 impactFlashParticle (Lnet/neoforged/neoforge/registries/DeferredHolder;)Lcom/boehmod/blockfront/unnamed/BF_1136;
+	METHOD a bulletHoleSize (Lcom/boehmod/blockfront/Fm;)Lcom/boehmod/blockfront/Fy;
+	METHOD a method_10377 (Lcom/boehmod/blockfront/Fy;)Lcom/boehmod/blockfront/Fm;
+	METHOD a method_10378 (Lcom/boehmod/blockfront/Fy;)Lcom/boehmod/blockfront/Fy;
+	METHOD a impactFlashParticle (Lnet/neoforged/neoforge/registries/DeferredHolder;)Lcom/boehmod/blockfront/Fy;
 		ARG 1 particleType
-	METHOD method_5526 getImpactFlash ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_8021 impactFlashBrightness (F)Lcom/boehmod/blockfront/unnamed/BF_1136;
-	METHOD method_8022 getImpactFlashBrightness ()F
+	METHOD eG getImpactFlashBrightness ()F
+	METHOD n getImpactFlash ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD o getImpactFlashParticle ()Lnet/neoforged/neoforge/registries/DeferredHolder;

@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/bZ com/boehmod/blockfront/game/GameClientRegistry
+	FIELD i factories Ljava/util/Map;
+	METHOD a createClient (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/bX;
+	METHOD a register (Ljava/lang/Class;Lcom/boehmod/blockfront/bZ$a;)V
+	CLASS a Factory

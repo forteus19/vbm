@@ -1,0 +1,26 @@
+CLASS com/boehmod/blockfront/ft com/boehmod/blockfront/client/gui/hud/MatchStreak
+	FIELD A fade F
+	FIELD Y titleLabel Lcom/boehmod/blockfront/qb;
+	FIELD Z streakLabel Lcom/boehmod/blockfront/qb;
+	FIELD a playerPreview Lcom/boehmod/blockfront/jv;
+	FIELD aa playerLabel Lcom/boehmod/blockfront/qb;
+	FIELD cQ STREAK_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD cR UNKNOWN_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD f game Lcom/boehmod/blockfront/yk;
+	FIELD jE TITLE_SCALE F
+	FIELD jF PREVIEW_Y F
+	FIELD jG BOB_AMPLITUDE F
+	FIELD jH BOB_PERIOD_TICKS F
+	FIELD jI DEPTH F
+	FIELD lA lastStreak I
+	FIELD lB lastLeaderStreak I
+	FIELD lw PREVIEW_WIDTH I
+	FIELD lx PREVIEW_HEIGHT I
+	FIELD ly PLAYER_PREVIEW_SCALE I
+	FIELD lz field_12370 I
+	FIELD m leaderUuid Ljava/util/UUID;
+	METHOD G lambda_getPreviewTranslateY ()D
+	METHOD H lambda_getPreviewX ()D
+	METHOD I lambda_getPreviewBobY ()D
+	METHOD J lambda_getTranslateX ()D
+	METHOD g update (F)V

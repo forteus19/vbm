@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/iX com/boehmod/blockfront/client/gui/settings/SettingsSubPanel
+	FIELD IS maxLabelWidth F
+	FIELD a setting Lcom/boehmod/blockfront/nR;
+	FIELD bd lastValueKey Ljava/lang/String;
+	METHOD N getValueWidth ()F
+	METHOD ap onSectionTick ()V

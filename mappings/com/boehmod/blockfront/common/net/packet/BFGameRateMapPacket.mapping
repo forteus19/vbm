@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1238 com/boehmod/blockfront/common/net/packet/BFGameRateMapPacket
+CLASS com/boehmod/blockfront/HU com/boehmod/blockfront/common/net/packet/BFGameRateMapPacket
+	FIELD B THANKS_MESSAGE Lnet/minecraft/network/chat/MutableComponent;
+	FIELD aH TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aK STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD aeB rating F
+	METHOD a handle (Lcom/boehmod/blockfront/HU;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD fp rating ()F

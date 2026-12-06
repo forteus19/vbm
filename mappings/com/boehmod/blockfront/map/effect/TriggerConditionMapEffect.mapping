@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1492 com/boehmod/blockfront/map/effect/TriggerConditionMapEffect
+CLASS com/boehmod/blockfront/dh com/boehmod/blockfront/map/effect/TriggerConditionMapEffect
+	FIELD a environment Lcom/boehmod/blockfront/Dm;
+	METHOD a onInitEnvironment (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Dm;)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V

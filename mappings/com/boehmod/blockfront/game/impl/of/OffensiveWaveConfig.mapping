@@ -1,0 +1,27 @@
+CLASS com/boehmod/blockfront/CH com/boehmod/blockfront/game/impl/of/OffensiveWaveConfig
+	FIELD KA boundaryGraceSeconds I
+	FIELD Kr initialWaves I
+	FIELD Ks maxWaves I
+	FIELD Kt wavesPerCapture I
+	FIELD Ku roundTimeMinutes I
+	FIELD Kv attackerPrepSeconds I
+	FIELD Kw roundEndSeconds I
+	FIELD Kx intermissionSeconds I
+	FIELD Ky waveRespawnSeconds I
+	FIELD Kz defenderWipeRespawnSeconds I
+	FIELD abr attackerRespawnDeadFraction F
+	FIELD abs defenderRallyDeadFraction F
+	FIELD ao codec Lcom/mojang/serialization/Codec;
+	METHOD a codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD dP getAttackerRespawnDeadFraction ()F
+	METHOD dQ getDefenderRallyDeadFraction ()F
+	METHOD eE initialWaves ()I
+	METHOD eF maxWaves ()I
+	METHOD eG wavesPerCapture ()I
+	METHOD eH getRoundTimeMinutes ()I
+	METHOD eI getAttackerPrepSeconds ()I
+	METHOD eJ getIntermissionSeconds ()I
+	METHOD eK getWaveRespawnSeconds ()I
+	METHOD eL getDefenderWipeRespawnSeconds ()I
+	METHOD eM getBoundaryGraceSeconds ()I
+	METHOD ej getRoundEndSeconds ()I

@@ -1,3 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_765 com/boehmod/blockfront/game/impl/boot/BootcampWeaponPoint
-	FIELD field_7374 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_3195 update (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/Set;)V
+CLASS com/boehmod/blockfront/za com/boehmod/blockfront/game/impl/boot/BootcampWeaponPoint
+	FIELD FF field_3286 I
+	FIELD b loadout Lcom/boehmod/blockfront/yS;
+	FIELD x CODEC Lcom/mojang/serialization/Codec;
+	METHOD a copy ()Lcom/boehmod/blockfront/za;
+	METHOD a method_6307 (Lcom/boehmod/blockfront/za;)Lcom/boehmod/blockfront/yS;
+	METHOD a method_6308 (Lcom/boehmod/blockfront/za;)Ljava/lang/Double;
+	METHOD a method_6309 (Lcom/boehmod/blockfront/za;)Ljava/lang/Float;
+	METHOD a method_6310 (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Float;Ljava/lang/Float;Lcom/boehmod/blockfront/yS;)Lcom/boehmod/blockfront/za;
+	METHOD b method_6311 (Lcom/boehmod/blockfront/za;)Ljava/lang/Double;
+	METHOD b method_6312 (Lcom/boehmod/blockfront/za;)Ljava/lang/Float;
+	METHOD b update (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD c method_6313 (Lcom/boehmod/blockfront/za;)Ljava/lang/Double;
+	METHOD d copy ()Lcom/boehmod/blockfront/yH;
+	METHOD j method_6429 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

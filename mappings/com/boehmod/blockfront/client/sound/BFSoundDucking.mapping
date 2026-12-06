@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/of com/boehmod/blockfront/client/sound/BFSoundDucking
+	FIELD Pl DUCKED_VOLUME F
+	FIELD Pm DUCK_SPEED F
+	FIELD Pn RECOVER_SPEED F
+	FIELD Po MUSIC_RECOVER_SPEED F
+	FIELD Pp effectVolume F
+	FIELD Pq musicVolume F
+	FIELD eZ duckActive Z
+	FIELD fa duckSuppressed Z
+	FIELD fb musicMuted Z
+	METHOD U setMusicMuted (Z)V
+	METHOD a getDuckingFactor (Lnet/minecraft/sounds/SoundSource;)F
+	METHOD ag reset ()V
+	METHOD b setDucking (ZZ)V
+	METHOD cn isDucking ()Z

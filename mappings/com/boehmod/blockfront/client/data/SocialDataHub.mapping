@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/ps com/boehmod/blockfront/client/data/SocialDataHub
+	FIELD a feedStore Lcom/boehmod/blockfront/bV;
+	FIELD a happenings Lcom/boehmod/blockfront/jE;
+	FIELD a screenRequestQueue Lcom/boehmod/blockfront/pr;
+	FIELD a standingInviteStore Lcom/boehmod/blockfront/pu;
+	FIELD ak scoreboardRefreshAt J
+	FIELD e gamemodePlayerCounts Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	FIELD f gamemodeSearchCounts Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	FIELD g playerScores Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	FIELD h clanScores Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	FIELD xK onlinePlayerCount I
+	METHOD a getFeedStore ()Lcom/boehmod/blockfront/bV;
+	METHOD a getHappenings ()Lcom/boehmod/blockfront/jE;
+	METHOD a getScreenRequestQueue ()Lcom/boehmod/blockfront/pr;
+	METHOD a getInstance ()Lcom/boehmod/blockfront/ps;
+	METHOD a getA ()Lcom/boehmod/blockfront/pu;
+	METHOD a updateGamemodeCounts (ILjava/util/Map;Ljava/util/Map;)V
+	METHOD a updateScoreboards (Ljava/util/Map;Ljava/util/Map;J)V
+	METHOD ag reset ()V
+	METHOD b getF ()Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	METHOD bc getVF ()I
+	METHOD c getG ()Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	METHOD c getGamemodePlayerCount (Ljava/lang/String;)I
+	METHOD d getGamemodeSearchCount (Ljava/lang/String;)I
+	METHOD k getP ()J

@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/hq com/boehmod/blockfront/client/screen/AbstractSidebarPanelScreen
+	FIELD a side Lcom/boehmod/blockfront/hq$a;
+	FIELD iC title Lnet/minecraft/network/chat/Component;
+	FIELD xA HEAD_WIDTH F
+	FIELD xB HEAD_Y F
+	FIELD xC SLIDE_DURATION F
+	FIELD xD headPadding F
+	FIELD xw PANEL_WIDTH_FRACTION F
+	FIELD xx TITLE_Y_OFFSET F
+	FIELD xy SOCIAL_ROW_Y F
+	FIELD xz SOCIAL_ROW_HEIGHT F
+	METHOD D getFadeDuration ()F
+	METHOD e buildUiContent (Lcom/boehmod/blockfront/pL;)V
+	METHOD i buildContent (Lcom/boehmod/blockfront/pL;)V
+	CLASS a Side

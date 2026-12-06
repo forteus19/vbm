@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/vm com/boehmod/blockfront/game/impl/camp/MissionCommandHandlers
+	METHOD a formatRegionSelection (Lcom/boehmod/blockfront/common/player/f;)Ljava/lang/String;
+	METHOD a handleStatusCommand (Lcom/boehmod/blockfront/vp$b;)V
+	METHOD a sendLocatorResult (Lcom/boehmod/blockfront/vp;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD a copyableText (Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a lambda_copyStyle (Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/Style;
+	METHOD a formatPlayerPos (Lnet/minecraft/server/level/ServerPlayer;)Ljava/lang/String;
+	METHOD b handleDumpCommand (Lcom/boehmod/blockfront/vp$b;)V
+	METHOD c handleLocateCommand (Lcom/boehmod/blockfront/vp$b;)V
+	METHOD c handleDebugCommand (Lcom/boehmod/blockfront/vp$c;)V
+	METHOD d handlePosCommand (Lcom/boehmod/blockfront/vp$c;)V
+	METHOD e handleRegionCommand (Lcom/boehmod/blockfront/vp$c;)V

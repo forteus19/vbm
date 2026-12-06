@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/lk com/boehmod/blockfront/client/particle/RotatingInstancedParticleManager
+	FIELD uD field_7850 I
+	METHOD A setupVertexAttributes (I)V
+	METHOD a writeInstance (Lcom/boehmod/blockfront/kF;Ljava/nio/ByteBuffer;F)V
+	METHOD a writeInstance (Lcom/boehmod/blockfront/kO;Ljava/nio/ByteBuffer;F)V
+	METHOD a updateQuad (Lnet/minecraft/client/Camera;)V
+	METHOD ar getLastVertexAttributeIndex ()I
+	METHOD as getVertexStride ()I
+	METHOD fU createQuad ()V

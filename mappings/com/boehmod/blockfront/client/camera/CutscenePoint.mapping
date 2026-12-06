@@ -1,59 +1,84 @@
-CLASS com/boehmod/blockfront/unnamed/BF_596 com/boehmod/blockfront/client/camera/CutscenePoint
-	FIELD field_2481 interpolationType Lcom/boehmod/blockfront/unnamed/BF_600;
-	FIELD field_2482 startRelativeMode Lcom/boehmod/blockfront/unnamed/BF_602;
-	FIELD field_2483 start Lcom/boehmod/blockfront/unnamed/BF_692;
-	FIELD field_2484 instructions Ljava/util/List;
-	FIELD field_2485 textElements Ljava/util/List;
-	FIELD field_2486 endRelativeMode Lcom/boehmod/blockfront/unnamed/BF_602;
-	FIELD field_2487 end Lcom/boehmod/blockfront/unnamed/BF_692;
-	FIELD field_2490 fadeFromDuration F
-	FIELD field_2491 fadeToDuration F
-	FIELD field_2492 startRoll F
-	FIELD field_2493 endRoll F
-	FIELD field_2495 durationSeconds F
-	FIELD field_2496 fov I
-	METHOD method_2146 getFadeToDuration ()F
-	METHOD method_2147 getDurationSeconds ()F
-	METHOD method_2149 getFOV ()I
-	METHOD method_2150 getInterpolationType ()Lcom/boehmod/blockfront/unnamed/BF_600;
-	METHOD method_2151 getStart ()Lcom/boehmod/blockfront/unnamed/BF_692;
-	METHOD method_2152 startRoll (F)Lcom/boehmod/blockfront/unnamed/BF_596;
+CLASS com/boehmod/blockfront/vA com/boehmod/blockfront/client/camera/CutscenePoint
+	FIELD AO fov I
+	FIELD I currentRoll F
+	FIELD WL fadeFromDuration F
+	FIELD WM fadeToDuration F
+	FIELD WN startRoll F
+	FIELD WO endRoll F
+	FIELD WP durationSeconds F
+	FIELD a interpolationType Lcom/boehmod/blockfront/vC;
+	FIELD a startRelativeMode Lcom/boehmod/blockfront/vE;
+	FIELD b endRelativeMode Lcom/boehmod/blockfront/vE;
+	FIELD c start Lcom/boehmod/blockfront/yH;
+	FIELD cq instructions Ljava/util/List;
+	FIELD cr textElements Ljava/util/List;
+	FIELD d end Lcom/boehmod/blockfront/yH;
+	FIELD e resolvedStart Lcom/boehmod/blockfront/yH;
+	FIELD f resolvedEnd Lcom/boehmod/blockfront/yH;
+	FIELD k START Lcom/mojang/serialization/Codec;
+	METHOD a getInterpolationType ()Lcom/boehmod/blockfront/vC;
+	METHOD a getStart ()Lcom/boehmod/blockfront/yH;
+	METHOD a startRoll (F)Lcom/boehmod/blockfront/vA;
 		ARG 1 startRoll
-	METHOD method_2155 fov (I)Lcom/boehmod/blockfront/unnamed/BF_596;
+	METHOD a interpolate (F)Lcom/boehmod/blockfront/yH;
+	METHOD a lerpRotation (FFF)F
+	METHOD a fov (I)Lcom/boehmod/blockfront/vA;
 		ARG 1 fov
-	METHOD method_2156 textElement (Lcom/boehmod/blockfront/unnamed/BF_554;)Lcom/boehmod/blockfront/unnamed/BF_596;
-		ARG 1 textElement
-	METHOD method_2157 interpolationType (Lcom/boehmod/blockfront/unnamed/BF_600;)Lcom/boehmod/blockfront/unnamed/BF_596;
+	METHOD a method_6276 (Lcom/boehmod/blockfront/vA;)Lcom/boehmod/blockfront/yH;
+	METHOD a method_6277 (Lcom/boehmod/blockfront/vA;)Ljava/lang/Float;
+	METHOD a method_6278 (Lcom/boehmod/blockfront/vA;)Ljava/lang/Integer;
+	METHOD a method_6279 (Lcom/boehmod/blockfront/vA;)Ljava/util/List;
+	METHOD a interpolationType (Lcom/boehmod/blockfront/vC;)Lcom/boehmod/blockfront/vA;
 		ARG 1 interpolationType
-	METHOD method_2158 startRelativeMode (Lcom/boehmod/blockfront/unnamed/BF_602;)Lcom/boehmod/blockfront/unnamed/BF_596;
+	METHOD a startRelativeMode (Lcom/boehmod/blockfront/vE;)Lcom/boehmod/blockfront/vA;
 		ARG 1 startRelativeMode
-	METHOD method_2159 start (Lcom/boehmod/blockfront/unnamed/BF_692;)Lcom/boehmod/blockfront/unnamed/BF_596;
+	METHOD a textElement (Lcom/boehmod/blockfront/vG;)Lcom/boehmod/blockfront/vA;
+		ARG 1 textElement
+	METHOD a start (Lcom/boehmod/blockfront/yH;)Lcom/boehmod/blockfront/vA;
 		ARG 1 start
-	METHOD method_2161 renderTextElements (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;)V
+	METHOD a resolvePose (Lcom/boehmod/blockfront/yH;Lcom/boehmod/blockfront/vE;Lnet/minecraft/client/player/LocalPlayer;)Lcom/boehmod/blockfront/yH;
+	METHOD a method_6280 (Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Lcom/boehmod/blockfront/yH;Lcom/boehmod/blockfront/yH;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Float;Ljava/lang/Integer;Ljava/util/List;Ljava/util/List;)Lcom/boehmod/blockfront/vA;
+	METHOD a instruction (Ljava/lang/String;)Lcom/boehmod/blockfront/vA;
+		ARG 1 instruction
+	METHOD a readWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+		ARG 1 buf
+	METHOD aG getInstructions ()Ljava/util/List;
+	METHOD b getEnd ()Lcom/boehmod/blockfront/yH;
+	METHOD b endRoll (F)Lcom/boehmod/blockfront/vA;
+		ARG 1 endRoll
+	METHOD b method_6281 (Lcom/boehmod/blockfront/vA;)Lcom/boehmod/blockfront/yH;
+	METHOD b method_6282 (Lcom/boehmod/blockfront/vA;)Ljava/lang/Float;
+	METHOD b method_6283 (Lcom/boehmod/blockfront/vA;)Ljava/lang/Integer;
+	METHOD b method_6284 (Lcom/boehmod/blockfront/vA;)Ljava/util/List;
+	METHOD b endRelativeMode (Lcom/boehmod/blockfront/vE;)Lcom/boehmod/blockfront/vA;
+		ARG 1 endRelativeMode
+	METHOD b end (Lcom/boehmod/blockfront/yH;)Lcom/boehmod/blockfront/vA;
+		ARG 1 end
+	METHOD b renderTextElements (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;)V
 		ARG 1 poseStack
 		ARG 2 font
 		ARG 3 graphics
 		ARG 4 camera
-	METHOD method_2162 instruction (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_596;
-		ARG 1 instruction
-	METHOD method_2163 readWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD b writeWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
 		ARG 1 buf
-	METHOD method_2164 getEnd ()Lcom/boehmod/blockfront/unnamed/BF_692;
-	METHOD method_2165 endRoll (F)Lcom/boehmod/blockfront/unnamed/BF_596;
-		ARG 1 endRoll
-	METHOD method_2166 endRelativeMode (Lcom/boehmod/blockfront/unnamed/BF_602;)Lcom/boehmod/blockfront/unnamed/BF_596;
-		ARG 1 endRelativeMode
-	METHOD method_2167 end (Lcom/boehmod/blockfront/unnamed/BF_692;)Lcom/boehmod/blockfront/unnamed/BF_596;
-		ARG 1 end
-	METHOD method_2168 writeWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
-		ARG 1 buf
-	METHOD method_2169 durationSeconds (F)Lcom/boehmod/blockfront/unnamed/BF_596;
+	METHOD bC getFOV ()I
+	METHOD c durationSeconds (F)Lcom/boehmod/blockfront/vA;
 		ARG 1 durationSeconds
-	METHOD method_2170 fadeFromDuration (F)Lcom/boehmod/blockfront/unnamed/BF_596;
+	METHOD c method_6286 (Lcom/boehmod/blockfront/vA;)Ljava/lang/Float;
+	METHOD c method_6287 (Lcom/boehmod/blockfront/vA;)Ljava/lang/Integer;
+	METHOD c read (Lio/netty/buffer/ByteBuf;)V
+	METHOD cA getDurationSeconds ()F
+	METHOD cB getCurrentRoll ()F
+	METHOD cw getStartRoll ()F
+	METHOD cx getEndRoll ()F
+	METHOD cy getFadeFromDuration ()F
+	METHOD cz getFadeToDuration ()F
+	METHOD d fadeFromDuration (F)Lcom/boehmod/blockfront/vA;
 		ARG 1 fadeFromDuration
-	METHOD method_2171 fadeToDuration (F)Lcom/boehmod/blockfront/unnamed/BF_596;
+	METHOD d method_6288 (Lcom/boehmod/blockfront/vA;)Ljava/lang/Float;
+	METHOD d method_6289 (Lcom/boehmod/blockfront/vA;)Ljava/lang/Integer;
+	METHOD e fadeToDuration (F)Lcom/boehmod/blockfront/vA;
 		ARG 1 fadeToDuration
-	METHOD method_2173 getInstructions ()Ljava/util/List;
-	METHOD method_2174 getStartRoll ()F
-	METHOD method_2175 getEndRoll ()F
-	METHOD method_2176 getFadeFromDuration ()F
+	METHOD e method_6290 (Lcom/boehmod/blockfront/vA;)Ljava/lang/Float;
+	METHOD e method_6285 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD h resolvePoses (Lnet/minecraft/client/player/LocalPlayer;)V

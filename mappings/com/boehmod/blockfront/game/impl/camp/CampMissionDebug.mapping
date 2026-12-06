@@ -1,0 +1,50 @@
+CLASS com/boehmod/blockfront/Gd com/boehmod/blockfront/game/impl/camp/CampMissionDebug
+	FIELD bQ actorsByName Ljava/util/Map;
+	FIELD bR targetMarkers Ljava/util/Map;
+	FIELD bS pendingMarkers Ljava/util/Map;
+	FIELD eN debugBoxes Ljava/util/List;
+	METHOD F clearAll (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD J getBC ()Ljava/util/Map;
+	METHOD a addDebugBox (Lcom/boehmod/blockfront/Gd$b;)V
+	METHOD a nextMarkerPos (Lcom/boehmod/blockfront/Gd$c;Lnet/minecraft/world/entity/Entity;J)Lnet/minecraft/core/BlockPos;
+	METHOD a createPolygon (Lcom/boehmod/blockfront/yH;DDJLnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/Gd$c;
+	METHOD a spawnMissionActor (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/FW$a;Lnet/minecraft/network/chat/Component;)Z
+	METHOD a getActorEntry (Ljava/lang/String;)Lcom/boehmod/blockfront/Gd$a;
+	METHOD a isPendingMarkerActive (Ljava/lang/String;J)Z
+	METHOD a setTargetPoint (Ljava/lang/String;Lcom/boehmod/blockfront/yH;DDJLnet/minecraft/world/phys/Vec3;)V
+	METHOD a setTargetPath (Ljava/lang/String;Ljava/util/List;D)V
+	METHOD a getHumanActor (Lnet/minecraft/server/level/ServerLevel;Ljava/lang/String;)Lcom/boehmod/blockfront/vP;
+	METHOD a getActorEntity (Lnet/minecraft/server/level/ServerLevel;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+	METHOD a removeActorByName (Lnet/minecraft/server/level/ServerLevel;Ljava/lang/String;)V
+	METHOD a getMarkerSpeed (Lnet/minecraft/world/entity/Entity;)D
+	METHOD a getActorKey (Lnet/minecraft/world/entity/Entity;)Ljava/lang/String;
+	METHOD a getTargetBlockPos (Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/core/BlockPos;
+	METHOD aB removeTargetMarker (Ljava/lang/String;)V
+	METHOD aC invalidateTarget (Ljava/lang/String;)V
+	METHOD b isMarkerActive (Ljava/lang/String;J)Z
+	METHOD b setPendingMarker (Ljava/lang/String;Lcom/boehmod/blockfront/yH;DDJLnet/minecraft/world/phys/Vec3;)V
+	METHOD b isActorMissing (Lnet/minecraft/server/level/ServerLevel;Ljava/lang/String;)Z
+	METHOD c commitPendingMarker (Ljava/lang/String;J)V
+	METHOD f isHumanActor (Lnet/minecraft/world/entity/LivingEntity;)Z
+	METHOD k getActorEntityId (Ljava/lang/String;)I
+	METHOD w isTrackedEntity (Lnet/minecraft/world/entity/Entity;)Z
+	CLASS a Polyline
+		FIELD a actor Lcom/boehmod/blockfront/FW$a;
+		FIELD a entity Lnet/minecraft/world/entity/Entity;
+		FIELD al uuid Ljava/util/UUID;
+		FIELD cf entityId I
+	CLASS b Box
+		METHOD aA onPolygonRemoved (Ljava/lang/String;)V
+		METHOD az onPolylineRemoved (Ljava/lang/String;)V
+	CLASS c Polygon
+		FIELD bF expiryTime J
+		FIELD bG createTime J
+		FIELD bH lastImprovementTime J
+		FIELD eO waypoints Ljava/util/List;
+		FIELD gb speed D
+		FIELD gc arrivalRadius D
+		FIELD gd minDistanceSq D
+		FIELD jc waypointIndex I
+		FIELD mA looping Z
+		METHOD a shouldAdvance (DJ)Z
+		METHOD o extendExpiry (J)V

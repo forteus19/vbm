@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/Dd com/boehmod/blockfront/game/impl/ttt/TroubleTownWarmupStage
+	METHOD a createNextStage (Lcom/boehmod/blockfront/CO;)Lcom/boehmod/blockfront/DB;
+	METHOD a onStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD a onPlayerInit (Lcom/boehmod/blockfront/DC;Lnet/minecraft/server/level/ServerPlayer;)V

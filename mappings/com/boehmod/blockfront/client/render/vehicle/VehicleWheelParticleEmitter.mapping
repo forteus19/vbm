@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/xg com/boehmod/blockfront/client/render/vehicle/VehicleWheelParticleEmitter
+	FIELD fZ WHEEL_PARTICLE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD J getTextureLocation ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createParticleOptions (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/wU;)Lnet/minecraft/core/particles/ParticleOptions;
+	METHOD b shouldEmit (Lcom/boehmod/blockfront/wU;)Z

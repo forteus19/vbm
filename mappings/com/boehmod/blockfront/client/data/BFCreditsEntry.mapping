@@ -1,8 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1126 com/boehmod/blockfront/client/data/BFCreditsEntry
-	FIELD field_6294 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_1126;
-	FIELD field_6295 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_5479 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+CLASS com/boehmod/blockfront/M com/boehmod/blockfront/client/data/BFCreditsEntry
+	FIELD C name Ljava/lang/String;
+	FIELD D uuid Ljava/lang/String;
+	FIELD E translation Ljava/lang/String;
+	FIELD a DEFAULT Lcom/boehmod/blockfront/M;
+	FIELD c CODEC Lcom/mojang/serialization/Codec;
+	METHOD a method_5479 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
 		ARG 0 instance
-	CLASS BF_1127 Resource
-		METHOD <init> (Lnet/minecraft/client/Minecraft;)V
-			ARG 1 minecraft
+	METHOD l getUuid ()Ljava/lang/String;
+	METHOD m getTranslation ()Ljava/lang/String;
+	CLASS a CreditsLoader

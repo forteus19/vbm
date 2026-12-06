@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/rA com/boehmod/blockfront/client/voice/VoiceBandProcessor
+	FIELD VW DRIVE_GAIN F
+	FIELD VX OUTPUT_GAIN F
+	FIELD VY NOISE_AMPLITUDE F
+	FIELD VZ CLAMP_LEVEL F
+	FIELD ad noiseBuffer [F
+	FIELD b inputLowPass Lcom/boehmod/blockfront/rw;
+	FIELD c inputHighPass Lcom/boehmod/blockfront/rw;
+	FIELD cl LOW_CUTOFF_HZ D
+	FIELD cm HIGH_CUTOFF_HZ D
+	FIELD d noiseLowPass Lcom/boehmod/blockfront/rw;
+	FIELD d random Ljava/util/Random;
+	FIELD e noiseHighPass Lcom/boehmod/blockfront/rw;
+	METHOD a process ([FI)V
+	METHOD ag reset ()V
+	METHOD ai saturate (F)F

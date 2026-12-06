@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_384 com/boehmod/blockfront/client/render/entity/MelonRocketEntityRenderer
+CLASS com/boehmod/blockfront/mF com/boehmod/blockfront/client/render/entity/MelonRocketEntityRenderer
+	FIELD No SHADOW_SCALE F
+	FIELD Np MELON_SCALE F
+	FIELD Nq BOB_SCALE F
+	FIELD eC field_1793 Z
+	METHOD a getTextureLocation (Lcom/boehmod/blockfront/wy;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lcom/boehmod/blockfront/wy;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V

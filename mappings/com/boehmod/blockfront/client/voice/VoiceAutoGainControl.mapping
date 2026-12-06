@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/rB com/boehmod/blockfront/client/voice/VoiceAutoGainControl
+	FIELD Vc currentGain F
+	FIELD Wa rmsSmoothing F
+	FIELD Wb meanSquareLevel F
+	FIELD Wc gainStep F
+	FIELD cB attenuationFallSmoothing D
+	FIELD cC attenuationRiseSmoothing D
+	FIELD cD boostRiseSmoothing D
+	FIELD cE boostFallSmoothing D
+	FIELD cF noiseFloorFallRate D
+	FIELD cG noiseFloorRiseRate D
+	FIELD cH attenuationCorrection D
+	FIELD cI boostCorrection D
+	FIELD cJ noiseFloorDb D
+	FIELD zU updateCounter I
+	METHOD a process ([FI)V
+	METHOD e smoothingFactor (D)D
+	METHOD hz updateGain ()V

@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1131 com/boehmod/blockfront/client/event/BFAttackEntitySubscriber
+CLASS com/boehmod/blockfront/bb com/boehmod/blockfront/client/event/BFAttackEntitySubscriber
+	METHOD a onAttackEntity (Lnet/neoforged/neoforge/event/entity/player/AttackEntityEvent;)V

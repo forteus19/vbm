@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/ws com/boehmod/blockfront/common/entity/SceneActorEntity
+	FIELD a actorConfig Lcom/boehmod/blockfront/ws$a;
+	FIELD dS cachedSkinKey Ljava/lang/String;
+	FIELD fP skinTexture Lnet/minecraft/resources/ResourceLocation;
+	FIELD x DATA_SKIN_KEY Lnet/minecraft/network/syncher/EntityDataAccessor;
+	FIELD y DATA_CUSTOM_SKIN Lnet/minecraft/network/syncher/EntityDataAccessor;
+	METHOD G getSkinTexture_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD O setSkinKey (Ljava/lang/String;)V
+	METHOD a getMobAttributes ()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+	METHOD a setActorConfig (Lcom/boehmod/blockfront/ws$a;)V
+	METHOD a getClassSkin (Lcom/boehmod/blockfront/yk;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a onBulletHit (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/EU;F)V
+	METHOD am applyScripted (Z)V
+	METHOD an getSkinKey ()Ljava/lang/String;
+	METHOD ax setCustomSkin (Z)V
+	METHOD b applyInitialPose (Lcom/boehmod/blockfront/Jn;I)V
+	METHOD b getBackpackSkin (Lcom/boehmod/blockfront/yk;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD eP hasCustomSkin ()Z
+	METHOD eQ hasActorConfig ()Z
+	METHOD iT flash ()V
+	CLASS a Config
+		METHOD a onDamaged (Lcom/boehmod/blockfront/ws;Lnet/minecraft/world/damagesource/DamageSource;F)V
+		METHOD a onBulletHit (Lcom/boehmod/blockfront/ws;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/EU;F)V

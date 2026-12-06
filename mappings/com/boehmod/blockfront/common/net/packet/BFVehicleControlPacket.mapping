@@ -1,1 +1,20 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1052 com/boehmod/blockfront/common/net/packet/BFVehicleControlPacket
+CLASS com/boehmod/blockfront/Hv com/boehmod/blockfront/common/net/packet/BFVehicleControlPacket
+	FIELD aeu throttle F
+	FIELD ai TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD al STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD mU forward Z
+	FIELD mV back Z
+	FIELD mW left Z
+	FIELD mX right Z
+	FIELD mY sprint Z
+	FIELD mZ space Z
+	METHOD a handle (Lcom/boehmod/blockfront/Hv;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a getEffectiveMaxSpeed (Lcom/boehmod/blockfront/wU;Z)F
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD fj throttle ()F
+	METHOD iS isForward ()Z
+	METHOD iT isBack ()Z
+	METHOD iU isLeft ()Z
+	METHOD iV isRight ()Z
+	METHOD iW isSprint ()Z
+	METHOD iX isSpace ()Z

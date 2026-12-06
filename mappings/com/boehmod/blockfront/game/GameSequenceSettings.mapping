@@ -1,11 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_603 com/boehmod/blockfront/game/GameSequenceSettings
-	FIELD field_2536 stopMusicOnFinish Z
-	METHOD method_2217 setStopMusicOnFinish (Z)V
-		ARG 1 stopMusicOnFinish
-	METHOD method_2218 getStopMusicOnFinish ()Z
-	METHOD method_2219 readNewWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)Lcom/boehmod/blockfront/unnamed/BF_603;
+CLASS com/boehmod/blockfront/vF com/boehmod/blockfront/game/GameSequenceSettings
+	FIELD hW stopMusicOnFinish Z
+	METHOD a readNewWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)Lcom/boehmod/blockfront/vF;
 		ARG 0 buf
-	METHOD method_2220 readWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD a readWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
 		ARG 1 buf
-	METHOD method_2221 writeWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD af setStopMusicOnFinish (Z)V
+		ARG 1 stopMusicOnFinish
+	METHOD b writeWithRegistry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
 		ARG 1 buf
+	METHOD c read (Lio/netty/buffer/ByteBuf;)V
+	METHOD ej getStopMusicOnFinish ()Z

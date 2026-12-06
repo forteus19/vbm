@@ -1,5 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_177 com/boehmod/blockfront/client/gui/layer/BFAbstractGuiLayer
-	METHOD method_739 render (Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/DeltaTracker;Lcom/boehmod/blockfront/unnamed/BF_606;)V
+CLASS com/boehmod/blockfront/fD com/boehmod/blockfront/client/gui/layer/BFAbstractGuiLayer
+	METHOD a render (Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/DeltaTracker;Lcom/boehmod/blockfront/k;)V
 		ARG 1 graphics
 		ARG 2 delta
 		ARG 3 manager

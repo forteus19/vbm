@@ -1,18 +1,34 @@
-CLASS com/boehmod/blockfront/unnamed/BF_788 com/boehmod/blockfront/game/impl/boot/BootcampGame
-	FIELD field_3344 npcSpawns Ljava/util/List;
-	FIELD field_3345 soundPoints Ljava/util/List;
-	FIELD field_3346 weaponPoints Ljava/util/List;
-	FIELD field_3347 texturePoints Ljava/util/List;
-	FIELD field_3348 introSequence Lcom/boehmod/blockfront/unnamed/BF_597;
-	FIELD field_3349 spawnedNpcs Z
-	FIELD field_3350 finishPoint Lcom/boehmod/blockfront/unnamed/BF_692;
-	METHOD method_3243 getSoundPoints ()Ljava/util/List;
-	METHOD method_3244 getWeaponPoints ()Ljava/util/List;
-	METHOD method_3246 setIntroSequence (Lcom/boehmod/blockfront/unnamed/BF_597;)V
+CLASS com/boehmod/blockfront/Bs com/boehmod/blockfront/game/impl/boot/BootcampGame
+	FIELD c introSequence Lcom/boehmod/blockfront/vB;
+	FIELD dq npcSpawns Ljava/util/List;
+	FIELD dr soundPoints Ljava/util/List;
+	FIELD ds weaponPoints Ljava/util/List;
+	FIELD dt texturePoints Ljava/util/List;
+	FIELD j finishPoint Lcom/boehmod/blockfront/yH;
+	FIELD kq spawnedNpcs Z
+	METHOD a getVictoryAchievement ()Lcom/boehmod/bflib/cloud/common/player/achievement/CloudAchievement;
+	METHOD a getCodecData ()Lcom/boehmod/blockfront/Bi;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/Bt;
+	METHOD a createFirstStage ()Lcom/boehmod/blockfront/DB;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/yl;
+	METHOD a readCodecData (Lcom/boehmod/blockfront/Bi;)V
+	METHOD a setIntroSequence (Lcom/boehmod/blockfront/vB;)V
 		ARG 1 sequence
-	METHOD method_3248 (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_757;)V
+	METHOD a lambda_spawnNpc (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yR;)V
 		ARG 2 npcSpawn
-	METHOD method_3249 getIntroSequence ()Lcom/boehmod/blockfront/unnamed/BF_597;
-	METHOD method_3250 spawnNpcs (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD a pickJoinTeam (Lnet/minecraft/server/level/ServerPlayer;)Lcom/boehmod/blockfront/ys;
+	METHOD a getRegenerationInterval (Lnet/minecraft/world/entity/player/Player;)I
+	METHOD b onHitTarget (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD bA getTexturePoints ()Ljava/util/List;
+	METHOD bB getSoundPoints ()Ljava/util/List;
+	METHOD bC getWeaponPoints ()Ljava/util/List;
+	METHOD bD getNpcSpawns ()Ljava/util/List;
+	METHOD c getIntroSequence ()Lcom/boehmod/blockfront/vB;
+	METHOD d specificReset (Lnet/minecraft/world/level/Level;)V
+	METHOD e writeCoreState (Lio/netty/buffer/ByteBuf;)V
+	METHOD h getFinishPoint ()Lcom/boehmod/blockfront/yH;
+	METHOD j readCoreState (Lio/netty/buffer/ByteBuf;)V
+	METHOD j spawnNpcs (Lnet/minecraft/server/level/ServerLevel;)V
 		ARG 1 level
-	METHOD method_3251 getFinishPoint ()Lcom/boehmod/blockfront/unnamed/BF_692;
+	METHOD l getErrorTypes ()Ljava/util/Set;
+	METHOD p getErrorMessages (Ljava/util/List;)V

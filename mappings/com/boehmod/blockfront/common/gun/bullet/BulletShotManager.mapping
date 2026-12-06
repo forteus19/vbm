@@ -1,0 +1,29 @@
+CLASS com/boehmod/blockfront/Fl com/boehmod/blockfront/common/gun/bullet/BulletShotManager
+	FIELD Nx MAX_POOLED_SPAWNERS I
+	FIELD f spawnerPool Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+	FIELD g shots Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+	FIELD p spawnerFactory Ljava/util/function/Function;
+	METHOD a releaseSpawner_2 (Lcom/boehmod/blockfront/Fl$a;)V
+	METHOD a releaseSpawner (Lcom/boehmod/blockfront/Fn;)V
+	METHOD a obtainSpawner (Lcom/boehmod/blockfront/Fw;)Lcom/boehmod/blockfront/Fn;
+	METHOD a onTick (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;J)V
+	METHOD a onShotStart (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/Fl$a;)V
+	METHOD a tickShot (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/Fl$a;J)Z
+	METHOD a onCollisions (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/Fl$a;JLjava/util/List;Ljava/util/List;Z)V
+	METHOD a createShot (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/EX;Lcom/boehmod/blockfront/Fw;Lcom/boehmod/blockfront/FO;Lnet/minecraft/util/RandomSource;Ljava/util/Random;JJI)Lcom/boehmod/blockfront/Fl$a;
+	METHOD a createShotWithDirection (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/EX;Lcom/boehmod/blockfront/Fw;Lcom/boehmod/blockfront/FO;Lnet/minecraft/util/RandomSource;Ljava/util/Random;JJILnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/Fl$a;
+	METHOD b tick (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;J)V
+	METHOD f clearShotsOnLevel (Lnet/minecraft/world/level/Level;)V
+	METHOD fQ getActiveShotCount ()I
+	METHOD q reset ()V
+	CLASS a BulletShot
+		FIELD Nv age I
+		FIELD Ny shotIndex I
+		FIELD a spawner Lcom/boehmod/blockfront/Fn;
+		FIELD a level Lnet/minecraft/world/level/Level;
+		FIELD acY bulletVelocity F
+		FIELD bA startTime J
+		FIELD c random Lnet/minecraft/util/RandomSource;
+		FIELD e javaRandom Ljava/util/Random;
+		FIELD i gun Lcom/boehmod/blockfront/EX;
+		FIELD l shooter Lnet/minecraft/world/entity/LivingEntity;

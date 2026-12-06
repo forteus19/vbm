@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/iL com/boehmod/blockfront/client/screen/prompt/text/PartyInvitePromptScreen
+	FIELD d CONFIG Lcom/boehmod/blockfront/iC$b;
+	FIELD nf PARTY_INVITE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ng PARTY_MESSAGE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nh EMPTY_PARTY_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a onSubmit (Ljava/lang/String;Lcom/boehmod/blockfront/iC$a;)V
+	METHOD b isEligibleEntry (Lcom/boehmod/blockfront/iC$a;)Z

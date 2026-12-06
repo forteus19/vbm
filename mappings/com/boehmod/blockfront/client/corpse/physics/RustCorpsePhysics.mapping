@@ -1,9 +1,11 @@
-CLASS com/boehmod/blockfront/client/corpse/physics/RustCorpsePhysics
-	FIELD field_1087 isWindows Z
-	FIELD field_1088 isMac Z
-	FIELD field_1089 nativesLoaded Z
-	FIELD field_1090 NAME Ljava/lang/String;
-	FIELD field_1091 TEMP_NAME Ljava/lang/String;
-	METHOD method_778 uploadBlockWrapper ()Lcom/boehmod/blockfront/client/corpse/physics/a;
-	METHOD method_780 getNativeFilename ()Ljava/lang/String;
-	METHOD method_781 loadNative ()V
+CLASS com/boehmod/blockfront/client/corpse/physics/RustCorpsePhysics com/boehmod/blockfront/client/corpse/physics/RustCorpsePhysics
+	FIELD I CORPSE_PHYSICS Ljava/lang/String;
+	FIELD J CORPSE_PHYSICS_NATIVES Ljava/lang/String;
+	FIELD aa WIN Z
+	FIELD ab MAC Z
+	FIELD ac nativesLoaded Z
+	METHOD N loadNatives ()V
+	METHOD a createPhysicsBox ()Lcom/boehmod/blockfront/client/corpse/physics/a;
+	METHOD a createPhysicsObject (ILcom/boehmod/blockfront/ak;Lorg/joml/Vector3dc;D)Lcom/boehmod/blockfront/client/corpse/physics/d;
+	METHOD q getLibraryFileName ()Ljava/lang/String;
+	METHOD x isNativesLoaded ()Z

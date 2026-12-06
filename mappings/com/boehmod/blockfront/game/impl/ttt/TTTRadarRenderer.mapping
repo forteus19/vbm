@@ -1,2 +1,20 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1705 com/boehmod/blockfront/game/impl/ttt/TTTRadarRenderer
-	METHOD method_10261 update (Lnet/minecraft/client/player/LocalPlayer;Z)V
+CLASS com/boehmod/blockfront/cn com/boehmod/blockfront/game/impl/ttt/TTTRadarRenderer
+	FIELD I contacts Ljava/util/List;
+	FIELD J unmodifiableContacts Ljava/util/List;
+	FIELD aF active Z
+	FIELD dR field_10916 F
+	FIELD dS field_10917 F
+	FIELD eu durationTicks I
+	FIELD ev remainingTicks I
+	METHOD R isActive ()Z
+	METHOD a setContacts (Ljava/util/List;I)V
+	METHOD a update (Lnet/minecraft/client/player/LocalPlayer;Z)V
+	METHOD d getOpacity ()F
+	METHOD r getContacts ()Ljava/util/List;
+	CLASS a Contact
+		FIELD ew color I
+		FIELD ex distance I
+		FIELD n position Lnet/minecraft/world/phys/Vec3;
+		METHOD b getPosition ()Lnet/minecraft/world/phys/Vec3;
+		METHOD b updateDistance (Lnet/minecraft/world/phys/Vec3;)V
+		METHOD u getDistance ()I

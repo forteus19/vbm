@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/iM com/boehmod/blockfront/client/screen/voice/VoiceNoticeScreen
+	FIELD ni NOTICE_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nj NOTICE_RULES_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nk NOTICE_PRIVACY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD rD CONTENT_SPACING I
+	METHOD V getExtraHeight ()I
+	METHOD a addContent (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V

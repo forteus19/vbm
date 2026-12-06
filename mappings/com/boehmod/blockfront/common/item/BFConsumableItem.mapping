@@ -1,2 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_975 com/boehmod/blockfront/common/item/BFConsumableItem
-	FIELD field_3958 ticksUntilAction I
+CLASS com/boehmod/blockfront/EL com/boehmod/blockfront/common/item/BFConsumableItem
+	FIELD MT ticksUntilAction I
+	FIELD by lastRightClickTick J
+	FIELD ly useStateSent Z
+	METHOD A getUseSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD a canUse (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/EL;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD a useOnServer (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/EL;Lnet/minecraft/world/item/ItemStack;)V
+	METHOD a getRenderColor (Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/entity/player/Player;)I
+	METHOD a getPlayerTeam (Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/entity/player/Player;)Lcom/boehmod/blockfront/ys;
+	METHOD a getIconTexture (Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD bH getTranslation ()Ljava/lang/String;
+	METHOD cF getTicksUntilAction ()I
+	METHOD d playWindupSound (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD e playUseCompleteSound (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD fn getTotalTicksUntilAction ()I
+	METHOD fp getUseSoundInterval ()I
+	METHOD lt resetUseState ()V

@@ -1,1 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1047 com/boehmod/blockfront/common/net/packet/BFSoundPacket
+CLASS com/boehmod/blockfront/Hp com/boehmod/blockfront/common/net/packet/BFSoundPacket
+	FIELD ac TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aeq volume F
+	FIELD aer pitch F
+	FIELD af STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD c soundSource Lnet/minecraft/sounds/SoundSource;
+	FIELD e sound Lnet/minecraft/core/Holder;
+	METHOD aJ getVolume ()F
+	METHOD b soundSource ()Lnet/minecraft/sounds/SoundSource;
+	METHOD cc getPitch ()F
+	METHOD e getSound ()Lnet/minecraft/core/Holder;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

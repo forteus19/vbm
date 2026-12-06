@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/Gc com/boehmod/blockfront/game/impl/camp/CampMissionRuntime$State2
+	FIELD Op DETECTION_GAIN I
+	FIELD adX DETECTION_VIEW_ANGLE F
+	FIELD adY DETECTION_TIME_CLOSE F
+	FIELD adZ DETECTION_TIME_FAR F
+	FIELD aea CROUCH_TIME_FACTOR F
+	FIELD b debugView Lcom/boehmod/blockfront/Gd;
+	FIELD d detectionProgress Lit/unimi/dsi/fastutil/objects/Object2FloatOpenHashMap;
+	FIELD fW DETECTION_RADIUS D
+	FIELD fX CROUCH_RADIUS_FACTOR D
+	METHOD a getD ()Lit/unimi/dsi/fastutil/objects/Object2FloatOpenHashMap;
+	METHOD a setDebugView (Lcom/boehmod/blockfront/Gd;)V
+	METHOD a tickDetection (Lcom/boehmod/blockfront/Gd;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/Gc$a;)V
+	METHOD ag clear ()V
+	METHOD b getDetectionProgress (Ljava/lang/String;)F

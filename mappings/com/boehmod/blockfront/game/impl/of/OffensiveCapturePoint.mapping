@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1512 com/boehmod/blockfront/game/impl/of/OffensiveCapturePoint
+CLASS com/boehmod/blockfront/CE com/boehmod/blockfront/game/impl/of/OffensiveCapturePoint
+	FIELD Kq field_9370 I
+	METHOD a canCapture (Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/yk;)Z
+	METHOD cy getMaxCaptureProgress ()I
+	METHOD e getCpTeam_2 ()Lcom/boehmod/blockfront/ys;
+	METHOD e canContribute (Lnet/minecraft/world/entity/LivingEntity;)Z
+	METHOD fO shouldKeepProgress ()Z
+	METHOD i getCaptureSpeed (I)I

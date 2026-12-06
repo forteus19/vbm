@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/oz com/boehmod/blockfront/client/sound/OpenAlLowpass
+	FIELD PL NO_FILTER_GAIN F
+	FIELD W currentContext J
+	FIELD a filteredSources Lit/unimi/dsi/fastutil/ints/IntOpenHashSet;
+	FIELD fh efxAvailable Z
+	FIELD xv filterId I
+	METHOD J removeLowpass (I)V
+	METHOD b applyLowpass (IF)V
+	METHOD cr isFilterReady ()Z
+	METHOD cs isEfxSupported ()Z

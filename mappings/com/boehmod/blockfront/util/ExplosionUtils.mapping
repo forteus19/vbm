@@ -1,21 +1,48 @@
-CLASS com/boehmod/blockfront/unnamed/BF_555 com/boehmod/blockfront/util/ExplosionUtils
-	METHOD method_1921 explode (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/unnamed/BF_676;Lnet/minecraft/world/phys/Vec3;)V
+CLASS com/boehmod/blockfront/ax com/boehmod/blockfront/util/ExplosionUtils
+	FIELD G field_10059 D
+	FIELD H field_9816 D
+	FIELD I field_9817 D
+	FIELD J field_9818 D
+	FIELD K field_10060 D
+	FIELD L field_10061 D
+	FIELD aj field_2321 Z
+	FIELD am field_2322 F
+	FIELD an field_2323 F
+	FIELD ao field_2324 F
+	FIELD ap field_9819 F
+	FIELD aq field_10062 F
+	FIELD ar field_10063 F
+	FIELD bh field_2330 I
+	FIELD bi field_2331 I
+	FIELD bj field_2325 I
+	FIELD bk field_2326 I
+	FIELD bl field_2327 I
+	FIELD bm field_2328 I
+	FIELD bn field_2329 I
+	FIELD bq field_9821 I
+	FIELD br field_9822 I
+	FIELD bs field_10064 I
+	FIELD bt field_10065 I
+	FIELD bu field_10066 I
+	METHOD a runExplosionInstruction (Ljava/lang/String;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a spawnVehicleImpactEffects (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Z)V
+	METHOD a explode (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/yj;Lnet/minecraft/world/phys/Vec3;)V
 		ARG 0 minecraft
 		ARG 1 manager
 		ARG 2 level
 		ARG 3 type
 		ARG 4 position
-	METHOD method_1924 playSounds (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/unnamed/BF_674;Lnet/minecraft/util/RandomSource;ZZ)V
-		ARG 0 minecraft
-		ARG 1 position
-		ARG 2 config
-		ARG 3 random
-		ARG 4 isClose
-		ARG 5 isIndoors
-	METHOD method_1926 queueDebrisSounds (Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/core/BlockPos;Ljava/util/Random;)V
-		ARG 0 level
-		ARG 1 pos
-		ARG 2 random
-	CLASS BF_556 DebrisSound
-		FIELD field_2333 pos Lnet/minecraft/core/BlockPos;
-		METHOD method_1930 pos ()Lnet/minecraft/core/BlockPos;
+	METHOD a spawnDebrisStreaks (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/phys/Vec3;FI)V
+	METHOD a spawnGoreParticles (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/phys/Vec3;Z)V
+	METHOD a spawnExplosionParticles (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ZLnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/yj;)V
+	METHOD a hasAirNeighbor (Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/core/BlockPos;)Z
+	METHOD a playGoreExplosionSounds (Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/phys/Vec3;Ljava/util/Random;)V
+	METHOD a spawnFallingBlockDebris (Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec2;Ljava/util/Random;I)V
+	METHOD a playImpactMaterialSound (Lnet/minecraft/client/sounds/SoundManager;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/core/BlockPos;Ljava/util/Random;)V
+	METHOD a playIgniteSound (Lnet/minecraft/client/sounds/SoundManager;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a method_7238 (Lnet/minecraft/sounds/SoundEvent;)Ljava/util/List;
+	CLASS a DelayedSound
+		FIELD a blockPos Lnet/minecraft/core/BlockPos;
+		FIELD a soundEvent Lnet/minecraft/sounds/SoundEvent;
+		METHOD a blockPos ()Lnet/minecraft/core/BlockPos;
+		METHOD a soundEvent ()Lnet/minecraft/sounds/SoundEvent;

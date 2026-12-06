@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/Ky com/boehmod/blockfront/server/player/BulletValidationCache
+	FIELD TW MAX_SHOTS I
+	FIELD cM EXPIRY_MS J
+	FIELD u shots Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
+	METHOD a get (I)Lcom/boehmod/blockfront/Kx;
+	METHOD a add (Lcom/boehmod/blockfront/Kx;)Z
+	METHOD ax remove (I)V
+	METHOD cU getActiveShots ()Ljava/util/List;
+	METHOD h evictExpired (J)V
+	METHOD q clear ()V

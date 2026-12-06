@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/CR com/boehmod/blockfront/game/RoundConfig
+	FIELD KD roundsPerMatch I
+	FIELD KE preRoundSeconds I
+	FIELD KF roundSeconds I
+	FIELD KG postRoundSeconds I
+	FIELD KH roleReminderSeconds I
+	FIELD aq CODEC Lcom/mojang/serialization/Codec;
+	METHOD a codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD eN getRoundsPerMatch ()I
+	METHOD eO getPreRoundSeconds ()I
+	METHOD eP getPostRoundSeconds ()I
+	METHOD eQ getRoleReminderSeconds ()I
+	METHOD ei getRoundSeconds ()I

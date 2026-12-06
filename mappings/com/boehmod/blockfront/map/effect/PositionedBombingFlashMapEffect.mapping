@@ -1,6 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_736 com/boehmod/blockfront/map/effect/PositionedBombingFlashMapEffect
-	FIELD field_3141 scale F
-	FIELD field_3142 color I
-	FIELD field_3144 rotation F
-	FIELD field_3149 sound Ljava/util/function/Supplier;
-	FIELD field_7392 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/cN com/boehmod/blockfront/map/effect/PositionedBombingFlashMapEffect
+	FIELD A rotation F
+	FIELD B scale F
+	FIELD X BOMBING_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eV field_8193 I
+	FIELD ej field_3146 F
+	FIELD ek field_3147 F
+	FIELD el field_3148 F
+	FIELD em field_8188 F
+	FIELD en field_8189 F
+	FIELD eo field_8190 F
+	FIELD ep field_8192 F
+	METHOD a getRenderStage ()Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent$Stage;
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Ljava/util/Random;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;FF)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V

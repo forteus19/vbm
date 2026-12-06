@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_574 com/boehmod/blockfront/common/entity/goal/BotReloadGoal
+CLASS com/boehmod/blockfront/wi com/boehmod/blockfront/common/entity/goal/BotReloadGoal
+	FIELD CD reloadTicks I
+	METHOD e method_2053 (Lcom/boehmod/blockfront/Dg;)V
+	METHOD hm refillMagazine ()V

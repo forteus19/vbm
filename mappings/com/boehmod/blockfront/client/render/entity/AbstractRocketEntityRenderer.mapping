@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/mG com/boehmod/blockfront/client/render/entity/AbstractRocketEntityRenderer
+	FIELD Nr FLASH_SIZE F
+	FIELD Ns DEFAULT_SCALE F
+	FIELD Nt MODEL_Y_OFFSET F
+	FIELD Nu modelScale F
+	FIELD eD rendersFlash Z
+	FIELD eK ROCKET_FLASH_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eL ROCKET_GEO_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eM ROCKET_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eN TANK_SHELL_GEO_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eO TANK_SHELL_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eP modelPath Lnet/minecraft/resources/ResourceLocation;
+	FIELD eQ texturePath Lnet/minecraft/resources/ResourceLocation;
+	FIELD wj MIN_TICK_COUNT I
+	METHOD a getTextureLocation (Lcom/boehmod/blockfront/wA;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lcom/boehmod/blockfront/wA;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V
+	METHOD a renderFlash (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;Lcom/boehmod/blockfront/wA;F)V
+	METHOD a createRocketRenderer (Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lcom/boehmod/blockfront/mG;
+	METHOD b createTankShellRenderer (Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lcom/boehmod/blockfront/mG;
+	METHOD c createRocketRendererNoFlash (Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lcom/boehmod/blockfront/mG;

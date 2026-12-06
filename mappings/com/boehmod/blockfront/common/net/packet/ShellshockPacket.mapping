@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/Ho com/boehmod/blockfront/common/net/packet/ShellshockPacket
+	FIELD ab TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ae STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD aep intensity F
+	METHOD bZ getZw ()F
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

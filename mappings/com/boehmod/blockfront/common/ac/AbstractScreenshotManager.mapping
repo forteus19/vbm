@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/sC com/boehmod/blockfront/common/ac/AbstractScreenshotManager
+	METHOD b onUpdate (Lcom/boehmod/blockfront/sw;)V

@@ -1,8 +1,35 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1584 com/boehmod/blockfront/server/player/MessageReportManager
-	METHOD method_9164 report (Lcom/boehmod/blockfront/unnamed/BF_1067;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
-		ARG 1 manager
-		ARG 2 player
-		ARG 3 messageUuid
-	METHOD method_9166 formatMessage (Lcom/boehmod/blockfront/unnamed/BF_1584$BF_1585;)Ljava/lang/String;
+CLASS com/boehmod/blockfront/KS com/boehmod/blockfront/server/player/MessageReportManager
+	FIELD Vt MAX_STORED_MESSAGES I
+	FIELD Vu MAX_CONTEXT_MESSAGES I
+	FIELD cX REPORT_COOLDOWN_MS J
+	FIELD d reportedMessages Lit/unimi/dsi/fastutil/objects/Object2ObjectLinkedOpenHashMap;
+	FIELD d TIME_FORMAT Ljava/time/format/DateTimeFormatter;
+	FIELD f lastReportTimes Lit/unimi/dsi/fastutil/objects/Object2LongOpenHashMap;
+	FIELD re REPORT_SUBMITTED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD rf REPORT_COOLDOWN_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD rg REPORT_INVALID_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD rh REPORT_BLOCKED_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a getContextMessages (Lcom/boehmod/blockfront/KS$a;)Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a formatMessage (Lcom/boehmod/blockfront/KS$a;)Ljava/lang/String;
 		ARG 0 message
-	CLASS BF_1585 Message
+	METHOD a handleReport (Lcom/boehmod/blockfront/Kg;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Ljava/lang/String;)V
+	METHOD a recordMessage (Ljava/util/UUID;Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/lang/String;)Ljava/util/UUID;
+	CLASS a ReportedMessage
+		FIELD U recipients Ljava/util/Set;
+		FIELD V reporters Ljava/util/Set;
+		FIELD aT messageUUID Ljava/util/UUID;
+		FIELD aU senderUUID Ljava/util/UUID;
+		FIELD cY timestamp J
+		FIELD lu senderName Ljava/lang/String;
+		FIELD lv message Ljava/lang/String;
+		FIELD lw timeLabel Ljava/lang/String;
+		FIELD lx gameName Ljava/lang/String;
+		METHOD B getRecipients ()Ljava/util/Set;
+		METHOD C getReporters ()Ljava/util/Set;
+		METHOD J timestamp ()J
+		METHOD aJ getGameName ()Ljava/lang/String;
+		METHOD cO getSenderName ()Ljava/lang/String;
+		METHOD cP getTimeLabel ()Ljava/lang/String;
+		METHOD cc getMessage ()Ljava/lang/String;
+		METHOD d getMessageUUID ()Ljava/util/UUID;
+		METHOD e getSenderUUID ()Ljava/util/UUID;

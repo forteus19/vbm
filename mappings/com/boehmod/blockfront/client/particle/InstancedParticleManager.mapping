@@ -1,4 +1,34 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1145 com/boehmod/blockfront/client/particle/InstancedParticleManager
-	FIELD field_6481 instances Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;
-	METHOD method_5568 count ()I
-	METHOD method_5576 clearAll ()V
+CLASS com/boehmod/blockfront/ld com/boehmod/blockfront/client/particle/InstancedParticleManager
+	FIELD a particleCameraMatrix Lcom/boehmod/blockfront/le;
+	FIELD a quadBuffer Lcom/mojang/blaze3d/vertex/VertexBuffer;
+	FIELD a VERTEX_FORMAT Lcom/mojang/blaze3d/vertex/VertexFormat;
+	FIELD a instanceBuffer Ljava/nio/ByteBuffer;
+	FIELD b particleMatrix Lorg/joml/Matrix4f;
+	FIELD ba cameraX D
+	FIELD bb cameraY D
+	FIELD bc cameraZ D
+	FIELD d instances Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;
+	FIELD e glBuffers Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;
+	FIELD eg initialized Z
+	FIELD eh field_6480 Z
+	FIELD uA MAX_INSTANCES_PER_MODE I
+	FIELD uB VERTEX_STRIDE I
+	METHOD A setupVertexAttributes (I)V
+	METHOD a add (Lcom/boehmod/blockfront/kF;)V
+	METHOD a writeInstance (Lcom/boehmod/blockfront/kF;Ljava/nio/ByteBuffer;F)V
+	METHOD a method_10087 (Ljava/lang/Object;)Lcom/boehmod/blockfront/ld$a;
+	METHOD a method_5571 (Ljava/lang/Object;)Ljava/util/Collection;
+	METHOD a writeColor (Ljava/nio/ByteBuffer;I)V
+	METHOD a updateQuad (Lnet/minecraft/client/Camera;)V
+	METHOD a renderBatch (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/renderer/GameRenderer;Lcom/boehmod/blockfront/lh;Ljava/util/Collection;FLcom/boehmod/blockfront/lg;)V
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/renderer/GameRenderer;Lnet/minecraft/client/Camera;FLcom/boehmod/blockfront/lg;)V
+	METHOD ar getLastVertexAttributeIndex ()I
+	METHOD as getVertexStride ()I
+	METHOD at count ()I
+	METHOD fT initialize ()V
+	METHOD fU createQuad ()V
+	METHOD fV clearAll ()V
+	CLASS a GlBuffer
+		FIELD aD instanceCount I
+		FIELD ei lastBehindTranslucent Z
+		FIELD uC bufferId I

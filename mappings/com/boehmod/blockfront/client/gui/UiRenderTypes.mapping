@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/pA com/boehmod/blockfront/client/gui/UiRenderTypes
+	FIELD c shaderState Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;
+	FIELD ft RENDERTYPE_UI_IMAGE Lnet/minecraft/resources/ResourceLocation;
+	FIELD i shader Lnet/minecraft/client/renderer/ShaderInstance;
+	FIELD k renderTypeCache Ljava/util/function/Function;
+	FIELD xS field_14036 I
+	METHOD d method_11647 ()Lnet/minecraft/client/renderer/ShaderInstance;
+	METHOD d uiImage (Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/renderer/RenderType;
+	METHOD e createUiImage (Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/renderer/RenderType;
+	METHOD g method_11649 (Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD gZ method_11646 ()V
+	METHOD j setShader (Lnet/minecraft/client/renderer/ShaderInstance;)V

@@ -1,0 +1,87 @@
+CLASS com/boehmod/blockfront/KA com/boehmod/blockfront/HitRegLab
+	FIELD Uh startupTicks I
+	FIELD a arena Lcom/boehmod/blockfront/KA$f;
+	FIELD aq placedBlocks Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD b secondArena Lcom/boehmod/blockfront/KA$f;
+	FIELD cP nextCaseStartTick J
+	FIELD g serverManager Lcom/boehmod/blockfront/Kg;
+	FIELD kW reportPath Ljava/lang/String;
+	FIELD oB reportWritten Z
+	FIELD v lagOffsets [D
+	FIELD w jumpHeights [D
+	METHOD a prepareCase (Lcom/boehmod/blockfront/KB;Lcom/boehmod/blockfront/KA$f;)V
+	METHOD a runCase (Lcom/boehmod/blockfront/KB;Lcom/boehmod/blockfront/KA$f;D)Lcom/boehmod/blockfront/KA$b;
+	METHOD a runOnTick (Lcom/boehmod/blockfront/Kg;Lnet/minecraft/server/MinecraftServer;Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD a getGunItem (Ljava/lang/String;)Lcom/boehmod/blockfront/EX;
+	METHOD a pickCollision (Ljava/util/List;I)Lcom/boehmod/blockfront/EU;
+	METHOD a placeWall (Lnet/minecraft/server/level/ServerLevel;I)V
+	METHOD a createArena (Lnet/minecraft/server/level/ServerLevel;Ljava/lang/String;)Lcom/boehmod/blockfront/KA$f;
+	METHOD a spawnPlayer (Lnet/minecraft/server/level/ServerLevel;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+	METHOD a spawnAmmoCrate (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/item/ItemStack;II)V
+	METHOD a setPoseAndPosition (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/Pose;)V
+	METHOD a computeAimAngles (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec2;
+	METHOD aW groundY ()D
+	METHOD c strafeOffset (DD)D
+	METHOD cG buildReport ()Ljava/lang/String;
+	METHOD i jumpHeight (D)D
+	METHOD k getPreloadedAmmo (Lnet/minecraft/world/item/ItemStack;)I
+	METHOD mk cleanup ()V
+	CLASS a TrackingValidationManager
+		FIELD c arena Lcom/boehmod/blockfront/KA$f;
+		FIELD c hitCounts Lit/unimi/dsi/fastutil/ints/Int2IntOpenHashMap;
+		FIELD j failureReasons Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+		FIELD l headshots Lit/unimi/dsi/fastutil/ints/IntSet;
+		METHOD a getPlayers (Lnet/minecraft/server/level/ServerLevel;)Ljava/util/List;
+		METHOD a recordChallengeHit (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;ILjava/util/List;)V
+		METHOD b recordHits (ILjava/util/List;)V
+	CLASS b CaseStats
+		FIELD Mo shots I
+		FIELD Ui claimed I
+		FIELD Uj landed I
+		FIELD Uk landedLate I
+		FIELD Ul unclaimedHits I
+		FIELD Um heads I
+		FIELD Un keptHeads I
+		FIELD Uo headAsBody I
+		FIELD Up bodyAsHead I
+		FIELD q failureCounts Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+		METHOD Q buildNotes ()Ljava/lang/String;
+		METHOD a add (Lcom/boehmod/blockfront/KA$b;)V
+		METHOD a appendCount (Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+		METHOD aN noteFailure (Ljava/lang/String;)V
+	CLASS c ArrivingShot
+		FIELD Uq arrivalTick I
+		FIELD a shot Lcom/boehmod/blockfront/KA$e;
+		FIELD fN pellets Ljava/util/List;
+		FIELD gA arrivalTime D
+		METHOD a getShot ()Lcom/boehmod/blockfront/KA$e;
+		METHOD aX getArrivalTime ()D
+		METHOD cd getPellets ()Ljava/util/List;
+		METHOD fP getArrivalTick ()I
+	CLASS d PlacedBlock
+		FIELD d level Lnet/minecraft/server/level/ServerLevel;
+		FIELD t pos Lnet/minecraft/core/BlockPos;
+		METHOD e level ()Lnet/minecraft/server/level/ServerLevel;
+		METHOD l pos ()Lnet/minecraft/core/BlockPos;
+	CLASS e LabShot
+		FIELD Ur shotId I
+		FIELD Us arrivalCount I
+		FIELD a validationShot Lcom/boehmod/blockfront/Kx;
+		FIELD bN origin Lnet/minecraft/world/phys/Vec3;
+		FIELD cQ shootTick J
+		FIELD fO pellets Ljava/util/List;
+		FIELD kY failureReason Ljava/lang/String;
+		FIELD n angles Lnet/minecraft/world/phys/Vec2;
+		FIELD oC clientHit Z
+		FIELD oD clientHeadshot Z
+		FIELD oE queued Z
+		METHOD a recordHit (Lcom/boehmod/blockfront/EU;)V
+	CLASS f Arena
+		FIELD e level Lnet/minecraft/server/level/ServerLevel;
+		FIELD m target Lnet/minecraft/world/entity/LivingEntity;
+		FIELD n secondTarget Lnet/minecraft/world/entity/LivingEntity;
+		FIELD p shooter Lnet/minecraft/server/level/ServerPlayer;
+		METHOD e getLevel ()Lnet/minecraft/server/level/ServerLevel;
+		METHOD f getShooter ()Lnet/minecraft/server/level/ServerPlayer;
+		METHOD h getTarget ()Lnet/minecraft/world/entity/LivingEntity;
+		METHOD i getSecondTarget ()Lnet/minecraft/world/entity/LivingEntity;

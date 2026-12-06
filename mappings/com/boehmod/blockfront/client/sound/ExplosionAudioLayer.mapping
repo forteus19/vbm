@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/ov com/boehmod/blockfront/client/sound/ExplosionAudioLayer
+	FIELD Pv volume F
+	FIELD bY name Ljava/lang/String;
+	FIELD c condition Ljava/util/function/Predicate;
+	FIELD i soundSelector Ljava/util/function/Function;
+	FIELD xs delayTicks I
+	METHOD a maxDistance (F)Lcom/boehmod/blockfront/ov;
+	METHOD a delayTicks (I)Lcom/boehmod/blockfront/ov;
+	METHOD a getSound (Lcom/boehmod/blockfront/ou;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a shouldPlay (Lcom/boehmod/blockfront/ou;)Z
+	METHOD a create (Ljava/lang/String;Ljava/util/function/Function;)Lcom/boehmod/blockfront/ov;
+	METHOD a condition (Ljava/util/function/Predicate;)Lcom/boehmod/blockfront/ov;
+	METHOD aI getMaxDistance ()F
+	METHOD aJ getVolume ()F
+	METHOD aY getDelayTicks ()I
+	METHOD b volume (F)Lcom/boehmod/blockfront/ov;

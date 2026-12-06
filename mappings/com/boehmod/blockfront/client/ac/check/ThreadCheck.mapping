@@ -1,1 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1567 com/boehmod/blockfront/client/ac/check/ThreadCheck
+CLASS com/boehmod/blockfront/H com/boehmod/blockfront/client/ac/check/ThreadCheck
+	FIELD ab cooldownTicks I
+	FIELD al field_9566 I
+	FIELD am field_9567 I
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a getDiscreteness ()Lcom/boehmod/blockfront/u$b;
+	METHOD a addSuspiciousClass (Ljava/lang/String;Ljava/lang/String;Lit/unimi/dsi/fastutil/objects/ObjectOpenHashSet;Lit/unimi/dsi/fastutil/objects/ObjectList;)V
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD f scanThreads ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD i getId ()I

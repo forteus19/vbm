@@ -1,7 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1960 com/boehmod/blockfront/client/gui/component/addon/ShadowRenderAddon
-	FIELD field_14427 padding F
-	FIELD field_14428 DEFAULT_COLOR Lcom/boehmod/blockfront/unnamed/BF_1911;
-	FIELD field_14429 color Lcom/boehmod/blockfront/unnamed/BF_1911;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1911;F)V
+CLASS com/boehmod/blockfront/qr com/boehmod/blockfront/client/gui/component/addon/ShadowRenderAddon
+	FIELD SY padding F
+	FIELD ci DEFAULT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD cj color Lcom/boehmod/blockfront/qM;
+	METHOD d preDraw (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+	METHOD <init> (Lcom/boehmod/blockfront/qM;F)V
 		ARG 1 color
 		ARG 2 padding

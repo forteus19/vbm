@@ -1,6 +1,29 @@
-CLASS com/boehmod/blockfront/unnamed/BF_97 com/boehmod/blockfront/client/gui/component/game/CapturePointTopComponent
-	FIELD field_453 CP_AXIS Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_454 CP_NEUTRAL Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_455 CP_FLICKER Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_456 shouldFlicker Z
-	FIELD field_457 CP_ALLIES Lnet/minecraft/resources/ResourceLocation;
+CLASS com/boehmod/blockfront/dY com/boehmod/blockfront/client/gui/component/game/CapturePointTopComponent
+	FIELD a nameComponentCache Lit/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+	FIELD aR CP_ALLIES Lnet/minecraft/resources/ResourceLocation;
+	FIELD aS CP_AXIS Lnet/minecraft/resources/ResourceLocation;
+	FIELD aT CP_NEUTRAL Lnet/minecraft/resources/ResourceLocation;
+	FIELD aU CP_FLICKER Lnet/minecraft/resources/ResourceLocation;
+	FIELD bg shouldFlicker Z
+	FIELD bh field_6353 Z
+	FIELD gq field_459 I
+	FIELD gr field_11717 I
+	FIELD gs field_11718 I
+	FIELD gt flickerTicks I
+	FIELD z icons Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a getTeamTexture (Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/ys;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_9033 (Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	CLASS a CapturePointIcon
+		FIELD a revealClip Lcom/boehmod/blockfront/pW;
+		FIELD b capturePoint Lcom/boehmod/blockfront/yF;
+		FIELD c icon Lcom/boehmod/blockfront/pT;
+		FIELD ci labelText Lnet/minecraft/network/chat/Component;
+		FIELD d fillIcon Lcom/boehmod/blockfront/pT;
+		FIELD d countLabel Lcom/boehmod/blockfront/qb;
+		FIELD e flickerIcon Lcom/boehmod/blockfront/pT;
+		FIELD gR field_11727 F
+		FIELD gS field_11728 F
+		FIELD gu field_11725 I
+		METHOD a update (Lcom/boehmod/blockfront/yF;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;ZLnet/minecraft/network/chat/Component;)V
+		METHOD u getRevealFraction ()F

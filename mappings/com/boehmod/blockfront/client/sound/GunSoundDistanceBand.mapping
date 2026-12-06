@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/oy com/boehmod/blockfront/client/sound/GunSoundDistanceBand
+	FIELD PH fadeInStart F
+	FIELD PI fadeInEnd F
+	FIELD PJ fadeOutStart F
+	FIELD PK fadeOutEnd F
+	FIELD a closeBand Lcom/boehmod/blockfront/oy;
+	FIELD b distantBand Lcom/boehmod/blockfront/oy;
+	FIELD bZ name Ljava/lang/String;
+	FIELD c distantBedBand Lcom/boehmod/blockfront/oy;
+	METHOD aK getNF ()F
+	METHOD aL getNG ()F
+	METHOD aM getNH ()F
+	METHOD aN getNI ()F
+	METHOD aa fadeInFactor (F)F
+	METHOD ab fadeOutFactor (F)F
+	METHOD ac volumeFactor (F)F
+	METHOD c isDistanceInBand (F)Z

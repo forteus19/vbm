@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/lL com/boehmod/blockfront/client/render/top/BulletTracerParticles
+	FIELD MO WIDTH_SCALE F
+	FIELD a particles Lcom/boehmod/blockfront/lE;
+	FIELD b TRACER_LAYOUTS [Lcom/boehmod/blockfront/lE$a;
+	FIELD bn MIN_LENGTH D
+	FIELD vq BYTES_PER_TRACER I
+	METHOD a writeTracerVertices (Lcom/boehmod/blockfront/lK;Ljava/nio/ByteBuffer;DDDF)V
+	METHOD a putColor (Ljava/nio/ByteBuffer;I)V
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/Camera;Ljava/util/List;F)V

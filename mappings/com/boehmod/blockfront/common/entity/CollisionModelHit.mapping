@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/xn com/boehmod/blockfront/common/entity/CollisionModelHit
+	FIELD Ea faceSign I
+	FIELD ac position Lnet/minecraft/world/phys/Vec3;
+	FIELD ad normal Lnet/minecraft/world/phys/Vec3;
+	FIELD eF distance D
+	FIELD t localPosition [D
+	FIELD u localNormal [D
+	METHOD aI partIndex ()I
+	METHOD aK distance ()D
+	METHOD ch boxIndex ()I
+	METHOD ci faceAxis ()I
+	METHOD cj faceSign ()I
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD e localPosition ()[D
+	METHOD f localNormal ()[D
+	METHOD w normal ()Lnet/minecraft/world/phys/Vec3;

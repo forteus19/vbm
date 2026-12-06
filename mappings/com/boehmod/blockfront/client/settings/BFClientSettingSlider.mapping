@@ -1,3 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_430 com/boehmod/blockfront/client/settings/BFClientSettingSlider
-	FIELD field_1934 value F
-	METHOD method_1505 getValue ()F
+CLASS com/boehmod/blockfront/nS com/boehmod/blockfront/client/settings/BFClientSettingSlider
+	FIELD Ph defaultValue F
+	FIELD Pi value F
+	FIELD Pj displayValue F
+	FIELD Pk prevDisplayValue F
+	METHOD W getDisplayValue (F)F
+	METHOD a createWidget ()Lcom/boehmod/blockfront/jb;
+	METHOD a read (Lcom/google/gson/JsonObject;)V
+	METHOD a onClick (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/screens/Screen;I)V
+	METHOD aC getValue ()F
+	METHOD ag resetToDefault ()V
+	METHOD b write (Lcom/google/gson/JsonObject;)V
+	METHOD cd isAtDefault ()Z
+	METHOD p setValue (F)V

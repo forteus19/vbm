@@ -1,1 +1,30 @@
-CLASS com/boehmod/blockfront/unnamed/BF_368 com/boehmod/blockfront/client/render/entity/BotRenderer
+CLASS com/boehmod/blockfront/mp com/boehmod/blockfront/client/render/entity/BotRenderer
+	FIELD G RENDER_TYPES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD a slimArmorModel Lcom/boehmod/blockfront/jO;
+	FIELD a renderLayer Lcom/boehmod/blockfront/nj;
+	FIELD eC BURNED_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eD SHADOW_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a buildCorpseParts (Lcom/boehmod/blockfront/Y;Lcom/boehmod/blockfront/Hr$a;Lcom/boehmod/blockfront/vV;Lcom/boehmod/blockfront/al;)Ljava/util/Collection;
+	METHOD a createParts (Lcom/boehmod/blockfront/Y;Lcom/boehmod/blockfront/Hr$a;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/al;)Ljava/util/Collection;
+	METHOD a createCorpsePart (Lcom/boehmod/blockfront/ab;Lcom/boehmod/blockfront/al;Lcom/boehmod/blockfront/vV;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;Ljava/util/function/Function;Ljava/util/function/Function;D)Lcom/boehmod/blockfront/Z;
+	METHOD a method_1307 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD a getShadowRadius (Lcom/boehmod/blockfront/vV;)F
+	METHOD a getTextureLocation (Lcom/boehmod/blockfront/vV;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lcom/boehmod/blockfront/vV;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V
+	METHOD a scale (Lcom/boehmod/blockfront/vV;Lcom/mojang/blaze3d/vertex/PoseStack;F)V
+	METHOD a setupRotations (Lcom/boehmod/blockfront/vV;Lcom/mojang/blaze3d/vertex/PoseStack;FFFF)V
+	METHOD a endBatches (Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;)V
+	METHOD a getCorpseTextureLocation (Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b method_1311 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD b getSkinTextureLocation (Lcom/boehmod/blockfront/vV;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b registerRenderBuffers (Lnet/neoforged/neoforge/client/event/RegisterRenderBuffersEvent;)V
+	METHOD c method_1313 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD d method_1314 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD e method_1315 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD f method_1316 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD g method_1317 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD h method_1318 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD i method_1319 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD j method_1320 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD k method_1321 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD l method_1322 (Lcom/boehmod/blockfront/jO;)Lnet/minecraft/client/model/geom/ModelPart;

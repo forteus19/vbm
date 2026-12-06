@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/go com/boehmod/blockfront/client/screen/EditTemplatesScreen
+	FIELD f parentScreen Lnet/minecraft/client/gui/screens/Screen;
+	METHOD d method_6962 (Ljava/lang/String;)Ljava/lang/String;
+	METHOD g method_6963 (Ljava/lang/String;)V

@@ -1,8 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_16 com/boehmod/blockfront/client/corpse/render/IRagdollEntityRenderer
-	METHOD method_122 createParts (Lcom/boehmod/blockfront/unnamed/BF_3;Lcom/boehmod/blockfront/unnamed/BF_1049$BF_1050;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/unnamed/BF_15;)Ljava/util/Collection;
+CLASS com/boehmod/blockfront/am com/boehmod/blockfront/client/corpse/render/IRagdollEntityRenderer
+	METHOD a createParts (Lcom/boehmod/blockfront/Y;Lcom/boehmod/blockfront/Hr$a;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/al;)Ljava/util/Collection;
 		ARG 1 corpseManager
 		ARG 2 packetContext
 		ARG 3 player
 		ARG 4 corpseContext
-	METHOD method_123 getCorpseTextureLocation (Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getCorpseTextureLocation (Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;
 		ARG 1 entity

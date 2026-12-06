@@ -1,17 +1,34 @@
-CLASS com/boehmod/blockfront/unnamed/BF_612 com/boehmod/blockfront/common/entity/GrenadeEntity
-	FIELD field_2581 bounceCount I
-	FIELD field_2582 fuseTimer Lnet/minecraft/network/syncher/EntityDataAccessor;
-	FIELD field_2583 fuseDuration Lnet/minecraft/network/syncher/EntityDataAccessor;
-	METHOD method_2277 getBounceMultiplier ()F
-	METHOD method_2278 getFuseTimer ()I
-	METHOD method_2279 getBounceSound (Lnet/minecraft/world/level/block/SoundType;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+CLASS com/boehmod/blockfront/wO com/boehmod/blockfront/common/entity/GrenadeEntity
+	FIELD A fuseTimer Lnet/minecraft/network/syncher/EntityDataAccessor;
+	FIELD AV defaultFuseDuration I
+	FIELD Dp bounces I
+	FIELD Dy bounceCount I
+	FIELD aZ forcedDetonationTime J
+	FIELD hO fullyCooked Z
+	FIELD iM firstHitPending Z
+	FIELD xl field_2580 I
+	METHOD P setFuseTimer (I)V
+		ARG 1 ticks
+	METHOD a setItem (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/vM;
+	METHOD a getBounceSound (Lnet/minecraft/world/level/block/SoundType;)Lnet/neoforged/neoforge/registries/DeferredHolder;
 		ARG 1 soundType
-	METHOD method_2281 tickClient ()V
-	METHOD method_2282 onStoppedMoving ()V
-	METHOD method_2283 getMaxBounces ()I
-	METHOD method_2285 incrementFuseTimer ()I
-	METHOD method_2286 getFuseDuration ()I
-	METHOD method_2288 setFuseTimer (I)V
+	METHOD a onHit (Lnet/minecraft/world/phys/BlockHitResult;)V
+	METHOD ad setFuseDuration (I)V
 		ARG 1 ticks
-	METHOD method_2289 setFuseDuration (I)V
-		ARG 1 ticks
+	METHOD ay setFullyCooked (Z)V
+	METHOD bE incrementFuseTimer ()I
+	METHOD bX getMaxBounces ()I
+	METHOD bY getCookDuration ()I
+	METHOD cE getVehicleDamage ()F
+	METHOD cF getVehicleDamageRadius ()F
+	METHOD cG getExplosionPower ()F
+	METHOD cR getBounceMultiplier ()F
+	METHOD ca getFuseDuration ()I
+	METHOD ed isFullyCooked ()Z
+	METHOD el damagesVehicles ()Z
+	METHOD iX tickClient ()V
+	METHOD iY onStoppedMoving ()V
+	METHOD jk onFirstImpact ()V
+	METHOD jl chainDetonate ()V
+	CLASS 1 1
+		FIELD ad field_2792 [I

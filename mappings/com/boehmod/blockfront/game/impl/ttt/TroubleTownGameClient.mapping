@@ -1,2 +1,29 @@
-CLASS com/boehmod/blockfront/unnamed/BF_850 com/boehmod/blockfront/game/impl/ttt/TroubleTownGameClient
-	FIELD field_10911 radarRenderer Lcom/boehmod/blockfront/unnamed/BF_1705;
+CLASS com/boehmod/blockfront/co com/boehmod/blockfront/game/impl/ttt/TroubleTownGameClient
+	FIELD S INNOCENT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD T DETECTIVE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD U MURDER_INFO_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD a radarRenderer Lcom/boehmod/blockfront/cn;
+	FIELD an LOOK_TARGET_MAX_DISTANCE D
+	FIELD ey TARGET_LABEL_Y I
+	FIELD ez TARGET_SUB_LABEL_Y I
+	METHOD J showTeamWaypoints ()Z
+	METHOD a createScoreboard ()Lcom/boehmod/blockfront/bX$a;
+	METHOD a getRadarRenderer ()Lcom/boehmod/blockfront/cn;
+	METHOD a setEditorSession (Lcom/boehmod/blockfront/eH;)V
+	METHOD a method_3537 (Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/PlayerInfo;Lcom/boehmod/blockfront/yp;)Ljava/lang/String;
+	METHOD a renderRoleIcon (Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/player/Player;F)V
+	METHOD a renderWorld (Lcom/boehmod/blockfront/yl;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;ZFF)V
+	METHOD a getUniformTexture (Ljava/util/UUID;Ljava/lang/String;Ljava/util/Set;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Ljava/util/Random;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/ln;Ljava/util/Set;FLnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;)V
+	METHOD a shouldRenderNameTag (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD a setNameTagState (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a shouldRenderBackpack (Lnet/minecraft/client/player/AbstractClientPlayer;)Z
+	METHOD a renderDeadBodyInfo (Lnet/minecraft/client/player/LocalPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;Lcom/boehmod/blockfront/CN;)V
+	METHOD a getLookedAtPlayer (Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Lnet/minecraft/world/entity/player/Player;
+	METHOD a getHealthStatusText (Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD b getSpecificMinimapWaypoints (Lnet/minecraft/client/Minecraft;Ljava/util/Set;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Ljava/util/List;
+	METHOD b method_3538 (Lnet/minecraft/world/entity/Entity;)Z
+	METHOD c canChangePerspective (Lnet/minecraft/world/entity/player/Player;)Z
+	METHOD h getTips ()Ljava/util/List;
+	METHOD j createTopComponents ()Ljava/util/List;
+	METHOD k method_3536 (Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/PlayerInfo;Lcom/boehmod/blockfront/yp;)Ljava/lang/String;

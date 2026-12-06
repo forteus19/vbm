@@ -1,1 +1,44 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1239 com/boehmod/blockfront/client/screen/DailyRewardScreen
+CLASS com/boehmod/blockfront/ds com/boehmod/blockfront/client/screen/DailyRewardScreen
+	FIELD a backgroundFade Lcom/boehmod/blockfront/pF;
+	FIELD aU soundPlayed Z
+	FIELD af backgroundTexture Lnet/minecraft/resources/ResourceLocation;
+	FIELD ag characterTexture Lnet/minecraft/resources/ResourceLocation;
+	FIELD ao DAILY_REWARD_CONFIRM_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ap messageText Lnet/minecraft/network/chat/Component;
+	FIELD b DAILY_REWARD_TITLE_LABEL Lnet/minecraft/network/chat/MutableComponent;
+	FIELD eD PANEL_WIDTH F
+	FIELD eE PANEL_HEIGHT F
+	FIELD eF REWARD_ROW_SPACING F
+	FIELD eG TITLE_X F
+	FIELD eH TITLE_Y F
+	FIELD eI TITLE_SCALE F
+	FIELD eJ MESSAGE_Y F
+	FIELD eK MESSAGE_WIDTH F
+	FIELD eL MESSAGE_LINE_HEIGHT F
+	FIELD eM MESSAGE_SCALE F
+	FIELD eN REWARD_ICON_SIZE F
+	FIELD eO FRAME_INSET F
+	FIELD eP CONFIRM_BUTTON_WIDTH F
+	FIELD eQ CONFIRM_BUTTON_HEIGHT F
+	FIELD eR CONFIRM_BUTTON_Y F
+	FIELD eS ANIMATION_DURATION F
+	FIELD eT BG_PARALLAX_BASE F
+	FIELD eU BG_PARALLAX_MOUSE F
+	FIELD eV CHARACTER_PARALLAX_BASE F
+	FIELD eW CHARACTER_PARALLAX_MOUSE F
+	FIELD eX BG_BASE_OPACITY F
+	FIELD eY fadeProgress F
+	FIELD eZ mouseNormX F
+	FIELD fC BACKGROUND_VARIANTS I
+	FIELD v rewardTypes Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a parallaxOffsetX (FF)F
+	METHOD a lambda$onFrame (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pT;Lcom/boehmod/blockfront/py;)V
+	METHOD ah method_11111_2 ()V
+	METHOD e buildUiContent (Lcom/boehmod/blockfront/pL;)V
+	METHOD s lambda$zeroYOffset ()D
+	METHOD t lambda$characterParallaxX ()D
+	METHOD u lambda$zeroYOffset_2 ()D
+	METHOD v lambda$bgParallaxX ()D
+	CLASS a RewardIcon
+		FIELD fa field_11346 F
+		METHOD a method_10698 (Lcom/boehmod/blockfront/py;)V

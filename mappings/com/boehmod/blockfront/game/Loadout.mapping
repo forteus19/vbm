@@ -1,22 +1,58 @@
-CLASS com/boehmod/blockfront/unnamed/BF_759 com/boehmod/blockfront/game/Loadout
-	FIELD field_3250 extra Ljava/util/List;
-	FIELD field_3251 primary Lnet/minecraft/world/item/ItemStack;
-	FIELD field_3252 secondary Lnet/minecraft/world/item/ItemStack;
-	FIELD field_3253 melee Lnet/minecraft/world/item/ItemStack;
-	FIELD field_3254 offHand Lnet/minecraft/world/item/ItemStack;
-	FIELD field_3255 cost I
-	FIELD field_3257 minimumXp I
-	FIELD field_3258 head Lnet/minecraft/world/item/ItemStack;
-	FIELD field_3259 chest Lnet/minecraft/world/item/ItemStack;
-	FIELD field_3260 legs Lnet/minecraft/world/item/ItemStack;
-	FIELD field_3261 feet Lnet/minecraft/world/item/ItemStack;
-	FIELD field_7401 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_8761 referencedTemplate Ljava/lang/String;
+CLASS com/boehmod/blockfront/yS com/boehmod/blockfront/game/Loadout
+	FIELD FB field_3256 I
+	FIELD Fv cost I
+	FIELD Fw minimumXp I
+	FIELD aH referencedTemplate Ljava/lang/String;
+	FIELD cK extra Ljava/util/List;
+	FIELD p primary Lnet/minecraft/world/item/ItemStack;
+	FIELD q secondary Lnet/minecraft/world/item/ItemStack;
+	FIELD r melee Lnet/minecraft/world/item/ItemStack;
+	FIELD s CODEC Lcom/mojang/serialization/Codec;
+	FIELD s offHand Lnet/minecraft/world/item/ItemStack;
+	FIELD t head Lnet/minecraft/world/item/ItemStack;
+	FIELD u chest Lnet/minecraft/world/item/ItemStack;
+	FIELD v legs Lnet/minecraft/world/item/ItemStack;
+	FIELD w feet Lnet/minecraft/world/item/ItemStack;
+	METHOD a setCost (I)Lcom/boehmod/blockfront/yS;
+		ARG 1 cost
+	METHOD a method_6444 (Lcom/boehmod/blockfront/yS;)Ljava/util/List;
+	METHOD a method_8163 (Lcom/boehmod/blockfront/yS;)Ljava/util/Optional;
+	METHOD a setReferencedTemplate (Ljava/lang/String;)Lcom/boehmod/blockfront/yS;
+		ARG 1 template
+	METHOD a addExtra (Ljava/util/Collection;)Lcom/boehmod/blockfront/yS;
+		ARG 1 itemStacks
+	METHOD a method_6445 (Ljava/util/List;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/Optional;)Lcom/boehmod/blockfront/yS;
+	METHOD a createFromInventory (Lnet/minecraft/server/level/ServerPlayer;)Lcom/boehmod/blockfront/yS;
+		ARG 0 player
+	METHOD a addExtra (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/yS;
+		ARG 1 itemStack
+	METHOD aR getExtra ()Ljava/util/List;
+	METHOD aS getItemStackList ()Ljava/util/List;
+	METHOD ae getReferencedTemplate ()Ljava/lang/String;
+	METHOD b organize ()Lcom/boehmod/blockfront/yS;
+	METHOD b setMinimumXp (I)Lcom/boehmod/blockfront/yS;
+		ARG 1 minimumXp
+	METHOD b setChest (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/yS;
+		ARG 1 itemStack
+	METHOD c getSortPriority (Lnet/minecraft/world/item/ItemStack;)I
+	METHOD cG getCost ()I
+	METHOD cH getMinimumXp ()I
+	METHOD d addFromInventory (Lnet/minecraft/world/entity/player/Player;)V
+		ARG 1 player
+	METHOD e getPrimary ()Lnet/minecraft/world/item/ItemStack;
+	METHOD e method_6446 (Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD f getSecondary ()Lnet/minecraft/world/item/ItemStack;
+	METHOD f method_6447 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD fP isInitialized ()Z
+	METHOD g getMelee ()Lnet/minecraft/world/item/ItemStack;
+	METHOD g addAutoSlot (Lnet/minecraft/world/item/ItemStack;)V
+		ARG 1 itemStack
+	METHOD h getOffHand ()Lnet/minecraft/world/item/ItemStack;
+	METHOD i getHead ()Lnet/minecraft/world/item/ItemStack;
+	METHOD j getChest ()Lnet/minecraft/world/item/ItemStack;
+	METHOD k getLegs ()Lnet/minecraft/world/item/ItemStack;
+	METHOD l getFeet ()Lnet/minecraft/world/item/ItemStack;
 	METHOD <init> (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)V
-		ARG 1 primary
-		ARG 2 secondary
-		ARG 3 melee
-	METHOD <init> (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)V
 		ARG 1 primary
 		ARG 2 secondary
 		ARG 3 melee
@@ -25,37 +61,6 @@ CLASS com/boehmod/blockfront/unnamed/BF_759 com/boehmod/blockfront/game/Loadout
 		ARG 6 chest
 		ARG 7 legs
 		ARG 8 feet
-	METHOD method_3154 setCost (I)Lcom/boehmod/blockfront/unnamed/BF_759;
-		ARG 1 cost
-	METHOD method_3157 addExtra (Ljava/util/Collection;)Lcom/boehmod/blockfront/unnamed/BF_759;
-		ARG 1 itemStacks
-	METHOD method_3158 createFromInventory (Lnet/minecraft/server/level/ServerPlayer;)Lcom/boehmod/blockfront/unnamed/BF_759;
-		ARG 0 player
-	METHOD method_3159 addExtra (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/unnamed/BF_759;
-		ARG 1 itemStack
-	METHOD method_3160 getCost ()I
-	METHOD method_3161 getMinimumXp ()I
-	METHOD method_3162 isInitialized ()Z
-	METHOD method_3163 organize ()Lcom/boehmod/blockfront/unnamed/BF_759;
-	METHOD method_3164 setMinimumXp (I)Lcom/boehmod/blockfront/unnamed/BF_759;
-		ARG 1 minimumXp
-	METHOD method_3165 setChest (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/unnamed/BF_759;
-		ARG 1 itemStack
-	METHOD method_3166 getPrimary ()Lnet/minecraft/world/item/ItemStack;
-	METHOD method_3167 addAutoSlot (Lnet/minecraft/world/item/ItemStack;)V
-		ARG 1 itemStack
-	METHOD method_3168 getSecondary ()Lnet/minecraft/world/item/ItemStack;
-	METHOD method_3169 addFromInventory (Lnet/minecraft/world/entity/player/Player;)V
-		COMMENT Use {@link #createFromInventory(ServerPlayer)} instead.
-		ARG 1 player
-	METHOD method_3170 getMelee ()Lnet/minecraft/world/item/ItemStack;
-	METHOD method_3171 getOffHand ()Lnet/minecraft/world/item/ItemStack;
-	METHOD method_3172 getHead ()Lnet/minecraft/world/item/ItemStack;
-	METHOD method_3173 getChest ()Lnet/minecraft/world/item/ItemStack;
-	METHOD method_3174 getLegs ()Lnet/minecraft/world/item/ItemStack;
-	METHOD method_3175 getFeet ()Lnet/minecraft/world/item/ItemStack;
-	METHOD method_3176 getExtra ()Ljava/util/List;
-	METHOD method_3177 getItemStackList ()Ljava/util/List;
-	METHOD method_8164 setReferencedTemplate (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_759;
-		ARG 1 template
-	METHOD method_8165 getReferencedTemplate ()Ljava/lang/String;
+	CLASS 1 1
+		FIELD ah field_3262 [I
+		FIELD ai field_10068 [I

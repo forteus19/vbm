@@ -1,4 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_518 com/boehmod/blockfront/common/block/BarrierWallBlock
-	FIELD field_2190 predicate Lcom/boehmod/blockfront/unnamed/BF_513;
-	METHOD <init> (ZZLcom/boehmod/blockfront/unnamed/BF_513;)V
+CLASS com/boehmod/blockfront/uE com/boehmod/blockfront/common/block/BarrierWallBlock
+	FIELD d predicate Lcom/boehmod/blockfront/uz;
+	FIELD hv isSolid Z
+	FIELD hw pathfindable Z
+	METHOD a isBarrier (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/entity/Entity;)Z
+	METHOD a getBarrierShape (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+	METHOD a method_1824 (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Z
+	METHOD a method_1825 (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/EntityType;)Z
+	METHOD b method_1827 (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Z
+	METHOD dT isSolid ()Z
+	METHOD g shouldBlockCollision (Lnet/minecraft/world/entity/Entity;)Z
+	METHOD <init> (ZZLcom/boehmod/blockfront/uz;)V
 		ARG 3 predicate

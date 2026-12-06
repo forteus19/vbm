@@ -1,4 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_933 com/boehmod/blockfront/client/render/game/scoreboard/ScoreboardHeader
-	FIELD field_3769 currentRenderer Lcom/boehmod/blockfront/unnamed/BF_932;
-	FIELD field_3770 renderers Ljava/util/List;
-	FIELD field_3771 currentIndex I
+CLASS com/boehmod/blockfront/dq com/boehmod/blockfront/client/render/game/scoreboard/ScoreboardHeader
+	FIELD Q renderers Ljava/util/List;
+	FIELD a currentRenderer Lcom/boehmod/blockfront/dp;
+	FIELD fA currentIndex I
+	METHOD a getCurrentRenderer ()Lcom/boehmod/blockfront/dp;

@@ -1,0 +1,33 @@
+CLASS com/boehmod/blockfront/pq com/boehmod/blockfront/client/gui/ScreenRequest
+	METHOD a apply (Lnet/minecraft/client/gui/screens/Screen;)Lnet/minecraft/client/gui/screens/Screen;
+	METHOD a matches (Lnet/minecraft/client/gui/screens/Screen;)Z
+	CLASS a MatchRewards
+		FIELD L rewardTypes Lit/unimi/dsi/fastutil/objects/ObjectList;
+		FIELD fJ grace Z
+		FIELD xJ streak I
+		METHOD a apply (Lnet/minecraft/client/gui/screens/Screen;)Lnet/minecraft/client/gui/screens/Screen;
+		METHOD bb getStreak ()I
+		METHOD cL isGrace ()Z
+		METHOD g getRewardTypes ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	CLASS b PopupRequest
+		FIELD b type Lcom/boehmod/bflib/cloud/common/PopupType;
+		FIELD oi title Lnet/minecraft/network/chat/Component;
+		FIELD oj message Lnet/minecraft/network/chat/Component;
+		FIELD ok title_2 Lnet/minecraft/network/chat/Component;
+		METHOD a getType ()Lcom/boehmod/bflib/cloud/common/PopupType;
+		METHOD a getMessage ()Lnet/minecraft/network/chat/Component;
+		METHOD a apply (Lnet/minecraft/client/gui/screens/Screen;)Lnet/minecraft/client/gui/screens/Screen;
+		METHOD a matches (Lnet/minecraft/client/gui/screens/Screen;)Z
+		METHOD v getTitle ()Lnet/minecraft/network/chat/Component;
+	CLASS c Blank
+		METHOD a apply (Lnet/minecraft/client/gui/screens/Screen;)Lnet/minecraft/client/gui/screens/Screen;
+	CLASS d RankUpdate
+		FIELD i rank Lcom/boehmod/bflib/cloud/common/player/SkillRank;
+		METHOD a apply (Lnet/minecraft/client/gui/screens/Screen;)Lnet/minecraft/client/gui/screens/Screen;
+		METHOD c getRank ()Lcom/boehmod/bflib/cloud/common/player/SkillRank;
+	CLASS e Punishment
+		FIELD B playerId Ljava/util/UUID;
+		FIELD cd message Ljava/lang/String;
+		METHOD P message ()Ljava/lang/String;
+		METHOD a apply (Lnet/minecraft/client/gui/screens/Screen;)Lnet/minecraft/client/gui/screens/Screen;
+		METHOD i playerId ()Ljava/util/UUID;

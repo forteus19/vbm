@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/pf com/boehmod/blockfront/client/sound/instance/WeatherSoundInstance
+	FIELD Qj targetVolume F
+	FIELD Qt field_7957 F
+	METHOD t setTargetVolume (F)V

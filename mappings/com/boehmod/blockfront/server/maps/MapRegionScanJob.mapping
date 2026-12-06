@@ -1,0 +1,28 @@
+CLASS com/boehmod/blockfront/server/maps/i com/boehmod/blockfront/server/maps/MapRegionScanJob
+	FIELD Vm margin I
+	FIELD a phase Lcom/boehmod/blockfront/server/maps/i$a;
+	FIELD b visited Lit/unimi/dsi/fastutil/longs/LongSet;
+	FIELD c ticketBatch Lcom/boehmod/blockfront/server/level/a$a;
+	FIELD c bounds Lcom/boehmod/blockfront/server/maps/ChunkRegion;
+	FIELD d currentRegion Lcom/boehmod/blockfront/server/maps/ChunkRegion;
+	FIELD d pending Lit/unimi/dsi/fastutil/longs/LongArrayList;
+	FIELD d TICKET_TYPE Lnet/minecraft/server/level/TicketType;
+	FIELD e ticketRegion Lcom/boehmod/blockfront/server/maps/ChunkRegion;
+	FIELD e resultConsumer Ljava/util/function/BiConsumer;
+	FIELD i level Lnet/minecraft/server/level/ServerLevel;
+	FIELD p startCallback Ljava/lang/Runnable;
+	METHOD a expand (Lcom/boehmod/blockfront/server/maps/ChunkRegion;I)Lcom/boehmod/blockfront/server/maps/ChunkRegion;
+	METHOD a expandToInclude (Lcom/boehmod/blockfront/server/maps/ChunkRegion;II)Lcom/boehmod/blockfront/server/maps/ChunkRegion;
+	METHOD a union (Lcom/boehmod/blockfront/server/maps/ChunkRegion;Lcom/boehmod/blockfront/server/maps/ChunkRegion;)Lcom/boehmod/blockfront/server/maps/ChunkRegion;
+	METHOD a setP (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/server/maps/i;
+	METHOD b getLevel ()Lnet/minecraft/server/level/ServerLevel;
+	METHOD b isChunkInteresting (Lnet/minecraft/world/level/chunk/LevelChunk;)Z
+	METHOD bV isDone ()Z
+	METHOD cz complete ()V
+	METHOD ft onCancel ()V
+	METHOD j queueNeighbors (II)V
+	METHOD kn requiresCooldown ()Z
+	METHOD mq onStart ()V
+	METHOD mv pollLoading ()V
+	METHOD mw inspectChunks ()V
+	CLASS a Phase

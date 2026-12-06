@@ -1,0 +1,26 @@
+CLASS com/boehmod/blockfront/gk com/boehmod/blockfront/client/screen/DefuseBuyScreen
+	FIELD an timeLabel Lcom/boehmod/blockfront/qb;
+	FIELD b game Lcom/boehmod/blockfront/BK;
+	FIELD e team Lcom/boehmod/blockfront/ys;
+	FIELD fJ BUY_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD fK BUY_WARMUP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD fL CLICK_LEFT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD fM CLICK_RIGHT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD fN BUY_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ia lastMoney I
+	FIELD jU lastBuySeconds I
+	FIELD m minecraft Lnet/minecraft/client/Minecraft;
+	FIELD nS MAX_PURCHASES I
+	FIELD oI BANNER_HEIGHT F
+	FIELD oJ TIP_Y_OFFSET F
+	FIELD oK TITLE_Y F
+	FIELD oL TITLE_SCALE F
+	FIELD oM INFO_PANEL_Y F
+	FIELD oN MONEY_X_OFFSET F
+	FIELD oO CATEGORY_SPACING F
+	FIELD oP CATEGORY_TITLE_OFFSET F
+	FIELD oQ PURCHASES_Y F
+	FIELD oR CATEGORY_PANEL_HEIGHT F
+	FIELD u moneyLabel Lcom/boehmod/blockfront/qb;
+	METHOD cj updateBuyLabels ()V
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V

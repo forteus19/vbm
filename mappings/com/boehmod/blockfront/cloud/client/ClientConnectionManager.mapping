@@ -1,15 +1,46 @@
-CLASS com/boehmod/blockfront/unnamed/BF_388 com/boehmod/blockfront/cloud/client/ClientConnectionManager
-	FIELD field_1797 connectionMode Lcom/boehmod/blockfront/unnamed/BF_442;
-	FIELD field_1798 auth Lcom/boehmod/blockfront/unnamed/BF_719;
-	FIELD field_1803 usersOnline I
-	FIELD field_1807 location Ljava/lang/String;
-	METHOD method_1386 getConnectionMode ()Lcom/boehmod/blockfront/unnamed/BF_442;
-	METHOD method_1390 updateParty (Lcom/boehmod/blockfront/unnamed/BF_273;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;)V
-		ARG 1 dataHandler
-		ARG 2 minecraft
-		ARG 3 manager
-	METHOD method_1391 setConnectionMode (Lcom/boehmod/blockfront/unnamed/BF_442;)V
+CLASS com/boehmod/blockfront/f com/boehmod/blockfront/cloud/client/ClientConnectionManager
+	FIELD A cloudCountsSubscribed Z
+	FIELD B happeningsSubscribed Z
+	FIELD C playerDataRequested Z
+	FIELD a loginIntent Lcom/boehmod/bflib/cloud/common/LoginIntent;
+	FIELD a auth_2 Lcom/boehmod/blockfront/Bz$a;
+	FIELD a connectionMode Lcom/boehmod/blockfront/g;
+	FIELD a auth Lcom/boehmod/blockfront/m;
+	FIELD a resumeTicket Ljava/util/concurrent/atomic/AtomicReference;
+	FIELD b connectionMode_2 Lcom/boehmod/blockfront/g;
+	FIELD c UPDATE_INTERVAL I
+	FIELD d requestTicks I
+	FIELD e campaignPlayerCount I
+	FIELD m location Ljava/lang/String;
+	FIELD n location_2 Ljava/lang/String;
+	FIELD z clanDataRequested Z
+	METHOD a getMinecraftPort ()I
+	METHOD a getLoginIntent ()Lcom/boehmod/bflib/cloud/common/LoginIntent;
+	METHOD a getConnectionMode ()Lcom/boehmod/blockfront/g;
+	METHOD a getLocation ()Ljava/lang/String;
+	METHOD a getUUID ()Ljava/util/UUID;
+	METHOD a updateMatchMaking ()Z
+	METHOD a reconnectWithIntent (Lcom/boehmod/bflib/cloud/common/LoginIntent;Ljava/lang/String;)V
+	METHOD a setConnectionMode_2 (Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a getResumeProof (Lcom/boehmod/blockfront/cloud/connection/ModConnection;)[B
+	METHOD a registerServerId (Lcom/boehmod/blockfront/cloud/connection/ModConnection;Ljava/lang/String;)V
+	METHOD a setConnectionMode (Lcom/boehmod/blockfront/g;)V
 		ARG 1 connectionMode
-	METHOD method_1396 (Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/bflib/cloud/common/mm/MatchParty;)V
+	METHOD a createRequestManager (Lcom/boehmod/blockfront/k;)Lcom/boehmod/blockfront/rK;
+	METHOD a requestData (Lcom/boehmod/blockfront/lp;Lcom/boehmod/blockfront/rP;)V
+	METHOD a updateParty (Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;)V
+	METHOD a createRequester (Lcom/boehmod/blockfront/sw;)Lcom/boehmod/blockfront/rK;
+	METHOD a disconnect_2 (Ljava/lang/String;)V
+	METHOD a method_1396 (Ljava/util/UUID;Lcom/boehmod/blockfront/k;Lcom/boehmod/bflib/cloud/common/mm/MatchParty;)V
 		ARG 3 party
-	METHOD method_1398 update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_476;Lcom/boehmod/blockfront/unnamed/BF_273;)V
+	METHOD a updateSync (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lcom/boehmod/blockfront/rP;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/rP;Lcom/boehmod/blockfront/lp;)V
+	METHOD b getCloudPort ()I
+	METHOD b getServerId ()Ljava/lang/String;
+	METHOD b requestAccountRestore ()V
+	METHOD b joinServer (Lcom/boehmod/blockfront/cloud/connection/ModConnection;Ljava/lang/String;)V
+	METHOD b disconnect (Ljava/lang/String;)V
+	METHOD c closeAccount ()V
+	METHOD d requestSupportCode ()V
+	METHOD e resetLoginIntent ()V
+	METHOD f resetProofOnlyIntent ()V

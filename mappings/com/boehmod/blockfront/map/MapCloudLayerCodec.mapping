@@ -1,2 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1332 com/boehmod/blockfront/map/MapCloudLayerCodec
-	FIELD field_7913 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Ay com/boehmod/blockfront/map/MapCloudLayerCodec
+	FIELD GD color I
+	FIELD I CODEC Lcom/mojang/serialization/Codec;
+	FIELD aaK yOffset F
+	FIELD aaL speedMultiplier F
+	FIELD aaM scale F
+	FIELD aaN alpha F
+	FIELD gW texture Lnet/minecraft/resources/ResourceLocation;
+	METHOD M getAlpha ()F
+	METHOD a method_7048 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD dD getYOffset ()F
+	METHOD dE getSpeedMultiplier ()F
+	METHOD f texture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD j getScale ()F
+	METHOD s getColor ()I

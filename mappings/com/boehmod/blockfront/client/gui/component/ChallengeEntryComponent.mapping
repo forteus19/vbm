@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/gu com/boehmod/blockfront/client/gui/component/ChallengeEntryComponent
+	FIELD H prestigeBar Lcom/boehmod/blockfront/pH;
+	FIELD S PROGRESS_TRACK Lcom/boehmod/blockfront/qM;
+	FIELD a entry Lcom/boehmod/blockfront/gw$a;
+	FIELD ao valueLabel Lcom/boehmod/blockfront/qb;
+	FIELD cd revealed Z
+	FIELD ce counting Z
+	FIELD e prestigeOverlay Lcom/boehmod/blockfront/pG;
+	FIELD jm countProgress F
+	FIELD os countTicks I
+	FIELD qe prestigeBarWidth F
+	FIELD qf prevCountProgress F
+	FIELD qg rewardFlash F
+	FIELD qh prevRewardFlash F
+	METHOD av isRevealComplete ()Z
+	METHOD b formatValue (I)Lnet/minecraft/network/chat/Component;
+	METHOD cr reveal ()V
+	METHOD cs revealInstantly ()V
+	METHOD e render_2 (Lcom/boehmod/blockfront/py;)V
+	METHOD p rewardComponent ()Lnet/minecraft/network/chat/Component;

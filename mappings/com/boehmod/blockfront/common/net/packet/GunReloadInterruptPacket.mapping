@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/Ih com/boehmod/blockfront/common/net/packet/GunReloadInterruptPacket
+	FIELD PV reloadStageIndex I
+	FIELD aU TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aX STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/Ih;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD gC getNT ()I

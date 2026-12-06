@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_373 com/boehmod/blockfront/client/render/entity/VendorEntityRenderer
+CLASS com/boehmod/blockfront/mv com/boehmod/blockfront/client/render/entity/VendorEntityRenderer
+	METHOD a getTexture (Lcom/boehmod/blockfront/wt;)Lnet/minecraft/resources/ResourceLocation;

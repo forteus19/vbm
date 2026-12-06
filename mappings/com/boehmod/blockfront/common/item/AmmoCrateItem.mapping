@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_908 com/boehmod/blockfront/common/item/AmmoCrateItem
+CLASS com/boehmod/blockfront/EA com/boehmod/blockfront/common/item/AmmoCrateItem
+	METHOD a getGrenadeType ()Lcom/boehmod/blockfront/ER$a;
+	METHOD a modifyPlayerModel (Lnet/minecraft/client/Minecraft;ZLnet/minecraft/client/model/PlayerModel;Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/player/AbstractClientPlayer;FF)V
+	METHOD a createProjectileEntity (Lnet/minecraft/world/level/Level;)Lcom/boehmod/blockfront/vM;
+	METHOD hB requiresCooking ()Z
+	METHOD hC isCookingPose ()Z

@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/jf com/boehmod/blockfront/client/gui/settings/BooleanSettingWidget
+	FIELD am stateIcon Lcom/boehmod/blockfront/pT;
+	FIELD ds initialized Z
+	FIELD dt lastValue Z
+	FIELD ec CHECK_WHITE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ed CROSS_WHITE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD ap onSectionTick ()V

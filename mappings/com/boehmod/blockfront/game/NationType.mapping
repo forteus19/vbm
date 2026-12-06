@@ -1,32 +1,38 @@
-CLASS com/boehmod/blockfront/unnamed/BF_928 com/boehmod/blockfront/game/NationType
-	FIELD field_7541 KEY_MAP Ljava/util/Map;
-	FIELD field_7542 tag Ljava/lang/String;
-	FIELD field_7543 name Ljava/lang/String;
-	FIELD field_7544 INSTANCES Ljava/util/List;
-	FIELD field_7545 botVoices Ljava/util/List;
-	FIELD field_7546 miscItems Ljava/util/List;
-	FIELD field_7547 usernames Ljava/util/List;
-	FIELD field_7548 flagTexture Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_7549 warCrySound Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_7550 warCrySoundDistant Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_7551 warCryCrowdSound Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_7552 warCrySoundCommander Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_7553 index I
-	METHOD method_6684 getFlagTexture ()Lnet/minecraft/resources/ResourceLocation;
-	METHOD method_6685 getRandomBotVoice ()Lcom/boehmod/blockfront/unnamed/BF_923;
-	METHOD method_6686 getByIndex (I)Lcom/boehmod/blockfront/unnamed/BF_928;
+CLASS com/boehmod/blockfront/Dn com/boehmod/blockfront/game/NationType
+	FIELD KZ index I
+	FIELD aX KEY_MAP Ljava/util/Map;
+	FIELD aY weapons Ljava/util/Map;
+	FIELD aZ weaponOverrides Ljava/util/Map;
+	FIELD ef INSTANCES Ljava/util/List;
+	FIELD eg botVoices Ljava/util/List;
+	FIELD eh miscItems Ljava/util/List;
+	FIELD ei usernames Ljava/util/List;
+	FIELD gk tag Ljava/lang/String;
+	FIELD gl name Ljava/lang/String;
+	FIELD ht flagTexture Lnet/minecraft/resources/ResourceLocation;
+	FIELD hu warCrySound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hv warCrySoundDistant Lnet/minecraft/resources/ResourceLocation;
+	FIELD hw warCryCrowdSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hx warCrySoundCommander Lnet/minecraft/resources/ResourceLocation;
+	METHOD Z getFlagTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getRandomBotVoice ()Lcom/boehmod/blockfront/Dg;
+	METHOD a getByIndex (I)Lcom/boehmod/blockfront/Dn;
 		ARG 0 index
-	METHOD method_6687 getByKey (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_928;
+	METHOD a getRandomMiscItem (Lcom/boehmod/blockfront/Dn;Lcom/boehmod/blockfront/Dn;)Lnet/minecraft/world/item/ItemStack;
+	METHOD a getByKey (Ljava/lang/String;)Lcom/boehmod/blockfront/Dn;
 		ARG 0 key
-	METHOD method_6688 getSound (Lnet/minecraft/resources/ResourceLocation;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a getWeaponOverrides (Ljava/lang/String;)Ljava/util/Map;
+	METHOD a getWeapon (Ljava/lang/String;)Lnet/minecraft/world/item/ItemStack;
+	METHOD a getSound (Lnet/minecraft/resources/ResourceLocation;)Lnet/neoforged/neoforge/registries/DeferredHolder;
 		ARG 0 resourceLocation
-	METHOD method_6689 getInstances ()Ljava/util/List;
-	METHOD method_6690 getTag ()Ljava/lang/String;
-	METHOD method_6691 getRandomUsername ()Ljava/lang/String;
-	METHOD method_6692 getMiscItems ()Ljava/util/List;
-	METHOD method_6693 clearInstances ()V
-	METHOD method_6694 getIndex ()I
-	METHOD method_6695 getWarCrySound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_6696 getWarCrySoundDistant ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_6697 getWarCryCrowdSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_6698 getWarCrySoundCommander ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD bT getInstances ()Ljava/util/List;
+	METHOD bY getMiscItems ()Ljava/util/List;
+	METHOD bu getTag ()Ljava/lang/String;
+	METHOD bv getRandomUsername ()Ljava/lang/String;
+	METHOD eT getIndex ()I
+	METHOD gz clearInstances ()V
+	METHOD i getWarCrySound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD j getWarCrySoundDistant ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD k getWarCryCrowdSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD l getWarCrySoundCommander ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD s getAllWeaponOverrides ()Ljava/util/Map;

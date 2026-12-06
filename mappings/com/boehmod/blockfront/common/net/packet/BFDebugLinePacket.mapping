@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_970 com/boehmod/blockfront/common/net/packet/BFDebugLinePacket
+CLASS com/boehmod/blockfront/GC com/boehmod/blockfront/common/net/packet/BFDebugLinePacket
+	FIELD a debugLine Lcom/boehmod/blockfront/vz;
+	FIELD q TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD t STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a getDebugLine ()Lcom/boehmod/blockfront/vz;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/oM com/boehmod/blockfront/client/sound/instance/MusicSoundInstance
+	FIELD fv stopping Z
+	METHOD V setStopping (Z)V
+	METHOD cE isStopping ()Z

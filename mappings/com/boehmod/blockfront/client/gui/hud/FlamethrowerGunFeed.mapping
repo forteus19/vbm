@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/ez com/boehmod/blockfront/client/gui/hud/FlamethrowerGunFeed
+	FIELD c progressBar Lcom/boehmod/blockfront/pO;
+	FIELD cv SEPARATOR Lnet/minecraft/network/chat/Component;
+	FIELD cw ML_SUFFIX Lnet/minecraft/network/chat/Component;
+	FIELD d lastStyle Lnet/minecraft/network/chat/Style;
+	FIELD hM field_11839 F
+	FIELD hN progress F
+	FIELD hx lastAmmo I
+	FIELD hy lastMaxAmmo I
+	FIELD hz lastColor I
+	FIELD ib field_11837 I
+	FIELD ic field_11838 I
+	FIELD v progressBar_2 Lcom/boehmod/blockfront/qb;
+	METHOD J method_10824 ()D
+	METHOD a update (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/network/chat/Style;IF)V
+	METHOD aP onBulletCountChanged ()V

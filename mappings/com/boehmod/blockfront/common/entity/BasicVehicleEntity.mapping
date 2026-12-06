@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_618 com/boehmod/blockfront/common/entity/BasicVehicleEntity
+CLASS com/boehmod/blockfront/wV com/boehmod/blockfront/common/entity/BasicVehicleEntity
+	METHOD cS getSpeedRatio ()F

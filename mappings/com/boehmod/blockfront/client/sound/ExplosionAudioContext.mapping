@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/ou com/boehmod/blockfront/client/sound/ExplosionAudioContext
+	FIELD G position Lnet/minecraft/world/phys/Vec3;
+	FIELD a config Lcom/boehmod/blockfront/yh;
+	FIELD a soundManager Lnet/minecraft/client/sounds/SoundManager;
+	FIELD a random Lnet/minecraft/util/RandomSource;
+	FIELD ff isClose Z
+	FIELD fg isIndoors Z
+	METHOD a config ()Lcom/boehmod/blockfront/yh;
+	METHOD a soundManager ()Lnet/minecraft/client/sounds/SoundManager;
+	METHOD a random ()Lnet/minecraft/util/RandomSource;
+	METHOD cp isClose ()Z
+	METHOD cq isIndoors ()Z
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;

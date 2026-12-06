@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1174 com/boehmod/blockfront/common/block/WidePictureFrameBlock
+CLASS com/boehmod/blockfront/tR com/boehmod/blockfront/common/block/WidePictureFrameBlock
+	FIELD h shape Lcom/boehmod/blockfront/uY;
+	FIELD p FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD s WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;

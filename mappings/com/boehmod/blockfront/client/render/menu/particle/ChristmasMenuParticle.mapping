@@ -1,1 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_90 com/boehmod/blockfront/client/render/menu/particle/ChristmasMenuParticle
+CLASS com/boehmod/blockfront/dQ com/boehmod/blockfront/client/render/menu/particle/ChristmasMenuParticle
+	FIELD aN FLASH_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD aO SNOWFLAKE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bf peaked Z
+	FIELD fP rotation F
+	FIELD fY opacity F
+	FIELD fZ prevOpacity F
+	FIELD gJ field_11314 F
+	FIELD gK field_11315 F
+	FIELD gL field_11316 F
+	FIELD gM field_11317 F
+	FIELD gN field_11318 F
+	FIELD gO x F
+	FIELD gP y F
+	FIELD ga lerpedOpacity F
+	METHOD A method_10691 ()D
+	METHOD B method_10692 ()D
+	METHOD C method_10693 ()D
+	METHOD D method_10694 ()D
+	METHOD a getType ()Lcom/boehmod/blockfront/dO$a;
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a shouldRemove (F)Z

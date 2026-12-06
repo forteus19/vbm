@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/DM com/boehmod/blockfront/game/MatchEndStages
+	METHOD b createMatchEndStage (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/DB;
+	METHOD c createFinalEndStage (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/DB;

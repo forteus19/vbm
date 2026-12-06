@@ -1,16 +1,35 @@
-CLASS com/boehmod/blockfront/unnamed/BF_50 com/boehmod/blockfront/client/render/minimap/MinimapWaypoint
-	FIELD field_257 TEXTURE_PLAYER Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_258 TEXTURE_ENEMY Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_260 icon Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_263 iconTint I
-	FIELD field_267 rotation F
-	FIELD field_269 component Lnet/minecraft/network/chat/Component;
-	METHOD method_352 setRotation (F)Lcom/boehmod/blockfront/unnamed/BF_50;
+CLASS com/boehmod/blockfront/dF com/boehmod/blockfront/client/render/minimap/MinimapWaypoint
+	FIELD A alpha F
+	FIELD aB component Lnet/minecraft/network/chat/Component;
+	FIELD aG TEXTURE_PLAYER Lnet/minecraft/resources/ResourceLocation;
+	FIELD aH TEXTURE_ENEMY Lnet/minecraft/resources/ResourceLocation;
+	FIELD aI texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD aJ icon Lnet/minecraft/resources/ResourceLocation;
+	FIELD ap visible Z
+	FIELD bd renderInWorld Z
+	FIELD c bounds Lnet/minecraft/world/phys/AABB;
+	FIELD fP rotation F
+	FIELD gd iconTint I
+	FIELD ge width I
+	FIELD gf height I
+	FIELD v position Lnet/minecraft/world/phys/Vec3;
+	METHOD Y isRenderInWorld ()Z
+	METHOD a markRenderInWorld ()Lcom/boehmod/blockfront/dF;
+	METHOD a setRotation (F)Lcom/boehmod/blockfront/dF;
 		ARG 1 rotation
-	METHOD method_354 renderIcon (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;FFF)V
-	METHOD method_355 renderComponent (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;FF)V
-	METHOD method_356 component (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/unnamed/BF_50;
+	METHOD a setSize (I)Lcom/boehmod/blockfront/dF;
+	METHOD a setSize (II)Lcom/boehmod/blockfront/dF;
+	METHOD a renderIcon (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;FFF)V
+	METHOD a renderComponent (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;FF)V
+	METHOD a component (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/dF;
 		ARG 1 component
-	METHOD method_357 icon (Lnet/minecraft/resources/ResourceLocation;I)Lcom/boehmod/blockfront/unnamed/BF_50;
+	METHOD a icon (Lnet/minecraft/resources/ResourceLocation;I)Lcom/boehmod/blockfront/dF;
 		ARG 1 icon
 		ARG 2 tint
+	METHOD b getPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD b setAlpha (F)Lcom/boehmod/blockfront/dF;
+	METHOD c createBounds ()Lnet/minecraft/world/phys/AABB;
+	METHOD d getAlpha ()F
+	METHOD d getBounds ()Lnet/minecraft/world/phys/AABB;
+	METHOD h setVisible (Z)V
+	METHOD t getRotation ()F

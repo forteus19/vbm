@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_831 com/boehmod/blockfront/game/event/AirstrikeGameEvent
+CLASS com/boehmod/blockfront/Bn com/boehmod/blockfront/game/event/AirstrikeGameEvent
+	FIELD GX startDelayTicks I
+	FIELD GZ field_3433 I
+	FIELD Ha field_3434 I
+	FIELD Hb field_3435 I
+	FIELD Hc field_7289 I
+	FIELD Hd field_7303 I
+	FIELD He nextRocketTicks I
+	FIELD aaV field_7302 F
+	METHOD J getMessage ()Lnet/minecraft/network/chat/Component;
+	METHOD a onEnd (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD c begin (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD d tick (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V

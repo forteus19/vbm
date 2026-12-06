@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/fb com/boehmod/blockfront/client/gui/hud/RadioBackground
+	FIELD aX color I
+	FIELD b countSupplier Ljava/util/function/IntSupplier;
+	FIELD by BG_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bz BACKSHADOW_WHITE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ja field_11637 F
+	FIELD jb field_11638 F
+	FIELD jc field_11639 F
+	FIELD jd field_11640 F
+	METHOD a method_10775 (Lcom/boehmod/blockfront/qP;)I
+	METHOD d updateOpacity (Lcom/boehmod/blockfront/py;)V

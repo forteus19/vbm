@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/nO com/boehmod/blockfront/client/settings/BFClientSettingsSync
+	FIELD I scopes Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a collectChangedSettings (Lcom/boehmod/blockfront/k;Lcom/boehmod/bflib/cloud/packet/common/PacketPlayerSettings;)Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	METHOD a applySyncedSettings (Lcom/boehmod/blockfront/k;Lcom/boehmod/bflib/cloud/packet/common/PacketPlayerSettings;)V
+	METHOD d setSyncedPending (Lcom/boehmod/blockfront/k;Z)V
+	METHOD o syncSettings (Lcom/boehmod/blockfront/k;)V

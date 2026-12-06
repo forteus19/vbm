@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/client/corpse/physics/b com/boehmod/blockfront/client/corpse/physics/BlockPhysicsDataBakery
+	FIELD a LOGGER Lorg/apache/logging/log4j/Logger;
+	FIELD b boxCache Ljava/util/function/Function;
+	FIELD b level Lnet/minecraft/client/multiplayer/ClientLevel;
+	METHOD a getLevel ()Lnet/minecraft/world/level/Level;
+	METHOD a method_785 (Lcom/boehmod/blockfront/client/corpse/physics/a;DDDDDD)V
+	METHOD a bake (Lnet/minecraft/world/level/block/state/BlockState;)Lcom/boehmod/blockfront/client/corpse/physics/a;
+	METHOD b getPhysicsBox (Lnet/minecraft/world/level/block/state/BlockState;)Lcom/boehmod/blockfront/client/corpse/physics/a;

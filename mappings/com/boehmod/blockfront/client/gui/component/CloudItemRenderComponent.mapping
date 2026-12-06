@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/jn com/boehmod/blockfront/client/gui/component/CloudItemRenderComponent
+	FIELD JN field_14114 F
+	FIELD JO renderSeed F
+	FIELD a mode Lcom/boehmod/blockfront/jn$a;
+	FIELD b itemStack Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	METHOD a itemStack (Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;)Lcom/boehmod/blockfront/jn;
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V
+	CLASS a Mode

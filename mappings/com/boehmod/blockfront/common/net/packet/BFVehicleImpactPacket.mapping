@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/Hy com/boehmod/blockfront/common/net/packet/BFVehicleImpactPacket
+	FIELD Pl vehicleId I
+	FIELD al packetType Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ao streamCodec Lnet/minecraft/network/codec/StreamCodec;
+	FIELD bk hitPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD bl hitNormal Lnet/minecraft/world/phys/Vec3;
+	FIELD na isRicochet Z
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD d getHitPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD gs getVehicleId ()I
+	METHOD iY isRicochet ()Z
+	METHOD w getHitNormal ()Lnet/minecraft/world/phys/Vec3;

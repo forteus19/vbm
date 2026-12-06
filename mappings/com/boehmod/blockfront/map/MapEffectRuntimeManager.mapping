@@ -1,0 +1,31 @@
+CLASS com/boehmod/blockfront/cq com/boehmod/blockfront/map/MapEffectRuntimeManager
+	FIELD K effects Ljava/util/List;
+	FIELD L cameraSwayEffects Ljava/util/List;
+	FIELD M cloudRenderEffects Ljava/util/List;
+	FIELD N guiOverlayEffects Ljava/util/List;
+	FIELD O debugInfoEffects Ljava/util/List;
+	FIELD a environment Lcom/boehmod/blockfront/Dm;
+	FIELD aG initialized Z
+	FIELD b effectByConfig Lit/unimi/dsi/fastutil/objects/Reference2ObjectMap;
+	FIELD c effectsByStage Lit/unimi/dsi/fastutil/objects/Reference2ObjectMap;
+	FIELD eC lastEnvironmentId I
+	METHOD a getA ()Lcom/boehmod/blockfront/Dm;
+	METHOD a getEffect (Lcom/boehmod/blockfront/zo;)Lcom/boehmod/blockfront/cz;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;F)V
+	METHOD a getDebugEntries (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Ljava/util/List;
+	METHOD a hasStageEffects (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent$Stage;)Z
+	METHOD a render (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;FF)V
+	METHOD a renderDebug (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;)V
+	METHOD b stop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	METHOD c updatePathedEffects (F)V
+	METHOD r init (Lnet/minecraft/client/Minecraft;)V
+	METHOD s getI ()Ljava/util/List;
+	METHOD s rebuildEffects (Lnet/minecraft/client/Minecraft;)V
+	METHOD t getJ ()Ljava/util/List;
+	METHOD u getK ()Ljava/util/List;
+	METHOD v getL ()Ljava/util/List;
+	CLASS a DebugEntry
+		FIELD P lines Ljava/util/List;
+		FIELD V icon Lnet/minecraft/resources/ResourceLocation;
+		METHOD g icon ()Lnet/minecraft/resources/ResourceLocation;
+		METHOD w lines ()Ljava/util/List;

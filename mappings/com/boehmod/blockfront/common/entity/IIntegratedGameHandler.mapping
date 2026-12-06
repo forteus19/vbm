@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/AF com/boehmod/blockfront/common/entity/IIntegratedGameHandler
+	METHOD a handlePlayerInteract (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/vL;)Z

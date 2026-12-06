@@ -1,1 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_239 com/boehmod/blockfront/client/screen/profile/ProfileAchievementsScreen
+CLASS com/boehmod/blockfront/ii com/boehmod/blockfront/client/screen/profile/ProfileAchievementsScreen
+	FIELD EK field_13721 F
+	FIELD EL field_13722 F
+	FIELD EM field_13723 F
+	FIELD EN field_13724 F
+	FIELD EO field_13725 F
+	FIELD EP field_13726 F
+	FIELD EQ field_13727 F
+	FIELD J progressBarFill Lcom/boehmod/blockfront/pH;
+	FIELD a achievementList Lcom/boehmod/blockfront/hD;
+	FIELD a CATEGORIES [Lcom/boehmod/bflib/cloud/common/player/achievement/AchievementCategory;
+	FIELD b loadingIndicator Lcom/boehmod/blockfront/hh;
+	FIELD bj NODATA_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD bk PROGRESS_TRACK_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD bk percentLabel Lcom/boehmod/blockfront/qb;
+	FIELD i progressLabel Lcom/boehmod/blockfront/qb;
+	FIELD kC ACHIEVEMENT_NODATA_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qV collapsedCategoriesMask I
+	METHOD a getCategorySettingKey (Lcom/boehmod/bflib/cloud/common/player/achievement/AchievementCategory;)Ljava/lang/String;
+	METHOD a toggleCategory (Lcom/boehmod/bflib/cloud/common/player/achievement/AchievementCategory;)V
+	METHOD ap refreshAchievements ()V
+	METHOD b onCategoryToggle (Lcom/boehmod/bflib/cloud/common/player/achievement/AchievementCategory;)V
+	METHOD d setFilter_2 (Lcom/boehmod/blockfront/pK;)V

@@ -1,5 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1884 com/boehmod/blockfront/client/gui/component/addon/ScissorRenderAddon
-	FIELD field_14095 bfMode Z
+CLASS com/boehmod/blockfront/qv com/boehmod/blockfront/client/gui/component/addon/ScissorRenderAddon
+	FIELD go bfMode Z
+	METHOD a bfMode ()Lcom/boehmod/blockfront/qv;
+	METHOD b postScissor (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+	METHOD d preDraw (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
 	METHOD <init> (Z)V
 		ARG 1 bfMode
-	METHOD method_11722 bfMode ()Lcom/boehmod/blockfront/unnamed/BF_1884;

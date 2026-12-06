@@ -1,1 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_89 com/boehmod/blockfront/client/render/menu/particle/ShineMenuParticle
+CLASS com/boehmod/blockfront/dP com/boehmod/blockfront/client/render/menu/particle/ShineMenuParticle
+	FIELD aM SHINE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bf peaked Z
+	FIELD fP rotation F
+	FIELD fY opacity F
+	FIELD fZ prevOpacity F
+	FIELD gD field_11308 F
+	FIELD gE field_11309 F
+	FIELD gF field_11310 F
+	FIELD gG field_11311 F
+	FIELD gH x F
+	FIELD gI y F
+	FIELD ga lerpedOpacity F
+	METHOD C method_10688 ()D
+	METHOD D method_10689 ()D
+	METHOD a getType ()Lcom/boehmod/blockfront/dO$a;
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a shouldRemove (F)Z

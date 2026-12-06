@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1004 com/boehmod/blockfront/common/net/packet/BFWorldFlashPacket
+CLASS com/boehmod/blockfront/HD com/boehmod/blockfront/common/net/packet/BFWorldFlashPacket
+	FIELD Ps flashTime I
+	FIELD aq TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD at STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD gw getFlashTime ()I

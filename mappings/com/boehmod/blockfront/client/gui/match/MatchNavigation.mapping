@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/hg com/boehmod/blockfront/client/gui/match/MatchNavigation
+	FIELD wj extraWidth F

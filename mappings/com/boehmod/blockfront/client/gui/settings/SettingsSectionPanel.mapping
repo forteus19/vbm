@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/jb com/boehmod/blockfront/client/gui/settings/SettingsSectionPanel
+	FIELD Jr DEFAULT_VALUE_WIDTH F
+	FIELD Js SECTION_TOP_PADDING F
+	FIELD Jt SECTION_BOTTOM_PADDING F
+	FIELD Ju partialTick F
+	FIELD Y highlightRect Lcom/boehmod/blockfront/pH;
+	FIELD Z dividerLine Lcom/boehmod/blockfront/pH;
+	FIELD a setting Lcom/boehmod/blockfront/nV;
+	FIELD aj contentPanel Lcom/boehmod/blockfront/pL;
+	METHOD K getValueColumnWidth ()F
+	METHOD O getSectionHeight ()F
+	METHOD a setHighlightColor (Lcom/boehmod/blockfront/qM;)V
+	METHOD al getBi ()Ljava/util/List;
+	METHOD ap onSectionTick ()V
+	CLASS a DescriptionWidthLayout

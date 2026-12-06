@@ -1,8 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1140 com/boehmod/blockfront/common/setup/BFOldRegistryMigration
-	METHOD method_5552 addAllForms (Ljava/lang/String;Ljava/lang/String;)V
+CLASS com/boehmod/blockfront/IM com/boehmod/blockfront/common/setup/BFOldRegistryMigration
+	METHOD lP init ()V
+	METHOD lQ addCrateAliases ()V
+	METHOD n addBlockEntityAlias (Ljava/lang/String;Ljava/lang/String;)V
+	METHOD o addAllForms (Ljava/lang/String;Ljava/lang/String;)V
 		ARG 0 oldId
 		ARG 1 newId
-	METHOD method_5553 add (Ljava/lang/String;Ljava/lang/String;)V
+	METHOD p add (Ljava/lang/String;Ljava/lang/String;)V
 		ARG 0 oldId
 		ARG 1 newId
-	METHOD method_5554 init ()V

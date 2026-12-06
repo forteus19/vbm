@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/mT com/boehmod/blockfront/client/render/geo/gun/EjectSprite
+	FIELD A alpha F
+	FIELD B prevAlpha F
+	FIELD NR ROTATION_DEGREES F
+	FIELD NS BASE_SCALE F
+	FIELD NT INITIAL_SCALE F
+	FIELD NU INITIAL_ALPHA F
+	FIELD b normalMatrix Lorg/joml/Matrix3f;
+	FIELD bM yPosition F
+	FIELD bN prevYPosition F
+	FIELD eI mirrored Z
+	FIELD eZ texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD g poseMatrix Lorg/joml/Matrix4f;
+	FIELD sr xPosition F
+	FIELD ss prevXPosition F
+	FIELD ws TEXTURE_VARIANTS I
+	FIELD wt delayTicks I
+	METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack$Pose;FF)V
+	METHOD bV tick ()Z

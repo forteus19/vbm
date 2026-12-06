@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/jK com/boehmod/blockfront/client/gun/ClientGunTickState
+	FIELD F lastGeoId J
+	FIELD a lastAmmoState Lcom/boehmod/blockfront/Fc;
+	FIELD dT wasSwinging Z
+	FIELD h lastItem Lnet/minecraft/world/item/ItemStack;
+	FIELD tU trackedPlayerId I
+	FIELD tV lastSwingTime I
+	FIELD tW equipCount I
+	FIELD tX reloadCount I
+	METHOD G reset (Lnet/minecraft/client/Minecraft;)V
+	METHOD a tick (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/player/AbstractClientPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/bN;Ljava/util/Random;)V
+	METHOD a updateAiming (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/player/AbstractClientPlayer;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/EX;Lcom/boehmod/blockfront/jH;Z)V
+	METHOD a playDryFire (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/AbstractClientPlayer;)V
+	METHOD a playFireEffects (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/AbstractClientPlayer;Lcom/boehmod/blockfront/EX;)V
+	METHOD a updateReloadState (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/AbstractClientPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/jH;Z)V
+	METHOD a updateSwing (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/AbstractClientPlayer;Lnet/minecraft/world/item/Item;)V
+	METHOD a onGunSwitch (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/AbstractClientPlayer;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/bN;Ljava/util/Random;)V
+	METHOD ao getEquipCount ()I
+	METHOD ap getReloadCount ()I
+	METHOD b switchPlayer (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/AbstractClientPlayer;)V
+	METHOD fI resetAiming ()V

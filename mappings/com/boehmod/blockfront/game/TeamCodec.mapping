@@ -1,2 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1275 com/boehmod/blockfront/game/TeamCodec
-	FIELD field_7489 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Bk com/boehmod/blockfront/game/TeamCodec
+	FIELD W CODEC Lcom/mojang/serialization/Codec;
+	FIELD do spawns Ljava/util/List;
+	FIELD eT name Ljava/lang/String;
+	METHOD a method_6552 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD bz spawns ()Ljava/util/List;

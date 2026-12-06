@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/qx com/boehmod/blockfront/client/gui/TranslateAddon
+	FIELD h xSupplier Ljava/util/function/DoubleSupplier;
+	FIELD i ySupplier Ljava/util/function/DoubleSupplier;
+	METHOD b postScissor (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+	METHOD d preDraw (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V

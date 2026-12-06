@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/Ii com/boehmod/blockfront/common/net/packet/GunReloadSoundPacket
+	FIELD I sound Ljava/util/Optional;
+	FIELD PW entityId I
+	FIELD PX delayTicks I
+	FIELD aV TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aY STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD D getI ()Ljava/util/Optional;
+	METHOD fs getMo ()I
+	METHOD gD getLQ ()I

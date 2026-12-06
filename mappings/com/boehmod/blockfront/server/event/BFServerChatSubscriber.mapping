@@ -1,3 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1076 com/boehmod/blockfront/server/event/BFServerChatSubscriber
-	METHOD method_4595 onEvent (Lnet/neoforged/neoforge/event/ServerChatEvent;)V
+CLASS com/boehmod/blockfront/KD com/boehmod/blockfront/server/event/BFServerChatSubscriber
+	METHOD a onServerChat (Lnet/neoforged/neoforge/event/ServerChatEvent;)V
 		ARG 0 event

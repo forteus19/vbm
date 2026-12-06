@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/yf$d com/boehmod/blockfront/util/UnusedEmptyClass$BaseEvent
+	FIELD h gun Lcom/boehmod/blockfront/EX;
+	FIELD o stack Lnet/minecraft/world/item/ItemStack;
+	METHOD b getGun ()Lcom/boehmod/blockfront/EX;
+	METHOD b getStack ()Lnet/minecraft/world/item/ItemStack;

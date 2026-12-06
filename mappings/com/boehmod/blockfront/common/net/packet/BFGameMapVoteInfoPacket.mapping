@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1138 com/boehmod/blockfront/common/net/packet/BFGameMapVoteInfoPacket
+CLASS com/boehmod/blockfront/HS com/boehmod/blockfront/common/net/packet/BFGameMapVoteInfoPacket
+	FIELD A voteData [B
+	FIELD aF TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aI STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD f getVoteData ()Lio/netty/buffer/ByteBuf;

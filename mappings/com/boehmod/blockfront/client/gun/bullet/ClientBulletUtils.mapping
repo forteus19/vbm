@@ -1,5 +1,34 @@
-CLASS com/boehmod/blockfront/unnamed/BF_28 com/boehmod/blockfront/client/gun/bullet/ClientBulletUtils
-	METHOD method_156 doBlockBulletImpact (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/unnamed/BF_989;I)V
+CLASS com/boehmod/blockfront/bF com/boehmod/blockfront/client/gun/bullet/ClientBulletUtils
+	FIELD Z BLOOD_DECAL_JITTER D
+	FIELD aa RICOCHET_MIN_DISTANCE D
+	FIELD ab RICOCHET_SOUND_RANGE D
+	FIELD ac REFLECT_SCALE D
+	FIELD cU MAX_IMPACT_DISTANCE I
+	FIELD cV HEAVY_SPLAT_COUNT I
+	FIELD cW SPLAT_COUNT I
+	FIELD cX OVERLAY_MAX_DISTANCE I
+	FIELD cY CLOSE_EFFECTS_DISTANCE I
+	FIELD cZ WHIZ_SOUND_DISTANCE I
+	FIELD cf SOUND_VOLUME F
+	FIELD cg CLOSE_SOUND_RANGE F
+	FIELD ch PITCH_VARIATION F
+	FIELD ci EXTRA_IMPACT_STEREO_RANGE F
+	FIELD cj BLOOD_DECAL_CHANCE F
+	FIELD ck SCREEN_BLOOD_DISTANCE F
+	FIELD cl BLOOD_DECAL_RAY_LENGTH F
+	FIELD cm LIVING_CLOSE_SOUND_RANGE F
+	FIELD cn POOF_OFFSET F
+	FIELD co IMPACT_PARTICLE_OFFSET F
+	FIELD cp BULLET_HOLE_MAX_DISTANCE F
+	FIELD cq FULL_LIFETIME_SCALE F
+	FIELD cr RICOCHET_CHANCE F
+	FIELD cs RICOCHET_RAY_LENGTH F
+	FIELD ct RICOCHET_JITTER F
+	FIELD da DEBUG_LINE_COLOR_BLOCK I
+	FIELD db DEBUG_LINE_COLOR_MISS I
+	FIELD v HARD_METAL_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a doLivingBulletImpact (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Ljava/util/Random;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/Direction;Z)V
+	METHOD a doBlockBulletImpact (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/ET;I)V
 		ARG 0 minecraft
 		ARG 1 manager
 		ARG 2 level
@@ -7,3 +36,14 @@ CLASS com/boehmod/blockfront/unnamed/BF_28 com/boehmod/blockfront/client/gun/bul
 		ARG 4 player
 		ARG 5 entity
 		ARG 6 collision
+	METHOD a doVehicleBulletImpact (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/wU;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a doBlockImpactEffects (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/Direction;Lcom/boehmod/blockfront/Fy;Lcom/boehmod/blockfront/Fm;F)V
+	METHOD a spawnBloodDecal (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Z)V
+	METHOD a placeVehicleBulletHole (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/wU;Lcom/boehmod/blockfront/xn;Lcom/boehmod/blockfront/Fm;D)V
+	METHOD a doRicochet (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/ET;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/util/RandomSource;)V
+	METHOD a doRicochetTrace (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/util/RandomSource;)V
+	METHOD a getBlockColor (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/core/BlockPos;)I
+	METHOD a playExtraImpactSounds (Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Ljava/util/concurrent/ThreadLocalRandom;)V
+	METHOD a playBlockImpactSound (Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/Fj;Lnet/minecraft/world/phys/Vec3;Ljava/util/concurrent/ThreadLocalRandom;)V
+	METHOD a spawnImpactOverlay (Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/Fh;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/util/RandomSource;Ljava/util/Random;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a scaleParticleLifetime (Lnet/minecraft/client/particle/Particle;F)V

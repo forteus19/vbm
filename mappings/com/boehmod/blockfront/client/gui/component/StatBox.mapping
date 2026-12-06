@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/it com/boehmod/blockfront/client/gui/component/StatBox
+	FIELD Hh WIDTH F
+	FIELD Hi HEIGHT F
+	FIELD Hj VALUE_Y_OFFSET F
+	FIELD Hk TITLE_Y_OFFSET F
+	FIELD Hl TITLE_SCALE F
+	FIELD bs valueLabel Lcom/boehmod/blockfront/qb;
+	METHOD a setValue (Ljava/lang/String;)Lcom/boehmod/blockfront/it;

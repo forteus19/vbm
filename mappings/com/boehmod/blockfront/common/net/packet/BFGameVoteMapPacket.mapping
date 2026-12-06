@@ -1,2 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1021 com/boehmod/blockfront/common/net/packet/BFGameVoteMapPacket
-	FIELD field_4186 CODEC Lnet/minecraft/network/codec/StreamCodec;
+CLASS com/boehmod/blockfront/HZ com/boehmod/blockfront/common/net/packet/BFGameVoteMapPacket
+	FIELD aM TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aP STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD iS mapName Ljava/lang/String;
+	FIELD iT mapGame Ljava/lang/String;
+	METHOD a handle (Lcom/boehmod/blockfront/HZ;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD aK getMapName ()Ljava/lang/String;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD ch getMapGame ()Ljava/lang/String;

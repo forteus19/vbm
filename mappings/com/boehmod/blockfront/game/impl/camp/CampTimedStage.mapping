@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/Cz com/boehmod/blockfront/game/impl/camp/CampTimedStage
+	FIELD b sceneRecorder Lcom/boehmod/blockfront/Jk;
+	METHOD a getVictoryAchievement ()Lcom/boehmod/bflib/cloud/common/player/achievement/CloudAchievement;
+	METHOD a getCodecData ()Lcom/boehmod/blockfront/Bi;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/CA;
+	METHOD a createFirstStage ()Lcom/boehmod/blockfront/DB;
+	METHOD a readCodecData (Lcom/boehmod/blockfront/Bi;)V
+	METHOD a updateStageManager (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+	METHOD a getSwitchTeamMessage (Lnet/minecraft/server/level/ServerPlayer;)Lnet/minecraft/network/chat/Component;
+	METHOD b getA ()Lcom/boehmod/blockfront/Jk;
+	METHOD b playerSwitchTeam (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD d specificReset (Lnet/minecraft/world/level/Level;)V
+	METHOD dq getTeamSwitchCooldown ()I
+	METHOD f shouldUseStamina (Lnet/minecraft/world/entity/player/Player;)Z
+	METHOD fk isMatchSuccess ()Z
+	METHOD fv shouldSpectateOnRespawn_2 ()Z
+	METHOD fy shouldShowDeadMessages ()Z
+	METHOD gk hasClassLimits ()Z
+	METHOD gl shouldClassesRequireExp ()Z
+	METHOD gm shouldClassesRequireRank ()Z
+	METHOD gn shouldForceClassSelection ()Z
+	METHOD j getBannedClasses ()Ljava/util/Set;

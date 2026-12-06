@@ -1,7 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1189 com/boehmod/blockfront/client/render/top/DebugBoxRenderer
-	METHOD method_5782 renderDebugBox (Lnet/minecraft/client/Camera;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/phys/AABB;IF)V
+CLASS com/boehmod/blockfront/nt com/boehmod/blockfront/client/render/top/DebugBoxRenderer
+	FIELD wz field_6830 I
+	METHOD a renderDebugBox (Lnet/minecraft/client/Camera;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/phys/AABB;IF)V
 		ARG 1 camera
 		ARG 2 poseStack
 		ARG 3 box
 		ARG 4 color
 		ARG 5 alpha
+	METHOD a render (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/lp;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;Ljava/lang/Iterable;Ljava/util/Random;F)V

@@ -1,2 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1378 com/boehmod/blockfront/client/mapeffect/ClientMapEffectTemplates
-	FIELD field_8090 TEMPLATES Ljava/util/Map;
+CLASS com/boehmod/blockfront/n com/boehmod/blockfront/client/mapeffect/ClientMapEffectTemplates
+	FIELD a TEMPLATES Ljava/util/Map;
+	FIELD b activeTemplates Ljava/util/Map;
+	METHOD a getTemplateNames ()Ljava/util/List;
+	METHOD a getTemplate (Ljava/lang/String;)Lcom/boehmod/blockfront/zo;
+	METHOD a updateTemplates (Ljava/util/Map;Ljava/util/Map;)V
+	METHOD a getTemplateName (Ljava/util/UUID;)Ljava/lang/String;
+	METHOD b isTemplateActive (Ljava/util/UUID;)Z
+	METHOD q clearTemplates ()V

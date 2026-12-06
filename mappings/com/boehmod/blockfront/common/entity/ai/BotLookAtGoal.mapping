@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/wj com/boehmod/blockfront/common/entity/ai/BotLookAtGoal
+	FIELD XG LOOK_YAW_SPEED F
+	FIELD XH LOOK_PITCH_SPEED F
+	FIELD e botEntity Lcom/boehmod/blockfront/vV;

@@ -1,6 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_889 com/boehmod/blockfront/client/ac/BFClientAntiCheatThread
-	FIELD field_3566 manager Lcom/boehmod/blockfront/unnamed/BF_606;
-	FIELD field_3567 antiCheat Lcom/boehmod/blockfront/unnamed/BF_833;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_833;)V
+CLASS com/boehmod/blockfront/v com/boehmod/blockfront/client/ac/BFClientAntiCheatThread
+	FIELD a antiCheat Lcom/boehmod/blockfront/u;
+	FIELD c manager Lcom/boehmod/blockfront/k;
+	METHOD <init> (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/u;)V
 		ARG 1 manager
 		ARG 2 antiCheat

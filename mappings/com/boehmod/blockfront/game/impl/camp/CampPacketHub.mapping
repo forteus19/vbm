@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/R com/boehmod/blockfront/game/impl/camp/CampPacketHub
+	METHOD a getPackResource (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Gf;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getMissionResource (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Gf;Lcom/boehmod/blockfront/Gf$a;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a resolveExisting (Lnet/minecraft/client/Minecraft;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;

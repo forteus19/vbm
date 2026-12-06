@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/fC com/boehmod/blockfront/client/gui/HostedLevelOverlay
+	FIELD f componentManager Lcom/boehmod/blockfront/pD;
+	METHOD a render (Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/DeltaTracker;Lcom/boehmod/blockfront/k;)V

@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/pj com/boehmod/blockfront/client/sound/SoundChannel
+	FIELD a loudnessCategory Lcom/boehmod/blockfront/pk;
+	FIELD cb name Ljava/lang/String;
+	FIELD cc namespace Ljava/lang/String;
+	FIELD fI duckingBoost Z
+	FIELD h pathFilter Ljava/util/function/Predicate;
+	FIELD sr gainDb F
+	FIELD xI sustainTicks I
+	METHOD a getLoudnessCategory ()Lcom/boehmod/blockfront/pk;
+	METHOD a setGainDb (F)Lcom/boehmod/blockfront/pj;
+	METHOD a setFalloff (IF)Lcom/boehmod/blockfront/pj;
+	METHOD a setLoudnessCategory (Lcom/boehmod/blockfront/pk;)Lcom/boehmod/blockfront/pj;
+	METHOD aU getBaseLoudnessDb ()F
+	METHOD aV getMaxReductionDb ()F
+	METHOD aW getGainDb ()F
+	METHOD aX getFalloffRate ()F
+	METHOD b withDuckingBoost ()Lcom/boehmod/blockfront/pj;
+	METHOD b matches (Ljava/lang/String;Ljava/lang/String;)Z
+	METHOD ba getSustainTicks ()I
+	METHOD cK hasDuckingBoost ()Z

@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/bo com/boehmod/blockfront/game/impl/camp/MissionNetSender
+	METHOD b onRenderFramePre (Lnet/neoforged/neoforge/client/event/RenderFrameEvent$Pre;)V

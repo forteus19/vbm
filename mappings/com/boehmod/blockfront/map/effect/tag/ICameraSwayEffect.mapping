@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/cu com/boehmod/blockfront/map/effect/tag/ICameraSwayEffect
+	METHOD a getSway (FF)Lorg/joml/Vector3f;

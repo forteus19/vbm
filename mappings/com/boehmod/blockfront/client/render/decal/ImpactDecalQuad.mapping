@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/lS com/boehmod/blockfront/client/render/decal/ImpactDecalQuad
+	FIELD Nb u0 F
+	FIELD Nc v0 F
+	FIELD Nd du1 F
+	FIELD Ne dv1 F
+	FIELD Nf du2 F
+	FIELD Ng dv2 F
+	FIELD a face Lnet/minecraft/core/Direction;
+	FIELD a position [D
+	FIELD aX color I
+	FIELD f blockPos Lnet/minecraft/core/BlockPos;
+	FIELD j spanU [F
+	FIELD k spanV [F
+	FIELD vR alpha I
+	FIELD vS lightColor I

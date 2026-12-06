@@ -1,24 +1,139 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1265 com/boehmod/blockfront/game/GameTypeCodec
-	FIELD field_7443 KEY_MAP Ljava/util/Map;
-	FIELD field_7444 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_6505 key ()Ljava/lang/String;
-	METHOD method_6506 (Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/Bi com/boehmod/blockfront/game/GameTypeCodec
+	FIELD S CODEC Lcom/mojang/serialization/Codec;
+	FIELD aB KEY_MAP Ljava/util/Map;
+	METHOD a method_6506 (Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
 		ARG 0 key
-	CLASS BF_1266 Bootcamp
-		FIELD field_7445 CODEC Lcom/mojang/serialization/MapCodec;
-	CLASS BF_1268 Domination
-		FIELD field_7457 CODEC Lcom/mojang/serialization/MapCodec;
-	CLASS BF_1269 FreeForAll
-		FIELD field_7463 CODEC Lcom/mojang/serialization/MapCodec;
-	CLASS BF_1270 GunGame
-		FIELD field_7466 CODEC Lcom/mojang/serialization/MapCodec;
-	CLASS BF_1271 Infected
-		FIELD field_7468 CODEC Lcom/mojang/serialization/MapCodec;
-	CLASS BF_1272 TeamDeathmatch
-		FIELD field_7473 CODEC Lcom/mojang/serialization/MapCodec;
-	CLASS BF_1273 TroubleTown
-		FIELD field_7475 CODEC Lcom/mojang/serialization/MapCodec;
-	CLASS BF_1509 Offensive
-		FIELD field_9073 CODEC Lcom/mojang/serialization/MapCodec;
-	CLASS BF_1510 OffensiveObjective
-		FIELD field_9078 CODEC Lcom/mojang/serialization/Codec;
+	METHOD aL key ()Ljava/lang/String;
+	CLASS a BombSite
+		FIELD T NAME Lcom/mojang/serialization/Codec;
+		FIELD eM name Ljava/lang/String;
+		FIELD g box Lnet/minecraft/world/phys/AABB;
+		METHOD a method_12512 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD b box ()Lnet/minecraft/world/phys/AABB;
+	CLASS b BootcampData
+		FIELD V CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD cT npcSpawns Ljava/util/List;
+		FIELD cU soundPoints Ljava/util/List;
+		FIELD cV weaponPoints Ljava/util/List;
+		FIELD cW texturePoints Ljava/util/List;
+		FIELD e introSequence Ljava/util/Optional;
+		FIELD j finishPoint Lcom/boehmod/blockfront/yH;
+		METHOD a method_6509 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD aL key ()Ljava/lang/String;
+		METHOD bg getNpcSpawns ()Ljava/util/List;
+		METHOD bh getSoundPoints ()Ljava/util/List;
+		METHOD bi getWeaponPoints ()Ljava/util/List;
+		METHOD bj getTexturePoints ()Ljava/util/List;
+		METHOD f finishPoint ()Lcom/boehmod/blockfront/yH;
+		METHOD h introSequence ()Ljava/util/Optional;
+	CLASS c CampData
+		FIELD W CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD eN mission Ljava/lang/String;
+		FIELD f environment Ljava/util/Optional;
+		FIELD g introSequence Ljava/util/Optional;
+		FIELD ko autoStart Z
+		METHOD aL key ()Ljava/lang/String;
+		METHOD aM mission ()Ljava/lang/String;
+		METHOD gx autoStart ()Z
+		METHOD h introSequence ()Ljava/util/Optional;
+		METHOD i environment ()Ljava/util/Optional;
+	CLASS d DefusalData
+		FIELD X CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD cX bombSites Ljava/util/List;
+		FIELD eO attackerTeam Ljava/lang/String;
+		METHOD a method_12515 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD aL key ()Ljava/lang/String;
+		METHOD aN getAttackerTeam ()Ljava/lang/String;
+		METHOD bk bombSites ()Ljava/util/List;
+	CLASS e DominationData
+		FIELD Y BOUNDARY Lcom/mojang/serialization/MapCodec;
+		FIELD cY capturePoints Ljava/util/List;
+		FIELD cZ ammoPoints Ljava/util/List;
+		FIELD d boundary Lcom/boehmod/blockfront/yJ;
+		FIELD da vehiclePoints Ljava/util/List;
+		FIELD h introSequence Ljava/util/Optional;
+		FIELD i outroSequence Ljava/util/Optional;
+		METHOD aL key ()Ljava/lang/String;
+		METHOD b getBoundary ()Lcom/boehmod/blockfront/yJ;
+		METHOD bl getCapturePoints ()Ljava/util/List;
+		METHOD bm getAmmoPoints ()Ljava/util/List;
+		METHOD bn getVehiclePoints ()Ljava/util/List;
+		METHOD h getIntroSequence ()Ljava/util/Optional;
+		METHOD j getOutroSequence ()Ljava/util/Optional;
+		METHOD r method_6522 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	CLASS f FreeForAllData
+		FIELD Z CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD db randomSpawns Ljava/util/List;
+		FIELD j outroSequence Ljava/util/Optional;
+		METHOD a method_6526 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD aL key ()Ljava/lang/String;
+		METHOD bo randomSpawns ()Ljava/util/List;
+		METHOD j outroSequence ()Ljava/util/Optional;
+	CLASS g GunGameData
+		FIELD aa CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD k outroSequence Ljava/util/Optional;
+		METHOD a method_6528 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD aL key ()Ljava/lang/String;
+		METHOD j getOutroSequence ()Ljava/util/Optional;
+	CLASS h InfectedData
+		FIELD ab CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD dc randomSpawns Ljava/util/List;
+		FIELD dd zombieZoneDoors Ljava/util/List;
+		FIELD de zombieZones Ljava/util/List;
+		FIELD df vendorLocations Ljava/util/List;
+		METHOD a method_6534 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD aL key ()Ljava/lang/String;
+		METHOD bo getRandomSpawns ()Ljava/util/List;
+		METHOD bp getZombieZoneDoors ()Ljava/util/List;
+		METHOD bq getZombieZones ()Ljava/util/List;
+		METHOD br getVendorLocations ()Ljava/util/List;
+	CLASS i MovData
+		FIELD ac CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD aL key ()Ljava/lang/String;
+	CLASS j OffensiveData
+		FIELD ad OBJECTIVES Lcom/mojang/serialization/MapCodec;
+		FIELD dg objectives Ljava/util/List;
+		FIELD eP attackerTeam Ljava/lang/String;
+		FIELD l introSequence Ljava/util/Optional;
+		FIELD m outroSequence Ljava/util/Optional;
+		METHOD a method_8499 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD aL key ()Ljava/lang/String;
+		METHOD aN getAttackerTeam ()Ljava/lang/String;
+		METHOD bs objectives ()Ljava/util/List;
+		METHOD h getIntroSequence ()Ljava/util/Optional;
+		METHOD j getOutroSequence ()Ljava/util/Optional;
+	CLASS k OffensiveObjective
+		FIELD U POSITION Lcom/mojang/serialization/Codec;
+		FIELD dh attackerSpawns Ljava/util/List;
+		FIELD di defenderSpawns Ljava/util/List;
+		FIELD e attackerBoundary Lcom/boehmod/blockfront/yJ;
+		FIELD eQ title Ljava/lang/String;
+		FIELD f defenderBoundary Lcom/boehmod/blockfront/yJ;
+		FIELD k position Lcom/boehmod/blockfront/yH;
+		FIELD l regroupPoint Lcom/boehmod/blockfront/yH;
+		FIELD n captureBox Ljava/util/Optional;
+		METHOD a method_8510 (Ljava/util/Optional;)Lcom/boehmod/blockfront/yJ;
+		METHOD aD getTitle ()Ljava/lang/String;
+		METHOD b method_8506 (Ljava/util/Optional;)Lcom/boehmod/blockfront/yJ;
+		METHOD bt getAttackerSpawns ()Ljava/util/List;
+		METHOD bu getDefenderSpawns ()Ljava/util/List;
+		METHOD c getAttackerBoundary ()Lcom/boehmod/blockfront/yJ;
+		METHOD d getDefenderBoundary ()Lcom/boehmod/blockfront/yJ;
+		METHOD e getPosition ()Lcom/boehmod/blockfront/yH;
+		METHOD e captureBox ()Ljava/util/Optional;
+		METHOD g getRegroupPoint ()Lcom/boehmod/blockfront/yH;
+		METHOD r method_8513 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	CLASS l TeamDeathmatchData
+		FIELD ae CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD o outroSequence Ljava/util/Optional;
+		METHOD a method_6535 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD aL key ()Ljava/lang/String;
+		METHOD j outroSequence ()Ljava/util/Optional;
+	CLASS m TroubleTownData
+		FIELD af CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD dj randomSpawns Ljava/util/List;
+		FIELD dk weaponSpawns Ljava/util/List;
+		METHOD a method_6539 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD aL key ()Ljava/lang/String;
+		METHOD bo getRandomSpawns ()Ljava/util/List;
+		METHOD bv getWeaponSpawns ()Ljava/util/List;

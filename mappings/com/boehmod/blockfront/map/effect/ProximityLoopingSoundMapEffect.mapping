@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/Ae com/boehmod/blockfront/map/effect/ProximityLoopingSoundMapEffect
+	FIELD A MAP_CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD Pv volume F
+	FIELD Pw pitch F
+	FIELD c soundSupplier Ljava/util/function/Supplier;
+	FIELD gA SOUND_LOOPING_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a lambda_codecGetActivationDistance (Lcom/boehmod/blockfront/Ae;)Ljava/lang/Float;
+	METHOD a lambda_codecGetSound (Lcom/boehmod/blockfront/Ae;)Ljava/lang/String;
+	METHOD a lambda_codecCreate (Ljava/lang/String;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;)Lcom/boehmod/blockfront/Ae;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD b lambda_codecGetPitch (Lcom/boehmod/blockfront/Ae;)Ljava/lang/Float;
+	METHOD c lambda_codecGetVolume (Lcom/boehmod/blockfront/Ae;)Ljava/lang/Float;
+	METHOD cY getPitch ()F
+	METHOD dn getVolume ()F
+	METHOD g lambda_makeCodec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD g lambda_soundSupplierOf (Lnet/minecraft/sounds/SoundEvent;)Lnet/minecraft/sounds/SoundEvent;
+	METHOD i lambda_setSound (Lnet/minecraft/sounds/SoundEvent;)V
+	METHOD jL resetEnabledState ()V
+	METHOD n lambda_getSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD u lambda_getPitch ()Ljava/lang/Float;
+	METHOD u lambda_setPitch (Ljava/lang/Float;)V
+	METHOD w lambda_getVolume ()Ljava/lang/Float;
+	METHOD w lambda_setVolume (Ljava/lang/Float;)V

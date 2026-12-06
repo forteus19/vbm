@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/hB com/boehmod/blockfront/client/gui/profile/ProfileDetails
+	FIELD aH rowColorEven Lcom/boehmod/blockfront/qM;
+	FIELD aI rowColorOdd Lcom/boehmod/blockfront/qM;
+	FIELD aT statLabels Ljava/util/List;
+	FIELD qz field_12840 I
+	FIELD zu field_12843 F
+	FIELD zv field_12844 F
+	FIELD zw field_12845 F
+	FIELD zx field_12846 F
+	METHOD a formatStat (Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD ap refresh ()V

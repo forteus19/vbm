@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/Dt com/boehmod/blockfront/game/IStageInteractionRule
+	FIELD bh RULES_BY_NAME Ljava/util/Map;
+	FIELD e RULE_ALL Lcom/boehmod/blockfront/Dt;
+	FIELD f RULE_ENEMIES Lcom/boehmod/blockfront/Dt;
+	FIELD g RULE_ENVIRONMENT Lcom/boehmod/blockfront/Dt;
+	FIELD h RULE_NONE Lcom/boehmod/blockfront/Dt;
+	METHOD a lambda_ruleAll (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/entity/Entity;)Z
+	METHOD a isSameTeam (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/Entity;)Z
+	METHOD a getRule (Ljava/lang/String;Lcom/boehmod/blockfront/Ds;Ljava/lang/String;)Lcom/boehmod/blockfront/Dt;
+	METHOD a isSelf (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/Entity;)Z
+	METHOD b lambda_ruleNone (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/entity/Entity;)Z
+	METHOD b isExplosionOrFire (Lnet/minecraft/world/damagesource/DamageSource;)Z
+	METHOD c lambda_ruleEnvironment (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/entity/Entity;)Z
+	METHOD d lambda_ruleEnemies (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/entity/Entity;)Z

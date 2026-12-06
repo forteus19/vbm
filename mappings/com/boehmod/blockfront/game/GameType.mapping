@@ -1,52 +1,46 @@
-CLASS com/boehmod/blockfront/unnamed/BF_925 com/boehmod/blockfront/game/GameType
-	FIELD field_3680 name Ljava/lang/String;
-	FIELD field_3681 searchGame Lcom/boehmod/bflib/cloud/common/mm/SearchGame;
-	FIELD field_3682 category Lcom/boehmod/blockfront/unnamed/BF_925$BF_926;
-	FIELD field_3683 BOOTCAMP Lcom/boehmod/blockfront/unnamed/BF_925;
-	FIELD field_3684 alternativeTypes Ljava/util/List;
-	FIELD field_3685 DOMINATION Lcom/boehmod/blockfront/unnamed/BF_925;
-	FIELD field_3686 gameClass Ljava/lang/Class;
-	FIELD field_3688 texture Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_3689 iconTexture Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_3690 TEAM_DEATHMATCH Lcom/boehmod/blockfront/unnamed/BF_925;
-	FIELD field_3691 GUN_GAME Lcom/boehmod/blockfront/unnamed/BF_925;
-	FIELD field_3692 isExperimental Z
-	FIELD field_3693 isHidden Z
-	FIELD field_3694 FREE_FOR_ALL Lcom/boehmod/blockfront/unnamed/BF_925;
-	FIELD field_3695 INFECTED Lcom/boehmod/blockfront/unnamed/BF_925;
-	FIELD field_3696 TROUBLE_TOWN Lcom/boehmod/blockfront/unnamed/BF_925;
-	FIELD field_3697 displayName Lnet/minecraft/network/chat/Component;
-	FIELD field_3698 NAME_MAP Ljava/util/Map;
-	FIELD field_3699 selectSound Ljava/util/function/Supplier;
-	FIELD field_9086 OFFENSIVE Lcom/boehmod/blockfront/unnamed/BF_925;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_925$BF_926;Ljava/lang/String;Ljava/lang/String;Lcom/boehmod/bflib/cloud/common/mm/SearchGame;Ljava/lang/Class;)V
-		ARG 1 category
-		ARG 2 componentName
-		ARG 3 name
-		ARG 4 searchGame
-		ARG 5 gameClass
-	METHOD method_3824 getName ()Ljava/lang/String;
-	METHOD method_3825 getAlternativeTypes ()Ljava/util/List;
-	METHOD method_3826 getSearchGame ()Lcom/boehmod/bflib/cloud/common/mm/SearchGame;
-	METHOD method_3827 getSelectSound ()Ljava/util/function/Supplier;
-	METHOD method_3828 getByCategory (Lcom/boehmod/blockfront/unnamed/BF_925$BF_926;)Ljava/util/List;
+CLASS com/boehmod/blockfront/Dk com/boehmod/blockfront/game/GameType
+	FIELD P selectSound Ljava/util/function/Supplier;
+	FIELD a BOOTCAMP Lcom/boehmod/blockfront/Dk;
+	FIELD a blockPolicy Lcom/boehmod/blockfront/Dp;
+	FIELD a respawnPolicy Lcom/boehmod/blockfront/Du;
+	FIELD a voiceChannelMode Lcom/boehmod/blockfront/JN;
+	FIELD aU NAME_MAP Ljava/util/Map;
+	FIELD b category Lcom/boehmod/blockfront/Dk$a;
+	FIELD b damageRule Lcom/boehmod/blockfront/Dr;
+	FIELD c config Lcom/boehmod/bflib/cloud/common/mm/GameConfig;
+	FIELD d interactionRule Lcom/boehmod/blockfront/Dt;
+	FIELD e gameClass Ljava/lang/Class;
+	FIELD ea alternativeTypes Ljava/util/List;
+	FIELD f dropListener Lcom/boehmod/blockfront/Dq;
+	FIELD gc name Ljava/lang/String;
+	FIELD h rules Ljava/lang/Object;
+	FIELD hr texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD hs iconTexture Lnet/minecraft/resources/ResourceLocation;
+	FIELD ql displayName Lnet/minecraft/network/chat/Component;
+	FIELD qm displayName_2 Lnet/minecraft/network/chat/Component;
+	METHOD a getKind ()Lcom/boehmod/bflib/cloud/common/mm/GameConfig$Kind;
+	METHOD a getC ()Lcom/boehmod/bflib/cloud/common/mm/GameConfig;
+	METHOD a getMode ()Lcom/boehmod/bflib/cloud/common/mm/GameMode;
+	METHOD a getCategory ()Lcom/boehmod/blockfront/Dk$a;
+	METHOD a getCategory_2 ()Lcom/boehmod/blockfront/Dp;
+	METHOD a getF ()Lcom/boehmod/blockfront/Dq;
+	METHOD a getB ()Lcom/boehmod/blockfront/Dr;
+	METHOD a getD ()Lcom/boehmod/blockfront/Dt;
+	METHOD a getA ()Lcom/boehmod/blockfront/Du;
+	METHOD a getA ()Lcom/boehmod/blockfront/JN;
+	METHOD a parseRules (Lcom/boehmod/bflib/cloud/common/mm/GameConfig;Lcom/boehmod/blockfront/Dj$a;)Ljava/lang/Object;
+	METHOD a lambda_rulesError (Lcom/boehmod/bflib/cloud/common/mm/GameConfig;Ljava/lang/String;)Ljava/lang/IllegalStateException;
+	METHOD a getByCategory (Lcom/boehmod/blockfront/Dk$a;)Ljava/util/List;
 		ARG 0 category
-	METHOD method_3829 addAlternativeType (Lcom/boehmod/blockfront/unnamed/BF_925;)V
-		ARG 1 type
-	METHOD method_3830 getByName (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_925;
+	METHOD a getByCategoryAndKind (Lcom/boehmod/blockfront/Dk$a;Lcom/boehmod/bflib/cloud/common/mm/GameConfig$Kind;)Ljava/util/List;
+	METHOD a getByName (Ljava/lang/String;)Lcom/boehmod/blockfront/Dk;
 		ARG 0 name
-	METHOD method_3831 selectSound (Ljava/util/function/Supplier;)Lcom/boehmod/blockfront/unnamed/BF_925;
-		ARG 1 sound
-	METHOD method_3832 description (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/unnamed/BF_925;
-		ARG 1 description
-	METHOD method_3833 experimental ()Lcom/boehmod/blockfront/unnamed/BF_925;
-	METHOD method_3834 getGameClass ()Ljava/lang/Class;
-	METHOD method_3835 isExperimental ()Z
-	METHOD method_3836 isHidden ()Z
-	METHOD method_3837 hidden ()Lcom/boehmod/blockfront/unnamed/BF_925;
-	METHOD method_3838 values ()Ljava/util/Collection;
-	METHOD method_8361 getCategory ()Lcom/boehmod/blockfront/unnamed/BF_925$BF_926;
-	CLASS BF_926 Category
-		METHOD <init> (Ljava/lang/String;ILnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
-			ARG 3 title
-			ARG 4 tip
+	METHOD b getRules (Ljava/lang/Class;)Ljava/lang/Object;
+	METHOD b getByName_2 (Ljava/lang/String;)Lcom/boehmod/blockfront/Dk;
+	METHOD bU getAlternativeTypes ()Ljava/util/List;
+	METHOD bs getName ()Ljava/lang/String;
+	METHOD c getGameClass ()Ljava/lang/Class;
+	METHOD hj isExperimental ()Z
+	METHOD i getSelectSound ()Ljava/util/function/Supplier;
+	METHOD q values ()Ljava/util/Collection;
+	CLASS a GameModeCategory

@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/fu com/boehmod/blockfront/client/gui/hud/KillFeedHud
+	FIELD jJ COLUMN_SPACING F
+	FIELD k entriesColumn Lcom/boehmod/blockfront/pK;
+	FIELD lC field_11474 I
+	FIELD lD COLUMN_X I
+	FIELD lE field_11476 I
+	METHOD g update (F)V

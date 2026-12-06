@@ -1,18 +1,25 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1623 com/boehmod/blockfront/game/ClassTypeLimit
-	FIELD field_10070 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_10071 UNLIMITED Lcom/boehmod/blockfront/unnamed/BF_1623;
+CLASS com/boehmod/blockfront/Dh com/boehmod/blockfront/game/ClassTypeLimit
+	FIELD KR count I
+	FIELD KS perPlayers I
+	FIELD ar CODEC Lcom/mojang/serialization/Codec;
+	FIELD b UNLIMITED Lcom/boehmod/blockfront/Dh;
+	METHOD G getCount ()I
+	METHOD a of (I)Lcom/boehmod/blockfront/Dh;
+		ARG 0 count
+	METHOD a of (II)Lcom/boehmod/blockfront/Dh;
+		ARG 0 count
+		ARG 1 perPlayers
+	METHOD b parse (Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
+		ARG 0 str
+	METHOD bp asString ()Ljava/lang/String;
+	METHOD eS getPerPlayers ()I
+	METHOD he isUnlimited ()Z
+	METHOD hf isRatio ()Z
+	METHOD l getMaxPlayers (I)I
+		ARG 1 numPlayers
+	METHOD u method_9426 (Ljava/lang/String;)Ljava/lang/String;
+	METHOD v method_9427 (Ljava/lang/String;)Ljava/lang/String;
+	METHOD w method_9428 (Ljava/lang/String;)Ljava/lang/String;
 	METHOD <init> (II)V
 		ARG 1 count
 		ARG 2 perPlayers
-	METHOD method_9417 of (I)Lcom/boehmod/blockfront/unnamed/BF_1623;
-		ARG 0 count
-	METHOD method_9418 of (II)Lcom/boehmod/blockfront/unnamed/BF_1623;
-		ARG 0 count
-		ARG 1 perPlayers
-	METHOD method_9419 asString ()Ljava/lang/String;
-	METHOD method_9420 parse (Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
-		ARG 0 str
-	METHOD method_9422 isUnlimited ()Z
-	METHOD method_9424 isRatio ()Z
-	METHOD method_9425 getMaxPlayers (I)I
-		ARG 1 numPlayers

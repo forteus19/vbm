@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/eP com/boehmod/blockfront/client/screen/scene/SceneDirectorToolbar
+	FIELD a lastStatus B
+	FIELD al lastSceneName Ljava/lang/String;
+	FIELD g hintColumn Lcom/boehmod/blockfront/pK;
+	FIELD jI REFRESH_INTERVAL_TICKS I
+	FIELD jJ ROW_SPACING I
+	FIELD jK LABEL_WIDTH_PADDING I
+	FIELD jL refreshCountdown I
+	METHOD a addKeyHint (Lnet/minecraft/client/KeyMapping;Ljava/lang/String;)V
+	METHOD d addRow (Lnet/minecraft/network/chat/Component;)V

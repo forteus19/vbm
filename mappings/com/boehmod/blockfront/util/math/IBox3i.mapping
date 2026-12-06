@@ -1,7 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_12 com/boehmod/blockfront/util/math/IBox3i
-	METHOD method_92 minX ()I
-	METHOD method_93 minY ()I
-	METHOD method_94 minZ ()I
-	METHOD method_95 maxX ()I
-	METHOD method_96 maxY ()I
-	METHOD method_97 maxZ ()I
+CLASS com/boehmod/blockfront/ai com/boehmod/blockfront/util/math/IBox3i
+	METHOD a contains (III)Z
+	METHOD a intersects (IIIIII)Z
+	METHOD a expandToInclude (IIILcom/boehmod/blockfront/ah;)Lcom/boehmod/blockfront/ah;
+	METHOD a intersects (Lcom/boehmod/blockfront/ai;)Z
+	METHOD a union (Lcom/boehmod/blockfront/ai;Lcom/boehmod/blockfront/ah;)Lcom/boehmod/blockfront/ah;
+	METHOD a intersects (Lnet/minecraft/world/level/levelgen/structure/BoundingBox;)Z
+	METHOD a getCenter (Lorg/joml/Vector3i;)Lorg/joml/Vector3ic;
+	METHOD a contains (Lorg/joml/Vector3ic;)Z
+	METHOD a expandToInclude (Lorg/joml/Vector3ic;Lcom/boehmod/blockfront/ah;)Lcom/boehmod/blockfront/ah;
+	METHOD b offset (IIILcom/boehmod/blockfront/ah;)Lcom/boehmod/blockfront/ah;
+	METHOD b getSize (Lorg/joml/Vector3i;)Lorg/joml/Vector3ic;
+	METHOD b offset (Lorg/joml/Vector3ic;Lcom/boehmod/blockfront/ah;)Lcom/boehmod/blockfront/ah;
+	METHOD m minY ()I
+	METHOD n maxY ()I
+	METHOD o getVolume ()I

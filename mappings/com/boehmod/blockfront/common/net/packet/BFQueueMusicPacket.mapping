@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1039 com/boehmod/blockfront/common/net/packet/BFQueueMusicPacket
+CLASS com/boehmod/blockfront/Ha com/boehmod/blockfront/common/net/packet/BFQueueMusicPacket
+	FIELD N TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD Q STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD a queuedMusicBuilder Lcom/boehmod/blockfront/Go;
+	METHOD b queuedMusicBuilder ()Lcom/boehmod/blockfront/Go;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

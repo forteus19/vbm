@@ -1,2 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1276 com/boehmod/blockfront/common/match/TeamTypeCodec
-	FIELD field_7493 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Bl com/boehmod/blockfront/common/match/TeamTypeCodec
+	FIELD GW id I
+	FIELD X CODEC Lcom/mojang/serialization/Codec;
+	FIELD aE loadouts Ljava/util/Map;
+	FIELD dp races Ljava/util/List;
+	FIELD eU nation Ljava/lang/String;
+	FIELD eV skin Ljava/lang/String;
+	FIELD t inheritsFrom Ljava/util/Optional;
+	METHOD I races ()Ljava/util/List;
+	METHOD a method_6557 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD aP getNation ()Ljava/lang/String;
+	METHOD aQ getSkin ()Ljava/lang/String;
+	METHOD cN getId ()I
+	METHOD o loadouts ()Ljava/util/Map;
+	METHOD o inheritsFrom ()Ljava/util/Optional;

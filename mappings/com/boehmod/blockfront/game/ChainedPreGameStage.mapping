@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/DF com/boehmod/blockfront/game/ChainedPreGameStage
+	FIELD R nextStageSupplier Ljava/util/function/Supplier;
+	METHOD a createNextStage (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/DB;

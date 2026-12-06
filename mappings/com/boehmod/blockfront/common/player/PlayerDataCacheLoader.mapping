@@ -1,5 +1,1 @@
-CLASS com/boehmod/blockfront/common/player/PlayerDataCacheLoader
-	METHOD <init> (Lcom/boehmod/blockfront/common/player/c;)V
-		ARG 1 handler
-	METHOD load (Ljava/lang/Object;)Ljava/lang/Object;
-		ARG 1 uuid
+CLASS com/boehmod/blockfront/common/player/PlayerDataCacheLoader com/boehmod/blockfront/common/player/PlayerDataCacheLoader

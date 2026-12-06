@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1233 com/boehmod/blockfront/common/net/packet/BFRegularPingTriggerPacket
+CLASS com/boehmod/blockfront/Hg com/boehmod/blockfront/common/net/packet/BFRegularPingTriggerPacket
+	FIELD T TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD W STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD ay playerUUID Ljava/util/UUID;
+	FIELD az uuid Ljava/util/UUID;
+	FIELD bh position Lnet/minecraft/world/phys/Vec3;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD h getUuid ()Ljava/util/UUID;
+	METHOD l getPlayerUUID ()Ljava/util/UUID;

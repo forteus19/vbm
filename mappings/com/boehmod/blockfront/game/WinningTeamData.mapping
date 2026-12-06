@@ -1,6 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_756 com/boehmod/blockfront/game/WinningTeamData
-	FIELD field_3244 team Lcom/boehmod/blockfront/unnamed/BF_686;
-	FIELD field_3245 topPlayers Ljava/util/Set;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_686;Ljava/util/Set;)V
+CLASS com/boehmod/blockfront/yQ com/boehmod/blockfront/game/WinningTeamData
+	FIELD F topPlayers Ljava/util/Set;
+	FIELD jB isEmpty Z
+	FIELD m team Lcom/boehmod/blockfront/ys;
+	METHOD a createEmpty ()Lcom/boehmod/blockfront/yQ;
+	METHOD <init> (Lcom/boehmod/blockfront/ys;Ljava/util/Set;)V
 		ARG 1 team
 		ARG 2 topPlayers

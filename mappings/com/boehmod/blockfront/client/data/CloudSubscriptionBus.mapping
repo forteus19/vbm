@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/sr com/boehmod/blockfront/client/data/CloudSubscriptionBus
+	FIELD Ag RING_BUFFER_SIZE I
+	FIELD Ah publishCount I
+	FIELD a keyRing [Lcom/boehmod/blockfront/sq;
+	FIELD hi enabled Z
+	METHOD a subscribe ()Lcom/boehmod/blockfront/sr$a;
+	METHOD a subscribeSince (I)Lcom/boehmod/blockfront/sr$a;
+	METHOD a publishCategory (Lcom/boehmod/blockfront/ss;)V
+	METHOD a publishKey (Lcom/boehmod/blockfront/ss;Ljava/util/UUID;)V
+	METHOD bx getPublishCount ()I
+	METHOD hK publishAllCategories ()V
+	CLASS a Subscription
+		FIELD Ai startCount I
+		FIELD X changedPlayersByCategory Ljava/util/Map;
+		FIELD hj matchAll Z
+		FIELD q changedCategories Ljava/util/Set;
+		METHOD a addKey (Lcom/boehmod/blockfront/sq;)V
+		METHOD a matches (Lcom/boehmod/blockfront/ss;Ljava/util/UUID;)Z
+		METHOD bx getStartCount ()I

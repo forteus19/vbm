@@ -1,2 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1388 com/boehmod/blockfront/map/effect/SkySettingsMapEffect
-	FIELD field_8235 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/dd com/boehmod/blockfront/map/effect/SkySettingsMapEffect
+	METHOD a onInitEnvironment (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Dm;)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V

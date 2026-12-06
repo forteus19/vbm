@@ -1,1 +1,20 @@
-CLASS com/boehmod/blockfront/unnamed/BF_182 com/boehmod/blockfront/client/screen/title/sidebar/FriendsSidebarScreen
+CLASS com/boehmod/blockfront/fV com/boehmod/blockfront/client/screen/title/sidebar/FriendsSidebarScreen
+	FIELD ca ADDFRIEND_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD cb MYPROFILE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD dA ADD_DESCRIPTION_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD dB MESSAGE_PROFILE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD dC PROFILE_DESCRIPTION_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD dD MY_FRIENDS_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD dy OVERLAY_FRIENDS_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD dz ADD_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD lA BUTTON_HEIGHT F
+	FIELD lB ICON_HEIGHT F
+	FIELD lC LABEL_OFFSET_Y F
+	FIELD lD ICON_OFFSET_Y F
+	FIELD lE BUTTON_OPACITY F
+	FIELD lF PANEL_SPACING F
+	FIELD lz CONTENT_TOP_Y F
+	METHOD a createMenuButton (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/hm;
+	METHOD b method_10878 (Lnet/minecraft/client/gui/screens/Screen;)V
+	METHOD c method_10879 (Lnet/minecraft/client/gui/screens/Screen;)V
+	METHOD i buildContent (Lcom/boehmod/blockfront/pL;)V

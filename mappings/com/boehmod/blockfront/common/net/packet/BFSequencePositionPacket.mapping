@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1044 com/boehmod/blockfront/common/net/packet/BFSequencePositionPacket
+CLASS com/boehmod/blockfront/Hm com/boehmod/blockfront/common/net/packet/BFSequencePositionPacket
+	FIELD Z TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ac STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD q blockLocation Lcom/boehmod/blockfront/yH;
+	METHOD a handle (Lcom/boehmod/blockfront/Hm;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD l blockLocation ()Lcom/boehmod/blockfront/yH;

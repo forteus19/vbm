@@ -1,16 +1,30 @@
-CLASS com/boehmod/blockfront/unnamed/BF_764 com/boehmod/blockfront/game/impl/conq/VehicleSpawn
-	FIELD field_3280 entityType Ljava/util/function/Supplier;
-	FIELD field_3281 isAllies Z
-	FIELD field_7373 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/yZ com/boehmod/blockfront/game/impl/conq/VehicleSpawn
+	FIELD A entityType Ljava/util/function/Supplier;
+	FIELD FD field_3282 I
+	FIELD FE respawnTicks I
+	FIELD R ownerUuid Ljava/util/UUID;
+	FIELD jD isAllies Z
+	FIELD w CODEC Lcom/mojang/serialization/Codec;
+	METHOD a copy ()Lcom/boehmod/blockfront/yZ;
+	METHOD a method_6298 (Lcom/boehmod/blockfront/yZ;)Ljava/lang/Boolean;
+	METHOD a method_6299 (Lcom/boehmod/blockfront/yZ;)Ljava/lang/Double;
+	METHOD a method_6300 (Lcom/boehmod/blockfront/yZ;)Ljava/lang/Float;
+	METHOD a method_6301 (Lcom/boehmod/blockfront/yZ;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a tick (Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/level/Level;)V
+	METHOD a hasAliveVehicle (Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/level/Level;)Z
+	METHOD a method_6302 (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Boolean;Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/yZ;
+	METHOD b method_6303 (Lcom/boehmod/blockfront/yZ;)Ljava/lang/Double;
+	METHOD b method_6304 (Lcom/boehmod/blockfront/yZ;)Ljava/lang/Float;
+	METHOD b spawn (Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/level/Level;)V
+	METHOD c method_6305 (Lcom/boehmod/blockfront/yZ;)Ljava/lang/Double;
+	METHOD d copy ()Lcom/boehmod/blockfront/yH;
+	METHOD k method_6429 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
 	METHOD <init> (DDDFFZLjava/util/function/Supplier;)V
-		ARG 1 x
-		ARG 3 y
+		ARG 1 player
+		ARG 2 isAllies
+		ARG 3 entityType
 		ARG 5 z
 		ARG 7 pitch
 		ARG 8 yaw
 		ARG 9 isAllies
 		ARG 10 entityType
-	METHOD <init> (Lnet/minecraft/world/entity/player/Player;ZLjava/util/function/Supplier;)V
-		ARG 1 player
-		ARG 2 isAllies
-		ARG 3 entityType

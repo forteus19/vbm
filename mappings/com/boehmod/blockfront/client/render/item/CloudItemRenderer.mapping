@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_485 com/boehmod/blockfront/client/render/item/CloudItemRenderer
+CLASS com/boehmod/blockfront/rY com/boehmod/blockfront/client/render/item/CloudItemRenderer
+	METHOD a draw (Lcom/boehmod/bflib/cloud/common/item/CloudItem;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;IIIIF)V
+	METHOD a drawFixedSize (Lcom/boehmod/bflib/cloud/common/item/CloudItem;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIF)V
+	METHOD a drawBuffered (Lcom/boehmod/bflib/cloud/common/item/CloudItem;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIFFF)V
+	METHOD a createComponent (Lcom/boehmod/bflib/cloud/common/item/CloudItem;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Z)Lcom/boehmod/blockfront/px;
+	METHOD dF hasItemPreview ()Z
+	METHOD dG showInspectHint ()Z

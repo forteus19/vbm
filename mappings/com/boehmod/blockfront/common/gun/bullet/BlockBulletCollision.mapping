@@ -1,5 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_989 com/boehmod/blockfront/common/gun/bullet/BlockBulletCollision
-	METHOD method_4103 ofBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/unnamed/BF_989;
+CLASS com/boehmod/blockfront/ET com/boehmod/blockfront/common/gun/bullet/BlockBulletCollision
+	FIELD aJ hitVec Lnet/minecraft/world/phys/Vec3;
+	FIELD d direction Lnet/minecraft/core/Direction;
+	FIELD k blockPos Lnet/minecraft/core/BlockPos;
+	METHOD U hitVec ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a blockPos ()Lnet/minecraft/core/BlockPos;
+	METHOD a ofBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/ET;
 		ARG 0 buf
-	METHOD method_4104 writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD b direction ()Lnet/minecraft/core/Direction;
+	METHOD c writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
 		ARG 1 buf

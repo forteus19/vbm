@@ -1,0 +1,34 @@
+CLASS com/boehmod/blockfront/zS com/boehmod/blockfront/map/effect/PlaneFormationFlyByMapEffect
+	FIELD Gk spawnInterval I
+	FIELD aal speed F
+	FIELD ab planes Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD ao soundDistanceMin D
+	FIELD aq min0 Lnet/minecraft/world/phys/Vec3;
+	FIELD ar min1 Lnet/minecraft/world/phys/Vec3;
+	FIELD as max0 Lnet/minecraft/world/phys/Vec3;
+	FIELD at max1 Lnet/minecraft/world/phys/Vec3;
+	FIELD c soundEvent Ljava/util/function/Supplier;
+	FIELD gl FLYBY_ENTITIES_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD o CODEC Lcom/mojang/serialization/MapCodec;
+	METHOD E getMin0 ()Lnet/minecraft/world/phys/Vec3;
+	METHOD F getMin1 ()Lnet/minecraft/world/phys/Vec3;
+	METHOD G getMax0 ()Lnet/minecraft/world/phys/Vec3;
+	METHOD H getMax1 ()Lnet/minecraft/world/phys/Vec3;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD Y getSpeed ()F
+	METHOD a setSoundDistanceMin (D)Lcom/boehmod/blockfront/zS;
+	METHOD a addPlane (Lcom/boehmod/blockfront/uU;)Lcom/boehmod/blockfront/zS;
+	METHOD a setSoundEvent (Ljava/util/function/Supplier;)Lcom/boehmod/blockfront/zS;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD aQ getAd ()D
+	METHOD cP getSpawnInterval ()I
+	METHOD e getC ()Ljava/util/function/Supplier;
+	METHOD jL resetEnabledState ()V
+	METHOD n getZ ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	CLASS a PlaneBlockKeys
+		FIELD F BLOCK Lcom/mojang/serialization/Codec;
+		FIELD gm blockEntityKey Lnet/minecraft/resources/ResourceLocation;
+		FIELD gn blockKey Lnet/minecraft/resources/ResourceLocation;
+		METHOD M getBlockEntityKey ()Lnet/minecraft/resources/ResourceLocation;
+		METHOD N getBlockKey ()Lnet/minecraft/resources/ResourceLocation;
+		METHOD a method_6344 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

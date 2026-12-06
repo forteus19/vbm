@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/Jh com/boehmod/blockfront/game/impl/scene/SceneActorDebugFormatter
+	METHOD a buildCommand (Lcom/boehmod/blockfront/Jf;)Lcom/boehmod/blockfront/sX;
+	METHOD a parseActorIndex (Lcom/boehmod/blockfront/Jf;Ljava/lang/String;)I

@@ -1,17 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_474 com/boehmod/blockfront/client/ac/HardwareIdentifier
-	FIELD field_2113 EMPTY [B
-	FIELD field_2114 INSTANCE_ID [B
-	METHOD method_1692 get ()[B
-	METHOD method_1693 (Ljava/lang/StringBuilder;Ljava/lang/String;)V
+CLASS com/boehmod/blockfront/rM com/boehmod/blockfront/client/ac/HardwareIdentifier
+	FIELD f EMPTY [B
+	FIELD g INSTANCE_ID [B
+	METHOD a method_1693 (Ljava/lang/StringBuilder;Ljava/lang/String;)V
 		ARG 1 string
-	METHOD method_1695 generateHardwareID ()[B
-	METHOD method_1696 (Ljava/lang/String;)Z
+	METHOD ah method_1696 (Ljava/lang/String;)Z
 		ARG 0 string
-	METHOD method_1697 (Ljava/lang/StringBuilder;Ljava/lang/String;)V
+	METHOD ai method_1698 (Ljava/lang/String;)Z
+		ARG 0 string
+	METHOD b method_1697 (Ljava/lang/StringBuilder;Ljava/lang/String;)V
 		ARG 1 string
-	METHOD method_1698 (Ljava/lang/String;)Z
+	METHOD c get ()[B
+	METHOD d generateHardwareID ()[B
+	METHOD k deNullifyString (Ljava/lang/String;)Ljava/lang/String;
 		ARG 0 string
-	METHOD method_1699 deNullifyString (Ljava/lang/String;)Ljava/lang/String;
-		ARG 0 string
-	METHOD method_1700 sha512Hash (Ljava/lang/String;)Ljava/lang/String;
+	METHOD l sha512Hash (Ljava/lang/String;)Ljava/lang/String;
 		ARG 0 string

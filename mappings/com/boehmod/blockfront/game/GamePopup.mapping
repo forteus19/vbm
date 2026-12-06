@@ -1,7 +1,25 @@
-CLASS com/boehmod/blockfront/unnamed/BF_921 com/boehmod/blockfront/game/GamePopup
-	FIELD field_3656 duration I
-	FIELD field_3657 message Lnet/minecraft/network/chat/Component;
+CLASS com/boehmod/blockfront/De com/boehmod/blockfront/game/GamePopup
+	FIELD A alpha F
+	FIELD B prevAlpha F
+	FIELD KL DEFAULT_DURATION_TICKS I
+	FIELD KM count I
+	FIELD X message Lnet/minecraft/network/chat/Component;
+	FIELD b sound Lnet/minecraft/core/Holder;
+	FIELD dH duration I
+	FIELD f OPTIONAL_SOUND_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD fX id Ljava/lang/String;
+	FIELD wW updateCount I
+	METHOD N getDefaultDuration ()I
+	METHOD V tick ()Z
+	METHOD aU getVm ()I
+	METHOD b getSound ()Lnet/minecraft/core/Holder;
+	METHOD b merge (Lcom/boehmod/blockfront/De;)V
+	METHOD bo getFj ()Ljava/lang/String;
+	METHOD cF getDuration ()I
+	METHOD eR getHV ()I
+	METHOD f write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD g setMessage (Lnet/minecraft/network/chat/Component;)V
+	METHOD i getAlpha (F)F
 	METHOD <init> (Lnet/minecraft/network/chat/Component;I)V
 		ARG 1 message
 		ARG 2 duration
-	METHOD method_3810 getDuration ()I

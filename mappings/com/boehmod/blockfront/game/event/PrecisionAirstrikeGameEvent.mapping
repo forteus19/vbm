@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_783 com/boehmod/blockfront/game/event/PrecisionAirstrikeGameEvent
+CLASS com/boehmod/blockfront/Bo com/boehmod/blockfront/game/event/PrecisionAirstrikeGameEvent
+	METHOD J getMessage ()Lnet/minecraft/network/chat/Component;
+	METHOD a onEnd (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD c begin (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD d tick (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V

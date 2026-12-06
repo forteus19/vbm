@@ -1,1 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_160 com/boehmod/blockfront/client/screen/intro/ContentWarningIntroScreen
+CLASS com/boehmod/blockfront/gL com/boehmod/blockfront/client/screen/intro/ContentWarningIntroScreen
+	FIELD cr accepted Z
+	FIELD cz BACKGROUND_CONTENT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD gD MESSAGE_ACCEPT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gE MESSAGE_DECLINE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gF CONTENT_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gG ACCEPT_LABEL_COLORED Lnet/minecraft/network/chat/Component;
+	FIELD gH DECLINE_LABEL_COLORED Lnet/minecraft/network/chat/Component;
+	FIELD gI CONTENT_MESSAGE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gJ TIP_ACCEPT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gK TIP_DECLINE_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD N getLinks ()Ljava/util/List;
+	METHOD aC isAccepted ()Z
+	METHOD c getOpenSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD cE openNextScreen_2 ()V
+	METHOD cF openNextScreen2 ()V
+	METHOD n getBackgroundTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD n buildUi_2 (Lcom/boehmod/blockfront/pL;)V

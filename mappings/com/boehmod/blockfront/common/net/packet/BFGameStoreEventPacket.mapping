@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1723 com/boehmod/blockfront/common/net/packet/BFGameStoreEventPacket
+CLASS com/boehmod/blockfront/HY com/boehmod/blockfront/common/net/packet/BFGameStoreEventPacket
+	FIELD aL TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aO STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD iR id Ljava/lang/String;
+	FIELD nk active Z
+	METHOD D getId ()Ljava/lang/String;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD jg active ()Z

@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/Jv com/boehmod/blockfront/common/gun/bullet/BulletHitCollisionProvider
+	FIELD RX pastTicks I
+	FIELD RY futureTicks I
+	FIELD c hitManager Lcom/boehmod/blockfront/Jx;
+	FIELD cd currentTick J
+	FIELD gt HITBOX_HEIGHT_EPSILON D
+	METHOD a getCollisionEntry (Lcom/boehmod/blockfront/sw;ILnet/minecraft/world/entity/LivingEntity;)Lcom/boehmod/blockfront/Jt;
+	METHOD a collectCollisions (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/List;
+	METHOD b hasDifferentHitboxHeight (Lcom/boehmod/blockfront/Jt;Lcom/boehmod/blockfront/Jt;)Z
+	METHOD g getEntityHistory (I)Ljava/util/List;
+	METHOD s mergeFallbackCollisions (Ljava/util/List;)V

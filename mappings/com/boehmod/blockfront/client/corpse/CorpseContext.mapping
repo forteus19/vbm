@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_15 com/boehmod/blockfront/client/corpse/CorpseContext
+CLASS com/boehmod/blockfront/al com/boehmod/blockfront/client/corpse/CorpseContext
+	FIELD a transformStack Lcom/mojang/blaze3d/vertex/PoseStack;
+	FIELD b ragdollManager Lcom/boehmod/blockfront/Y;
+	FIELD x scaleFactor F
+	METHOD a scaleFactor ()F
+	METHOD a getTransformStack ()Lcom/mojang/blaze3d/vertex/PoseStack;
+	METHOD b getRagdollManager ()Lcom/boehmod/blockfront/Y;

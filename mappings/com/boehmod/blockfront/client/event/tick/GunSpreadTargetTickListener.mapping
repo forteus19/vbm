@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/bR com/boehmod/blockfront/client/event/tick/GunSpreadTargetTickListener
+	FIELD a currentTarget Lcom/boehmod/blockfront/Es;
+	FIELD cK WALK_SPEED_THRESHOLD F
+	FIELD cL JUMP_SPEED_THRESHOLD F

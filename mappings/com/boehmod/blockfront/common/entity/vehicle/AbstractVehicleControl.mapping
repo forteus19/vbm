@@ -1,1 +1,32 @@
-CLASS com/boehmod/blockfront/unnamed/BF_616 com/boehmod/blockfront/common/entity/vehicle/AbstractVehicleControl
+CLASS com/boehmod/blockfront/wT com/boehmod/blockfront/common/entity/vehicle/AbstractVehicleControl
+	FIELD DF packetCooldownTicks I
+	FIELD YA prevRightWheelRotation F
+	FIELD Yr speed F
+	FIELD Ys steer F
+	FIELD Yt leftSteerAngle F
+	FIELD Yu prevLeftSteerAngle F
+	FIELD Yv rightSteerAngle F
+	FIELD Yw prevRightSteerAngle F
+	FIELD Yx leftWheelRotation F
+	FIELD Yy prevLeftWheelRotation F
+	FIELD Yz rightWheelRotation F
+	FIELD iN forward Z
+	FIELD iO backward Z
+	FIELD iP left Z
+	FIELD iQ right Z
+	FIELD iR sprint Z
+	FIELD iS jump Z
+	METHOD a getSteerAngles (Lcom/boehmod/blockfront/wU;)Lnet/minecraft/world/phys/Vec2;
+	METHOD a applyMotion (Lcom/boehmod/blockfront/wU;Z)V
+	METHOD a getTurnAmount (Lcom/boehmod/blockfront/xb;)F
+	METHOD a tickLocal (Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/wU;Z)V
+	METHOD ak getLeftWheelRotation (F)F
+	METHOD al getRightWheelRotation (F)F
+	METHOD am getLeftSteerAngle (F)F
+	METHOD an getRightSteerAngle (F)F
+	METHOD b getWheelRotationDeltas (Lcom/boehmod/blockfront/wU;)Lnet/minecraft/world/phys/Vec2;
+	METHOD b handleDriverInput (Lcom/boehmod/blockfront/wU;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD d tick (Lcom/boehmod/blockfront/wU;)V
+	METHOD e applyGravity (Lcom/boehmod/blockfront/wU;)V
+	METHOD f tickControl (Lcom/boehmod/blockfront/wU;)V
+	METHOD i readInput (Lnet/minecraft/client/player/LocalPlayer;)V

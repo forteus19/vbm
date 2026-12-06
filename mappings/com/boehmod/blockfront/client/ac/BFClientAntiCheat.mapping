@@ -1,30 +1,30 @@
-CLASS com/boehmod/blockfront/unnamed/BF_833 com/boehmod/blockfront/client/ac/BFClientAntiCheat
-	FIELD field_3438 checks Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_3441 startupChecksShouldRun Z
-	FIELD field_3442 isActive Z
-	FIELD field_9547 PACKAGES_ID I
-	FIELD field_9548 JAVA_AGENT_ID I
-	FIELD field_9549 NATIVE_LIBRARIES_ID I
-	FIELD field_9551 manager Lcom/boehmod/blockfront/unnamed/BF_606;
-	FIELD field_9554 RESOURCE_PACKS_ID I
-	FIELD field_9555 SPRITE_TRANSPARENCY_ID I
-	FIELD field_9608 THREAD_ID I
-	FIELD field_9636 AIM_HACK_ID I
-	FIELD field_9680 INTEGRITY_ID I
-	FIELD field_9681 ID_MAX I
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_606;)V
-		ARG 1 manager
-	METHOD method_3451 anyActiveForStage (Lcom/boehmod/blockfront/unnamed/BF_833$BF_834;Lnet/minecraft/client/Minecraft;)Z
-		ARG 1 stage
-		ARG 2 minecraft
-	METHOD method_3452 addCheck (Lcom/boehmod/blockfront/unnamed/BF_1123;)V
-		ARG 1 check
-	METHOD method_3454 activate ()V
-	METHOD method_3455 doRuntimeChecks (Lnet/minecraft/client/Minecraft;)V
-		ARG 1 minecraft
-	METHOD method_3456 startupChecksShouldRun ()V
-	METHOD method_3457 isActive ()Z
-	METHOD method_3458 doStartupChecks ()V
-	METHOD method_9137 numChecks ()I
-	CLASS BF_1565 Discreteness
-	CLASS BF_834 Stage
+CLASS com/boehmod/blockfront/u com/boehmod/blockfront/client/ac/BFClientAntiCheat
+	FIELD P startupChecksPending Z
+	FIELD Q wasVerified Z
+	FIELD R detected Z
+	FIELD a reportedFindings Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
+	FIELD b manager Lcom/boehmod/blockfront/k;
+	FIELD b checks Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD c pendingReports Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD x RESOURCE_PACKS_CHECK_ID I
+	FIELD y SPRITE_TRANSPARENCY_CHECK_ID I
+	FIELD z PACKAGES_CHECK_ID I
+	METHOD a reportFinding (ILjava/lang/String;)V
+	METHOD a addCheck (Lcom/boehmod/blockfront/I;)V
+	METHOD a anyActiveForStage (Lcom/boehmod/blockfront/u$a;Lnet/minecraft/client/Minecraft;)Z
+	METHOD d update (Lcom/boehmod/blockfront/k;)V
+	METHOD e updateVerificationState (Lcom/boehmod/blockfront/k;)V
+	METHOD h numChecks ()I
+	METHOD i doRuntimeChecks (Lnet/minecraft/client/Minecraft;)V
+	METHOD l getQ ()Z
+	METHOD m isActive ()Z
+	METHOD x markDetected ()V
+	METHOD y requestStartupChecks ()V
+	METHOD z runStartupChecks ()V
+	CLASS a LoadPhase
+	CLASS b Discreteness
+	CLASS c PendingStateReport
+		FIELD J key I
+		FIELD q value Ljava/lang/String;
+		METHOD f getValue ()Ljava/lang/String;
+		METHOD i getKey ()I

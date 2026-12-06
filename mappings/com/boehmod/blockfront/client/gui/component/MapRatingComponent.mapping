@@ -1,1 +1,44 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1235 com/boehmod/blockfront/client/gui/component/MapRatingComponent
+CLASS com/boehmod/blockfront/fS com/boehmod/blockfront/client/gui/component/MapRatingComponent
+	FIELD A durationBar Lcom/boehmod/blockfront/pH;
+	FIELD a notification Lcom/boehmod/blockfront/fK;
+	FIELD a dismissIcon Lcom/boehmod/blockfront/pN;
+	FIELD ao actionButtons Ljava/util/List;
+	FIELD b primaryText Lcom/boehmod/blockfront/qd;
+	FIELD c revealClip Lcom/boehmod/blockfront/pW;
+	FIELD c bodyText Lcom/boehmod/blockfront/qd;
+	FIELD eC cachedLayoutVersion I
+	FIELD lg field_12347 F
+	FIELD lh field_12348 F
+	FIELD li field_12349 F
+	FIELD lj field_12350 F
+	FIELD lo durationProgress F
+	FIELD nh titleColor I
+	FIELD q BODY_TEXT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD r ICON_BORDER_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD s ICON_BACKGROUND_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD t ACTION_TEXT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD u ACTION_LABEL_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD v flashOverlay Lcom/boehmod/blockfront/pH;
+	FIELD v ACTION_LABEL_HOVER_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD w DISMISS_ICON_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD x DISMISS_ICON_HOVER_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD y dismissButton Lcom/boehmod/blockfront/pL;
+	METHOD H buildTooltip ()Ljava/util/List;
+	METHOD a getHoveredStyle ()Lnet/minecraft/network/chat/Style;
+	METHOD a buildActionButton (Lcom/boehmod/blockfront/pX;Lcom/boehmod/blockfront/fM;Lnet/minecraft/network/chat/Component;I)V
+	METHOD a wrapText (Lnet/minecraft/network/chat/Component;I)Ljava/util/List;
+	METHOD aV animateTick ()V
+	METHOD ap syncLayout ()V
+	METHOD b buildIcon (FF)V
+	METHOD b withAlpha (II)I
+	METHOD e renderFrame (Lcom/boehmod/blockfront/py;)V
+	CLASS a ConnectingStageBar
+		FIELD ag actionLabel Lcom/boehmod/blockfront/qb;
+		FIELD b notification Lcom/boehmod/blockfront/fK;
+		FIELD d highlightClip Lcom/boehmod/blockfront/pW;
+		FIELD g action Lcom/boehmod/blockfront/fM;
+		FIELD jm highlightProgress F
+		FIELD lp labelWidth F
+		FIELD lq actionLabelX F
+		METHOD a createLabelPanel (Lcom/boehmod/blockfront/px;FLnet/minecraft/network/chat/Component;Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/pL;
+		METHOD d updateHighlight (F)V

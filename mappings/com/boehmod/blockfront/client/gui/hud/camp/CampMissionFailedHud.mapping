@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/fn com/boehmod/blockfront/client/gui/hud/camp/CampMissionFailedHud
+	FIELD W authorLabel Lcom/boehmod/blockfront/qb;
+	FIELD a backgroundBlur Lcom/boehmod/blockfront/pI;
+	FIELD a quoteLabel Lcom/boehmod/blockfront/qg;
+	FIELD b quoteEntry Lcom/boehmod/blockfront/dE$a;
+	FIELD b reasonLabel Lcom/boehmod/blockfront/qg;
+	FIELD cO MISSION_FAILED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD i quoteColumn Lcom/boehmod/blockfront/pK;
+	FIELD j failedColumn Lcom/boehmod/blockfront/pK;
+	FIELD p background Lcom/boehmod/blockfront/pH;
+	METHOD a updateOpacity (FFFF)V
+	METHOD a setContent (Lcom/boehmod/blockfront/dE$a;Lnet/minecraft/network/chat/Component;)V
+	METHOD a createBodyLabel (Lcom/boehmod/blockfront/pK;)Lcom/boehmod/blockfront/qg;

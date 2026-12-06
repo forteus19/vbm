@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_558 com/boehmod/blockfront/common/entity/base/IProducedProjectileEntity
+CLASS com/boehmod/blockfront/vI com/boehmod/blockfront/common/entity/base/IProducedProjectileEntity
+	METHOD a shootFromPlayer (Lnet/minecraft/world/entity/player/Player;FLnet/minecraft/world/item/ItemStack;FF)V
+	METHOD a shootFromPos (Lnet/minecraft/world/phys/Vec3;FLnet/minecraft/world/item/ItemStack;FF)V

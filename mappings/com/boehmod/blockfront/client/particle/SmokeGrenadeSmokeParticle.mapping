@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/kW com/boehmod/blockfront/client/particle/SmokeGrenadeSmokeParticle
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;

@@ -1,10 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_413 com/boehmod/blockfront/util/ClanUtils
-	METHOD method_1465 makeClanPrefix (Lcom/boehmod/bflib/cloud/common/AbstractClanData;)Lnet/minecraft/network/chat/MutableComponent;
+CLASS com/boehmod/blockfront/rH com/boehmod/blockfront/util/ClanUtils
+	FIELD oq TAG_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a getClanTooltip (Lcom/boehmod/bflib/cloud/common/AbstractClanData;)Ljava/util/List;
+	METHOD a makeClanPrefix (Lcom/boehmod/bflib/cloud/common/AbstractClanData;)Lnet/minecraft/network/chat/MutableComponent;
 		ARG 0 clan
-	METHOD method_1466 getSkillLevel (Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/bflib/cloud/common/AbstractClanData;)F
-		ARG 0 handler
-		ARG 1 clan
-	METHOD method_1467 (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;)Ljava/lang/Float;
-		ARG 1 uuid
-	METHOD method_1468 getClanPrefix (Lcom/boehmod/blockfront/unnamed/BF_476;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a getClanPrefix (Lcom/boehmod/blockfront/rP;)Lnet/minecraft/network/chat/MutableComponent;
 		ARG 0 profile
+	METHOD b formatClanTitle (Lcom/boehmod/bflib/cloud/common/AbstractClanData;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD d getClanTooltip (Lcom/boehmod/blockfront/rP;)Ljava/util/List;

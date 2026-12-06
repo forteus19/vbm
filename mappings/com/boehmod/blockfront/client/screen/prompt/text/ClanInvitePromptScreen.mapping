@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_254 com/boehmod/blockfront/client/screen/prompt/text/ClanInvitePromptScreen
+CLASS com/boehmod/blockfront/iI com/boehmod/blockfront/client/screen/prompt/text/ClanInvitePromptScreen
+	FIELD c PROMPT_CONFIG Lcom/boehmod/blockfront/iC$b;
+	FIELD mW TITLE Lnet/minecraft/network/chat/Component;
+	FIELD mX MESSAGE Lnet/minecraft/network/chat/Component;
+	FIELD mY EMPTY_BRIGADE_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a onSubmit (Ljava/lang/String;Lcom/boehmod/blockfront/iC$a;)V

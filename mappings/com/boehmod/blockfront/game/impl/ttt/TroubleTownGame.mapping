@@ -1,26 +1,89 @@
-CLASS com/boehmod/blockfront/unnamed/BF_849 com/boehmod/blockfront/game/impl/ttt/TroubleTownGame
-	FIELD field_3464 weaponSpawns Ljava/util/List;
-	FIELD field_3465 itemDrops Ljava/util/List;
-	FIELD field_3466 LOADOUT Lcom/boehmod/blockfront/unnamed/BF_759;
-	FIELD field_3467 command Lcom/boehmod/blockfront/unnamed/BF_462;
-	FIELD field_3468 deadBodies Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_3470 activeRandomatEvents Lit/unimi/dsi/fastutil/objects/ObjectList;
-	METHOD method_3517 getPlayerRole (Ljava/util/UUID;)Lcom/boehmod/blockfront/unnamed/BF_859;
+CLASS com/boehmod/blockfront/CO com/boehmod/blockfront/game/impl/ttt/TroubleTownGame
+	FIELD JZ roundsPlayed I
+	FIELD a winnerTeam Lcom/boehmod/blockfront/Db;
+	FIELD a shopManager Lcom/boehmod/blockfront/yW;
+	FIELD ae deadBodies Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD af activeRandomatEvents Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD d LOADOUT Lcom/boehmod/blockfront/yS;
+	FIELD dU weaponSpawns Ljava/util/List;
+	FIELD dV itemDrops Ljava/util/List;
+	FIELD k playerRoles Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;
+	FIELD l command Lcom/boehmod/blockfront/sX;
+	FIELD lb rolesRevealed Z
+	METHOD B spawnRandomDrops (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD G isPlayerInnocent (Ljava/util/UUID;)Z
+		ARG 1 palyer
+	METHOD H isPlayerTraitor (Ljava/util/UUID;)Z
 		ARG 1 player
-	METHOD method_3518 setRoleStat (Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_859;)V
+	METHOD I isPlayerDetective (Ljava/util/UUID;)Z
+		ARG 1 player
+	METHOD a getVictoryAchievement ()Lcom/boehmod/bflib/cloud/common/player/achievement/CloudAchievement;
+	METHOD a getCodecData ()Lcom/boehmod/blockfront/Bi;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/CP;
+	METHOD a getRoundConfig ()Lcom/boehmod/blockfront/CR;
+	METHOD a createFirstStage ()Lcom/boehmod/blockfront/DB;
+	METHOD a getWinningTeam ()Lcom/boehmod/blockfront/Db;
+	METHOD a getLobbyMoveResult ()Lcom/boehmod/blockfront/JT;
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD a getSpectatorScope ()Lcom/boehmod/blockfront/yD;
+	METHOD a getShopManager ()Lcom/boehmod/blockfront/yW;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/yl;
+	METHOD a getDeadScope ()Lcom/boehmod/blockfront/ym;
+	METHOD a readCodecData (Lcom/boehmod/blockfront/Bi;)V
+	METHOD a declareWinner (Lcom/boehmod/blockfront/DC;Lcom/boehmod/blockfront/Db;)V
+	METHOD a endRound_2 (Lcom/boehmod/blockfront/DC;Lcom/boehmod/blockfront/yt;)V
+	METHOD a getPlayersWithRole (Lcom/boehmod/blockfront/Da;Ljava/util/Set;)Ljava/util/Set;
+	METHOD a updateStageManager (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+	METHOD a getPlayerRole (Ljava/util/UUID;)Lcom/boehmod/blockfront/Da;
+		ARG 1 player
+	METHOD a setRoleStat (Ljava/util/UUID;Lcom/boehmod/blockfront/Da;)V
 		ARG 1 player
 		ARG 2 role
-	METHOD method_3520 activateRandomat (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+	METHOD a canSeeRole (Ljava/util/UUID;Lcom/boehmod/blockfront/Da;ZLjava/util/UUID;Lcom/boehmod/blockfront/Da;)Z
+	METHOD a onUseConsumable (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/EL;Lnet/minecraft/world/item/ItemStack;)V
+	METHOD a pickJoinTeam (Lnet/minecraft/server/level/ServerPlayer;)Lcom/boehmod/blockfront/ys;
+	METHOD a shouldShareStatsWith (Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)Z
+	METHOD a activateRandomat (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
 		ARG 1 player
 		ARG 2 level
 		ARG 3 players
-	METHOD method_3522 assignRoles (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+	METHOD a finishRandomatEvents (Lnet/minecraft/world/level/Level;Ljava/util/Set;)V
+	METHOD a canUseConsumable (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/EL;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD b createBonusStage ()Lcom/boehmod/blockfront/DB;
+	METHOD b tickPreRoundTimer (Lcom/boehmod/blockfront/DC;Lcom/boehmod/blockfront/yt;)V
+	METHOD b writeExtraGameData (Lio/netty/buffer/ByteBuf;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD b getMaximumPlayerSounds (Lnet/minecraft/server/level/ServerPlayer;)I
+	METHOD c onPreRoundPlayerJoin (Lcom/boehmod/blockfront/DC;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD c getShopItems (Ljava/util/UUID;)Ljava/util/List;
+	METHOD c assignRoles (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
 		ARG 1 level
 		ARG 2 players
-	METHOD method_3526 spawnRandomDrops (Lnet/minecraft/server/level/ServerLevel;)V
-	METHOD method_3528 isPlayerInnocent (Ljava/util/UUID;)Z
-		ARG 1 palyer
-	METHOD method_3529 isPlayerTraitor (Ljava/util/UUID;)Z
-		ARG 1 player
-	METHOD method_3530 isPlayerDetective (Ljava/util/UUID;)Z
-		ARG 1 player
+	METHOD d getPointsStat ()Lcom/boehmod/blockfront/DP;
+	METHOD d method_2658 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD d getTeamNameOf (Ljava/util/UUID;)Ljava/lang/String;
+	METHOD d specificReset (Lnet/minecraft/world/level/Level;)V
+	METHOD dF getBotViewDistanceScale ()F
+	METHOD dp getSoundboardCooldown ()I
+	METHOD du getPreRoundSeconds ()I
+	METHOD dv getRoundSeconds ()I
+	METHOD dw getPostRoundSeconds ()I
+	METHOD e getStoreTip ()Lnet/minecraft/network/chat/MutableComponent;
+	METHOD e method_2663 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD f onPreRoundStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD f method_2668 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD f readAll (Lio/netty/buffer/ByteBuf;)V
+	METHOD fp allowLateJoin ()Z
+	METHOD gL isMatchOver ()Z
+	METHOD gN isRoundEnded ()Z
+	METHOD gX continuesAfterMatchOver ()Z
+	METHOD h onRoundStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD hd isStageTimed ()Z
+	METHOD i tickRound (Lcom/boehmod/blockfront/DC;)V
+	METHOD i method_3523 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD i readExtraGameData (Lio/netty/buffer/ByteBuf;)V
+	METHOD k readAll_2 (Lio/netty/buffer/ByteBuf;)V
+	METHOD kR revealAllRoles ()V
+	METHOD kS resetRoles ()V
+	METHOD l getErrorTypes ()Ljava/util/Set;
+	METHOD p getErrorMessages (Ljava/util/List;)V
+	METHOD x identifyNearbyBodies (Lnet/minecraft/server/level/ServerPlayer;)V

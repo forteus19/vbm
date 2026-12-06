@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_858 com/boehmod/blockfront/game/impl/ttt/randomat/FartRandomatEvent
+CLASS com/boehmod/blockfront/CZ com/boehmod/blockfront/game/impl/ttt/randomat/FartRandomatEvent
+	FIELD KK ticksRemaining I
+	FIELD lc triggered Z
+	METHOD L getDescriptionKey ()Ljava/lang/String;
+	METHOD a update (Lcom/boehmod/blockfront/CO;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/level/Level;Ljava/util/Set;)V
+	METHOD a activate (Lcom/boehmod/blockfront/CO;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/level/Level;Ljava/util/Set;)V
+	METHOD a finish (Lcom/boehmod/blockfront/CO;Lnet/minecraft/world/level/Level;Ljava/util/Set;)V

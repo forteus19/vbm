@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/oj com/boehmod/blockfront/client/sound/OggAudioData
+	FIELD a format Ljavax/sound/sampled/AudioFormat;
+	FIELD xb sampleCount I
+	FIELD y samples [F
+	METHOD G getWp ()I
+	METHOD a getFormat ()Ljavax/sound/sampled/AudioFormat;
+	METHOD a load (Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/oj;
+	METHOD a toSoundBuffer ([FII)Lcom/mojang/blaze3d/audio/SoundBuffer;
+	METHOD aV getChannels ()I
+	METHOD aW getSampleRate ()I
+	METHOD f getQ ()[F

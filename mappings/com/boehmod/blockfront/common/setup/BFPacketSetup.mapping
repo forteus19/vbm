@@ -1,3 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_665 com/boehmod/blockfront/common/setup/BFPacketSetup
-	METHOD method_2568 register (Lnet/neoforged/neoforge/network/event/RegisterPayloadHandlersEvent;)V
+CLASS com/boehmod/blockfront/xW com/boehmod/blockfront/common/setup/BFPacketSetup
+	FIELD Eb MAX_DUMP_BYTES I
+	METHOD a registerConfigurationTasks (Lnet/neoforged/neoforge/network/event/RegisterConfigurationTasksEvent;)V
+	METHOD a registerPayloads (Lnet/neoforged/neoforge/network/event/RegisterPayloadHandlersEvent;)V
 		ARG 0 event
+	METHOD a registerPayload (Lnet/neoforged/neoforge/network/registration/PayloadRegistrar;Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;Lnet/minecraft/network/codec/StreamCodec;)V
+	CLASS 1 1
+		METHOD a decode (Lnet/minecraft/network/RegistryFriendlyByteBuf;)Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;
+		METHOD a encode (Lnet/minecraft/network/RegistryFriendlyByteBuf;Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;)V

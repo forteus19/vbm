@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_378 com/boehmod/blockfront/client/render/nameplate/BFPlayerNameplateRenderer
+CLASS com/boehmod/blockfront/mA com/boehmod/blockfront/client/render/nameplate/BFPlayerNameplateRenderer
+	METHOD a drawNameplate (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/Vec2;IIIFFFFF)V
+	METHOD a render (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/Vec2;IIIFFFFF)V
+	METHOD a getCalloutClassType (Lcom/boehmod/blockfront/yk;Ljava/util/UUID;)Lcom/boehmod/blockfront/Di;
+	METHOD a getNameplateComponent (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;)Lnet/minecraft/network/chat/Component;
+	METHOD a buildNameComponent (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/yk;)Lnet/minecraft/network/chat/Component;
+	METHOD a getClassType (Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/Di;
+	METHOD a getTeamName (Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;)Ljava/lang/String;
+	METHOD a getPlayerClassType (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/Di;
+	METHOD a getPlayerTeamName (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/yk;)Ljava/lang/String;
+	METHOD a shouldRenderNameTag (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/ys;)Z
+	METHOD a shouldRenderNameplate (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/ys;)Z
+	METHOD a shouldRenderNameTag (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/ys;)Z
+	METHOD d isLowHealth (Lnet/minecraft/world/entity/player/Player;)Z

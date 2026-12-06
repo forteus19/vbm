@@ -1,5 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_582 com/boehmod/blockfront/util/math/HorizontalShapeRotator
-	FIELD field_2464 DIRECTION_MAP Ljava/util/Map;
+CLASS com/boehmod/blockfront/uY com/boehmod/blockfront/util/math/HorizontalShapeRotator
+	FIELD an DIRECTION_MAP Ljava/util/Map;
+	METHOD a getByDirection (Lnet/minecraft/core/Direction;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+		ARG 1 direction
 	METHOD <init> (FFFFFF)V
 		ARG 1 x1
 		ARG 2 y1
@@ -7,5 +9,3 @@ CLASS com/boehmod/blockfront/unnamed/BF_582 com/boehmod/blockfront/util/math/Hor
 		ARG 4 x2
 		ARG 5 y2
 		ARG 6 z2
-	METHOD method_2084 getByDirection (Lnet/minecraft/core/Direction;)Lnet/minecraft/world/phys/shapes/VoxelShape;
-		ARG 1 direction

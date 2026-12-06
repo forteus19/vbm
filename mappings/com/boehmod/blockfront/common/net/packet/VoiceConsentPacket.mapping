@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/ID com/boehmod/blockfront/common/net/packet/VoiceConsentPacket
+	FIELD bq TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bu STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/ID;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V

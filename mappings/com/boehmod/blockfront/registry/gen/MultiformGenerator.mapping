@@ -1,36 +1,37 @@
-CLASS com/boehmod/blockfront/unnamed/BF_519 com/boehmod/blockfront/registry/gen/MultiformGenerator
-	FIELD field_2191 INSTANCES Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_2192 block Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2193 slab Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2194 stair Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2195 wall Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_6421 EXCLUDE_LIST Ljava/util/List;
-	FIELD field_6422 baseId Ljava/lang/String;
-	FIELD field_6423 doDatagen Z
-	FIELD field_6424 mirrorVariance Z
-	METHOD <init> (Ljava/lang/String;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)V
-		ARG 1 id
-		ARG 2 properties
-	METHOD <init> (Ljava/lang/String;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;ZZ)V
-		ARG 1 baseId
-		ARG 2 blockProperties
-		ARG 3 doDatagen
-		ARG 4 mirrorVariance
-	METHOD method_1828 provideBlock (Lcom/boehmod/blockfront/unnamed/BF_592;)V
+CLASS com/boehmod/blockfront/uI com/boehmod/blockfront/registry/gen/MultiformGenerator
+	FIELD P INSTANCES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD cj EXCLUDE_LIST Ljava/util/List;
+	FIELD dh baseId Ljava/lang/String;
+	FIELD hA mirrorVariance Z
+	FIELD hz doDatagen Z
+	FIELD m block Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD n slab Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD o stair Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD p wall Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a provideBlock (Lcom/boehmod/blockfront/vu;)V
 		ARG 1 provider
-	METHOD method_1829 provideItem (Lcom/boehmod/blockfront/unnamed/BF_594;)V
-		ARG 1 provider
-	METHOD method_5543 getConfiguredModel (Lcom/boehmod/blockfront/unnamed/BF_592;Ljava/lang/String;ZI)Lnet/neoforged/neoforge/client/model/generators/ConfiguredModel;
+	METHOD a getConfiguredModel (Lcom/boehmod/blockfront/vu;Ljava/lang/String;ZI)Lnet/neoforged/neoforge/client/model/generators/ConfiguredModel;
 		ARG 1 provider
 		ARG 2 name
 		ARG 3 mirrored
 		ARG 4 rotationY
-	METHOD method_5544 provideLanguage (Lcom/boehmod/blockfront/unnamed/BF_595;)V
+	METHOD a provideItem (Lcom/boehmod/blockfront/vw;)V
 		ARG 1 provider
-	METHOD method_5545 create (Ljava/lang/String;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;Z)Lcom/boehmod/blockfront/unnamed/BF_519;
+	METHOD a provideLanguage (Lcom/boehmod/blockfront/vx;)V
+		ARG 1 provider
+	METHOD a create (Ljava/lang/String;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;Z)Lcom/boehmod/blockfront/uI;
 		ARG 0 id
 		ARG 1 blockProperties
 		ARG 2 mirrorVariance
-	METHOD method_5550 (Ljava/lang/String;)Ljava/lang/String;
+	METHOD a method_5549 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+	METHOD a method_5548 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/SlabBlock;
+	METHOD a method_5547 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/StairBlock;
+	METHOD a method_5546 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/WallBlock;
+	METHOD ag createBaseDisplayName ()Ljava/lang/String;
+	METHOD m method_5550 (Ljava/lang/String;)Ljava/lang/String;
 		ARG 0 word
-	METHOD method_5551 createBaseDisplayName ()Ljava/lang/String;
+	METHOD <init> (Ljava/lang/String;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)V
+		ARG 1 baseId
+		ARG 2 blockProperties
+		ARG 3 doDatagen
+		ARG 4 mirrorVariance

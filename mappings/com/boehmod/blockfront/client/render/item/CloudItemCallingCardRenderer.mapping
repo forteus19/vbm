@@ -1,1 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_483 com/boehmod/blockfront/client/render/item/CloudItemCallingCardRenderer
+CLASS com/boehmod/blockfront/rX com/boehmod/blockfront/client/render/item/CloudItemCallingCardRenderer
+	FIELD We cardWidth F
+	FIELD Wf cardHeight F
+	FIELD d cardManagersBuffered Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+	FIELD e cardManagersDirect Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+	FIELD f cardManagersFixed Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+	METHOD a draw (Lcom/boehmod/bflib/cloud/common/item/CloudItem;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;IIIIF)V
+	METHOD a drawFixedSize (Lcom/boehmod/bflib/cloud/common/item/CloudItem;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIF)V
+	METHOD a drawBuffered (Lcom/boehmod/bflib/cloud/common/item/CloudItem;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIFFF)V
+	METHOD a createCardManager (Lcom/boehmod/blockfront/rX$a;)Lcom/boehmod/blockfront/pD;
+	METHOD a buildDirectCardManager (Lcom/boehmod/blockfront/rX$a;J)Lcom/boehmod/blockfront/pD;
+	METHOD a drawCardManager (Lnet/minecraft/client/gui/GuiGraphics;Lcom/boehmod/blockfront/pD;FFFF)V
+	METHOD b buildBufferedCardManager (Lcom/boehmod/blockfront/rX$a;J)Lcom/boehmod/blockfront/pD;
+	METHOD c buildFixedCardManager (Lcom/boehmod/blockfront/rX$a;J)Lcom/boehmod/blockfront/pD;
+	METHOD dF hasItemPreview ()Z
+	CLASS a CardVisuals
+		FIELD a display Lcom/boehmod/bflib/cloud/common/item/types/CloudItemCardDisplay;
+		FIELD a effect Lcom/boehmod/bflib/cloud/common/item/types/CloudItemCardEffect;
+		METHOD a getDisplay ()Lcom/boehmod/bflib/cloud/common/item/types/CloudItemCardDisplay;
+		METHOD a getEffect ()Lcom/boehmod/bflib/cloud/common/item/types/CloudItemCardEffect;
+		METHOD a resolve (Lcom/boehmod/bflib/cloud/common/item/CloudItem;)Lcom/boehmod/blockfront/rX$a;
+		METHOD m getCacheKey ()J

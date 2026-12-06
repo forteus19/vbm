@@ -1,1 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1114 com/boehmod/blockfront/client/ac/check/PackagesCheck
+CLASS com/boehmod/blockfront/C com/boehmod/blockfront/client/ac/check/PackagesCheck
+	FIELD a CLASSLOADERS [Ljava/lang/ClassLoader;
+	FIELD ab recheckDelay I
+	FIELD af field_6266 I
+	FIELD ag field_9562 I
+	FIELD j ALLOWED_PACKAGES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD k PACKAGE_OWNERSHIPS Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD l SYSTEM_LOADER_PACKAGES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a getDiscreteness ()Lcom/boehmod/blockfront/u$b;
+	METHOD a getClassLoaders ()[Ljava/lang/ClassLoader;
+	METHOD a findOwner (Ljava/lang/String;)Ljava/lang/ClassLoader;
+	METHOD a isAllowedOnSystemLoader (Ljava/lang/String;Ljava/lang/ClassLoader;)Z
+	METHOD a isInPackage (Ljava/lang/String;Ljava/lang/String;)Z
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD b isAllowedPackage (Ljava/lang/String;)Z
+	METHOD i getId ()I
+	CLASS a PackageOwnership
+		FIELD a owner Ljava/lang/ClassLoader;
+		FIELD t prefix Ljava/lang/String;
+		METHOD a getOwner ()Ljava/lang/ClassLoader;
+		METHOD h getPrefix ()Ljava/lang/String;

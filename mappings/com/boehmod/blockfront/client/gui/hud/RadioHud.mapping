@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/fa com/boehmod/blockfront/client/gui/hud/RadioHud
+	FIELD A holdProgress F
+	FIELD P actionLabel Lcom/boehmod/blockfront/qb;
+	FIELD aq cooldownText Ljava/lang/String;
+	FIELD b currentAction Lcom/boehmod/blockfront/Bq;
+	FIELD bC ready Z
+	FIELD iW SCALE_FACTOR F
+	FIELD iX OPACITY_FACTOR F
+	FIELD iY ICON_SCALE_FACTOR F
+	FIELD iZ LABEL_SLIDE_DISTANCE F
+	FIELD kA BACKGROUND_WIDTH I
+	FIELD kB BACKGROUND_HEIGHT I
+	FIELD kC ICON_SIZE I
+	FIELD kD field_11629 I
+	FIELD kE TICKS_PER_SECOND I
+	FIELD o background Lcom/boehmod/blockfront/pT;
+	FIELD p icon Lcom/boehmod/blockfront/pT;
+	METHOD G lambda$iconScale ()D
+	METHOD H lambda$labelSlide ()D
+	METHOD I lambda$zeroTranslate ()D
+	METHOD J lambda$bgScale ()D
+	METHOD a update (Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/ys;)V
+	METHOD d update (F)V

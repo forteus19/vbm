@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/AN com/boehmod/blockfront/map/effect/IBotViewDistance
+	METHOD dF getBotViewDistanceScale ()F

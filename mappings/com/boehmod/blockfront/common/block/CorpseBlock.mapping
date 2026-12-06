@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/tq com/boehmod/blockfront/common/block/CorpseBlock
+	FIELD d SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;
+	FIELD e CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD f ROTATION Lnet/minecraft/world/level/block/state/properties/IntegerProperty;
+	CLASS a ScreenOpener
+		METHOD a openEditScreen (Lcom/boehmod/blockfront/uS;)V

@@ -1,0 +1,155 @@
+CLASS com/boehmod/blockfront/Jl com/boehmod/blockfront/game/impl/scene/event/SceneEvent
+	FIELD bw CODEC Lcom/mojang/serialization/Codec;
+	FIELD ce EVENT_CODECS Ljava/util/Map;
+	METHOD a getBlockPos (Lcom/boehmod/blockfront/Jl;)Lcom/mojang/serialization/DataResult;
+	METHOD c lambda$decodeType (Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
+	METHOD cw getTypeId ()Ljava/lang/String;
+	METHOD gO getTick ()I
+	METHOD z getOrigin (Ljava/lang/String;)Ljava/lang/String;
+	CLASS a BlockHit
+		FIELD bt hitVec Lnet/minecraft/world/phys/Vec3;
+		FIELD bx CODEC Lcom/mojang/serialization/Codec;
+		FIELD g direction Lnet/minecraft/core/Direction;
+		FIELD s blockPos Lnet/minecraft/core/BlockPos;
+		METHOD U getHitVec ()Lnet/minecraft/world/phys/Vec3;
+		METHOD a getBlockPos ()Lnet/minecraft/core/BlockPos;
+		METHOD b getDirection ()Lnet/minecraft/core/Direction;
+	CLASS b CameraEnd
+		FIELD Ro tick I
+		FIELD ai CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+	CLASS c CameraStart
+		FIELD Rp tick I
+		FIELD aj CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+	CLASS d Death
+		FIELD Rq tick I
+		FIELD ak CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD bu velocity Lnet/minecraft/world/phys/Vec3;
+		FIELD bv hitPos Lnet/minecraft/world/phys/Vec3;
+		FIELD nS headshot Z
+		FIELD nT burned Z
+		FIELD nU dismembered Z
+		FIELD nV explosion Z
+		METHOD D getVelocity ()Lnet/minecraft/world/phys/Vec3;
+		METHOD ak getHitPos ()Lnet/minecraft/world/phys/Vec3;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+		METHOD iP isBurned ()Z
+		METHOD iQ isDismembered ()Z
+		METHOD iR isExplosion ()Z
+		METHOD jJ isHeadshot ()Z
+	CLASS e Dof
+		FIELD Rr tick I
+		FIELD afc focus F
+		FIELD afd range F
+		FIELD afe strength F
+		FIELD al CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD aI getRange ()F
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD fy getFocus ()F
+		METHOD fz getStrength ()F
+		METHOD gO getTick ()I
+	CLASS f DryFire
+		FIELD Rs tick I
+		FIELD am CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+	CLASS g Flinch
+		FIELD Rt tick I
+		FIELD an CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD bw sourcePos Lnet/minecraft/world/phys/Vec3;
+		METHOD al sourcePos ()Lnet/minecraft/world/phys/Vec3;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+	CLASS h Grenade
+		FIELD J origin Ljava/util/Optional;
+		FIELD Ru tick I
+		FIELD Rv item I
+		FIELD Rw cookTicks I
+		FIELD aff force F
+		FIELD afg yaw F
+		FIELD afh pitch F
+		FIELD ao CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD E getOrigin ()Ljava/util/Optional;
+		METHOD ae getYaw ()F
+		METHOD cc getPitch ()F
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD fq getForce ()F
+		METHOD gO getTick ()I
+		METHOD hh getItem ()I
+		METHOD hi getCookTicks ()I
+	CLASS i Hurt
+		FIELD Rx tick I
+		FIELD ap CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD bx hitPos Lnet/minecraft/world/phys/Vec3;
+		FIELD h direction Lnet/minecraft/core/Direction;
+		FIELD nW headshot Z
+		FIELD nX explosion Z
+		METHOD ak hitPos ()Lnet/minecraft/world/phys/Vec3;
+		METHOD b direction ()Lnet/minecraft/core/Direction;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+		METHOD iR explosion ()Z
+		METHOD jJ headshot ()Z
+	CLASS j ItemSwitch
+		FIELD Ry tick I
+		FIELD Rz item I
+		FIELD aq CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+		METHOD hh item ()I
+	CLASS k ItemUse
+		FIELD RA tick I
+		FIELD ar CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+	CLASS l Melee
+		FIELD RB tick I
+		FIELD as CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+	CLASS m Look
+		FIELD afi yaw F
+		FIELD afj pitch F
+		FIELD by CODEC Lcom/mojang/serialization/Codec;
+		FIELD by origin Lnet/minecraft/world/phys/Vec3;
+		METHOD ae getYaw ()F
+		METHOD cc getPitch ()F
+		METHOD y getOrigin ()Lnet/minecraft/world/phys/Vec3;
+	CLASS n Reload
+		FIELD RC tick I
+		FIELD at CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+	CLASS o Shot
+		FIELD K projectile Ljava/util/Optional;
+		FIELD au CODEC Lcom/mojang/serialization/MapCodec;
+		FIELD fA tracers Ljava/util/List;
+		FIELD fB blockHits Ljava/util/List;
+		FIELD nY lastRound Z
+		METHOD F projectile ()Ljava/util/Optional;
+		METHOD cP tracers ()Ljava/util/List;
+		METHOD cc blockHits ()Ljava/util/List;
+		METHOD cv lastRound ()Z
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+		METHOD hh item ()I
+	CLASS p Talk
+		FIELD av CODEC Lcom/mojang/serialization/MapCodec;
+		METHOD cw getTypeId ()Ljava/lang/String;
+		METHOD gO getTick ()I
+		METHOD hj getDuration ()I
+	CLASS q Trail
+		FIELD afk thickness F
+		FIELD afl speed F
+		FIELD bA target Lnet/minecraft/world/phys/Vec3;
+		FIELD bz CODEC Lcom/mojang/serialization/Codec;
+		FIELD bz origin Lnet/minecraft/world/phys/Vec3;
+		METHOD Z target ()Lnet/minecraft/world/phys/Vec3;
+		METHOD eA thickness ()F
+		METHOD eB speed ()F
+		METHOD s color ()I
+		METHOD y origin ()Lnet/minecraft/world/phys/Vec3;

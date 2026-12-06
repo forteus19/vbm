@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/Gc$1 com/boehmod/blockfront/game/impl/camp/CampMissionRuntime$State2$1
+	METHOD aA onPolygonRemoved (Ljava/lang/String;)V
+	METHOD az onPolylineRemoved (Ljava/lang/String;)V

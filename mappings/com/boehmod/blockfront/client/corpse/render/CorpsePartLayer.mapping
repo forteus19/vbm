@@ -1,5 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_5 com/boehmod/blockfront/client/corpse/render/CorpsePartLayer
-	METHOD method_49 of (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/client/model/geom/ModelPart;Lcom/boehmod/blockfront/unnamed/BF_1128;)Lcom/boehmod/blockfront/unnamed/BF_5;
+CLASS com/boehmod/blockfront/aa com/boehmod/blockfront/client/corpse/render/CorpsePartLayer
+	FIELD a layerType Lcom/boehmod/blockfront/V;
+	FIELD a scale Lorg/joml/Vector3fc;
+	FIELD a cubes [Lnet/minecraft/client/model/geom/ModelPart$Cube;
+	FIELD l texture Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getLayerType ()Lcom/boehmod/blockfront/V;
+	METHOD a getScale ()Lorg/joml/Vector3fc;
+	METHOD a getCubes ()[Lnet/minecraft/client/model/geom/ModelPart$Cube;
+	METHOD a of (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/client/model/geom/ModelPart;Lcom/boehmod/blockfront/V;)Lcom/boehmod/blockfront/aa;
 		ARG 0 texture
 		ARG 1 modelPart
 		ARG 2 layerType
+	METHOD f texture ()Lnet/minecraft/resources/ResourceLocation;

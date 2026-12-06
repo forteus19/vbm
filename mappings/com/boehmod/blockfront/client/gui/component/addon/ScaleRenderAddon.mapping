@@ -1,11 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1962 com/boehmod/blockfront/client/gui/component/addon/ScaleRenderAddon
-	FIELD field_14433 centerNormalX F
-	FIELD field_14434 centerNormalY F
-	FIELD field_14435 scaleSupplier Ljava/util/function/DoubleSupplier;
-	METHOD <init> (F)V
-		ARG 1 scale
-	METHOD <init> (Ljava/util/function/DoubleSupplier;)V
-		ARG 1 scaleSupplier
-	METHOD method_12033 centerAt (FF)Lcom/boehmod/blockfront/unnamed/BF_1962;
+CLASS com/boehmod/blockfront/qu com/boehmod/blockfront/client/gui/component/addon/ScaleRenderAddon
+	FIELD Ta centerNormalX F
+	FIELD Tb centerNormalY F
+	FIELD g scaleSupplier Ljava/util/function/DoubleSupplier;
+	METHOD a centerAt (FF)Lcom/boehmod/blockfront/qu;
 		ARG 1 normalX
 		ARG 2 normalY
+	METHOD b postScissor (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+	METHOD d method_12034 (F)D
+	METHOD d preDraw (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+	METHOD <init> (F)V
+		ARG 1 scaleSupplier

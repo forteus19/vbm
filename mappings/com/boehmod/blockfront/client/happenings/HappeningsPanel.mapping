@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/he com/boehmod/blockfront/client/happenings/HappeningsPanel
+	FIELD ai ACTIVE_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD aj INACTIVE_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD c soundHelper Lcom/boehmod/blockfront/nU;
+	FIELD cX EVENTS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD il HAPPENINGS_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD im HAPPENINGS_ENDING_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD in HAPPENINGS_STARTING_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD Q getEventNames ()Ljava/util/List;
+	METHOD R buildTooltip ()Ljava/util/List;
+	METHOD a formatTimeUntil (Ljava/lang/String;JLnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/Component;
+	METHOD ap updateState ()V

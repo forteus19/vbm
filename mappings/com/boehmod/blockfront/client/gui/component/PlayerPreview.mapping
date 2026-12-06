@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/jv com/boehmod/blockfront/client/gui/component/PlayerPreview
+	FIELD Kj mousePitchScale F
+	FIELD Kk mousePitchOffset F
+	FIELD Kl mouseYawScale F
+	FIELD Km bodyYaw F
+	FIELD a skinTextures Lcom/boehmod/blockfront/dW;
+	FIELD bM scale F
+	FIELD c profile Lcom/mojang/authlib/GameProfile;
+	FIELD c pitchSupplier Ljava/util/function/DoubleSupplier;
+	FIELD d bodyYawSupplier Ljava/util/function/DoubleSupplier;
+	FIELD dx followMouse Z
+	FIELD dy alwaysRender Z
+	FIELD o heldItemSupplier Ljava/util/function/Supplier;
+	METHOD a alwaysRender ()Lcom/boehmod/blockfront/jv;
+	METHOD a scale (F)Lcom/boehmod/blockfront/jv;
+	METHOD a mouseRotation (FFF)Lcom/boehmod/blockfront/jv;
+	METHOD a skinTextures (Lcom/boehmod/blockfront/dW;)Lcom/boehmod/blockfront/jv;
+	METHOD a profile (Lcom/mojang/authlib/GameProfile;)Lcom/boehmod/blockfront/jv;
+	METHOD a rotation (Ljava/util/function/DoubleSupplier;Ljava/util/function/DoubleSupplier;)Lcom/boehmod/blockfront/jv;
+	METHOD a heldItem (Ljava/util/function/Supplier;)Lcom/boehmod/blockfront/jv;
+	METHOD b followMouse ()Lcom/boehmod/blockfront/jv;
+	METHOD b bodyYaw (F)Lcom/boehmod/blockfront/jv;
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

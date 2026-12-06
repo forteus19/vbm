@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/lG com/boehmod/blockfront/client/render/light/LightFogUniforms
+	FIELD Mw FOG_ALPHA_SCALE F
+	FIELD bp UNIFORM_INVERSE_MATRIX Ljava/lang/String;
+	FIELD bq UNIFORM_FOG Ljava/lang/String;
+	FIELD d INVERSE_MATRIX Lorg/joml/Matrix4f;
+	FIELD et SHADER_PATH Lnet/minecraft/resources/ResourceLocation;
+	FIELD et recompileScheduled Z
+	METHOD a updateFogUniforms (Lorg/joml/Matrix4fc;Lorg/joml/Matrix4fc;)V
+	METHOD q resetFogUniforms ()V

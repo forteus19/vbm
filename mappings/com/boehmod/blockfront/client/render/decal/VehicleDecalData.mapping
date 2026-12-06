@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/lU com/boehmod/blockfront/client/render/decal/VehicleDecalData
+	FIELD a shape Lcom/boehmod/blockfront/xl;
+	FIELD l positions [F
+	FIELD m uvs [F
+	FIELD n normal [F
+	FIELD vX partIndex I
+	FIELD vY tintColor I
+	FIELD vZ creationTick I
+	METHOD a shape ()Lcom/boehmod/blockfront/xl;
+	METHOD a create (Lcom/boehmod/blockfront/xl;Lcom/boehmod/blockfront/xn;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;FFZII)Lcom/boehmod/blockfront/lU;
+	METHOD a length ([D)D
+	METHOD a scale ([DD)V
+	METHOD aG creationTick ()I
+	METHOD aI partIndex ()I
+	METHOD c positions ()[F
+	METHOD d uvs ()[F
+	METHOD e normal ()[F
+	METHOD s tintColor ()I

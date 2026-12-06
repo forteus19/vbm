@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_256 com/boehmod/blockfront/client/screen/prompt/text/ClanCreatePromptScreen
+CLASS com/boehmod/blockfront/iK com/boehmod/blockfront/client/screen/prompt/text/ClanCreatePromptScreen
+	FIELD nd TITLE Lnet/minecraft/network/chat/Component;
+	FIELD ne MESSAGE Lnet/minecraft/network/chat/Component;
+	METHOD co confirm ()V

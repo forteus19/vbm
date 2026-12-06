@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/kF com/boehmod/blockfront/client/render/particle/InstancedParticle
+	METHOD R getInterpolatedQuadSize (F)F
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD a getSprite (F)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+	METHOD a getPosition (F)Lorg/joml/Vector3dc;
+	METHOD bC isExpired ()Z
+	METHOD c getPackedColor (F)I
+	METHOD d getPackedLight (F)I

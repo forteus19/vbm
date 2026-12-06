@@ -1,13 +1,43 @@
-CLASS com/boehmod/blockfront/unnamed/BF_561 com/boehmod/blockfront/common/entity/BFProjectileEntity
-	FIELD field_2339 owner Lnet/minecraft/world/entity/player/Player;
+CLASS com/boehmod/blockfront/vM com/boehmod/blockfront/common/entity/BFProjectileEntity
+	FIELD WR CHAIN_EXPLOSION_RADIUS F
+	FIELD a DATA_ITEM Lnet/minecraft/network/syncher/EntityDataAccessor;
+	FIELD a shooter Lnet/minecraft/world/entity/LivingEntity;
+	FIELD cL THROW_CLIP_DISTANCE D
+	FIELD cM HIT_PULLBACK D
+	FIELD d owner Lnet/minecraft/world/entity/player/Player;
+	FIELD fA canExplode Z
+	FIELD hZ EXPLODED Z
+	FIELD ia exploded Z
+	METHOD a getExplosionType ()Lcom/boehmod/blockfront/yj;
+	METHOD a getThrower ()Lnet/minecraft/world/entity/LivingEntity;
+	METHOD a awardThrowAchievement (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD a throwFromPlayer (Lnet/minecraft/server/level/ServerPlayer;FLnet/minecraft/world/item/ItemStack;)V
+	METHOD a throwFromEntity (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/phys/Vec3;FFFLnet/minecraft/world/item/ItemStack;)V
+	METHOD a setItem (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/vM;
+	METHOD a explodeClient (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/yj;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a openDoor (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V
+	METHOD a explodeServer (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/yj;Lnet/minecraft/core/BlockPos;)V
+	METHOD a explodeAt (Lnet/minecraft/world/phys/Vec3;F)V
+	METHOD a throwProjectile (Lnet/minecraft/world/phys/Vec3;FFFF)V
+	METHOD a throwFromPosition (Lnet/minecraft/world/phys/Vec3;FFFLnet/minecraft/world/item/ItemStack;)V
+	METHOD b getOwner ()Lnet/minecraft/world/entity/player/Player;
+	METHOD bD getBlastBlockRadius ()I
+	METHOD c setShooter (Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD c setOwner (Lnet/minecraft/world/entity/player/Player;)V
+	METHOD cC getMaxThrowPower ()F
+	METHOD cD getMaxThrowPitch ()F
+	METHOD cE getVehicleDamage ()F
+	METHOD cF getVehicleDamageRadius ()F
+	METHOD cG getExplosionPower ()F
+	METHOD el damagesVehicles ()Z
+	METHOD em shouldChainGrenades ()Z
+	METHOD en getEXPLODED ()Z
+	METHOD i lambda_isGrenade (Lnet/minecraft/world/entity/Entity;)Z
+	METHOD ij disableExplosion ()V
+	METHOD ik explode ()V
+	METHOD il recordLaunch ()V
+	METHOD j lambda_isVehicle (Lnet/minecraft/world/entity/Entity;)Z
 	METHOD addAdditionalSaveData (Lnet/minecraft/nbt/CompoundTag;)V
 		ARG 1 tag
-	METHOD method_1942 getExplosionRadius ()F
-	METHOD method_1947 getOwner ()Lnet/minecraft/world/entity/player/Player;
-	METHOD method_1950 explode (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;F)V
-		ARG 1 owner
-		ARG 2 position
-		ARG 3 radius
-	METHOD method_1957 trigger ()V
 	METHOD readAdditionalSaveData (Lnet/minecraft/nbt/CompoundTag;)V
 		ARG 1 tag

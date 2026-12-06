@@ -1,16 +1,57 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1192 com/boehmod/blockfront/server/ac/bullet/BulletValidationManager
-	FIELD field_6863 potentialCollisionManager Lcom/boehmod/blockfront/unnamed/BF_1198;
-	FIELD field_7092 pendingValidations Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1198;)V
-		ARG 1 potentialCollisionManager
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1198;I)V
-		ARG 1 potentialCollisionManager
-	METHOD method_5996 runChecks (Lcom/boehmod/blockfront/unnamed/BF_1198;)V
-		ARG 0 potentialCollisionManager
-	METHOD method_5998 logSuspiciousShot (Lcom/boehmod/blockfront/unnamed/BF_1564;Lcom/boehmod/bflib/cloud/common/ac/SuspiciousShotReason;Ljava/lang/String;)V
+CLASS com/boehmod/blockfront/Kr com/boehmod/blockfront/server/ac/bullet/BulletValidationManager
+	FIELD Tr tickTolerance I
+	FIELD Tv MIN_SNAP_SAMPLES I
+	FIELD afH SNAP_MAX_ANGLE F
+	FIELD b pendingTickOffsets Lit/unimi/dsi/fastutil/objects/Reference2IntMap;
+	FIELD cq MAX_SHOT_AGE_TICKS J
+	FIELD cr SNAP_LOOKBACK_TICKS J
+	FIELD cs SNAP_SAMPLE_STEP_TICKS J
+	FIELD ct MAX_BACKTRACK_TICKS J
+	FIELD e potentialCollisionManager Lcom/boehmod/blockfront/Jx;
+	FIELD e potentialCollisionManager_2 Lcom/boehmod/blockfront/Kg;
+	FIELD e pendingPellets Lit/unimi/dsi/fastutil/objects/Reference2ObjectMap;
+	FIELD fJ SHOT_CHECKS Ljava/util/List;
+	FIELD fK SEGMENT_CHECKS Ljava/util/List;
+	FIELD gu MAX_POSITION_ERROR D
+	FIELD gv CLIP_ENDPOINT_EPSILON D
+	FIELD gw SNAP_MIN_TARGET_MOVEMENT D
+	FIELD i pendingValidations Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+	METHOD D isEnabled ()Z
+	METHOD H processCachedShots (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD a method_5995 (J)Ljava/util/List;
+	METHOD a undoServerShot (Lcom/boehmod/blockfront/Kg;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;)V
+	METHOD a collectConfirmedHits (Lcom/boehmod/blockfront/Kx;ILcom/boehmod/blockfront/Fs;)Ljava/util/List;
+	METHOD a checkPelletSet_2 (Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kq;
+	METHOD a checkPelletSet (Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kw;
+	METHOD a analyzeAimSnap (Lcom/boehmod/blockfront/Kz;I)V
+	METHOD a method_8989 (Lcom/boehmod/blockfront/Kz;I)Z
+	METHOD a logSuspiciousShot (Lcom/boehmod/blockfront/Kz;Lcom/boehmod/bflib/cloud/common/ac/SuspiciousShotReason;Ljava/lang/String;)V
 		ARG 0 context
 		ARG 1 reason
 		ARG 2 detail
-	METHOD method_8991 runCheckList (Ljava/util/List;Lcom/boehmod/blockfront/unnamed/BF_1564;)Lcom/boehmod/blockfront/unnamed/BF_1563;
+	METHOD a recordRejected (Lcom/boehmod/blockfront/Kz;Ljava/lang/String;)V
+	METHOD a verifyReportedHits (Lcom/boehmod/blockfront/Kz;Ljava/util/List;Ljava/util/List;Z)Z
+	METHOD a analyzeShot (Lcom/boehmod/blockfront/Kz;Lnet/minecraft/world/phys/Vec2;FLjava/util/List;)V
+	METHOD a isOccluded (Lcom/boehmod/blockfront/Kz;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD a runCheckList (Ljava/util/List;Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kw;
 		ARG 0 checkList
 		ARG 1 context
+	METHOD a getPlayers (Lnet/minecraft/server/level/ServerLevel;)Ljava/util/List;
+	METHOD a reconcileEntityHits (Lnet/minecraft/server/level/ServerLevel;Ljava/util/List;Ljava/util/List;Lcom/boehmod/blockfront/Fs;)Ljava/util/List;
+	METHOD a validateShotSegment (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/Kx;)Lcom/boehmod/blockfront/Kq;
+	METHOD a validateShotExtension (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/Kx;ILjava/util/List;)Lcom/boehmod/blockfront/Kq;
+	METHOD a validateShot (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/EX;ZLjava/util/List;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec2;FFJI)Lcom/boehmod/blockfront/Kq;
+	METHOD a extendFutureShot (Lnet/minecraft/server/level/ServerPlayer;IILjava/util/List;)V
+	METHOD a recordChallengeHit (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;ILjava/util/List;)V
+	METHOD b checkSpread (Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kw;
+	METHOD b angleBetween (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)F
+	METHOD c checkFireRate (Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kw;
+	METHOD d checkOldTick (Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kw;
+	METHOD e checkBacktrackLimit (Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kw;
+	METHOD f checkMissingTickData (Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kw;
+	METHOD g checkPosition (Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kw;
+	METHOD h method_9625 (I)Ljava/util/List;
+	METHOD h checkCanShoot (Lcom/boehmod/blockfront/Kz;)Lcom/boehmod/blockfront/Kw;
+	METHOD mh clear ()V
+	METHOD mi processPendingShots ()V
+	METHOD r tick (Lnet/minecraft/server/level/ServerLevel;)V

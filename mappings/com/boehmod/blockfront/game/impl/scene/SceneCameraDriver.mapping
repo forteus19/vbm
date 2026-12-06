@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/nJ com/boehmod/blockfront/game/impl/scene/SceneCameraDriver
+	FIELD a currentTrack Lcom/boehmod/blockfront/Ji;
+	FIELD a targetPose Lcom/boehmod/blockfront/yH;
+	FIELD b cameraEntity Lcom/boehmod/blockfront/wu;
+	FIELD b previousPose Lcom/boehmod/blockfront/yH;
+	FIELD bw segments Ljava/util/List;
+	FIELD eP active Z
+	FIELD eQ savedSmoothCamera Z
+	FIELD eR savedHideGui Z
+	FIELD wV staleStatusTicks I
+	METHOD S tick ()V
+	METHOD a getCurrentTrack ()Lcom/boehmod/blockfront/Ji;
+	METHOD a getInstance ()Lcom/boehmod/blockfront/nJ;
+	METHOD a getCameraEntity ()Lcom/boehmod/blockfront/wu;
+	METHOD b start (Ljava/util/List;I)V
+	METHOD o updateCameraPose (F)V
+	METHOD y getFs ()Z

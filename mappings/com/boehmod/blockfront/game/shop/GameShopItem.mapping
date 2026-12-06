@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1702 com/boehmod/blockfront/game/shop/GameShopItem
+CLASS com/boehmod/blockfront/yP com/boehmod/blockfront/game/shop/GameShopItem
+	FIELD c item Lnet/minecraft/world/item/Item;
+	FIELD xX count I
+	METHOD a setCount (I)Lcom/boehmod/blockfront/yP;
+	METHOD a purchase (Lcom/boehmod/blockfront/AP;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD b createStack ()Lnet/minecraft/world/item/ItemStack;

@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/Q com/boehmod/blockfront/game/impl/camp/CampaignServerHooks
+	FIELD F CAMPAIGN_SAVE_PREFIX Ljava/lang/String;
+	FIELD J CAMPAIGN_NONE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD K CAMPAIGN_CLOSED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD V readySent Z
+	FIELD ao READY_DELAY_TICKS I
+	FIELD ap readyTicks I
+	METHOD a onClientTick (Lcom/boehmod/blockfront/bD;)V
+	METHOD a missionSaveName (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+	METHOD a launchMission (Lnet/minecraft/client/Minecraft;Ljava/lang/String;Ljava/lang/String;Z)Z
+	METHOD a onLoggingOut (Lnet/neoforged/neoforge/client/event/ClientPlayerNetworkEvent$LoggingOut;)V
+	METHOD j lambda_afterWorldOpened (Lnet/minecraft/client/Minecraft;)V

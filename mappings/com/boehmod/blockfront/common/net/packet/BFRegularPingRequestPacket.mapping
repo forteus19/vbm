@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1232 com/boehmod/blockfront/common/net/packet/BFRegularPingRequestPacket
+CLASS com/boehmod/blockfront/Hf com/boehmod/blockfront/common/net/packet/BFRegularPingRequestPacket
+	FIELD Pi pingType I
+	FIELD S TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD V STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD bg position Lnet/minecraft/world/phys/Vec3;
+	METHOD a handle (Lcom/boehmod/blockfront/Hf;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD fs getLO ()I

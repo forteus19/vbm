@@ -1,1 +1,31 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1596 com/boehmod/blockfront/client/ac/check/ModJarsCheck
+CLASS com/boehmod/blockfront/A com/boehmod/blockfront/client/ac/check/ModJarsCheck
+	FIELD a scanResult Lcom/boehmod/blockfront/A$b;
+	FIELD a MINECRAFT Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	FIELD f EMPTY_ALLOWLIST Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD g allowlist Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD E runModScan ()V
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a buildViolationMessage (Lcom/boehmod/blockfront/A$b;Lit/unimi/dsi/fastutil/objects/ObjectList;)Ljava/lang/String;
+	METHOD a findKnownMod (Lit/unimi/dsi/fastutil/objects/ObjectList;Ljava/lang/String;)Lcom/boehmod/blockfront/A$a;
+	METHOD a method_9285 (Lit/unimi/dsi/fastutil/objects/ObjectList;Ljava/nio/file/Path;)V
+	METHOD a hashJar (Ljava/nio/file/Path;)Ljava/lang/String;
+	METHOD a method_9288 (Ljava/nio/file/Path;)Ljava/nio/file/Path;
+	METHOD a method_9289 (Ljava/nio/file/Path;)Z
+	METHOD a method_9290 (Ljava/nio/file/Path;Ljava/nio/file/Path;)Z
+	METHOD a scanMods (Lnet/minecraft/client/Minecraft;)Lcom/boehmod/blockfront/A$b;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD b fetchAllowlist ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD i getId ()I
+	CLASS a KnownMod
+		FIELD b hashes Lit/unimi/dsi/fastutil/objects/ObjectSet;
+		FIELD c modIds Lit/unimi/dsi/fastutil/objects/ObjectSet;
+		METHOD a hashes ()Lit/unimi/dsi/fastutil/objects/ObjectSet;
+		METHOD b getModIds ()Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	CLASS b ModScanResult
+		FIELD b UNSCANNED Lcom/boehmod/blockfront/A$b;
+		FIELD h extraJars Lit/unimi/dsi/fastutil/objects/ObjectList;
+		FIELD i extraMods Lit/unimi/dsi/fastutil/objects/ObjectList;
+		METHOD c getExtraJars ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+		METHOD d getExtraMods ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+		METHOD n isEmpty ()Z

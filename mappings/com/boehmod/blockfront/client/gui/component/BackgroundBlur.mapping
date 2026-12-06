@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/pI com/boehmod/blockfront/client/gui/component/BackgroundBlur
+	FIELD xW DEFAULT_BLUR I
+	FIELD xX blurriness I
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/oi com/boehmod/blockfront/client/sound/SoundInstanceRegistry
+	FIELD k activeSounds Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
+	METHOD a stop (Lnet/minecraft/client/Minecraft;I)V
+	METHOD a play (Lnet/minecraft/client/Minecraft;ILcom/boehmod/blockfront/oQ;)V
+	METHOD a applyDistanceLimit (Lnet/minecraft/client/resources/sounds/SoundInstance;Lcom/mojang/blaze3d/audio/Channel;)V
+	METHOD a lambda$isInactive (Lnet/minecraft/client/sounds/SoundManager;Lnet/minecraft/client/resources/sounds/SoundInstance;)Z

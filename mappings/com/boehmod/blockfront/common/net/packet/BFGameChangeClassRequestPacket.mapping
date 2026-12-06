@@ -1,1 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1019 com/boehmod/blockfront/common/net/packet/BFGameChangeClassRequestPacket
+CLASS com/boehmod/blockfront/Hr com/boehmod/blockfront/common/net/packet/BFGameChangeClassRequestPacket
+	FIELD Pj classIndex I
+	FIELD a classType Lcom/boehmod/blockfront/Hr$a;
+	FIELD ae TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ah STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a classType ()Lcom/boehmod/blockfront/Hr$a;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD gr getClassIndex ()I
+	CLASS a CorpseData
+		FIELD mR burned Z
+		FIELD mS dismembered Z
+		FIELD mT explosion Z
+		FIELD x velocity Lorg/joml/Vector3f;
+		METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+		METHOD e velocity ()Lorg/joml/Vector3f;
+		METHOD iP isBurned ()Z
+		METHOD iQ isDismembered ()Z
+		METHOD iR isExplosion ()Z

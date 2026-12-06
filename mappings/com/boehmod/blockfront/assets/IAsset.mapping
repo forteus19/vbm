@@ -1,5 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_460 com/boehmod/blockfront/assets/IAsset
-	METHOD method_1642 getCommand ()Lcom/boehmod/blockfront/unnamed/BF_462;
-	METHOD method_1644 sendErrorMessages (Lnet/minecraft/commands/CommandSource;)V
+CLASS com/boehmod/blockfront/sR com/boehmod/blockfront/assets/IAsset
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD c sendErrorMessages (Lnet/minecraft/commands/CommandSource;)V
 		ARG 1 source
-	METHOD method_6100 onRemove ()V
+	METHOD ic resetState ()V
+	METHOD id syncExtraGames ()V

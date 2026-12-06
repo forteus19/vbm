@@ -1,26 +1,36 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1379 com/boehmod/blockfront/game/GameNotification
-	FIELD field_8094 time I
-	FIELD field_8097 key Ljava/lang/String;
-	FIELD field_8964 lines Ljava/util/List;
-	FIELD field_9258 position Lnet/minecraft/world/phys/Vec3;
-	FIELD field_9260 pointerColor I
-	FIELD field_9266 compassColor I
-	METHOD <init> (Ljava/util/List;IZLjava/lang/String;)V
-		ARG 1 lines
-		ARG 2 time
-		ARG 4 key
-	METHOD <init> (Lnet/minecraft/network/chat/Component;IZLjava/lang/String;)V
-		ARG 1 message
-		ARG 2 time
-		ARG 4 key
-	METHOD method_7250 resetTime ()V
-	METHOD method_7251 getTime ()I
-	METHOD method_7253 update ()Z
-	METHOD method_8351 getLines ()Ljava/util/List;
-	METHOD method_8704 positioned (Lnet/minecraft/world/phys/Vec3;II)Lcom/boehmod/blockfront/unnamed/BF_1379;
+CLASS com/boehmod/blockfront/yM com/boehmod/blockfront/game/GameNotification
+	FIELD A appearanceProgress F
+	FIELD B prevAppearanceProgress F
+	FIELD Fx field_8099 I
+	FIELD Fy field_8966 I
+	FIELD Fz field_8100 I
+	FIELD ZP field_14513 F
+	FIELD ZQ field_14514 F
+	FIELD ZR field_14515 F
+	FIELD bc lines Ljava/util/List;
+	FIELD cp expired Z
+	FIELD d position Lnet/minecraft/world/phys/Vec3;
+	FIELD dH time I
+	FIELD eo key Ljava/lang/String;
+	FIELD gd pointerColor I
+	FIELD tw compassColor I
+	METHOD N getHeight ()I
+	METHOD V update ()Z
+	METHOD a setMessage (Lnet/minecraft/network/chat/Component;I)V
+	METHOD a positioned (Lnet/minecraft/world/phys/Vec3;II)Lcom/boehmod/blockfront/yM;
 		ARG 1 position
 		ARG 2 compassColor
 		ARG 3 pointerColor
-	METHOD method_8705 getCompassColor ()I
-	METHOD method_8706 getPosition ()Lnet/minecraft/world/phys/Vec3;
-	METHOD method_8707 getPointerColor ()I
+	METHOD aQ getLines ()Ljava/util/List;
+	METHOD b getPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD bX isExpired ()Z
+	METHOD c setMessage (Ljava/util/List;I)V
+	METHOD cD getCompassColor ()I
+	METHOD cE getPointerColor ()I
+	METHOD cF getTime ()I
+	METHOD gB resetTime ()V
+	METHOD i getAppearanceProgress (F)F
+	METHOD <init> (Ljava/util/List;IZLjava/lang/String;)V
+		ARG 1 message
+		ARG 2 time
+		ARG 4 key

@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/uX com/boehmod/blockfront/common/block/BlockShadeGenerator
+	FIELD a SHADE_WEIGHTS [[F
+	FIELD cm SHADE_KINDS Ljava/util/List;
+	FIELD h SHAPE_SUFFIXES [Ljava/lang/String;
+	METHOD a pickShadeKind (ILnet/minecraft/util/RandomSource;)I
+	METHOD a isWithinDistance (JLit/unimi/dsi/fastutil/longs/LongList;I)Z
+	METHOD a computeDistances (Lit/unimi/dsi/fastutil/longs/Long2IntMap;Lit/unimi/dsi/fastutil/longs/LongSet;)Lit/unimi/dsi/fastutil/longs/Long2IntMap;
+	METHOD a addClusterSeeds (Lit/unimi/dsi/fastutil/longs/Long2IntMap;Lit/unimi/dsi/fastutil/longs/LongSet;Lnet/minecraft/util/RandomSource;)V
+	METHOD a shadeChance (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/uX$a;JLnet/minecraft/core/BlockPos$MutableBlockPos;)F
+	METHOD a generatePlan (Lnet/minecraft/world/level/Level;Ljava/lang/Iterable;Lcom/boehmod/blockfront/uX$a;Lnet/minecraft/util/RandomSource;)Lcom/boehmod/blockfront/uX$b;
+	METHOD a copyProperty (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/state/properties/Property;)Lnet/minecraft/world/level/block/state/BlockState;
+	METHOD b copyProperties (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/world/level/block/state/BlockState;
+	CLASS a Family
+		FIELD a blocks [[Lnet/minecraft/world/level/block/Block;
+		FIELD dJ name Ljava/lang/String;
+		METHOD a blocks ()[[Lnet/minecraft/world/level/block/Block;
+		METHOD a fromString (Ljava/lang/String;)Lcom/boehmod/blockfront/uX$a;
+		METHOD a indexOf (Lnet/minecraft/world/level/block/Block;)I
+	CLASS b Plan
+		FIELD ab counts [I
+		FIELD g changes Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+		METHOD b changes ()Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+		METHOD b counts ()[I
+		METHOD bB getTotalCount ()I

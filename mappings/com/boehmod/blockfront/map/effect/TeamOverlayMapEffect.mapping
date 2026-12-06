@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/As com/boehmod/blockfront/map/effect/TeamOverlayMapEffect
+	FIELD H TEAM_TYPE_CODEC Lcom/mojang/serialization/Codec;
+	FIELD O CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD c alliesTeam Lcom/boehmod/blockfront/Do;
+	FIELD d axisTeam Lcom/boehmod/blockfront/Do;
+	FIELD gQ TEAMS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a lambda$getAxisTeam (Lcom/boehmod/blockfront/As;)Lcom/boehmod/blockfront/Do;
+	METHOD a lambda$teamToResourceString (Lcom/boehmod/blockfront/Do;)Ljava/lang/String;
+	METHOD a lambda$teamToComponent (Lcom/boehmod/blockfront/Do;)Lnet/minecraft/network/chat/Component;
+	METHOD a parseTeamType (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Do;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD b lambda$getAlliesTeam (Lcom/boehmod/blockfront/As;)Lcom/boehmod/blockfront/Do;
+	METHOD b applyToAsset (Lcom/boehmod/blockfront/Dl;)V
+	METHOD b lambda$teamToResourceString_2 (Lcom/boehmod/blockfront/Do;)Ljava/lang/String;
+	METHOD b lambda$teamToComponent_2 (Lcom/boehmod/blockfront/Do;)Lnet/minecraft/network/chat/Component;
+	METHOD b access$setAxisTeam (Lcom/boehmod/blockfront/Do;)V
+	METHOD ba lambda$alliesTeamOptions ()Ljava/util/List;
+	METHOD bb lambda$axisTeamOptions ()Ljava/util/List;
+	METHOD c access$getAxisTeam ()Lcom/boehmod/blockfront/Do;
+	METHOD c access$setAlliesTeam (Lcom/boehmod/blockfront/Do;)V
+	METHOD d access$getAlliesTeam ()Lcom/boehmod/blockfront/Do;
+	METHOD d codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD jL resetEnabledState ()V

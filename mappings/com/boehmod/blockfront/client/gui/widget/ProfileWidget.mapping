@@ -1,1 +1,26 @@
-CLASS com/boehmod/blockfront/unnamed/BF_129 com/boehmod/blockfront/client/gui/widget/ProfileWidget
+CLASS com/boehmod/blockfront/gY com/boehmod/blockfront/client/gui/widget/ProfileWidget
+	FIELD M expBar Lcom/boehmod/blockfront/pH;
+	FIELD O glowPanel Lcom/boehmod/blockfront/pL;
+	FIELD R glowTexture Lcom/boehmod/blockfront/pT;
+	FIELD S shineTexture Lcom/boehmod/blockfront/pT;
+	FIELD T rankIcon Lcom/boehmod/blockfront/pT;
+	FIELD aI rankTexture Ljava/lang/String;
+	FIELD aK rankLabel Lcom/boehmod/blockfront/qb;
+	FIELD aL prestigeLabel Lcom/boehmod/blockfront/qb;
+	FIELD id POPUP_PRESTIGE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ie VALUE_SEPARATOR Lnet/minecraft/network/chat/Component;
+	FIELD vk WIDTH F
+	FIELD vl HEIGHT F
+	FIELD vm field_13256 F
+	FIELD vn field_13257 F
+	FIELD vo field_13258 F
+	FIELD vp field_13259 F
+	FIELD vq field_13260 F
+	FIELD vr field_13261 F
+	FIELD vs field_13262 F
+	METHOD R buildProfileComponents ()Ljava/util/List;
+	METHOD a isSearching (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/rP;)Z
+	METHOD a shineFrameTick (Lcom/boehmod/blockfront/py;)V
+	METHOD a buildProfileTooltip (Lcom/boehmod/blockfront/rP;)Ljava/util/List;
+	METHOD ap refresh ()V
+	METHOD c onMouseClick (Lcom/boehmod/blockfront/qB;)V

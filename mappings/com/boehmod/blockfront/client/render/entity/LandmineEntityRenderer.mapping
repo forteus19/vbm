@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_367 com/boehmod/blockfront/client/render/entity/LandmineEntityRenderer
+CLASS com/boehmod/blockfront/mo com/boehmod/blockfront/client/render/entity/LandmineEntityRenderer
+	METHOD ad getScale ()F

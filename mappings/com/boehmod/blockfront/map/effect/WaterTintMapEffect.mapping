@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/Aw com/boehmod/blockfront/map/effect/WaterTintMapEffect
+	FIELD S CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD aX color I
+	FIELD gU WATER_COLOR_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a lambda$getColor (Lcom/boehmod/blockfront/Aw;)Ljava/lang/Integer;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD c codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD jL resetEnabledState ()V
+	METHOD r access$setColor (Ljava/lang/Integer;)V
+	METHOD s access$getColor ()Ljava/lang/Integer;

@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/wk com/boehmod/blockfront/common/entity/ai/BotShootGoal
+	FIELD Bt shotIntervalTicks I
+	FIELD CE TARGET_REACQUIRE_INTERVAL I
+	FIELD CF aimSweepTick I
+	FIELD CG burstRemaining I
+	FIELD CH burstPauseRemaining I
+	FIELD CI reloadRemaining I
+	FIELD CJ targetReacquireTicks I
+	FIELD a cachedDamageConfig Lcom/boehmod/blockfront/Fw;
+	FIELD b scaledDamageConfig Lcom/boehmod/blockfront/Fw;
+	FIELD dJ MAX_TARGET_DISTANCE D
+	FIELD e target Lnet/minecraft/world/entity/player/Player;
+	FIELD f bot Lcom/boehmod/blockfront/vV;
+	FIELD iA assertionsDisabled Z
+	METHOD c updateTarget (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD e randomBetween (II)I

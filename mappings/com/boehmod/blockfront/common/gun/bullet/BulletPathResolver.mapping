@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/Fu com/boehmod/blockfront/common/gun/bullet/BulletPathResolver
+	METHOD a resolve (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+	METHOD b resolve_2 (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;

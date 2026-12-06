@@ -1,2 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1134 com/boehmod/blockfront/client/particle/BulletImpactFlashStrongParticle
-	CLASS BF_1135 Provider
+CLASS com/boehmod/blockfront/kl com/boehmod/blockfront/client/particle/BulletImpactFlashStrongParticle
+	METHOD U getGrowthPerTick ()F
+	METHOD d getStartAlpha ()F

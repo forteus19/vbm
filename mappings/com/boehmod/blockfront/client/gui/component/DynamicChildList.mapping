@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/pV com/boehmod/blockfront/client/gui/component/DynamicChildList
+	FIELD Q components Ljava/util/Map;
+	FIELD cd elements Ljava/util/List;
+	FIELD l childFactory Ljava/util/function/Function;
+	FIELD x itemsSupplier Ljava/util/function/Supplier;
+	METHOD a method_11835 (Lcom/boehmod/blockfront/py;)V
+	METHOD b matches (Ljava/util/Collection;)Z
+	METHOD gW refresh ()V

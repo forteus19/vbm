@@ -1,36 +1,41 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1858 com/boehmod/blockfront/client/gui/UiComponentGraphics
-	FIELD field_14011 currentOpacity F
-	FIELD field_14012 deltaTime F
-	FIELD field_14013 guiScale F
-	FIELD field_14015 theme Lcom/boehmod/blockfront/unnamed/BF_1965;
-	FIELD field_14016 scissorModeStack Lit/unimi/dsi/fastutil/booleans/BooleanArrayList;
-	FIELD field_14017 font Lnet/minecraft/client/gui/Font;
-	FIELD field_14018 mouseX D
-	FIELD field_14019 poseStack Lcom/mojang/blaze3d/vertex/PoseStack;
-	FIELD field_14020 mouseY D
-	FIELD field_14021 opacityStack Lit/unimi/dsi/fastutil/floats/FloatArrayList;
-	FIELD field_14022 guiGraphics Lnet/minecraft/client/gui/GuiGraphics;
-	FIELD field_14023 scissorStack Lit/unimi/dsi/fastutil/floats/FloatArrayList;
-	FIELD field_14025 scratchMatrix Lorg/joml/Matrix4f;
-	FIELD field_14027 verticesPending Z
-	FIELD field_14028 scratchVector Lorg/joml/Vector3f;
-	FIELD field_14030 partialTick F
-	METHOD method_11605 getMouseX ()D
-	METHOD method_11606 getMouseY ()D
-	METHOD method_11607 getTheme ()Lcom/boehmod/blockfront/unnamed/BF_1965;
-	METHOD method_11608 getFont ()Lnet/minecraft/client/gui/Font;
-	METHOD method_11609 getGuiGraphics ()Lnet/minecraft/client/gui/GuiGraphics;
-	METHOD method_11610 enableScissor (FFFF)V
+CLASS com/boehmod/blockfront/py com/boehmod/blockfront/client/gui/UiComponentGraphics
+	FIELD Ju partialTick F
+	FIELD QZ currentOpacity F
+	FIELD Rd deltaTime F
+	FIELD Re guiScale F
+	FIELD Rf tintRed F
+	FIELD Rg tintGreen F
+	FIELD Rh tintBlue F
+	FIELD Ri tintAlpha F
+	FIELD a theme Lcom/boehmod/blockfront/qP;
+	FIELD a scissorModeStack Lit/unimi/dsi/fastutil/booleans/BooleanArrayList;
+	FIELD a tintStack Lit/unimi/dsi/fastutil/ints/IntArrayList;
+	FIELD a font Lnet/minecraft/client/gui/Font;
+	FIELD b poseStack Lcom/mojang/blaze3d/vertex/PoseStack;
+	FIELD bX mouseX D
+	FIELD bY mouseY D
+	FIELD bY layers Ljava/util/List;
+	FIELD c opacityStack Lit/unimi/dsi/fastutil/floats/FloatArrayList;
+	FIELD c guiGraphics Lnet/minecraft/client/gui/GuiGraphics;
+	FIELD d scissorStack Lit/unimi/dsi/fastutil/floats/FloatArrayList;
+	FIELD fT isRenderingLayers Z
+	FIELD fU verticesPending Z
+	FIELD h scratchMatrix Lorg/joml/Matrix4f;
+	FIELD s scratchVector Lorg/joml/Vector3f;
+	FIELD tt tintColor I
+	FIELD xN maxScissorDepth I
+	METHOD K pushTint (I)V
+	METHOD L backgroundBlur (I)V
+		ARG 1 radius
+	METHOD a getTheme ()Lcom/boehmod/blockfront/qP;
+	METHOD a getFont ()Lnet/minecraft/client/gui/Font;
+	METHOD a getGuiGraphics ()Lnet/minecraft/client/gui/GuiGraphics;
+	METHOD a isRectVisible (FFFF)Z
 		ARG 1 x
 		ARG 2 y
 		ARG 3 width
 		ARG 4 height
-	METHOD method_11611 isRectVisible (FFFF)Z
-		ARG 1 x
-		ARG 2 y
-		ARG 3 width
-		ARG 4 height
-	METHOD method_11612 triangle (FFFFFFI)V
+	METHOD a triangle (FFFFFFI)V
 		ARG 1 x1
 		ARG 2 y1
 		ARG 3 x2
@@ -38,47 +43,49 @@ CLASS com/boehmod/blockfront/unnamed/BF_1858 com/boehmod/blockfront/client/gui/U
 		ARG 5 x3
 		ARG 6 y3
 		ARG 7 color
-	METHOD method_11613 border (FFFFFI)V
+	METHOD a border (FFFFFI)V
 		ARG 1 x
 		ARG 2 y
 		ARG 3 width
 		ARG 4 height
 		ARG 5 thickness
 		ARG 6 color
-	METHOD method_11614 rectangle (FFFFI)V
+	METHOD a rectangle (FFFFI)V
 		ARG 1 x
 		ARG 2 y
 		ARG 3 width
 		ARG 4 height
 		ARG 5 color
-	METHOD method_11615 quadVerticalGradient (FFFFII)V
+	METHOD a quadVerticalGradient (FFFFII)V
 		ARG 1 x1
 		ARG 2 y1
 		ARG 3 x2
 		ARG 4 y2
 		ARG 5 colorTop
 		ARG 6 colorBottom
-	METHOD method_11616 enableScissor (FFFFZ)V
+	METHOD a enableScissor (FFFFZ)V
 		ARG 1 x
 		ARG 2 y
 		ARG 3 width
 		ARG 4 height
 		ARG 5 bfMode
-	METHOD method_11618 adjustColor (Lcom/boehmod/blockfront/unnamed/BF_1911;)I
+	METHOD a adjustColor (Lcom/boehmod/blockfront/qM;)I
 		ARG 1 color
-	METHOD method_11619 adjustColor (Lcom/boehmod/blockfront/unnamed/BF_1915;)I
+	METHOD a adjustColor (Lcom/boehmod/blockfront/qN;)I
 		ARG 1 target
-	METHOD method_11620 addVertex (Lcom/mojang/blaze3d/vertex/VertexConsumer;Lorg/joml/Matrix4f;FF)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+	METHOD a addVertex (Lcom/mojang/blaze3d/vertex/VertexConsumer;Lorg/joml/Matrix4f;FF)Lcom/mojang/blaze3d/vertex/VertexConsumer;
 		ARG 1 vertexConsumer
 		ARG 2 matrix
 		ARG 3 x
 		ARG 4 y
-	METHOD method_11621 preRender (Lnet/minecraft/client/gui/GuiGraphics;DDF)V
+	METHOD a applyBackgroundBlurWithRadius (Lnet/minecraft/client/Minecraft;FI)V
+	METHOD a preRender (Lnet/minecraft/client/gui/GuiGraphics;DDF)V
 		ARG 1 guiGraphics
 		ARG 2 mouseX
 		ARG 4 mouseY
 		ARG 6 deltaTime
-	METHOD method_11622 texture (Lnet/minecraft/resources/ResourceLocation;FFFFFFFFI)V
+	METHOD a enableGlScissor (Lnet/minecraft/client/gui/GuiGraphics;FFFF)V
+	METHOD a texture (Lnet/minecraft/resources/ResourceLocation;FFFFFFFFI)V
 		ARG 1 texture
 		ARG 2 x
 		ARG 3 y
@@ -89,56 +96,77 @@ CLASS com/boehmod/blockfront/unnamed/BF_1858 com/boehmod/blockfront/client/gui/U
 		ARG 8 u2
 		ARG 9 v2
 		ARG 10 color
-	METHOD method_11623 texture (Lnet/minecraft/resources/ResourceLocation;FFFFI)V
+	METHOD a texture (Lnet/minecraft/resources/ResourceLocation;FFFFI)V
 		ARG 1 texture
 		ARG 2 x
 		ARG 3 y
 		ARG 4 width
 		ARG 5 height
 		ARG 6 color
-	METHOD method_11624 text (Lnet/minecraft/util/FormattedCharSequence;FFFIZ)V
+	METHOD a text (Lnet/minecraft/util/FormattedCharSequence;FFFIZ)V
 		ARG 1 text
 		ARG 2 x
 		ARG 3 y
 		ARG 4 scale
 		ARG 5 color
 		ARG 6 shadow
-	METHOD method_11625 getCurrentOpacity ()F
-	METHOD method_11626 getDeltaTime ()F
-	METHOD method_11627 getPartialTick ()F
-	METHOD method_11628 getPoseStack ()Lcom/mojang/blaze3d/vertex/PoseStack;
-	METHOD method_11629 line (FFFFFI)V
+	METHOD ae snap (F)F
+		ARG 1 position
+	METHOD ax getLayers ()Ljava/util/List;
+	METHOD ay getMouseX ()D
+	METHOD az getMouseY ()D
+	METHOD b getPoseStack ()Lcom/mojang/blaze3d/vertex/PoseStack;
+	METHOD b enableScissor (FFFF)V
+		ARG 1 x
+		ARG 2 y
+		ARG 3 width
+		ARG 4 height
+	METHOD b line (FFFFFI)V
 		ARG 1 x1
 		ARG 2 y1
 		ARG 3 x2
 		ARG 4 y2
 		ARG 5 thickness
 		ARG 6 color
-	METHOD method_11630 verticalGradient (FFFFII)V
+	METHOD b verticalGradient (FFFFII)V
 		ARG 1 x
 		ARG 2 y
 		ARG 3 width
 		ARG 4 height
 		ARG 5 colorTop
 		ARG 6 colorBottom
-	METHOD method_11631 horizontalGradient (FFFFII)V
+	METHOD b disableGlScissor (Lnet/minecraft/client/gui/GuiGraphics;)V
+	METHOD br getCurrentOpacity ()F
+	METHOD bs getDeltaTime ()F
+	METHOD bt getPartialTick ()F
+	METHOD bu getRenderTime ()F
+	METHOD c horizontalGradient (FFFFII)V
 		ARG 1 x
 		ARG 2 y
 		ARG 3 width
 		ARG 4 height
 		ARG 5 colorLeft
 		ARG 6 colorRight
-	METHOD method_11632 finishFrame ()V
-	METHOD method_11633 flushIfPending ()V
-	METHOD method_11634 postRender ()V
-	METHOD method_11635 popOpacity ()V
-	METHOD method_11636 disableScissor ()V
-	METHOD method_11637 backgroundBlur ()V
-	METHOD method_11638 flushAndReset ()V
-	METHOD method_11639 getRenderTime ()F
-	METHOD method_11640 pushOpacity (F)V
+	METHOD c queueLayer (Lcom/boehmod/blockfront/px;)Z
+	METHOD d applyBackgroundBlur (Lnet/minecraft/client/Minecraft;F)V
+	METHOD f applyTint (I)I
+	METHOD gN finishFrame ()V
+	METHOD gO flushIfPending ()V
+	METHOD gP postRender ()V
+	METHOD gQ popOpacity ()V
+	METHOD gR finishFrame_2 ()V
+	METHOD gS disableScissor ()V
+	METHOD gT backgroundBlur ()V
+	METHOD gU flushAndReset ()V
+	METHOD v pushOpacity (F)V
 		ARG 1 opacity
-	METHOD method_11641 backgroundBlur (I)V
-		ARG 1 radius
-	METHOD method_11642 snap (F)F
-		ARG 1 position
+	METHOD y setTint (I)V
+	CLASS a Layer
+		FIELD Rj opacity F
+		FIELD e component Lcom/boehmod/blockfront/px;
+		FIELD i pose Lorg/joml/Matrix4f;
+		FIELD xO tintColor I
+		METHOD a getPose ()Lorg/joml/Matrix4f;
+		METHOD bd getTintColor ()I
+		METHOD bv getOpacity ()F
+		METHOD l getComponent ()Lcom/boehmod/blockfront/px;

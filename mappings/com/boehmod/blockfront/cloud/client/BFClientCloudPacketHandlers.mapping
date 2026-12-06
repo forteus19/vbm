@@ -1,72 +1,110 @@
-CLASS com/boehmod/blockfront/unnamed/BF_497 com/boehmod/blockfront/cloud/client/BFClientCloudPacketHandlers
-	FIELD field_2148 MESSAGE_OKAY Lnet/minecraft/network/chat/Component;
-	FIELD field_2149 DISCORD_BUTTON Lnet/minecraft/network/chat/Component;
-	FIELD field_2150 DISCORD_BUTTON_TIP Lnet/minecraft/network/chat/Component;
-	FIELD field_2151 VERIFY_CHANNEL Lnet/minecraft/network/chat/Component;
-	FIELD field_2152 VERIFY_COMMAND Lnet/minecraft/network/chat/Component;
-	FIELD field_2153 DISCORD_TITLE Lnet/minecraft/network/chat/Component;
-	FIELD field_2154 DISCORD_MESSAGE Lnet/minecraft/network/chat/Component;
-	METHOD method_1785 chatMessageFromCloud (Lcom/boehmod/bflib/cloud/packet/common/PacketChatMessageFromCloud;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+CLASS com/boehmod/blockfront/h com/boehmod/blockfront/cloud/client/BFClientCloudPacketHandlers
+	FIELD a SCREENSHOT_SCALE F
+	FIELD a DATE_FORMATTER Ljava/time/format/DateTimeFormatter;
+	FIELD b MESSAGE_OKAY Lnet/minecraft/network/chat/Component;
+	FIELD c DISCORD_BUTTON Lnet/minecraft/network/chat/Component;
+	FIELD d DISCORD_BUTTON_TIP Lnet/minecraft/network/chat/Component;
+	FIELD e CLOSED_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD f LOGIN_RESTORE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD g CLOSE_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD h VERIFY_CHANNEL Lnet/minecraft/network/chat/Component;
+	FIELD i VERIFY_COMMAND Lnet/minecraft/network/chat/Component;
+	FIELD j DISCORD_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD k DISCORD_MESSAGE Lnet/minecraft/network/chat/Component;
+	FIELD l DISCORD_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD m DISCORD_MESSAGE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD n MESSAGE_OKAY_2 Lnet/minecraft/network/chat/Component;
+	FIELD o CODE_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD p CODE_LINKED_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a notifyInvites (ILcom/boehmod/bflib/cloud/common/invite/StandingInviteKind;Lnet/minecraft/network/chat/Component;Ljava/lang/String;)V
+	METHOD a chatMessageFromCloud (Lcom/boehmod/bflib/cloud/packet/common/PacketChatMessageFromCloud;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1786 clientMessagePopup (Lcom/boehmod/bflib/cloud/packet/common/PacketClientMessagePopup;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a clientMessagePopup (Lcom/boehmod/bflib/cloud/packet/common/PacketClientMessagePopup;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1787 clientSound (Lcom/boehmod/bflib/cloud/packet/common/PacketClientSound;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a clientSound (Lcom/boehmod/bflib/cloud/packet/common/PacketClientSound;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1788 notificationFromCloud (Lcom/boehmod/bflib/cloud/packet/common/PacketNotificationFromCloud;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a dailyReward (Lcom/boehmod/bflib/cloud/packet/common/PacketDailyReward;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1789 triggerNewRank (Lcom/boehmod/bflib/cloud/packet/common/PacketTriggerNewRank;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a notificationFromCloud (Lcom/boehmod/bflib/cloud/packet/common/PacketNotificationFromCloud;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1790 discordLinkResponse (Lcom/boehmod/bflib/cloud/packet/common/discord/PacketDiscordLinkResponse;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a notificationProgress (Lcom/boehmod/bflib/cloud/packet/common/PacketNotificationProgress;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a notificationUpdate (Lcom/boehmod/bflib/cloud/packet/common/PacketNotificationUpdate;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a officialCampaignPacks (Lcom/boehmod/bflib/cloud/packet/common/PacketOfficialCampaignPacks;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a playerSettings (Lcom/boehmod/bflib/cloud/packet/common/PacketPlayerSettings;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a screenshotRequest (Lcom/boehmod/bflib/cloud/packet/common/PacketScreenshotRequest;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1791 inventoryCaseResults (Lcom/boehmod/bflib/cloud/packet/common/inventory/PacketInventoryCaseResults;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a standingInvites (Lcom/boehmod/bflib/cloud/packet/common/PacketStandingInvites;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a triggerNewRank (Lcom/boehmod/bflib/cloud/packet/common/PacketTriggerNewRank;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1792 inventoryItemAdded (Lcom/boehmod/bflib/cloud/packet/common/inventory/PacketInventoryItemAdded;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a triggerNewSkillRank (Lcom/boehmod/bflib/cloud/packet/common/PacketTriggerNewSkillRank;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a discordLinkResponse (Lcom/boehmod/bflib/cloud/packet/common/discord/PacketDiscordLinkResponse;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1793 inventoryItemRemoved (Lcom/boehmod/bflib/cloud/packet/common/inventory/PacketInventoryItemRemoved;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a inventoryCaseResults (Lcom/boehmod/bflib/cloud/packet/common/inventory/PacketInventoryCaseResults;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1794 mmJoinServer (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMJoinServer;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a inventoryItemAdded (Lcom/boehmod/bflib/cloud/packet/common/inventory/PacketInventoryItemAdded;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1795 mmSearchCloudCanceled (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSearchCloudCanceled;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a inventoryItemRemoved (Lcom/boehmod/bflib/cloud/packet/common/inventory/PacketInventoryItemRemoved;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1796 partyJoined (Lcom/boehmod/bflib/cloud/packet/common/party/PacketPartyJoined;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a mmJoinServer (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMJoinServer;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1797 requestedChallenges (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedChallenges;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a mmMatchReady (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMMatchReady;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a mmMatchReadyUpdate (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMMatchReadyUpdate;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a mmReconnectState (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMReconnectState;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a mmSearchCloudCanceled (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSearchCloudCanceled;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1798 requestedClanData (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedClanData;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a mmSearchResumed (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSearchResumed;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a mmSearchWaiting (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSearchWaiting;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a partyJoined (Lcom/boehmod/bflib/cloud/packet/common/party/PacketPartyJoined;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1799 requestedCloudData (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedCloudData;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a patreonLinkResponse (Lcom/boehmod/bflib/cloud/packet/common/patreon/PacketPatreonLinkResponse;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1801 requestedFriends (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedFriends;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a requestedChallenges (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedChallenges;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
-	METHOD method_1802 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/components/Button;)V
+	METHOD a requestedClanData (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedClanData;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection
+	METHOD a requestedCloudData (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedCloudData;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection
+	METHOD a requestedFriends (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedFriends;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection
+	METHOD a requestedRecentMatches (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedRecentMatches;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection
+	METHOD a cloudCounts (Lcom/boehmod/bflib/cloud/packet/common/sync/PacketCloudCounts;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a happenings (Lcom/boehmod/bflib/cloud/packet/common/sync/PacketHappenings;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a playerDataSections (Lcom/boehmod/bflib/cloud/packet/common/sync/PacketPlayerDataSections;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a playerSummarySet (Lcom/boehmod/bflib/cloud/packet/common/sync/PacketPlayerSummarySet;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a accountCloseRefused (Lcom/boehmod/bflib/cloud/packet/primitives/CloudAccountCloseRefusedPacket;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a accountClosed (Lcom/boehmod/bflib/cloud/packet/primitives/CloudAccountClosedPacket;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a loginQueue (Lcom/boehmod/bflib/cloud/packet/primitives/CloudLoginQueuePacket;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a resumeRefused (Lcom/boehmod/bflib/cloud/packet/primitives/CloudResumeRefusedPacket;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a resumeTicket (Lcom/boehmod/bflib/cloud/packet/primitives/CloudResumeTicketPacket;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a supportCode (Lcom/boehmod/bflib/cloud/packet/primitives/CloudSupportCodePacket;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a method_12228 (Lcom/boehmod/blockfront/k;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMReconnectState;)V
+	METHOD a method_12229 (Lcom/boehmod/blockfront/k;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSearchResumed;)V
+	METHOD a method_12230 (Lcom/boehmod/blockfront/k;Lnet/minecraft/client/Minecraft;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMMatchReadyUpdate;)V
+	METHOD a method_12231 (Lcom/boehmod/blockfront/k;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/s;)V
+	METHOD a captureScreenshot (Ljava/util/UUID;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD b method_8174 (Lcom/boehmod/bflib/cloud/packet/common/PacketScreenshotRequest;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD b method_1802 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/components/Button;)V
 		ARG 1 button
-	METHOD method_1804 register ()V
-	METHOD method_5911 patreonLinkResponse (Lcom/boehmod/bflib/cloud/packet/common/patreon/PacketPatreonLinkResponse;Lcom/boehmod/bflib/cloud/connection/Connection;)V
-		ARG 0 packet
-		ARG 1 connection
-	METHOD method_6126 dailyReward (Lcom/boehmod/bflib/cloud/packet/common/PacketDailyReward;Lcom/boehmod/bflib/cloud/connection/Connection;)V
-		ARG 0 packet
-		ARG 1 connection
-	METHOD method_8172 screenshotRequest (Lcom/boehmod/bflib/cloud/packet/common/PacketScreenshotRequest;Lcom/boehmod/bflib/cloud/connection/Connection;)V
-		ARG 0 packet
-		ARG 1 connection
-	METHOD method_8332 requestedRecentMatches (Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedRecentMatches;Lcom/boehmod/bflib/cloud/connection/Connection;)V
-		ARG 0 packet
-		ARG 1 connection
-	METHOD method_9982 notificationUpdate (Lcom/boehmod/bflib/cloud/packet/common/PacketNotificationUpdate;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD d method_1805 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/screens/Screen;Lnet/minecraft/client/gui/components/Button;)V
+	METHOD g register ()V

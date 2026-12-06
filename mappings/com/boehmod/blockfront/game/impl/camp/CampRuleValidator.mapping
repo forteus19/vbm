@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/FY com/boehmod/blockfront/game/impl/camp/CampRuleValidator
+	FIELD fN EPSILON D
+	METHOD a formatPos (Lnet/minecraft/core/BlockPos;)Ljava/lang/String;
+	METHOD a formatSize (Lnet/minecraft/core/Vec3i;)Ljava/lang/String;
+	METHOD a placeVariant (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/FW$c;Lcom/boehmod/blockfront/FW$d;)V
+	METHOD a captureStructure (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/FW$d;)Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate;
+	METHOD a placeStructure (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate;Lnet/minecraft/core/BlockPos;)V
+	METHOD a getMinCorner (Lnet/minecraft/world/phys/AABB;)Lnet/minecraft/core/BlockPos;
+	METHOD a getSize (Lnet/minecraft/world/phys/AABB;)Lnet/minecraft/core/Vec3i;

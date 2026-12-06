@@ -1,1 +1,28 @@
-CLASS com/boehmod/blockfront/unnamed/BF_246 com/boehmod/blockfront/client/screen/armory/ArmorySelectScreen
+CLASS com/boehmod/blockfront/iB com/boehmod/blockfront/client/screen/armory/ArmorySelectScreen
+	FIELD HA field_13289 F
+	FIELD HB field_13290 F
+	FIELD HC field_13291 F
+	FIELD HD field_13284 F
+	FIELD HE field_13285 F
+	FIELD HF field_13286 F
+	FIELD Hy field_13287 F
+	FIELD Hz field_13288 F
+	FIELD aW items Ljava/util/List;
+	FIELD aX itemSlots Ljava/util/List;
+	FIELD l parentScreen Lnet/minecraft/client/gui/screens/Screen;
+	FIELD mt BUTTON_BACK_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mu PROMPT_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mv MESSAGE_SELECT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mw PROMPT_TITLE_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD rp field_1501 I
+	FIELD rq maxSelections I
+	METHOD ad getSelectedCount ()I
+	METHOD dE method_11798_3 ()V
+	METHOD ep confirmSelection ()V
+	METHOD m openCategory (Lcom/boehmod/blockfront/pL;)V
+	CLASS a ItemSlot
+		FIELD a field_1509 Lcom/boehmod/blockfront/iB;
+		FIELD c selectionBorder Lcom/boehmod/blockfront/pQ;
+		FIELD da selected Z
+		FIELD i itemStack Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+		METHOD h method_11303 (Lcom/boehmod/blockfront/qB;)V

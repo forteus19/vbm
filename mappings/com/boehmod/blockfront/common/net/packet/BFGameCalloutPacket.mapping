@@ -1,1 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1014 com/boehmod/blockfront/common/net/packet/BFGameCalloutPacket
+CLASS com/boehmod/blockfront/HP com/boehmod/blockfront/common/net/packet/BFGameCalloutPacket
+	FIELD PL GG_STAGE_VALUE I
+	FIELD aC TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aF STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD c callout Lcom/boehmod/blockfront/yK;
+	FIELD nj forceTeamLabel Z
+	METHOD a handle (Lcom/boehmod/blockfront/HP;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a triggerWarCry (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/Bc;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/common/player/b;Ljava/util/UUID;)V
+	METHOD a getCalloutText (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yK;)Lnet/minecraft/network/chat/Component;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD c getCallout ()Lcom/boehmod/blockfront/yK;
+	METHOD jf getOt ()Z

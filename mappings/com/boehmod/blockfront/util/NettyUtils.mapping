@@ -1,3 +1,0 @@
-CLASS com/boehmod/blockfront/server/net/PacketListenerUtils com/boehmod/blockfront/util/NettyUtils
-	METHOD getServerPlayerFromConnection (Lio/netty/channel/Channel;)Lnet/minecraft/server/level/ServerPlayer;
-		ARG 0 channel

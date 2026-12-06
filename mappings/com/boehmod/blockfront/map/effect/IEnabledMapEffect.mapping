@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/zz com/boehmod/blockfront/map/effect/IEnabledMapEffect
+	METHOD aH setEnabled (Z)V
+	METHOD fT isEnabled ()Z
+	METHOD jM applyDefaultEnabled ()V

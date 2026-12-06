@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/iR com/boehmod/blockfront/client/screen/scene/SceneTimelineRuler
+	FIELD aO dragStartX D
+	FIELD b model Lcom/boehmod/blockfront/iT;
+	FIELD c labelCache Lit/unimi/dsi/fastutil/ints/Int2ObjectOpenHashMap;
+	FIELD do pressed Z
+	FIELD dp dragging Z
+	FIELD th dragStartFrame I
+	METHOD a getTimeLabel (I)Lnet/minecraft/util/FormattedCharSequence;
+	METHOD ba isDragging ()Z
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

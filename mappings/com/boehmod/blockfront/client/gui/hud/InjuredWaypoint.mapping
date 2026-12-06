@@ -1,0 +1,26 @@
+CLASS com/boehmod/blockfront/eR com/boehmod/blockfront/client/gui/hud/InjuredWaypoint
+	FIELD Y injuredPlayers Ljava/util/List;
+	FIELD bt WAYPOINT_PLAYER_INJURED_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bu WAYPOINT_PLAYER_INJURED_CALLOUT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD iA field_11539 F
+	FIELD iB field_11540 F
+	FIELD iC field_11533 F
+	FIELD iD field_11534 F
+	FIELD iE field_11535 F
+	FIELD iF field_11536 F
+	FIELD iG field_11537 F
+	FIELD jP field_11538 I
+	METHOD a updateInjuredPlayers (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD c method_10749 ()Ljava/util/Collection;
+	CLASS a InjuredPlayer
+		FIELD a player Lnet/minecraft/world/entity/player/Player;
+		FIELD bA callout Z
+		FIELD bv texture Lnet/minecraft/resources/ResourceLocation;
+		METHOD a getPlayer ()Lnet/minecraft/world/entity/player/Player;
+		METHOD aa callout ()Z
+		METHOD f texture ()Lnet/minecraft/resources/ResourceLocation;
+	CLASS b InjuredPlayerMarker
+		FIELD a injuredPlayer Lcom/boehmod/blockfront/eR$a;
+		METHOD a method_10754 (Lcom/boehmod/blockfront/eR$a;)Lnet/minecraft/world/phys/Vec3;
+		METHOD aW updateOpacity ()V
+		METHOD c method_11788_2 (Lcom/boehmod/blockfront/py;)V

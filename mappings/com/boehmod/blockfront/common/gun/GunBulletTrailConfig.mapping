@@ -1,2 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1646 com/boehmod/blockfront/common/gun/GunBulletTrailConfig
-	FIELD field_11048 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/FI com/boehmod/blockfront/common/gun/GunBulletTrailConfig
+	FIELD NR pointLifetimeTicks I
+	FIELD NS color I
+	FIELD aR CODEC Lcom/mojang/serialization/Codec;
+	FIELD adG startHalfWidth F
+	FIELD adH endHalfWidth F
+	FIELD mg requiresScope Z
+	METHOD D hasTrail ()Z
+	METHOD a method_10478 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD aR getPointLifetimeTicks ()I
+	METHOD ao getStartHalfWidth ()F
+	METHOD ap getEndHalfWidth ()F
+	METHOD ik isRequiresScope ()Z
+	METHOD s getColor ()I
+	METHOD v shouldShowTrail (Lnet/minecraft/world/entity/Entity;)Z

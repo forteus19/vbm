@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/jr com/boehmod/blockfront/client/gui/component/RunningTextureComponent
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

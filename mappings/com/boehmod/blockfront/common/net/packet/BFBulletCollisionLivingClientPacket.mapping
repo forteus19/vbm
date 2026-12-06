@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1008 com/boehmod/blockfront/common/net/packet/BFBulletCollisionLivingClientPacket
+CLASS com/boehmod/blockfront/HF com/boehmod/blockfront/common/net/packet/BFBulletCollisionLivingClientPacket
+	FIELD Pu entityId I
+	FIELD as TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD av STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD eW entityBulletHit Ljava/util/List;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cw entityBulletHit ()Ljava/util/List;
+	METHOD fs getEntityId ()I

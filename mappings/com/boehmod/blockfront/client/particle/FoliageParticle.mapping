@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/kH com/boehmod/blockfront/client/particle/FoliageParticle
+	FIELD LW VELOCITY_MULTIPLIER F
+	FIELD LY GRAVITY F
+	FIELD LZ FRICTION F
+	FIELD Ma DRAG_FACTOR F
+	FIELD Mb MIN_SPEED F
+	FIELD Mc DRIFT_JITTER F
+	FIELD Md QUAD_SIZE F
+	FIELD aY MIN_HORIZONTAL_SPEED D
+	FIELD uo DEFAULT_FOLIAGE_COLOR I
+	FIELD up LIFETIME_TICKS I
+	FIELD uq LIFETIME_JITTER I
+	CLASS a Provider
+		FIELD m sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

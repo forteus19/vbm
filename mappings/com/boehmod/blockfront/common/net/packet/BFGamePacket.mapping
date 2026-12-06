@@ -1,2 +1,32 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1013 com/boehmod/blockfront/common/net/packet/BFGamePacket
-	METHOD method_4318 freeBuf ()V
+CLASS com/boehmod/blockfront/HO com/boehmod/blockfront/common/net/packet/BFGamePacket
+	FIELD a joinType Lcom/boehmod/blockfront/yv;
+	FIELD aB TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aE STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD aF matchId Ljava/util/UUID;
+	FIELD cb playerStatData Ljava/util/Map;
+	FIELD fa removedPlayers Ljava/util/List;
+	FIELD iQ gameType Ljava/lang/String;
+	FIELD ng hasGame Z
+	FIELD nh firstSync Z
+	FIELD v mapState [B
+	FIELD w coreState [B
+	FIELD x syncState [B
+	FIELD y clientState [B
+	FIELD z statUpdates [B
+	METHOD E getS ()Ljava/util/UUID;
+	METHOD L getBW ()Ljava/util/Map;
+	METHOD a getA_2 ()Lcom/boehmod/blockfront/HO;
+	METHOD a getA ()Lcom/boehmod/blockfront/yv;
+	METHOD a getMapState ()Lio/netty/buffer/ByteBuf;
+	METHOD a readCount (Lnet/minecraft/network/FriendlyByteBuf;)I
+	METHOD a wrapBuffer ([B)Lio/netty/buffer/ByteBuf;
+	METHOD as getGameType ()Ljava/lang/String;
+	METHOD b getCoreState ()Lio/netty/buffer/ByteBuf;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD c getSyncState ()Lio/netty/buffer/ByteBuf;
+	METHOD cz getEN ()Ljava/util/List;
+	METHOD d getClientState ()Lio/netty/buffer/ByteBuf;
+	METHOD e getStatUpdates ()Lio/netty/buffer/ByteBuf;
+	METHOD fF isFirstSync ()Z
+	METHOD je hasGame ()Z
+	METHOD n isEmpty ()Z

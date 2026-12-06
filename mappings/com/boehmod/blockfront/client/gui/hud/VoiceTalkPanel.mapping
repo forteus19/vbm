@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/fj com/boehmod/blockfront/client/gui/hud/VoiceTalkPanel
+	FIELD ji logoPulsePeriod F
+	FIELD kT panelWidth I
+	FIELD kU spacing I
+	FIELD kV entryHeight I
+	FIELD kW logoSize I
+	FIELD kX headInset I
+	FIELD kY headSize I
+	FIELD kZ labelX I
+	FIELD q entriesByUuid Ljava/util/Map;
+	METHOD a updateTalkers (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;)V
+	CLASS a Entry
+		FIELD S label Lcom/boehmod/blockfront/qb;
+		FIELD a channel Lcom/boehmod/blockfront/JO;
+		FIELD l playerId Ljava/util/UUID;
+		METHOD i updateLabel (Lcom/boehmod/blockfront/k;)V

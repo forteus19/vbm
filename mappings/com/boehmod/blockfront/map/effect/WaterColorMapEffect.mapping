@@ -1,2 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1415 com/boehmod/blockfront/map/effect/WaterColorMapEffect
-	FIELD field_8288 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/dj com/boehmod/blockfront/map/effect/WaterColorMapEffect
+	METHOD a onInitEnvironment (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Dm;)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V

@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/Ev com/boehmod/blockfront/client/geo/animatable/QueuedAnimationController
+	FIELD a queuedAnimation Lsoftware/bernie/geckolib/animation/AnimationProcessor$QueuedAnimation;
+	FIELD fv queuedSkipTicks D
+	FIELD fw skipUntilTick D
+	FIELD gV queuedAnimationName Ljava/lang/String;
+	METHOD a skipTo (Ljava/lang/String;D)V
+	METHOD a shouldSuppressKeyFrameEvent (Lsoftware/bernie/geckolib/animation/keyframe/event/data/KeyFrameData;)Z

@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/pg com/boehmod/blockfront/client/sound/IChannelSound
+	METHOD a getChannel ()Lcom/boehmod/blockfront/pj;

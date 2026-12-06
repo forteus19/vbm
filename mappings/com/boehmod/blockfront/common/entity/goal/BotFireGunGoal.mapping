@@ -1,1 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_572 com/boehmod/blockfront/common/entity/goal/BotFireGunGoal
+CLASS com/boehmod/blockfront/we com/boehmod/blockfront/common/entity/goal/BotFireGunGoal
+	FIELD Cl FOLLOW_INTERVAL_TICKS I
+	FIELD Cm NO_TARGET_PAUSE_TICKS I
+	FIELD Cn STRAFE_DECIDE_DELAY_TICKS I
+	FIELD Co NEAR_REACTION_MIN_TICKS I
+	FIELD Cq repositionCooldown I
+	FIELD Cr followTimer I
+	FIELD Cs fireDelayTicks I
+	FIELD Ct pauseTicks I
+	FIELD Xx BOT_DAMAGE_SCALE F
+	FIELD Xy BOLT_ACTION_DELAY_TICKS F
+	FIELD Xz strafeSpeed F
+	FIELD a lastDamageConfig Lcom/boehmod/blockfront/Fw;
+	FIELD b scaledDamageConfig Lcom/boehmod/blockfront/Fw;
+	FIELD d target Lnet/minecraft/world/entity/LivingEntity;
+	FIELD dB FOLLOW_SPEED_MULTIPLIER D
+	FIELD dC maxDistanceSq D
+	FIELD dD minDistanceSq D
+	FIELD ix strafeRight Z
+	FIELD iy retreating Z
+	FIELD iz field_2414 Z
+	METHOD a fireGun (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/EX;)V
+	METHOD iL tickFollowOrder ()V

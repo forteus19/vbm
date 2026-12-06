@@ -1,1 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_543 com/boehmod/blockfront/common/block/PowerLineBlock
+CLASS com/boehmod/blockfront/tM com/boehmod/blockfront/common/block/PowerLineBlock
+	FIELD a SHAPE_BY_INDEX [Lnet/minecraft/world/phys/shapes/VoxelShape;
+	FIELD i CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD m UP_CONNECTION Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	METHOD a onShotClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)V
+	METHOD a spawnSparks (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+	METHOD a spawnSparks (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;II)V
+	METHOD a isPowerLine (Lnet/minecraft/world/level/block/state/BlockState;)Z
+	METHOD b isBarrier (Lnet/minecraft/world/level/block/state/BlockState;)Z
+	METHOD dS showParticle ()Z
+	METHOD dT isSolid ()Z

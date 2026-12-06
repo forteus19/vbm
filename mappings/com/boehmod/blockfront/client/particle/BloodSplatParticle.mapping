@@ -1,2 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_299 com/boehmod/blockfront/client/particle/BloodSplatParticle
-	CLASS BF_300 Provider
+CLASS com/boehmod/blockfront/kj com/boehmod/blockfront/client/particle/BloodSplatParticle
+	METHOD a getImpactEffect ()Lcom/boehmod/blockfront/lR;
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;

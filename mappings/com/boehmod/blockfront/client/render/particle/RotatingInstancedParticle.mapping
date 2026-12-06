@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/kO com/boehmod/blockfront/client/render/particle/RotatingInstancedParticle
+	METHOD a getRotation (F)Lorg/joml/Quaternionf;

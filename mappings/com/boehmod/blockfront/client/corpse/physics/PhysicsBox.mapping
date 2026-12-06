@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/client/corpse/physics/a com/boehmod/blockfront/client/corpse/physics/PhysicsBox
+	FIELD aM handle I
+	METHOD a addBox (Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;)V
+	METHOD p getHandle ()I

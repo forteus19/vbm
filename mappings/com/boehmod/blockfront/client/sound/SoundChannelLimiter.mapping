@@ -1,0 +1,35 @@
+CLASS com/boehmod/blockfront/ph com/boehmod/blockfront/client/sound/SoundChannelLimiter
+	FIELD A frameLoudnessDbByCategory [F
+	FIELD N trackedSounds Ljava/util/Map;
+	FIELD QC duckingBoostDb F
+	FIELD W enabled Z
+	FIELD a LOUDNESS_CATEGORIES [Lcom/boehmod/blockfront/pk;
+	FIELD fF lastCookDropOnDeath Z
+	FIELD fG disabledSinceCheck Z
+	FIELD fH duckingBoostEnabled Z
+	FIELD vp tickCounter I
+	FIELD z loudnessDbByCategory [F
+	METHOD D isEnabled ()Z
+	METHOD W setEnabled (Z)V
+	METHOD X setDuckingBoostEnabled (Z)V
+	METHOD a refreshTimestamp (Lcom/boehmod/blockfront/ph$a;J)Z
+	METHOD a getChannelLoudnessDb (Lcom/boehmod/blockfront/pj;)F
+	METHOD a getMaxOtherLoudnessDb (Lcom/boehmod/blockfront/pk;)F
+	METHOD a computeSoundDb (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/resources/sounds/SoundInstance;Lcom/boehmod/blockfront/pj;Lnet/minecraft/world/phys/Vec3;I)F
+	METHOD a computeLoudnessDb (Lnet/minecraft/client/resources/sounds/SoundInstance;)F
+	METHOD a hasLoudnessChanged (Lnet/minecraft/client/resources/sounds/SoundInstance;)Z
+	METHOD a applyAlGain (Lnet/minecraft/client/resources/sounds/SoundInstance;Lcom/mojang/blaze3d/audio/Channel;)V
+	METHOD ac fromDecibels (F)F
+	METHOD ad toDecibels (F)F
+	METHOD ag reset ()V
+	METHOD b getLoudnessDb (Lnet/minecraft/client/resources/sounds/SoundInstance;)F
+	METHOD b computeAudibleVolume (Lnet/minecraft/client/resources/sounds/SoundInstance;Lnet/minecraft/world/phys/Vec3;)F
+	METHOD b shouldSkipSound (Lnet/minecraft/client/resources/sounds/SoundInstance;Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD c getDamageVolumeMultiplier (Lnet/minecraft/client/resources/sounds/SoundInstance;)F
+	METHOD c trackSound (Lnet/minecraft/client/resources/sounds/SoundInstance;)V
+	METHOD cJ consumeDisabledFlag ()Z
+	METHOD e tick (Ljava/util/Map;)V
+	CLASS a TrackedSound
+		FIELD aj timestamp J
+		FIELD xG startTick I
+		FIELD xH lastTick I

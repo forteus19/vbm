@@ -1,3 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_282 com/boehmod/blockfront/client/render/block/DecorationBlockRenderer
+CLASS com/boehmod/blockfront/mc com/boehmod/blockfront/client/render/block/DecorationBlockRenderer
+	METHOD a shouldAnimate (Lnet/minecraft/world/level/block/entity/BlockEntity;)Z
 	METHOD shouldRender (Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/phys/Vec3;)Z
 		ARG 1 block

@@ -1,0 +1,27 @@
+CLASS com/boehmod/blockfront/T com/boehmod/blockfront/game/impl/camp/CampaignPackManager
+	FIELD G PACK_ID_PREFIX Ljava/lang/String;
+	FIELD a soundEngineHelper Lcom/boehmod/blockfront/nU;
+	FIELD d officialPacks Ljava/util/Map;
+	METHOD a getOfficialPacks ()Ljava/util/Map;
+	METHOD a getPack (Lcom/boehmod/blockfront/Gf;)Lcom/boehmod/bflib/cloud/packet/common/PacketOfficialCampaignPacks$Pack;
+	METHOD a getPackVersion (Lcom/boehmod/blockfront/Gf;)Ljava/lang/String;
+	METHOD a isKnownPack (Lcom/boehmod/blockfront/Gf;)Z
+	METHOD a listInstalledPacks (Lnet/minecraft/client/Minecraft;)Ljava/util/List;
+	METHOD a getSelectedPackIds (Lnet/minecraft/client/Minecraft;)Ljava/util/Set;
+	METHOD a enableResourcePack (Lnet/minecraft/client/Minecraft;Ljava/lang/String;Ljava/lang/String;)Ljava/util/concurrent/CompletableFuture;
+	METHOD b getVersionedPackIds ()Ljava/util/List;
+	METHOD b setOfficialPacks (Ljava/util/Map;)V
+	METHOD d isKnownPackId (Ljava/lang/String;)Z
+	CLASS a PackEntry
+		FIELD W selected Z
+		FIELD a info Lcom/boehmod/blockfront/Gf;
+		FIELD b path Ljava/nio/file/Path;
+		METHOD a getInfo ()Lcom/boehmod/blockfront/Gf;
+		METHOD b getPath ()Ljava/nio/file/Path;
+		METHOD n getModrinthUrl ()Ljava/lang/String;
+		METHOD o getFileName ()Ljava/lang/String;
+		METHOD q isDirectory ()Z
+		METHOD r isKnownPack ()Z
+		METHOD s isOutdated ()Z
+		METHOD t isDownloadable ()Z
+		METHOD u isSelected ()Z

@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/iw com/boehmod/blockfront/client/screen/profile/ProfilePunishmentsScreen
+	FIELD a list Lcom/boehmod/blockfront/hD;
+	FIELD bt emptyLabel Lcom/boehmod/blockfront/qb;
+	FIELD mn PUNISHMENTS_NONE_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD ap refreshPunishments ()V
+	METHOD d setFilter_2 (Lcom/boehmod/blockfront/pK;)V

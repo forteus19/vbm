@@ -1,1 +1,1 @@
-CLASS com/boehmod/blockfront/unnamed/BF_376 com/boehmod/blockfront/client/render/entity/InvisibleEntityRenderer
+CLASS com/boehmod/blockfront/my com/boehmod/blockfront/client/render/entity/InvisibleEntityRenderer

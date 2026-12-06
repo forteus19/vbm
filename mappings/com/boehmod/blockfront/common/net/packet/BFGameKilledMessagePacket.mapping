@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1016 com/boehmod/blockfront/common/net/packet/BFGameKilledMessagePacket
+CLASS com/boehmod/blockfront/HR com/boehmod/blockfront/common/net/packet/BFGameKilledMessagePacket
+	FIELD C itemUsed Lnet/minecraft/world/item/ItemStack;
+	FIELD aE TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aG playerUUID Ljava/util/UUID;
+	FIELD aH STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD aeA userHealth F
+	METHOD fo userHealth ()F
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD l playerUUID ()Ljava/util/UUID;
+	METHOD q itemUsed ()Lnet/minecraft/world/item/ItemStack;

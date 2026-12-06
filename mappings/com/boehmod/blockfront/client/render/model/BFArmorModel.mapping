@@ -1,12 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_224 com/boehmod/blockfront/client/render/model/BFArmorModel
-	FIELD field_1378 leftSleeve Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1379 rightSleeve Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1380 leftPants Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1381 rightPants Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1382 jacket Lnet/minecraft/client/model/geom/ModelPart;
-	METHOD <init> (Lnet/minecraft/client/model/geom/ModelPart;Z)V
-		ARG 1 modelPart
-	METHOD method_1012 createMesh (Lnet/minecraft/client/model/geom/builders/CubeDeformation;ZF)Lnet/minecraft/client/model/geom/builders/MeshDefinition;
+CLASS com/boehmod/blockfront/jO com/boehmod/blockfront/client/render/model/BFArmorModel
+	FIELD dY slim Z
+	FIELD e leftSleeve Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD f rightSleeve Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD g leftPants Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD h rightPants Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD i jacket Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD a setupAnim (Lcom/boehmod/blockfront/vV;FFFFF)V
+	METHOD a createMesh (Lnet/minecraft/client/model/geom/builders/CubeDeformation;ZF)Lnet/minecraft/client/model/geom/builders/MeshDefinition;
 		ARG 0 deformation
 		ARG 1 hasRightArm
 		ARG 2 yOffset
+	METHOD <init> (Lnet/minecraft/client/model/geom/ModelPart;Z)V
+		ARG 1 modelPart

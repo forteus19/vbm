@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/pO com/boehmod/blockfront/client/gui/component/ProgressBar
+	FIELD e progressSupplier Ljava/util/function/DoubleSupplier;
+	FIELD fX fillFromEnd Z
+	FIELD fY vertical Z
+	METHOD J method_11710 ()D
+	METHOD a fillFromEnd ()Lcom/boehmod/blockfront/pO;
+	METHOD a progress (Ljava/util/function/DoubleSupplier;)Lcom/boehmod/blockfront/pO;
+	METHOD b vertical ()Lcom/boehmod/blockfront/pO;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

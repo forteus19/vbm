@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/na com/boehmod/blockfront/client/render/geo/gun/HeatSmokeGunGeoPart
+	FIELD n positionScratch Lorg/joml/Vector3f;
+	METHOD a shouldSkipRendering (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;ZIIIFFF)Z
+	METHOD a renderBoneOverride (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/Ew;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)Z
+	METHOD a renderCustomParts (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/item/ItemStack;Lorg/apache/commons/lang3/mutable/MutableInt;Lcom/boehmod/blockfront/Fv;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/ln;)Z
+	METHOD a renderBoneEffect (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;FFFF)V
+	METHOD a isHandDisplayContext (Lnet/minecraft/world/item/ItemDisplayContext;)Z
+	METHOD b getBoneRenderPosition (Lsoftware/bernie/geckolib/cache/object/GeoBone;Lorg/joml/Vector3f;)V

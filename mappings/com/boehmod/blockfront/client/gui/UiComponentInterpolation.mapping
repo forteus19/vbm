@@ -1,7 +1,34 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1852 com/boehmod/blockfront/client/gui/UiComponentInterpolation
-	FIELD field_13955 target Lcom/boehmod/blockfront/unnamed/BF_1852$BF_1855;
-	FIELD field_13959 component Lcom/boehmod/blockfront/unnamed/BF_1856;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1856;Lcom/boehmod/blockfront/unnamed/BF_1852$BF_1855;Lcom/boehmod/blockfront/unnamed/BF_1865;FFLjava/lang/Runnable;)V
+CLASS com/boehmod/blockfront/pw com/boehmod/blockfront/client/gui/UiComponentInterpolation
+	FIELD QS duration F
+	FIELD QT delay F
+	FIELD QU elapsed F
+	FIELD QV fromOpacity F
+	FIELD QW toOpacity F
+	FIELD a easing Lcom/boehmod/blockfront/pE;
+	FIELD a target Lcom/boehmod/blockfront/pw$c;
+	FIELD a fromLayout Lcom/boehmod/blockfront/qi;
+	FIELD b toLayout Lcom/boehmod/blockfront/qi;
+	FIELD bP fromColor Lcom/boehmod/blockfront/qM;
+	FIELD bQ toColor Lcom/boehmod/blockfront/qM;
+	FIELD c component Lcom/boehmod/blockfront/px;
+	FIELD k onComplete Ljava/lang/Runnable;
+	METHOD a forOpacity (Lcom/boehmod/blockfront/px;FLcom/boehmod/blockfront/pE;FFLjava/lang/Runnable;)Lcom/boehmod/blockfront/pw;
+	METHOD a forColor (Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/pE;FFLjava/lang/Runnable;)Lcom/boehmod/blockfront/pw;
+	METHOD a forLayout (Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/qk;Lcom/boehmod/blockfront/qi;Lcom/boehmod/blockfront/pE;FFLjava/lang/Runnable;)Lcom/boehmod/blockfront/pw;
+	METHOD bg getProgress ()F
+	METHOD c setOnComplete (Ljava/lang/Runnable;)V
+	METHOD cM isLayoutTarget ()Z
+	METHOD cz finish ()V
+	METHOD d tick (F)Z
+	METHOD gG attach ()V
+	METHOD gH runCallback ()V
+	METHOD <init> (Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/pw$c;Lcom/boehmod/blockfront/pE;FFLjava/lang/Runnable;)V
 		ARG 1 component
 		ARG 2 target
-	CLASS BF_1855 Target
+	CLASS a LayoutInterpolation
+		FIELD a field_13963 Lcom/boehmod/blockfront/pw;
+		FIELD fK field_13964 Z
+	CLASS b ColorInterpolation
+		FIELD b field_13965 Lcom/boehmod/blockfront/pw;
+		FIELD fL field_13966 Z
+	CLASS c RectProperty

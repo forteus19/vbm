@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1425 com/boehmod/blockfront/game/DefaultPreGameStage
+CLASS com/boehmod/blockfront/Dw com/boehmod/blockfront/game/DefaultPreGameStage
+	FIELD lk field_8348 Z
+	METHOD d onStageEnd (Lcom/boehmod/blockfront/DC;)V
+	METHOD l onPreGameSecond (Lcom/boehmod/blockfront/DC;)V
+	METHOD m onSecond2 (Lcom/boehmod/blockfront/DC;)V
+	METHOD o onSecond3 (Lcom/boehmod/blockfront/DC;)V

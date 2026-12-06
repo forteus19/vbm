@@ -1,1 +1,27 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1560 com/boehmod/blockfront/common/net/packet/BFShotFiredPacket
+CLASS com/boehmod/blockfront/HI com/boehmod/blockfront/common/net/packet/BFShotFiredPacket
+	FIELD Pw shotId I
+	FIELD Px MAX_ENTITY_HITS I
+	FIELD Py MAX_BLOCK_HITS I
+	FIELD aey itemSpread F
+	FIELD aez shootBackPitch F
+	FIELD av TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ay STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD bS shootTick J
+	FIELD bn position Lnet/minecraft/world/phys/Vec3;
+	FIELD eX pellets Ljava/util/List;
+	FIELD gh HIT_DISTANCE_MARGIN D
+	FIELD gi HIT_BOX_INFLATION D
+	FIELD k direction Lnet/minecraft/world/phys/Vec2;
+	METHOD a handle (Lcom/boehmod/blockfront/HI;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a validatePellets (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;Ljava/util/List;)Ljava/util/List;
+	METHOD a readPellets (Lnet/minecraft/network/FriendlyByteBuf;)Ljava/util/List;
+	METHOD a getTurretConfig (Lnet/minecraft/server/level/ServerPlayer;)Lcom/boehmod/blockfront/xh;
+	METHOD a lambda$hitDistanceSq (Lnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/EU;)D
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cd pellets ()Ljava/util/List;
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD fO getPw ()I
+	METHOD fm getItemSpread ()F
+	METHOD fn getShootBackPitch ()F
+	METHOD i direction ()Lnet/minecraft/world/phys/Vec2;
+	METHOD y shootTick ()J

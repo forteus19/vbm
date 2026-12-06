@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/ma com/boehmod/blockfront/client/render/block/CorpseBlockRenderer
+	FIELD bx UNIFORM_BONE_SUFFIX Ljava/lang/String;
+	FIELD g BODY_BONES [Ljava/lang/String;
+	FIELD wc BODY_RENDER_LAYER I
+	METHOD a lambda_hideUniformBone (ILsoftware/bernie/geckolib/cache/object/GeoBone;)V
+	METHOD a getRenderLayerCount (Lcom/boehmod/blockfront/uS;)I
+	METHOD a getBlockPosLong (Lcom/boehmod/blockfront/uS;)J
+	METHOD a shouldRender (Lcom/boehmod/blockfront/uS;)Z
+	METHOD a getTexture (Lcom/boehmod/blockfront/uS;I)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getRenderPassCount (Lnet/minecraft/world/level/block/entity/BlockEntity;)I
+	METHOD a getPassTextureLocation (Lnet/minecraft/world/level/block/entity/BlockEntity;I)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a applyBoneVisibility (Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;Lcom/boehmod/blockfront/uS;I)V
+	METHOD a configureRenderPass (Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;Lnet/minecraft/world/level/block/entity/BlockEntity;I)V
+	METHOD b lambda_hideBodyBone (ILsoftware/bernie/geckolib/cache/object/GeoBone;)V
+	METHOD e getSkinTexture (Lcom/boehmod/blockfront/uS;)Lnet/minecraft/resources/ResourceLocation;

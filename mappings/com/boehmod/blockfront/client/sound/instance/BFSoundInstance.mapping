@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/oQ com/boehmod/blockfront/client/sound/instance/BFSoundInstance
+	FIELD Qc durationSeconds F
+	METHOD a ofGlobal (Lnet/minecraft/sounds/SoundEvent;I)Lcom/boehmod/blockfront/oQ;
+	METHOD a ofEntity (Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/world/entity/Entity;I)Lcom/boehmod/blockfront/oQ;
+	METHOD aT getMm ()F

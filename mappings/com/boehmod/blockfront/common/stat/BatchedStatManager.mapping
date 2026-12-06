@@ -1,17 +1,28 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1591 com/boehmod/blockfront/common/stat/BatchedStatManager
-	FIELD field_9826 queued Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;
-	FIELD field_9828 sendTimer I
-	METHOD method_9238 update (Lcom/boehmod/blockfront/unnamed/BF_411;)V
+CLASS com/boehmod/blockfront/DQ com/boehmod/blockfront/common/stat/BatchedStatManager
+	FIELD Li SEND_INTERVAL_TICKS I
+	FIELD Lj sendTimer I
+	FIELD k queued Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;
+	FIELD l queued_2 Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;
+	METHOD a update (Lcom/boehmod/blockfront/rF;)V
 		ARG 1 connection
-	METHOD method_9239 enqueue (Ljava/util/UUID;Ljava/lang/String;ILcom/boehmod/bflib/cloud/common/player/PlayerStatExtra;)V
+	METHOD a sendMatching (Lcom/boehmod/blockfront/rF;Ljava/util/function/Predicate;)V
+	METHOD a enqueueMaxValue (Ljava/util/UUID;Ljava/lang/String;I)V
+	METHOD a enqueue (Ljava/util/UUID;Ljava/lang/String;ILcom/boehmod/bflib/cloud/common/player/PlayerStatExtra;)V
 		ARG 1 uuid
 		ARG 2 value
 		ARG 3 amount
 		ARG 4 extra
-	METHOD method_9240 send (Lcom/boehmod/blockfront/unnamed/BF_411;)V
+	METHOD b send (Lcom/boehmod/blockfront/rF;)V
 		ARG 1 connection
-	CLASS BF_1592 Entry
-		METHOD <init> (Ljava/util/UUID;Ljava/lang/String;Lcom/boehmod/bflib/cloud/common/player/PlayerStatExtra;)V
-			ARG 1 uuid
-			ARG 2 value
-			ARG 3 extra
+	CLASS a Entry
+		FIELD af playerId Ljava/util/UUID;
+		FIELD gq statKey Ljava/lang/String;
+		METHOD f statKey ()Ljava/lang/String;
+		METHOD l playerId ()Ljava/util/UUID;
+	CLASS b PendingStat
+		FIELD a extra Lcom/boehmod/bflib/cloud/common/player/PlayerStatExtra;
+		FIELD ag playerUUID Ljava/util/UUID;
+		FIELD gr value Ljava/lang/String;
+		METHOD a getExtra ()Lcom/boehmod/bflib/cloud/common/player/PlayerStatExtra;
+		METHOD f getValue ()Ljava/lang/String;
+		METHOD l playerUUID ()Ljava/util/UUID;

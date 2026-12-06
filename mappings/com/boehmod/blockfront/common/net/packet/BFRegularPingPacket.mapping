@@ -1,1 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1231 com/boehmod/blockfront/common/net/packet/BFRegularPingPacket
+CLASS com/boehmod/blockfront/He com/boehmod/blockfront/common/net/packet/BFRegularPingPacket
+	FIELD Pg targetEntityId I
+	FIELD Ph bombSiteIndex I
+	FIELD R TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD U STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD a targetType Lcom/boehmod/blockfront/Bd;
+	FIELD aw playerUuid Ljava/util/UUID;
+	FIELD ax uuid Ljava/util/UUID;
+	FIELD bf position Lnet/minecraft/world/phys/Vec3;
+	METHOD D getPlayerUuid ()Ljava/util/UUID;
+	METHOD a getTargetType ()Lcom/boehmod/blockfront/Bd;
+	METHOD a read (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/He;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD fs getLM ()I
+	METHOD gq getLN ()I
+	METHOD h getUuid ()Ljava/util/UUID;

@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/S com/boehmod/blockfront/game/impl/camp/CampaignUpdateDownloader
+	FIELD L UPDATE_FAILED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD M INSTALL_FAILED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD a activeDownloadProgress Lit/unimi/dsi/fastutil/objects/Object2LongMap;
+	FIELD b trustedDownloadHosts Ljava/util/Set;
+	FIELD k maxPackSizeBytes J
+	METHOD a getDownloadProgress (Ljava/lang/String;J)F
+	METHOD a updateDownloadProgress (Ljava/lang/String;J)V
+	METHOD a onDownloadVerified (Ljava/lang/String;Lnet/minecraft/network/chat/Component;Lit/unimi/dsi/fastutil/booleans/BooleanConsumer;Ljava/nio/file/Path;)V
+	METHOD a finishPackDownload (Ljava/lang/String;Lnet/minecraft/network/chat/Component;Lit/unimi/dsi/fastutil/booleans/BooleanConsumer;Z)V
+	METHOD a isTrustedUrl (Ljava/net/URI;)Z
+	METHOD a downloadPackFile (Ljava/nio/file/Path;Ljava/lang/String;Lcom/boehmod/bflib/cloud/packet/common/PacketOfficialCampaignPacks$Pack;)Z
+	METHOD a updatePack (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/T$a;Lit/unimi/dsi/fastutil/booleans/BooleanConsumer;)V
+	METHOD a runPackDownload (Lnet/minecraft/client/Minecraft;Ljava/lang/String;Lcom/boehmod/bflib/cloud/packet/common/PacketOfficialCampaignPacks$Pack;Ljava/lang/String;Lnet/minecraft/network/chat/Component;Lit/unimi/dsi/fastutil/booleans/BooleanConsumer;Ljava/nio/file/Path;)V
+	METHOD a installPack (Lnet/minecraft/client/Minecraft;Ljava/lang/String;Lit/unimi/dsi/fastutil/booleans/BooleanConsumer;)V
+	METHOD a startPackDownload (Lnet/minecraft/client/Minecraft;Ljava/lang/String;Ljava/nio/file/Path;Lnet/minecraft/network/chat/Component;Lit/unimi/dsi/fastutil/booleans/BooleanConsumer;)V
+	METHOD a onPackDownloaded (ZLnet/minecraft/client/Minecraft;Lcom/boehmod/bflib/cloud/packet/common/PacketOfficialCampaignPacks$Pack;Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/Component;Lit/unimi/dsi/fastutil/booleans/BooleanConsumer;Ljava/nio/file/Path;)V
+	METHOD b deleteReplacedPack (Ljava/nio/file/Path;)Z
+	METHOD c isDownloading (Ljava/lang/String;)Z

@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/zV com/boehmod/blockfront/map/effect/MistOverlayMapEffect
+	FIELD Gn yPos I
+	FIELD Go radius I
+	FIELD gq MIST_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD r codec Lcom/mojang/serialization/MapCodec;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a lambda_codecGetYPos (Lcom/boehmod/blockfront/zV;)Ljava/lang/Integer;
+	METHOD a lambda_codecCreate (Ljava/lang/Integer;Ljava/lang/Integer;)Lcom/boehmod/blockfront/zV;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD b lambda_codecGetRadius (Lcom/boehmod/blockfront/zV;)Ljava/lang/Integer;
+	METHOD d lambda_makeCodec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD i lambda_setYPos (Ljava/lang/Integer;)V
+	METHOD j lambda_getYPos ()Ljava/lang/Integer;
+	METHOD j lambda_setRadius (Ljava/lang/Integer;)V
+	METHOD jL resetEnabledState ()V
+	METHOD k lambda_getRadius ()Ljava/lang/Integer;

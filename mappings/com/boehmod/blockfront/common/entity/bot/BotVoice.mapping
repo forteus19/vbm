@@ -1,15 +1,31 @@
-CLASS com/boehmod/blockfront/unnamed/BF_923 com/boehmod/blockfront/common/entity/bot/BotVoice
-	FIELD field_3671 goSound Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_3672 grenadeSound Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_3673 hurtSound Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_3674 reloadingSound Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_3677 spottedSound Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_3678 tauntSound Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_3679 introSound Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_7513 RESOURCE_LOCATION_MAP Ljava/util/Map;
-	FIELD field_7514 INSTANCES Ljava/util/List;
-	FIELD field_7515 key Ljava/lang/String;
-	FIELD field_7516 resourceLocation Lnet/minecraft/resources/ResourceLocation;
+CLASS com/boehmod/blockfront/Dg com/boehmod/blockfront/common/entity/bot/BotVoice
+	FIELD aQ RESOURCE_LOCATION_MAP Ljava/util/Map;
+	FIELD dY INSTANCES Ljava/util/List;
+	FIELD fY key Ljava/lang/String;
+	FIELD hh resourceLocation Lnet/minecraft/resources/ResourceLocation;
+	FIELD hi goSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hj grenadeSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hk hurtSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hl reloadingSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hm spottedSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hn tauntSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD ho introSound Lnet/minecraft/resources/ResourceLocation;
+	METHOD X getResourceLocation ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getByKey (Ljava/lang/String;)Lcom/boehmod/blockfront/Dg;
+		ARG 0 key
+	METHOD a getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Dg;
+		ARG 0 location
+	METHOD a getSound (Lnet/minecraft/resources/ResourceLocation;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+		ARG 0 resourceLocation
+	METHOD b getGoSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD bT getInstances ()Ljava/util/List;
+	METHOD c getGrenadeSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD d getHurtSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD e getReloadingSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD f getSpottedSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD g getTauntSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD gz clearInstances ()V
+	METHOD h getIntroSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
 	METHOD <init> (Ljava/lang/String;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;)V
 		ARG 1 key
 		ARG 2 goSound
@@ -19,19 +35,3 @@ CLASS com/boehmod/blockfront/unnamed/BF_923 com/boehmod/blockfront/common/entity
 		ARG 6 spottedSound
 		ARG 7 tauntSound
 		ARG 8 introSound
-	METHOD method_3817 getGoSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_3818 getGrenadeSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_3819 getHurtSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_3820 getReloadingSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_3821 getSpottedSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_3822 getTauntSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_3823 getIntroSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD method_6638 getResourceLocation ()Lnet/minecraft/resources/ResourceLocation;
-	METHOD method_6639 getByKey (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_923;
-		ARG 0 key
-	METHOD method_6640 getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_923;
-		ARG 0 location
-	METHOD method_6641 getSound (Lnet/minecraft/resources/ResourceLocation;)Lnet/neoforged/neoforge/registries/DeferredHolder;
-		ARG 0 resourceLocation
-	METHOD method_6642 getInstances ()Ljava/util/List;
-	METHOD method_6643 clearInstances ()V

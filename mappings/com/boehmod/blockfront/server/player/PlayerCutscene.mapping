@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/KL com/boehmod/blockfront/server/player/PlayerCutscene
+	FIELD Vr remainingTicks I
+	FIELD Vs TAIL_TICKS I
+	FIELD a savedGameMode Lnet/minecraft/world/level/GameType;
+	FIELD ar waypoints Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD hV spectatorOnly Z
+	FIELD oW active Z
+	FIELD v savedPose Lcom/boehmod/blockfront/yH;
+	METHOD a advanceWaypoint (Lcom/boehmod/blockfront/yH;)Z
+	METHOD a beginCutscene (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/common/player/c;)V
+	METHOD a tickWaypoints (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/yH;)Z
+	METHOD a setSavedGameMode (Lnet/minecraft/world/level/GameType;)V
+	METHOD b startSpectating (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/common/player/c;)V
+	METHOD c start (Lcom/boehmod/blockfront/vB;)V
+	METHOD c endCutscene (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/common/player/c;)V
+	METHOD d tick (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/common/player/c;)V
+	METHOD g setSavedPose (Lcom/boehmod/blockfront/yH;)V
+	METHOD kp isActive ()Z
+	METHOD kq isRunning ()Z
+	METHOD my reset ()V

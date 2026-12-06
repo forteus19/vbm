@@ -1,14 +1,21 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1254 com/boehmod/blockfront/common/data/ClassTypeLoader
-	FIELD field_7364 data Ljava/util/Map;
-	FIELD field_7966 DIRECTORY Ljava/lang/String;
+CLASS com/boehmod/blockfront/sN com/boehmod/blockfront/common/data/ClassTypeLoader
+	FIELD aj data Ljava/util/Map;
+	FIELD cU DIRECTORY Ljava/lang/String;
+	METHOD F bootstrap ()V
+	METHOD a getCodec ()Lcom/mojang/serialization/Codec;
+	METHOD a method_7099 (Lcom/boehmod/blockfront/Bg;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createKey (Lcom/boehmod/blockfront/Bg;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_7122 (Ljava/lang/Object;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a parsePlayerRank (Ljava/lang/String;)Lcom/boehmod/bflib/cloud/common/player/PlayerRank;
+		ARG 0 rankKey
+	METHOD a method_6237 (Ljava/util/Map$Entry;)I
+		ARG 0 entry
+	METHOD a apply (Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
+	METHOD g populate (Ljava/util/Map;)V
+		ARG 0 data
+	METHOD j getData ()Ljava/util/Map;
+	METHOD k getDirectory ()Ljava/lang/String;
 	METHOD apply (Ljava/lang/Object;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
 		ARG 1 data
 		ARG 2 resourceManager
 		ARG 3 profiler
-	METHOD method_6236 parsePlayerRank (Ljava/lang/String;)Lcom/boehmod/bflib/cloud/common/player/PlayerRank;
-		ARG 0 rankKey
-	METHOD method_6237 (Ljava/util/Map$Entry;)I
-		ARG 0 entry
-	METHOD method_6244 populate (Ljava/util/Map;)V
-		ARG 0 data
-	METHOD method_6246 getData ()Ljava/util/Map;

@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_132 com/boehmod/blockfront/client/gui/widget/DailyChallengesWidget
+CLASS com/boehmod/blockfront/gX com/boehmod/blockfront/client/gui/widget/DailyChallengesWidget
+	FIELD af INACTIVE_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD b soundHelper Lcom/boehmod/blockfront/nU;
+	FIELD cR CHALLENGES_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ib DAILYCHALLENGE_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ic DAILYCHALLENGE_DESCRIPTION_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD Q getChallengeKeys ()Ljava/util/List;
+	METHOD R buildTooltip ()Ljava/util/List;
+	METHOD a isConnected (Lcom/boehmod/blockfront/k;)Z
+	METHOD ap updateState ()V

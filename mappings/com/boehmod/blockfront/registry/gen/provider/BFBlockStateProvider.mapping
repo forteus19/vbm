@@ -1,4 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_592 com/boehmod/blockfront/registry/gen/provider/BFBlockStateProvider
+CLASS com/boehmod/blockfront/vu com/boehmod/blockfront/registry/gen/provider/BFBlockStateProvider
 	METHOD <init> (Lnet/minecraft/data/PackOutput;Lnet/neoforged/neoforge/common/data/ExistingFileHelper;)V
 		ARG 1 packOutput
 		ARG 2 existingFileHelper

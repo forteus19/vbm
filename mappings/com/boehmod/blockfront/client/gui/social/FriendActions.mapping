@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/dI com/boehmod/blockfront/client/gui/social/FriendActions
+	FIELD bA TEXT_PROFILE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bB FRIEND_ADD_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bC ADD_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bD SPECTATE_PLAYER_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bE PLAYER_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bF BLOCKED_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bG TEXT_REPORT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bH REPORT_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bI VOICE_MUTE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bJ MUTE_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bK TEXT_PROFILE_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD bL UNMUTE_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD be VOICE_UNMUTE_LABEL Z
+	FIELD i friendUuid Ljava/util/UUID;
+	METHOD aB openReport ()V
+	METHOD aC sendFriendRequest ()V
+	METHOD aD spectatePlayer ()V
+	METHOD aE toggleVoiceMuted ()V
+	METHOD at openProfile ()V
+	METHOD b getCloudData ()Lcom/boehmod/blockfront/rP;

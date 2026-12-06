@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/JX com/boehmod/blockfront/game/impl/camp/CampaignServerState
+	FIELD kH SERVER_PROPERTIES_FILE Ljava/lang/String;
+	FIELD kI DEFAULT_LEVEL_NAME Ljava/lang/String;
+	METHOD a prepareLevelFromConfig (Lcom/boehmod/blockfront/FX;)V
+	METHOD b loadPackServerAssets (Lcom/boehmod/blockfront/Ge;)V
+	METHOD cx getLevelName ()Ljava/lang/String;

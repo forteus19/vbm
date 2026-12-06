@@ -1,7 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_470 com/boehmod/blockfront/cloud/PlayerCloudInventory
-	METHOD method_1672 isItemEquipped (Lcom/boehmod/bflib/cloud/common/CloudRegistry;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;)Z
+CLASS com/boehmod/blockfront/rJ com/boehmod/blockfront/cloud/PlayerCloudInventory
+	FIELD b newItemsQueue Ljava/util/Queue;
+	METHOD a pollNewItem ()Ljava/util/Optional;
+	METHOD a isItemEquipped (Lcom/boehmod/bflib/cloud/common/CloudRegistry;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;)Z
 		ARG 1 registry
 		ARG 2 itemStack
-	METHOD method_1676 deleteItem (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;)V
+	METHOD a getEquippedStackByItem (Lcom/boehmod/bflib/cloud/common/CloudRegistry;Lcom/boehmod/bflib/cloud/common/item/CloudResourceLocation;)Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	METHOD a getEquippedStack (Lcom/boehmod/bflib/cloud/common/item/CloudItemType;)Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	METHOD a getEquippedStackBySlot (Lcom/boehmod/bflib/cloud/common/item/CloudItemType;Ljava/lang/String;)Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	METHOD a deleteItem (Lcom/boehmod/blockfront/sw;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;)V
 		ARG 1 manager
 		ARG 2 itemStack
+	METHOD aC getNewItems ()Ljava/util/List;
+	METHOD dA hasNewItems ()Z
+	METHOD hD clearNewItems ()V
+	METHOD hE publishInventoryUpdate ()V
+	METHOD n setNewItems (Ljava/util/List;)V

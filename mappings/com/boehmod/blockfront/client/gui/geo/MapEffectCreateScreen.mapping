@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/gm com/boehmod/blockfront/client/gui/geo/MapEffectCreateScreen
+	FIELD a editorMode Lcom/boehmod/blockfront/gm$a;
+	FIELD aH templateId Ljava/lang/String;
+	FIELD ci COPY_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD fU MAP_EFFECT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD fV MAP_EFFECT_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD fW BUTTON_CREATE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD fX TO_TEMPLATE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD fY COPY_UUID_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD oS field_12256 F
+	FIELD oT field_12257 F
+	FIELD oU field_12258 F
+	METHOD V getExtraHeight ()I
+	METHOD a getTitleForMode (Lcom/boehmod/blockfront/gm$a;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD at shouldRestoreOriginal ()Z
+	METHOD au shouldRestoreOriginal2 ()Z
+	METHOD ck applyChanges ()V
+	METHOD cm copyEffectIdToClipboard ()V
+	METHOD cn close2 ()V
+	METHOD k addPanelContent (Lcom/boehmod/blockfront/pL;)V
+	METHOD o getConfirmLabel ()Lnet/minecraft/network/chat/Component;
+	CLASS 1 1
+		METHOD co confirm ()V
+	CLASS a EditorMode

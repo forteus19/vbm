@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/wh com/boehmod/blockfront/common/entity/ai/BotMeleeGoal
+	FIELD Br repathCooldown I
+	FIELD CC REPATH_INTERVAL I
+	FIELD d bot Lcom/boehmod/blockfront/vV;
+	FIELD dG MELEE_SPEED D
+	FIELD dH CLOSE_DISTANCE_SQR D
+	FIELD dI MAX_Y_DIFFERENCE D
+	METHOD eM canMelee ()Z

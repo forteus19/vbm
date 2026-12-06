@@ -1,9 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_68 com/boehmod/blockfront/client/event/BFRenderFrameSubscriber
-	FIELD field_332 RENDERERS Ljava/util/List;
-	FIELD field_333 ALLIES_ICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_335 AXIS_ICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_337 NEUTRAL_ICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	METHOD method_418 (Lit/unimi/dsi/fastutil/objects/ObjectArrayList;)V
+CLASS com/boehmod/blockfront/bf com/boehmod/blockfront/client/event/BFRenderFrameSubscriber
+	FIELD a frameGuiGraphics Lnet/minecraft/client/gui/GuiGraphics;
+	FIELD q RENDERERS Ljava/util/List;
+	FIELD q ALLIES_ICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD r AXIS_ICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_418 (Lit/unimi/dsi/fastutil/objects/ObjectArrayList;)V
 		ARG 0 list
-	METHOD method_419 onRenderFrame (Lnet/neoforged/neoforge/client/event/RenderFrameEvent$Post;)V
+	METHOD a onRenderFramePre (Lnet/neoforged/neoforge/client/event/RenderFrameEvent$Pre;)V
+	METHOD b onRenderFramePost (Lnet/neoforged/neoforge/client/event/RenderFrameEvent$Post;)V
 		ARG 0 event

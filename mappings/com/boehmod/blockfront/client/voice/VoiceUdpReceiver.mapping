@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/rD com/boehmod/blockfront/client/voice/VoiceUdpReceiver
+	FIELD a channel Ljava/nio/channels/DatagramChannel;
+	FIELD aN lastHandshakeAttempt J
+	FIELD aO lastKeepaliveTime J
+	FIELD b session Lcom/boehmod/blockfront/rr;
+	FIELD d receiveThread Ljava/lang/Thread;
+	FIELD gL udpEstablished Z
+	FIELD i frameConsumer Ljava/util/function/Consumer;
+	FIELD zW handshakeAttempts I
+	METHOD a sendPacket (B[B)V
+	METHOD a sendFrame (ILcom/boehmod/blockfront/JO;[BI)V
+	METHOD a handlePacket ([BI)V
+	METHOD dx isDirect ()Z
+	METHOD dy getGx ()Z
+	METHOD dz isHandshakeFailed ()Z
+	METHOD hA receiveLoop ()V
+	METHOD l tickKeepalive (J)V

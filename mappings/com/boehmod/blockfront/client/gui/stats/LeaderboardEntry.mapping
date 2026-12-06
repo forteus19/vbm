@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/ig com/boehmod/blockfront/client/gui/stats/LeaderboardEntry
+	FIELD bc HIGHLIGHT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD bd DEFAULT_RANK_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD be LABEL_BACKGROUND Lcom/boehmod/blockfront/qM;
+	FIELD bi nameLabel Lcom/boehmod/blockfront/qb;
+	FIELD dA TROPHY_GOLD_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD dB TROPHY_SILVER_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD dC TROPHY_BRONZE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD i titleSupplier Ljava/util/function/Supplier;
+	FIELD kz title Lnet/minecraft/network/chat/Component;
+	METHOD a createLabelBackground (Lcom/boehmod/blockfront/qb;F)Lcom/boehmod/blockfront/pG;
+	METHOD dP refreshTitle ()V
+	METHOD dQ updateLabel ()V

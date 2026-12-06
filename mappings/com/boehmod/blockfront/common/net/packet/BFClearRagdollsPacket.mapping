@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_966 com/boehmod/blockfront/common/net/packet/BFClearRagdollsPacket
+CLASS com/boehmod/blockfront/Gu com/boehmod/blockfront/common/net/packet/BFClearRagdollsPacket
+	FIELD i TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD l STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD mL clearAll Z
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD iG getNP ()Z

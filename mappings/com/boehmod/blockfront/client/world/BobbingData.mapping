@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_274 com/boehmod/blockfront/client/world/BobbingData
+CLASS com/boehmod/blockfront/JJ com/boehmod/blockfront/client/world/BobbingData
+	FIELD an xWaves Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD ao yWaves Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD ap zWaves Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD bE CODEC Lcom/mojang/serialization/Codec;
+	METHOD a addXWave (FFF)Lcom/boehmod/blockfront/JJ;
+	METHOD a sample (FFLorg/joml/Vector3f;)Lorg/joml/Vector3f;
+	METHOD a method_7016 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD a computeWave (Ljava/util/List;FF)F
+	METHOD b addYWave (FFF)Lcom/boehmod/blockfront/JJ;
+	METHOD c addZWave (FFF)Lcom/boehmod/blockfront/JJ;
+	METHOD cQ getXWaves ()Ljava/util/List;
+	METHOD cR getYWaves ()Ljava/util/List;
+	METHOD cS getZWaves ()Ljava/util/List;

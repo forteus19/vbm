@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1443 com/boehmod/blockfront/common/net/packet/BFCopyMapEffectPacket
+CLASS com/boehmod/blockfront/Gx com/boehmod/blockfront/common/net/packet/BFCopyMapEffectPacket
+	FIELD ao mapEffectID Ljava/util/UUID;
+	FIELD l TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD o STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD A mapEffectID ()Ljava/util/UUID;
+	METHOD a handle (Lcom/boehmod/blockfront/Gx;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V

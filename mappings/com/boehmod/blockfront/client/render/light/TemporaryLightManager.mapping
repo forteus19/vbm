@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/lF com/boehmod/blockfront/client/render/light/TemporaryLightManager
+	FIELD bn lights Ljava/util/List;
+	METHOD a addLight (Lfoundry/veil/api/client/render/light/data/LightData;I)V
+	METHOD gf tick ()V
+	CLASS a LightEntry
+		FIELD b handle Lfoundry/veil/api/client/render/light/renderer/LightRenderHandle;
+		FIELD gl ticksRemaining I

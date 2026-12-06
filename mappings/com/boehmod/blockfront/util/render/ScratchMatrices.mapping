@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/lB com/boehmod/blockfront/util/render/ScratchMatrices
+	FIELD b MATRIX Ljava/lang/ThreadLocal;
+	FIELD c VECTOR_A Ljava/lang/ThreadLocal;
+	FIELD d VECTOR_B Ljava/lang/ThreadLocal;
+	FIELD e VECTOR_C Ljava/lang/ThreadLocal;
+	METHOD a getScratchVector ()Lorg/joml/Vector3f;
+	METHOD a scratchMatrix (Lorg/joml/Matrix4fc;)Lorg/joml/Matrix4f;
+	METHOD a scratchVectorA (Lorg/joml/Vector3fc;)Lorg/joml/Vector3f;
+	METHOD b scratchVectorB (Lorg/joml/Vector3fc;)Lorg/joml/Vector3f;

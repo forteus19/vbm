@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/oY com/boehmod/blockfront/client/sound/instance/BulletWhizSoundInstance
+	FIELD J startPos Lnet/minecraft/world/phys/Vec3;
+	FIELD K endPos Lnet/minecraft/world/phys/Vec3;
+	FIELD Qm field_7354 F
+	FIELD xD travelTicks I
+	FIELD xE ticksElapsed I

@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_500 com/boehmod/blockfront/common/block/StreetLampBlock
+CLASS com/boehmod/blockfront/ub com/boehmod/blockfront/common/block/StreetLampBlock
+	FIELD o SHORT_SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;
+	FIELD p TALL_SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;
+	FIELD w UP Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD x DOWN Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD y WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD z LIT Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	METHOD a isStreetLamp (Lnet/minecraft/world/level/block/state/BlockState;)Z

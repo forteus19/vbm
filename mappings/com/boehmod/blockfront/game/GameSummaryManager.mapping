@@ -1,16 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_890 com/boehmod/blockfront/game/GameSummaryManager
-	FIELD field_3568 screens Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_3569 renderer Lcom/boehmod/blockfront/unnamed/BF_679;
-	FIELD field_3570 hasScreens Z
-	FIELD field_3571 playerExp I
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_679;)V
+CLASS com/boehmod/blockfront/dr com/boehmod/blockfront/game/GameSummaryManager
+	FIELD W hasScreens Z
+	FIELD a skillRank Lcom/boehmod/bflib/cloud/common/player/SkillRank;
+	FIELD b renderer Lcom/boehmod/blockfront/bX;
+	FIELD b startAchievements Lit/unimi/dsi/fastutil/ints/IntSet;
+	FIELD b startChallengeAmounts Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	FIELD d startItemUuids Ljava/util/Set;
+	FIELD fB playerExp I
+	FIELD h renderer_2 Lcom/boehmod/blockfront/k;
+	FIELD u screens Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a getA ()Lcom/boehmod/bflib/cloud/common/player/SkillRank;
+	METHOD a buildChallengeSummary ()Lcom/boehmod/blockfront/gw;
+	METHOD f addScreens (Z)V
+		ARG 1 onlyVote
+	METHOD g updateScreens (Z)V
+		ARG 1 onlyVote
+	METHOD u hasScreens ()Z
+	METHOD y getPlayerExp ()I
+	METHOD y advanceScreen (Lnet/minecraft/client/Minecraft;)V
+		ARG 1 minecraft
+	METHOD <init> (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/bX;)V
 		ARG 1 manager
 		ARG 2 renderer
-	METHOD method_3702 addScreens (Z)V
-		ARG 1 onlyVote
-	METHOD method_3703 updateScreens (Z)V
-		ARG 1 onlyVote
-	METHOD method_3704 getPlayerExp ()I
-	METHOD method_3705 hasScreens ()Z
-	METHOD method_3706 advanceScreen (Lnet/minecraft/client/Minecraft;)V
-		ARG 1 minecraft

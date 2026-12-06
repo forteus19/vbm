@@ -1,3 +1,24 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1420 com/boehmod/blockfront/map/MapWeatherEffectsCodec
-	FIELD field_8336 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_8340 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_1420;
+CLASS com/boehmod/blockfront/AB com/boehmod/blockfront/map/MapWeatherEffectsCodec
+	FIELD M CODEC Lcom/mojang/serialization/Codec;
+	FIELD a cloudsConfig Lcom/boehmod/blockfront/Az;
+	FIELD a darkness Ljava/lang/Float;
+	FIELD b DEFAULT Lcom/boehmod/blockfront/AB;
+	FIELD b botViewDistance Ljava/lang/Float;
+	FIELD cQ weatherTypes Ljava/util/List;
+	FIELD e interiorHeightmap Lcom/boehmod/blockfront/JJ;
+	FIELD f exteriorHeightmap Lcom/boehmod/blockfront/JJ;
+	FIELD kc hideSniperGlint Z
+	METHOD I getDarkness ()Ljava/lang/Float;
+	METHOD J getBotViewDistance ()Ljava/lang/Float;
+	METHOD a getCloudsConfig ()Lcom/boehmod/blockfront/Az;
+	METHOD a getInteriorHeightmap ()Lcom/boehmod/blockfront/JJ;
+	METHOD a method_8276 (Lcom/boehmod/blockfront/AB;)Ljava/util/Optional;
+	METHOD a method_7751 (Ljava/util/List;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/lang/Boolean;)Lcom/boehmod/blockfront/AB;
+	METHOD b getExteriorHeightmap ()Lcom/boehmod/blockfront/JJ;
+	METHOD b method_7750 (Lcom/boehmod/blockfront/AB;)Ljava/util/Optional;
+	METHOD b method_7756 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD bd weatherTypes ()Ljava/util/List;
+	METHOD c method_7753 (Lcom/boehmod/blockfront/AB;)Ljava/util/Optional;
+	METHOD d method_7754 (Lcom/boehmod/blockfront/AB;)Ljava/util/Optional;
+	METHOD e method_7755 (Lcom/boehmod/blockfront/AB;)Ljava/util/Optional;
+	METHOD gg hideSniperGlint ()Z

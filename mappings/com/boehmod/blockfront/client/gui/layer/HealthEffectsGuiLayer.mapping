@@ -1,16 +1,59 @@
-CLASS com/boehmod/blockfront/unnamed/BF_118 com/boehmod/blockfront/client/gui/layer/HealthEffectsGuiLayer
-	FIELD field_534 OVERLAYS Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_535 DAMAGE_INDICATORS Lit/unimi/dsi/fastutil/objects/ObjectList;
-	CLASS BF_119 DamageIndicator
-		FIELD field_543 alpha F
-		FIELD field_544 prevAlpha F
-		FIELD field_545 origin Lnet/minecraft/world/phys/Vec3;
-		METHOD <init> (FLnet/minecraft/world/phys/Vec3;)V
-			ARG 1 intensity
-			ARG 2 origin
-		METHOD method_518 getAngle (Lnet/minecraft/client/player/LocalPlayer;F)F
-			ARG 1 player
-			ARG 2 delta
-		METHOD method_519 getIntensity (F)F
-			ARG 1 delta
-		METHOD method_520 update ()Z
+CLASS com/boehmod/blockfront/fB com/boehmod/blockfront/client/gui/layer/HealthEffectsGuiLayer
+	FIELD C afterimageOverlay Lcom/boehmod/blockfront/pT;
+	FIELD C OVERLAYS Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD D muzzleFlashOverlay Lcom/boehmod/blockfront/pT;
+	FIELD D DAMAGE_INDICATORS Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD E bloodOverlay Lcom/boehmod/blockfront/pT;
+	FIELD F lowHealthOverlay Lcom/boehmod/blockfront/pT;
+	FIELD G tunnelVisionOverlay Lcom/boehmod/blockfront/pT;
+	FIELD a damageIndicators Lcom/boehmod/blockfront/pV;
+	FIELD bI isDarkFlashMode Z
+	FIELD bM BLOOD_OVERLAY_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bN TUNNEL_VISION_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bO MUZZLE_FLASH_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bP DAMAGE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD e componentManager Lcom/boehmod/blockfront/pD;
+	FIELD kI DAMAGE_INDICATOR_BASE_ROTATION F
+	FIELD kJ MUZZLE_FLASH_OPACITY F
+	FIELD kK LOW_HEALTH_THRESHOLD F
+	FIELD kL LOW_HEALTH_OPACITY_BASE F
+	FIELD kM LOW_HEALTH_OPACITY_AMPLITUDE F
+	FIELD kN LOW_HEALTH_PULSE_DIVISOR F
+	FIELD kO DAMAGE_INDICATOR_BASE_ROTATION_2 F
+	FIELD kP viewYaw F
+	FIELD lT DAMAGE_INDICATOR_WIDTH I
+	FIELD lU DAMAGE_INDICATOR_HEIGHT I
+	FIELD lV MUZZLE_FLASH_SIZE I
+	FIELD lW MUZZLE_FLASH_OFFSET_DIVISOR I
+	FIELD lX muzzleFlashOffsetX I
+	FIELD lY muzzleFlashOffsetY I
+	FIELD u afterimageTintOverlay Lcom/boehmod/blockfront/pH;
+	FIELD v flashOverlay Lcom/boehmod/blockfront/pH;
+	FIELD x DAMAGE_INDICATOR_OFFSET Lnet/minecraft/world/phys/Vec3;
+	METHOD G muzzleFlashOffsetXSupplier ()D
+	METHOD H muzzleFlashOffsetYSupplier ()D
+	METHOD a createDamageIndicatorRenderer (Lcom/boehmod/blockfront/fB$a;)Lcom/boehmod/blockfront/px;
+	METHOD a renderFlashEffects (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;F)V
+	METHOD a updateDamageEffects (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;IIF)V
+	METHOD a updateMuzzleFlash (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/entity/player/Player;II)V
+	METHOD a render (Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/DeltaTracker;Lcom/boehmod/blockfront/k;)V
+	METHOD c overlaysSupplier ()Ljava/util/Collection;
+	METHOD j damageIndicatorsSupplier ()Ljava/util/Collection;
+	CLASS a DamageIndicator
+		FIELD A opacity F
+		FIELD B prevOpacity F
+		FIELD y position Lnet/minecraft/world/phys/Vec3;
+		METHOD V tick ()Z
+		METHOD a getYaw (Lnet/minecraft/client/player/LocalPlayer;F)F
+		METHOD y getOpacity (F)F
+	CLASS b DamageIndicatorRenderer
+		FIELD a indicator Lcom/boehmod/blockfront/fB$a;
+		FIELD a field_12526 Lcom/boehmod/blockfront/fB;
+		FIELD fP rotation F
+		FIELD gB offsetX F
+		FIELD gC offsetY F
+		METHOD H method_11066 ()D
+		METHOD I method_11067 ()D
+		METHOD J method_11068 ()D
+		METHOD aT update ()V
+		METHOD g method_11065 (Lcom/boehmod/blockfront/py;)V

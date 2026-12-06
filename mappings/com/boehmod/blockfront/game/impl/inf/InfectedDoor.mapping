@@ -1,14 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_888 com/boehmod/blockfront/game/impl/inf/InfectedDoor
-	FIELD field_3561 zones Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_3562 position Lnet/minecraft/core/BlockPos;
-	FIELD field_3563 open Z
-	FIELD field_3564 id Ljava/lang/String;
-	FIELD field_3565 cost I
-	FIELD field_7512 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_3695 getZones ()Ljava/util/List;
-	METHOD method_3696 canOpenDoor (Lnet/minecraft/core/BlockPos;)Z
+CLASS com/boehmod/blockfront/Cu com/boehmod/blockfront/game/impl/inf/InfectedDoor
+	FIELD Fv cost I
+	FIELD ad zones Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD an CODEC Lcom/mojang/serialization/Codec;
+	FIELD gK open Z
+	FIELD id doorId Ljava/lang/String;
+	FIELD j position Lnet/minecraft/core/BlockPos;
+	METHOD a method_6629 (Lcom/boehmod/blockfront/Cu;)Ljava/lang/Integer;
+	METHOD a method_6630 (Lcom/boehmod/blockfront/Cu;)Ljava/lang/String;
+	METHOD a method_6631 (Lcom/boehmod/blockfront/Cu;)Ljava/util/List;
+	METHOD a method_6632 (Lcom/boehmod/blockfront/Cu;)Lnet/minecraft/core/BlockPos;
+	METHOD a canOpenDoor (Lnet/minecraft/core/BlockPos;)Z
 		ARG 1 playerPos
-	METHOD method_3698 getCost ()I
-	METHOD method_3699 isOpen ()Z
-	METHOD method_3700 close ()V
-	METHOD method_3701 getPosition ()Lnet/minecraft/core/BlockPos;
+	METHOD a method_6633 (Lnet/minecraft/core/BlockPos;Ljava/lang/String;Ljava/util/List;Ljava/lang/Integer;)Lcom/boehmod/blockfront/Cu;
+	METHOD a setOpen (Lnet/minecraft/world/level/Level;Z)V
+	METHOD bR getZones ()Ljava/util/List;
+	METHOD c readFromBuffer (Lio/netty/buffer/ByteBuf;)V
+	METHOD cG getCost ()I
+	METHOD g method_6634 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD h getPosition ()Lnet/minecraft/core/BlockPos;
+	METHOD kK close ()V
+	METHOD p isOpen ()Z

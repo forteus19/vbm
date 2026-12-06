@@ -1,4 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_557 com/boehmod/blockfront/game/GameHolder
-	METHOD method_1932 getGame ()Lcom/boehmod/blockfront/unnamed/BF_677;
-	METHOD method_1933 setGame (Lcom/boehmod/blockfront/unnamed/BF_677;)V
+CLASS com/boehmod/blockfront/vH com/boehmod/blockfront/game/GameHolder
+	METHOD a getGame ()Lcom/boehmod/blockfront/yk;
+	METHOD f setGame (Lcom/boehmod/blockfront/yk;)V
 		ARG 1 game

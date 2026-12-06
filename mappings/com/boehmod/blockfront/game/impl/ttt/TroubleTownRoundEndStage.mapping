@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/Dc com/boehmod/blockfront/game/impl/ttt/TroubleTownRoundEndStage
+	METHOD a getStatus_2 ()Lcom/boehmod/blockfront/Gl;

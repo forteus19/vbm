@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1901 com/boehmod/blockfront/client/gui/component/PlayerHeadUiComponent
+CLASS com/boehmod/blockfront/ju com/boehmod/blockfront/client/gui/component/PlayerHeadUiComponent
+	FIELD c profile Lcom/mojang/authlib/GameProfile;
+	FIELD m textureSupplier Ljava/util/function/Supplier;
+	FIELD n overlaySupplier Ljava/util/function/Supplier;
+	METHOD a drawTexture (Lcom/boehmod/blockfront/py;Lnet/minecraft/resources/ResourceLocation;FFI)V
+	METHOD a profile (Lcom/mojang/authlib/GameProfile;)Lcom/boehmod/blockfront/ju;
+	METHOD a overlay (Ljava/util/function/Supplier;)Lcom/boehmod/blockfront/ju;
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

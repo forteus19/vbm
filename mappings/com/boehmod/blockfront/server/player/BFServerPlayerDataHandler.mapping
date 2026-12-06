@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/KQ com/boehmod/blockfront/server/player/BFServerPlayerDataHandler
+	METHOD a createCacheLoader ()Lcom/boehmod/blockfront/common/player/PlayerDataCacheLoader;
+	METHOD a createPlayerData (Ljava/util/UUID;)Lcom/boehmod/blockfront/KO;
+	METHOD e isPlayerOnline (Ljava/util/UUID;)Z

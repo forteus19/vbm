@@ -1,1 +1,27 @@
-CLASS com/boehmod/blockfront/unnamed/BF_145 com/boehmod/blockfront/client/render/menu/particle/HalloweenMenuParticle
+CLASS com/boehmod/blockfront/dL com/boehmod/blockfront/client/render/menu/particle/HalloweenMenuParticle
+	FIELD aK FLASH_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD aL BAT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bf fading Z
+	FIELD fP offsetY F
+	FIELD fQ field_11287 F
+	FIELD fR field_11288 F
+	FIELD fS field_11289 F
+	FIELD fT field_11290 F
+	FIELD fU field_11291 F
+	FIELD fV field_11292 F
+	FIELD fW x F
+	FIELD fX y F
+	FIELD fY scale F
+	FIELD fZ prevScale F
+	FIELD ga renderScale F
+	FIELD gb rotation F
+	FIELD gc offsetX F
+	METHOD A method_10678 ()D
+	METHOD B method_10679 ()D
+	METHOD C method_10680 ()D
+	METHOD D method_10681 ()D
+	METHOD a getType ()Lcom/boehmod/blockfront/dO$a;
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a shouldRemove (F)Z
+	METHOD y method_10676 ()D
+	METHOD z method_10677 ()D

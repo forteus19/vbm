@@ -1,0 +1,26 @@
+CLASS com/boehmod/blockfront/Iw com/boehmod/blockfront/game/impl/camp/net/MissionSpatialSyncPacket
+	FIELD B sceneDataBytes [B
+	FIELD Qk SAMPLE_STEP I
+	FIELD bj TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bm STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD bn SCENE_DATA_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD fg sequences Ljava/util/List;
+	FIELD jk missionId Ljava/lang/String;
+	FIELD nx hasData Z
+	METHOD a createEmpty ()Lcom/boehmod/blockfront/Iw;
+	METHOD a create (Lcom/boehmod/blockfront/FS;)Lcom/boehmod/blockfront/Iw;
+	METHOD b collectActorSequences (Lcom/boehmod/blockfront/FS;)Ljava/util/List;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD bb getIf ()Ljava/lang/String;
+	METHOD c decodeSceneData ()Lcom/boehmod/blockfront/FW;
+	METHOD c readSequences (Lnet/minecraft/network/FriendlyByteBuf;)Ljava/util/List;
+	METHOD cE getEL ()Ljava/util/List;
+	METHOD i getM ()[B
+	METHOD u getON ()Z
+	CLASS a Sequence
+		FIELD fh positions Ljava/util/List;
+		FIELD jl sceneId Ljava/lang/String;
+		FIELD jm actorName Ljava/lang/String;
+		METHOD T getActorName ()Ljava/lang/String;
+		METHOD cF getPositions ()Ljava/util/List;
+		METHOD cl getSceneId ()Ljava/lang/String;

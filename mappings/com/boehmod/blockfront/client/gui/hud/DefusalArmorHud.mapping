@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/ey com/boehmod/blockfront/client/gui/hud/DefusalArmorHud
+	FIELD bk VEST_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bl HELMET_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD c moneyPanel Lcom/boehmod/blockfront/pL;
+	FIELD d vestIcon Lcom/boehmod/blockfront/pL;
+	FIELD e helmetIcon Lcom/boehmod/blockfront/pL;
+	FIELD hX labelOffset I
+	FIELD hZ iconSize I
+	FIELD ia lastMoney I
+	FIELD u moneyLabel Lcom/boehmod/blockfront/qb;
+	METHOD a updateArmorState (IZZ)V
+	METHOD a createArmorIcon (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/pL;

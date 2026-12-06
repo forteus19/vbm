@@ -1,42 +1,67 @@
-CLASS com/boehmod/blockfront/unnamed/BF_585 com/boehmod/blockfront/common/command/BFCoreCommand
-	FIELD field_2468 NO_GAME_MAP_ERROR Lnet/minecraft/network/chat/Component;
-	FIELD field_2469 NOT_IN_GAME_ERROR Lnet/minecraft/network/chat/Component;
-	FIELD field_2470 DISABLED_ERROR Lnet/minecraft/network/chat/Component;
-	FIELD field_2471 FAIL_ERROR Lnet/minecraft/network/chat/Component;
-	FIELD field_2472 IN_GAME_ERROR Lnet/minecraft/network/chat/Component;
-	METHOD method_2108 register (Lcom/mojang/brigadier/CommandDispatcher;Lnet/minecraft/commands/CommandBuildContext;)V
+CLASS com/boehmod/blockfront/ve com/boehmod/blockfront/common/command/BFCoreCommand
+	FIELD dN field_6901 Ljava/lang/String;
+	METHOD Y method_2113 (Lcom/mojang/brigadier/context/CommandContext;)I
+		ARG 0 context
+	METHOD Z method_7208 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD a buildCampaignCommand ()Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD a leaveGame (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD a setMaxSpectators (Lcom/boehmod/blockfront/ve$a;I)V
+	METHOD a joinGame (Lcom/boehmod/blockfront/ve$a;Ljava/lang/String;)V
+	METHOD a spawnVehicle (Lcom/boehmod/blockfront/ve$a;Lnet/minecraft/core/Holder$Reference;)V
+	METHOD a toggleSuspicion (Lcom/boehmod/blockfront/ve$a;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD a register (Lcom/mojang/brigadier/CommandDispatcher;Lnet/minecraft/commands/CommandBuildContext;)V
 		ARG 0 dispatcher
 		ARG 1 buildContext
-	METHOD method_2109 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD a execute (Lcom/mojang/brigadier/context/CommandContext;Ljava/util/function/Consumer;)I
+	METHOD a buildAdminCommand (Lnet/minecraft/commands/CommandBuildContext;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD aa method_2116 (Lcom/mojang/brigadier/context/CommandContext;)I
 		ARG 0 context
-	METHOD method_2110 runToggleTeamSizes (Lcom/mojang/brigadier/context/CommandContext;)V
-	METHOD method_2111 runJoin (Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)V
-	METHOD method_2112 runVehicleSpawn (Lcom/mojang/brigadier/context/CommandContext;Lnet/minecraft/core/Holder$Reference;)V
-	METHOD method_2113 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD ab method_2118 (Lcom/mojang/brigadier/context/CommandContext;)I
 		ARG 0 context
-	METHOD method_2114 runLeave (Lcom/mojang/brigadier/context/CommandContext;)V
-	METHOD method_2115 runMapChange (Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)V
-	METHOD method_2116 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD ac method_2121 (Lcom/mojang/brigadier/context/CommandContext;)I
 		ARG 0 context
-	METHOD method_2117 runReset (Lcom/mojang/brigadier/context/CommandContext;)V
-	METHOD method_2118 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD ad method_5846 (Lcom/mojang/brigadier/context/CommandContext;)I
 		ARG 0 context
-	METHOD method_2119 runStageNext (Lcom/mojang/brigadier/context/CommandContext;)V
-	METHOD method_2120 (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+	METHOD ae method_8386 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD af method_8387 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD ag method_2124 (Lcom/mojang/brigadier/context/CommandContext;)I
 		ARG 0 context
-		ARG 1 suggestions
-	METHOD method_2121 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD ah method_2127 (Lcom/mojang/brigadier/context/CommandContext;)I
 		ARG 0 context
-	METHOD method_2123 (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+	METHOD ai method_7211 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD aj method_2128 (Lcom/mojang/brigadier/context/CommandContext;)I
 		ARG 0 context
-		ARG 1 suggestions
-	METHOD method_2124 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD ak method_2109 (Lcom/mojang/brigadier/context/CommandContext;)I
 		ARG 0 context
-	METHOD method_2125 runPause (Lcom/mojang/brigadier/context/CommandContext;)V
-	METHOD method_2127 (Lcom/mojang/brigadier/context/CommandContext;)I
-		ARG 0 context
-	METHOD method_2128 (Lcom/mojang/brigadier/context/CommandContext;)I
-		ARG 0 context
-	METHOD method_5845 runToggleSuspicion (Lcom/mojang/brigadier/context/CommandContext;Lnet/minecraft/server/level/ServerPlayer;)V
-	METHOD method_5846 (Lcom/mojang/brigadier/context/CommandContext;)I
-		ARG 0 context
+	METHOD b enterEditMode (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD b spectate (Lcom/boehmod/blockfront/ve$a;Ljava/lang/String;)V
+	METHOD c toggleTeamSizeLimit (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD c jumpToSection (Lcom/boehmod/blockfront/ve$a;Ljava/lang/String;)V
+	METHOD d toggleSpectators (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD d changeMap (Lcom/boehmod/blockfront/ve$a;Ljava/lang/String;)V
+	METHOD e advanceStage (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD f restartGame (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD g reloadCampaign (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD g suggestGameNames (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+	METHOD h listSections (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD h suggestSpectateTargets (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+	METHOD i togglePause (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD i suggestSectionNames (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+	METHOD j triggerWeatherTransition (Lcom/boehmod/blockfront/ve$a;)V
+	METHOD k toggleWeatherPause (Lcom/boehmod/blockfront/ve$a;)V
+	CLASS a Context
+		FIELD b source Lnet/minecraft/commands/CommandSourceStack;
+		FIELD b player Lnet/minecraft/server/level/ServerPlayer;
+		FIELD f manager Lcom/boehmod/blockfront/sw;
+		METHOD a findCampGame ()Lcom/boehmod/blockfront/Bw;
+		METHOD a getSource ()Lnet/minecraft/commands/CommandSourceStack;
+		METHOD a getPlayer ()Lnet/minecraft/server/level/ServerPlayer;
+		METHOD a sendAdminMessage (Lcom/boehmod/blockfront/yk;Ljava/lang/String;[Ljava/lang/Object;)V
+		METHOD a of (Lcom/mojang/brigadier/context/CommandContext;)Lcom/boehmod/blockfront/ve$a;
+		METHOD b requireCampGame ()Lcom/boehmod/blockfront/Bw;
+		METHOD b sendMessage (Ljava/lang/String;[Ljava/lang/Object;)V
+		METHOD d getManager ()Lcom/boehmod/blockfront/sw;
+		METHOD d getCurrentGame ()Lcom/boehmod/blockfront/yk;
+		METHOD d sendFailure (Ljava/lang/String;[Ljava/lang/Object;)V
+		METHOD dY isMatchMakingPlayer ()Z
+		METHOD o sendComponent (Lnet/minecraft/network/chat/Component;)V

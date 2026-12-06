@@ -1,1 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_164 com/boehmod/blockfront/client/screen/intro/RulesIntroScreen
+CLASS com/boehmod/blockfront/gT com/boehmod/blockfront/client/screen/intro/RulesIntroScreen
+	FIELD cH BACKGROUND_RULES_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ho RULES_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD hp RULES_MESSAGE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD hq BUTTON_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD hr RULES_BUTTON_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD hs BUTTON_TIP_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD ht PRIVACY_BUTTON_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD hu BUTTON_TIP_LABEL_3 Lnet/minecraft/network/chat/Component;
+	FIELD hv MESSAGE_ACCEPT_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD N getLinks ()Ljava/util/List;
+	METHOD c getOpenSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD cE openNextScreen2 ()V
+	METHOD cF openNextScreen3 ()V
+	METHOD cJ openNextScreen_2 ()V
+	METHOD n getBackgroundTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD n buildUi_2 (Lcom/boehmod/blockfront/pL;)V

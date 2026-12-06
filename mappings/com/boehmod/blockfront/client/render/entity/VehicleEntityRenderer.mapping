@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_337 com/boehmod/blockfront/client/render/entity/VehicleEntityRenderer
+CLASS com/boehmod/blockfront/mI com/boehmod/blockfront/client/render/entity/VehicleEntityRenderer
+	METHOD a applyTransform (Lcom/boehmod/blockfront/wU;Lcom/boehmod/blockfront/xb;Lcom/mojang/blaze3d/vertex/PoseStack;)V
+	METHOD a applyTransform_2 (Lcom/boehmod/blockfront/wW;Lcom/boehmod/blockfront/xb;Lcom/mojang/blaze3d/vertex/PoseStack;)V

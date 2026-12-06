@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/FU com/boehmod/blockfront/common/path/WaypointPath
+	FIELD LI currentStep I
+	FIELD Ob totalSteps I
+	FIELD au title Lnet/minecraft/network/chat/Component;
+	FIELD eI waypoints Ljava/util/List;
+	FIELD jM completed Z
+	FIELD o TYPE_POSITION B
+	FIELD p TYPE_ENTITY_ID B
+	FIELD qx subtitle Lnet/minecraft/network/chat/Component;
+	METHOD a readComponent (Lio/netty/buffer/ByteBuf;)Lnet/minecraft/network/chat/Component;
+	METHOD a write (Lio/netty/buffer/ByteBuf;Ljava/util/function/ToIntFunction;)V
+	METHOD a writeComponent (Lio/netty/buffer/ByteBuf;Lnet/minecraft/network/chat/Component;)V
+	METHOD f getDisplayText ()Lnet/minecraft/network/chat/MutableComponent;
+	CLASS a Waypoint
+		FIELD aV position Lnet/minecraft/world/phys/Vec3;
+		FIELD cf entityId I
+		FIELD hr targetId Ljava/lang/String;
+		FIELD q type B
+		METHOD a ofTarget (Ljava/lang/String;)Lcom/boehmod/blockfront/FU$a;
+		METHOD a ofPosition (Lnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/FU$a;

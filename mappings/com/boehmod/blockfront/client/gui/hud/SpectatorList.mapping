@@ -1,0 +1,31 @@
+CLASS com/boehmod/blockfront/fy com/boehmod/blockfront/client/gui/hud/SpectatorList
+	FIELD A factionIcon Lcom/boehmod/blockfront/pT;
+	FIELD ah statLineBuffer Ljava/util/List;
+	FIELD ai tabBands Ljava/util/List;
+	FIELD aj lastPlayerIds Ljava/util/List;
+	FIELD b onPlayerClick Ljava/util/function/BiConsumer;
+	FIELD bG childrenSynced Z
+	FIELD bK BFNEUTRALICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD c spriteAnimation Lcom/boehmod/blockfront/fv;
+	FIELD c titleLabel Lcom/boehmod/blockfront/qg;
+	FIELD cS SPECTATORS_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD cr lastTitle Lnet/minecraft/network/chat/Component;
+	FIELD ku TAB_BAND_SPACING F
+	FIELD kv CARD_SPACING F
+	FIELD kw LIST_Y_OFFSET F
+	FIELD kx NEUTRAL_ICON_SIZE F
+	FIELD ky TITLE_Y F
+	FIELD kz scrollOffset F
+	FIELD lQ TITLE_LINE_HEIGHT I
+	FIELD m cardsColumn Lcom/boehmod/blockfront/pK;
+	FIELD s callingCards Ljava/util/Map;
+	FIELD w scrollClipPanel Lcom/boehmod/blockfront/pL;
+	METHOD I lambda$scrollTranslateY ()D
+	METHOD J lambda$zeroTranslate ()D
+	METHOD a update (Lcom/boehmod/blockfront/fw$a;Lcom/boehmod/blockfront/ys;Ljava/util/List;)V
+	METHOD a lambda$createCallingCard (Ljava/util/UUID;)Lcom/boehmod/blockfront/fx;
+	METHOD d setScrollProgress (F)V
+	METHOD e syncChildren (Ljava/util/List;)V
+	CLASS a TabBandHeightLayout
+		FIELD lR count I
+		METHOD G getCount ()I

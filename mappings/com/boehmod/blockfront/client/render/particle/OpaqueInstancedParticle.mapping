@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/li com/boehmod/blockfront/client/render/particle/OpaqueInstancedParticle
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;

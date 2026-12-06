@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/jh com/boehmod/blockfront/client/social/StandingInviteActions
+	FIELD JE ICON_SIZE F
+	FIELD bJ iconBackground Lcom/boehmod/blockfront/qM;
+	FIELD bK acceptHoverColor Lcom/boehmod/blockfront/qM;
+	FIELD bL declineHoverColor Lcom/boehmod/blockfront/qM;
+	FIELD ee CHECK_WHITE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ef CROSS_WHITE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD nY TEXT_ACCEPT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nZ TEXT_DECLINE_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a createInviteButton (Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;Z)Lcom/boehmod/blockfront/ql;
+	METHOD a sendInviteAnswer (Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;Z)V
+	METHOD b lambda_sendInviteAnswer (Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;Z)V

@@ -1,1 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_615 com/boehmod/blockfront/common/entity/SmokeGrenadeEntity
+CLASS com/boehmod/blockfront/wS com/boehmod/blockfront/common/entity/SmokeGrenadeEntity
+	FIELD DD flashParticleCount I
+	FIELD DE lingerTicks I
+	METHOD bZ getLingerTicks ()I
+	METHOD cP getMaxRadius ()F
+	METHOD d affectNearbyEntity (Lnet/minecraft/world/entity/Entity;)V
+	METHOD g getIgniteSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD iX tickClient ()V
+	METHOD jd spawnSmokeParticles ()V
+	METHOD je onBurnEnd ()V
+	METHOD jf spawnDetonationEffects ()V
+	METHOD jh playActivateSound ()V

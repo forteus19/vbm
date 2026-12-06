@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/BF com/boehmod/blockfront/game/impl/camp/MissionTakeRecorder
+	FIELD a state Lcom/boehmod/blockfront/BF$a;
+	FIELD a scene Lcom/boehmod/blockfront/Jf;
+	FIELD a sceneHandle Lcom/boehmod/blockfront/Jo;
+	FIELD aO scriptedActors Ljava/util/Map;
+	FIELD fy currentSequence Ljava/lang/String;
+	FIELD fz deferredSequence Ljava/lang/String;
+	FIELD g game Lcom/boehmod/blockfront/Bw;
+	METHOD S isActive ()Z
+	METHOD a onActorDeath (Lcom/boehmod/blockfront/Je;Lcom/boehmod/blockfront/Jl$d;)V
+	METHOD a buildFallbackActor (Lcom/boehmod/blockfront/Jg;)Lcom/boehmod/blockfront/FW$a;
+	METHOD a ensureActor (Lcom/boehmod/blockfront/Jg;)V
+	METHOD a getSceneData (Ljava/lang/String;)Lcom/boehmod/blockfront/Jf;
+	METHOD a isOnMark (Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/Jn;)Z
+	METHOD ao prepareInternal (Ljava/lang/String;)V
+	METHOD ap play (Ljava/lang/String;)V
+	METHOD ay isSequenceReady (Ljava/lang/String;)Z
+	METHOD c stop (ZZ)V
+	METHOD l prepare (Ljava/lang/String;Z)V
+	METHOD r tick (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD s tickPrepare (Lnet/minecraft/server/level/ServerLevel;)V
+	CLASS 1 1
+		METHOD a onActorDeath (Lcom/boehmod/blockfront/Je;Lcom/boehmod/blockfront/Jl$d;)V
+		METHOD a findActor (Lcom/boehmod/blockfront/Jg;I)Lcom/boehmod/blockfront/Je;
+	CLASS a RecordingState

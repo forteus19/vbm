@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/vU com/boehmod/blockfront/common/entity/goal/HumanPatrolGoal
+	FIELD AW repathTicks I
+	FIELD a navigation Lnet/minecraft/world/entity/ai/navigation/PathNavigation;
+	FIELD f entity Lcom/boehmod/blockfront/vP;
+	FIELD im reverse Z

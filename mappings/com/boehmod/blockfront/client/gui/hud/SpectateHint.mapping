@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/fg com/boehmod/blockfront/client/gui/hud/SpectateHint
+	FIELD a hintLabel Lcom/boehmod/blockfront/fg$a;
+	FIELD b watchingLabel Lcom/boehmod/blockfront/fg$a;
+	FIELD c cycleHintLabel Lcom/boehmod/blockfront/fg$a;
+	FIELD cJ SPECTATE_NOBODY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD kM field_11658 I
+	METHOD a updateHint (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/ln;)V
+	METHOD a updateWatching (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/ln;)V
+	CLASS a Label
+		FIELD R label Lcom/boehmod/blockfront/qb;
+		FIELD cK lastText Lnet/minecraft/network/chat/Component;
+		METHOD e setText (Lnet/minecraft/network/chat/Component;)V

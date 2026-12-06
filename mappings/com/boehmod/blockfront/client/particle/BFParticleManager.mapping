@@ -1,5 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1151 com/boehmod/blockfront/client/particle/BFParticleManager
-	FIELD field_6500 instance Lcom/boehmod/blockfront/unnamed/BF_1151;
-	METHOD method_5579 count ()I
-	METHOD method_5584 clearAll ()V
-	METHOD method_5586 getInstance ()Lcom/boehmod/blockfront/unnamed/BF_1151;
+CLASS com/boehmod/blockfront/lj com/boehmod/blockfront/client/particle/BFParticleManager
+	FIELD a opaqueParticles Lcom/boehmod/blockfront/lf;
+	FIELD a rotatingParticles Lcom/boehmod/blockfront/lk;
+	FIELD a billboardParticles Lcom/boehmod/blockfront/ll;
+	FIELD b instance Lcom/boehmod/blockfront/lj;
+	FIELD ek inTranslucentPass Z
+	METHOD a addRotating (Lcom/boehmod/blockfront/kO;)V
+	METHOD a addBillboard (Lcom/boehmod/blockfront/lb;)V
+	METHOD a addOpaque (Lcom/boehmod/blockfront/li;)V
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/renderer/GameRenderer;Lnet/minecraft/client/Camera;FLcom/boehmod/blockfront/lg;)V
+	METHOD at count ()I
+	METHOD b getInstance ()Lcom/boehmod/blockfront/lj;
+	METHOD fV clearAll ()V

@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/Is com/boehmod/blockfront/game/impl/camp/net/MissionFailScreenPacket
+	FIELD bf TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bi STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD nu showWarQuote Z
+	FIELD qF failReason Lnet/minecraft/network/chat/Component;
+	METHOD P getPK ()Lnet/minecraft/network/chat/Component;
+	METHOD a advance ()Lcom/boehmod/blockfront/Is;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD jn getOK ()Z

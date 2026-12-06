@@ -1,23 +1,31 @@
-CLASS com/boehmod/blockfront/unnamed/BF_471 com/boehmod/blockfront/cloud/common/CloudRequestManager
-	FIELD field_2104 featureFlagManager Lcom/boehmod/blockfront/unnamed/BF_414;
-	FIELD field_2106 manager Lcom/boehmod/blockfront/unnamed/BF_445;
-	FIELD field_2110 updateRequestTimer I
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_445;)V
-		ARG 1 manager
-	METHOD method_1682 getFeatureFlagManager ()Lcom/boehmod/blockfront/unnamed/BF_414;
-	METHOD method_1683 push (Lcom/boehmod/bflib/cloud/common/RequestType;)V
+CLASS com/boehmod/blockfront/rK com/boehmod/blockfront/cloud/common/CloudRequestManager
+	FIELD Aa updateRequestTimer I
+	FIELD a syncedSettings Lcom/boehmod/bflib/cloud/common/SyncedSettings;
+	FIELD a experiments Lcom/boehmod/bflib/cloud/common/experiment/Experiments;
+	FIELD a featureFlagManager Lcom/boehmod/blockfront/rI;
+	FIELD a pendingRequests Lit/unimi/dsi/fastutil/objects/ObjectLinkedOpenHashSet;
+	FIELD c manager Lcom/boehmod/blockfront/sw;
+	FIELD zX UPDATE_INTERVAL_TICKS I
+	FIELD zY MAX_REQUESTS_PER_PACKET I
+	FIELD zZ MAX_PACKETS_PER_UPDATE I
+	METHOD N pollQueue (I)V
+	METHOD a getA ()Lcom/boehmod/bflib/cloud/common/SyncedSettings;
+	METHOD a getA ()Lcom/boehmod/bflib/cloud/common/experiment/Experiments;
+	METHOD a getFeatureFlagManager ()Lcom/boehmod/blockfront/rI;
+	METHOD a push (Lcom/boehmod/bflib/cloud/common/RequestType;)V
 		ARG 1 requestType
-	METHOD method_1684 push (Lcom/boehmod/bflib/cloud/common/RequestType;Ljava/util/UUID;)V
+	METHOD a cancelRequests (Lcom/boehmod/bflib/cloud/common/RequestType;Ljava/util/UUID;)V
+	METHOD a method_1686 (Lcom/boehmod/bflib/cloud/common/RequestType;Ljava/util/UUID;Lcom/boehmod/blockfront/rK$a;)Z
+	METHOD a isMatchmakingManager (Lcom/boehmod/blockfront/sw;)Z
+	METHOD b push (Lcom/boehmod/bflib/cloud/common/RequestType;Ljava/util/UUID;)V
 		ARG 1 requestType
 		ARG 2 playerUUID
-	METHOD method_1687 updateRequests ()V
-	METHOD method_1688 updateRequestsNow ()V
-	METHOD method_5854 pollQueue (I)V
-	CLASS BF_472 Entry
-		FIELD field_2111 requestType Lcom/boehmod/bflib/cloud/common/RequestType;
-		FIELD field_2112 playerUUID Ljava/util/UUID;
-		METHOD <init> (Lcom/boehmod/bflib/cloud/common/RequestType;Ljava/util/UUID;)V
-			ARG 1 requestType
-			ARG 2 playerUUID
-		METHOD method_1689 requestType ()Lcom/boehmod/bflib/cloud/common/RequestType;
-		METHOD method_1690 playerUUID ()Ljava/util/UUID;
+	METHOD hF updateRequests ()V
+	METHOD hG updateRequestsNow ()V
+	METHOD <init> (Lcom/boehmod/blockfront/sw;)V
+		ARG 1 manager
+	CLASS a PendingRequest
+		FIELD F playerUUID Ljava/util/UUID;
+		FIELD a requestType Lcom/boehmod/bflib/cloud/common/RequestType;
+		METHOD a getRequestType ()Lcom/boehmod/bflib/cloud/common/RequestType;
+		METHOD l playerUUID ()Ljava/util/UUID;

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/GQ com/boehmod/blockfront/common/net/packet/WarCryPacket
+	FIELD D TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD G STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/GQ;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V

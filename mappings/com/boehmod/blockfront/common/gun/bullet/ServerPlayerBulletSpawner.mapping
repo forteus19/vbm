@@ -1,0 +1,27 @@
+CLASS com/boehmod/blockfront/Fs com/boehmod/blockfront/common/gun/bullet/ServerPlayerBulletSpawner
+	FIELD aS origin Lnet/minecraft/world/phys/Vec3;
+	FIELD add spread F
+	FIELD ade recoil F
+	FIELD b hitManager Lcom/boehmod/blockfront/Jx;
+	FIELD bB shotTime J
+	FIELD j headshotEntityIds Lit/unimi/dsi/fastutil/ints/IntSet;
+	FIELD j player Lnet/minecraft/server/level/ServerPlayer;
+	FIELD j rotation Lnet/minecraft/world/phys/Vec2;
+	FIELD lW concluded Z
+	METHOD a onEntityHit (Lcom/boehmod/blockfront/Jt;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a createEntityCollisionProvider (Lcom/boehmod/blockfront/Kg;Lnet/minecraft/server/level/ServerLevel;)Lcom/boehmod/blockfront/Ju;
+	METHOD a processShot (Lcom/boehmod/blockfront/Kg;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/LivingEntity;JFZ)Lcom/boehmod/blockfront/Fs$a;
+	METHOD a handleBlockCollisions (Lcom/boehmod/blockfront/Kg;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/List;)V
+	METHOD a handleLivingCollisions (Lcom/boehmod/blockfront/Kg;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/List;Lnet/minecraft/util/RandomSource;Ljava/util/Random;)V
+	METHOD a addDebugBox (Lcom/boehmod/blockfront/vy;)V
+	METHOD a addDebugLine (Lcom/boehmod/blockfront/vz;)V
+	METHOD a cullEntities (Lnet/minecraft/server/level/ServerLevel;Lit/unimi/dsi/fastutil/ints/IntSet;)V
+	METHOD a getFacing (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/core/Direction;
+	METHOD a getOrigin (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/world/phys/Vec3;
+	METHOD a spawnTracer (Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/EX;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a computeShotDirection (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/FO;IJ)Lnet/minecraft/world/phys/Vec3;
+	METHOD ag reset ()V
+	METHOD b startShot (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/EX;Lcom/boehmod/blockfront/FO;JI)V
+	METHOD i isHeadshot (I)Z
+	METHOD ie isFinished_3 ()Z
+	METHOD o isFinished_2 ()Z

@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/GV com/boehmod/blockfront/common/net/packet/MatchHoldPacket
+	FIELD I TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD L STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;

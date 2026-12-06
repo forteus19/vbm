@@ -1,5 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_691 com/boehmod/blockfront/game/AmmoPoint
-	FIELD field_7397 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_3004 update (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+CLASS com/boehmod/blockfront/yG com/boehmod/blockfront/game/AmmoPoint
+	FIELD E noRefillNotified Ljava/util/Set;
+	FIELD Fq field_6930 I
+	FIELD Fr field_9369 I
+	FIELD Fs updateCounter I
+	FIELD n CODEC Lcom/mojang/serialization/Codec;
+	METHOD a copy ()Lcom/boehmod/blockfront/yG;
+	METHOD a method_6422 (Lcom/boehmod/blockfront/yG;)Lcom/boehmod/blockfront/yH;
+	METHOD a method_6423 (Lcom/boehmod/blockfront/yH;)Lcom/boehmod/blockfront/yG;
+	METHOD a method_8874 (Ljava/util/List;Ljava/util/UUID;)Z
+	METHOD a method_8875 (Ljava/util/UUID;Lnet/minecraft/server/level/ServerPlayer;)Z
+	METHOD a update (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
 		ARG 1 level
 		ARG 2 players
+	METHOD d copy ()Lcom/boehmod/blockfront/yH;

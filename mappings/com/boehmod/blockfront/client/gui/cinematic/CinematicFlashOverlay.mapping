@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/ar com/boehmod/blockfront/client/gui/cinematic/CinematicFlashOverlay
+	FIELD A opacity F
+	FIELD B prevOpacity F
+	FIELD T fadeInSpeed F
+	FIELD U fadeOutSpeed F
+	FIELD V maxOpacity F
+	FIELD aY color I
+	FIELD ah peaked Z
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a method_12064 (Lcom/boehmod/blockfront/pH;Lcom/boehmod/blockfront/py;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD i getOpacity (F)F

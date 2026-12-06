@@ -1,3 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1077 com/boehmod/blockfront/server/event/BFCommandSubscriber
-	METHOD method_4596 onCommand (Lnet/neoforged/neoforge/event/CommandEvent;)V
+CLASS com/boehmod/blockfront/KE com/boehmod/blockfront/server/event/BFCommandSubscriber
+	FIELD rb FAIL_MESSAGE Lnet/minecraft/network/chat/Component;
+	METHOD a onCommand (Lnet/neoforged/neoforge/event/CommandEvent;)V
 		ARG 0 event

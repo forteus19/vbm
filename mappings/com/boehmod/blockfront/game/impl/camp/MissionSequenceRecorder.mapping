@@ -1,0 +1,30 @@
+CLASS com/boehmod/blockfront/FV com/boehmod/blockfront/game/impl/camp/MissionSequenceRecorder
+	FIELD A game Lcom/boehmod/blockfront/yk;
+	FIELD Oe countdownTicks I
+	FIELD Of actorIndex I
+	FIELD Og statusTickCounter I
+	FIELD a hooks Lcom/boehmod/blockfront/FS;
+	FIELD a state Lcom/boehmod/blockfront/FV$a;
+	FIELD a sceneData Lcom/boehmod/blockfront/Jf;
+	FIELD a appearance Lcom/boehmod/blockfront/Jp;
+	FIELD b actorHandle Lcom/boehmod/blockfront/Jo;
+	FIELD eJ savedInventory Ljava/util/List;
+	FIELD fy sequenceName Ljava/lang/String;
+	FIELD g playerDataHandler Lcom/boehmod/blockfront/common/player/c;
+	FIELD hr actorName Ljava/lang/String;
+	FIELD k player Lnet/minecraft/server/level/ServerPlayer;
+	FIELD mv inventoryStashed Z
+	METHOD B setupActorInventory (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD M playCountdownSound (F)V
+	METHOD a startRecording (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/FS;Ljava/lang/String;Ljava/lang/String;)Z
+	METHOD b beginRecording (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD b stop (Z)Z
+	METHOD h stopRecording (Lnet/minecraft/server/level/ServerPlayer;)Z
+	METHOD hu isRecording ()Z
+	METHOD i isRecorder (Lnet/minecraft/server/level/ServerPlayer;)Z
+	METHOD iu isActive ()Z
+	METHOD lx restoreInventory ()V
+	METHOD ly tickStatus ()V
+	METHOD lz sendStatus ()V
+	METHOD r tick (Lnet/minecraft/server/level/ServerLevel;)V
+	CLASS a State

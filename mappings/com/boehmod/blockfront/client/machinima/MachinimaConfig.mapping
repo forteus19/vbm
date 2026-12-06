@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/CB com/boehmod/blockfront/client/machinima/MachinimaConfig
+	FIELD d ALLOW_ALL_DROPS Lcom/boehmod/blockfront/Dq;
+	FIELD d MACHINIMA_RULES Lcom/boehmod/blockfront/Ds;
+	CLASS 1 1
+		METHOD a onItemEntityDropped (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/item/ItemEntity;Lnet/minecraft/world/item/ItemStack;)Z
+		METHOD a onItemDropped (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/ItemStack;)Z

@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1827 com/boehmod/blockfront/client/gui/component/BootcampDescriptionUiComponent
+CLASS com/boehmod/blockfront/gV com/boehmod/blockfront/client/gui/component/BootcampDescriptionUiComponent
+	FIELD hw BOOTCAMP_DESCRIPTION_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qi field_13234 I
+	FIELD uK field_13235 F
+	FIELD uL field_13236 F
+	METHOD ap updateVisibility ()V

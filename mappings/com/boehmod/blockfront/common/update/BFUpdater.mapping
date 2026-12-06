@@ -1,30 +1,64 @@
-CLASS com/boehmod/blockfront/unnamed/BF_449 com/boehmod/blockfront/common/update/BFUpdater
-	FIELD field_2044 isThreadRunning Ljava/util/concurrent/atomic/AtomicBoolean;
-	FIELD field_2045 cloudUrl Ljava/lang/String;
-	FIELD field_2046 currentVersion Ljava/lang/String;
-	FIELD field_2047 versionHash Ljava/lang/String;
-	FIELD field_2048 hasUpdate Z
-	FIELD field_2049 QUERY_PORT I
-	FIELD field_2050 QUERY_INTERVAL I
-	FIELD field_2051 ticksUntilQuery I
-	FIELD field_9338 failedMessage Ljava/lang/String;
-	FIELD field_9340 status Lcom/boehmod/blockfront/unnamed/BF_449$BF_1540;
-	FIELD field_9342 VERIFIED_VENDORS Ljava/util/Set;
+CLASS com/boehmod/blockfront/sA com/boehmod/blockfront/common/update/BFUpdater
+	FIELD Aj QUERY_PORT I
+	FIELD Ak QUERY_INTERVAL I
+	FIELD Al ticksUntilQuery I
+	FIELD Am field_9372 I
+	FIELD a isThreadRunning Ljava/util/concurrent/atomic/AtomicBoolean;
+	FIELD aQ field_9343 J
+	FIELD aR field_9371 J
+	FIELD aS field_9373 J
+	FIELD aT downloadedBytes J
+	FIELD aU totalBytes J
+	FIELD b status Lcom/boehmod/blockfront/sA$a;
+	FIELD b downloadRunning Ljava/util/concurrent/atomic/AtomicBoolean;
+	FIELD c stagedJar Ljava/nio/file/Path;
+	FIELD cF cloudUrl Ljava/lang/String;
+	FIELD cG currentVersion Ljava/lang/String;
+	FIELD cH versionHash Ljava/lang/String;
+	FIELD cI failedMessage Ljava/lang/String;
+	FIELD hl hasUpdate Z
+	FIELD hm cancelRequested Z
+	FIELD r VERIFIED_VENDORS Ljava/util/Set;
+	METHOD A setFailed (Ljava/lang/String;)V
+		ARG 1 message
+	METHOD X getCurrentVersion ()Ljava/lang/String;
+	METHOD Y getVersionHash ()Ljava/lang/String;
+	METHOD Z calculateJarHash ()Ljava/lang/String;
+	METHOD a getStatus ()Lcom/boehmod/blockfront/sA$a;
+	METHOD a onStatusChanged (Lcom/boehmod/blockfront/sA$a;)V
+		ARG 1 status
+	METHOD a buildApiUri (Ljava/lang/String;)Ljava/net/URI;
+	METHOD a buildApiUri (Ljava/lang/String;Ljava/lang/String;)Ljava/net/URI;
+	METHOD a fetchMetadata (Ljava/net/URI;)Ljava/lang/String;
+	METHOD a deletePartial (Ljava/nio/file/Path;)V
+	METHOD a method_9983 (Ljava/nio/file/Path;Ljava/lang/String;Ljava/nio/file/Path;Ljava/nio/file/Path;)V
+	METHOD a startProcess (Ljava/nio/file/Path;[Ljava/lang/String;)Ljava/lang/Process;
+	METHOD a toHex ([B)Ljava/lang/String;
+	METHOD aa getFailedMessage ()Ljava/lang/String;
+	METHOD b setStatus (Lcom/boehmod/blockfront/sA$a;)V
+		ARG 1 status
+	METHOD b extractJarFileName (Ljava/net/URI;)Ljava/lang/String;
+	METHOD b isVerifiedVendor (Ljava/net/URI;)Z
+	METHOD b createDebugTargetJar (Ljava/nio/file/Path;)Ljava/nio/file/Path;
+	METHOD c findModJar ()Ljava/nio/file/Path;
+	METHOD d getUpdatesDir ()Ljava/nio/file/Path;
+	METHOD dO hasUpdate ()Z
+	METHOD dP isUpdating ()Z
+	METHOD hL startDownload ()V
+	METHOD hM downloadUpdate ()V
+	METHOD hN cancelDownload ()V
+	METHOD hO startInstaller ()V
+	METHOD hP cleanupLeftovers ()V
+	METHOD hQ removeOrphanedDownloads ()V
+	METHOD hR removeLeftoverModJars ()V
+	METHOD m method_12054 (J)V
+	METHOD n getDownloadedBytes ()J
+	METHOD o getTotalBytes ()J
+	METHOD r onUpdateAvailable ()V
+	METHOD s shutdownForInstall ()V
 	METHOD <init> (Ljava/lang/String;)V
 		ARG 1 cloudUrl
-	METHOD method_1582 hasUpdate ()Z
-	METHOD method_1583 getCurrentVersion ()Ljava/lang/String;
-	METHOD method_1584 getVersionHash ()Ljava/lang/String;
-	METHOD method_1585 calculateJarHash ()Ljava/lang/String;
-	METHOD method_8814 onStatusChanged (Lcom/boehmod/blockfront/unnamed/BF_449$BF_1540;)V
-		ARG 1 status
-	METHOD method_8819 setStatus (Lcom/boehmod/blockfront/unnamed/BF_449$BF_1540;)V
-		ARG 1 status
-	METHOD method_8822 startInstaller ()V
-	METHOD method_8828 setFailed (Ljava/lang/String;)V
-		ARG 1 message
-	CLASS BF_1540 Status
-	CLASS BF_450 APIThread
-		FIELD field_2052 versionChecker Lcom/boehmod/blockfront/unnamed/BF_449;
-		METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_449;Lcom/boehmod/blockfront/unnamed/BF_449;)V
-			ARG 2 versionChecker
+	CLASS a UpdateStage
+	CLASS b UpdateCheckTask
+		FIELD a updater Lcom/boehmod/blockfront/sA;
+		FIELD b field_2053 Lcom/boehmod/blockfront/sA;

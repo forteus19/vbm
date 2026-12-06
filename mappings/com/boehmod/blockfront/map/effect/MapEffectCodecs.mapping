@@ -1,35 +1,42 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1259 com/boehmod/blockfront/map/effect/MapEffectCodecs
-	FIELD field_7383 VEC3_CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_7384 VEC2_CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_7385 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_7386 CODECS Ljava/util/Map;
-	FIELD field_8253 SOUND_EVENT_CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_8254 COLOR_CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_8255 STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
-	FIELD field_9267 AABB_CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_6351 (Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
-		ARG 0 key
-	METHOD method_6352 (Lnet/minecraft/world/phys/Vec2;)Ljava/lang/Float;
-		ARG 0 vec
-	METHOD method_6353 (Lnet/minecraft/world/phys/Vec3;)Ljava/lang/Double;
-		ARG 0 vec
-	METHOD method_6354 (Lnet/minecraft/world/phys/Vec2;)Ljava/lang/Float;
-		ARG 0 vec
-	METHOD method_6355 (Lnet/minecraft/world/phys/Vec3;)Ljava/lang/Double;
-		ARG 0 vec
-	METHOD method_6356 (Lnet/minecraft/world/phys/Vec3;)Ljava/lang/Double;
-		ARG 0 vec
-	METHOD method_6357 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
-		ARG 0 instance
-	METHOD method_6358 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
-		ARG 0 instance
-	METHOD method_7585 wrapCodec (Lcom/mojang/serialization/MapCodec;)Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/zp com/boehmod/blockfront/map/effect/MapEffectCodecs
+	FIELD A AABB_CODEC Lcom/mojang/serialization/Codec;
+	FIELD B SOUND_EVENT_CODEC Lcom/mojang/serialization/Codec;
+	FIELD C COLOR_CODEC Lcom/mojang/serialization/Codec;
+	FIELD D CODEC Lcom/mojang/serialization/Codec;
+	FIELD E VEC2_CODEC_2 Lcom/mojang/serialization/Codec;
+	FIELD ay CODECS Ljava/util/Map;
+	FIELD e STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD y VEC3_CODEC Lcom/mojang/serialization/Codec;
+	FIELD z VEC2_CODEC Lcom/mojang/serialization/Codec;
+	METHOD a method_7584 (Lcom/mojang/datafixers/util/Either;)Ljava/lang/Integer;
+	METHOD a wrapCodec (Lcom/mojang/serialization/MapCodec;)Lcom/mojang/serialization/MapCodec;
 		ARG 0 codec
-	METHOD method_7592 parseHexColor (Ljava/lang/String;)I
+	METHOD a method_7586 (Lcom/mojang/serialization/MapCodec;Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD a method_7587 (Ljava/lang/Integer;)Ljava/lang/Integer;
+	METHOD a method_7588 (Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
+	METHOD a method_7590 (Ljava/util/function/Supplier;)Lcom/mojang/serialization/DataResult;
+	METHOD a method_8708 (Lnet/minecraft/world/phys/AABB;)Lnet/minecraft/world/phys/Vec3;
+		ARG 0 aabb
+	METHOD a method_6352 (Lnet/minecraft/world/phys/Vec2;)Ljava/lang/Float;
+		ARG 0 vec
+	METHOD a method_6353 (Lnet/minecraft/world/phys/Vec3;)Ljava/lang/Double;
+		ARG 0 vec
+	METHOD ax method_7579 ()Ljava/lang/String;
+	METHOD b method_8709 (Lnet/minecraft/world/phys/AABB;)Lnet/minecraft/world/phys/Vec3;
+		ARG 0 aabb
+	METHOD b method_6354 (Lnet/minecraft/world/phys/Vec2;)Ljava/lang/Float;
+		ARG 0 vec
+	METHOD b method_6355 (Lnet/minecraft/world/phys/Vec3;)Ljava/lang/Double;
+		ARG 0 vec
+	METHOD c method_6356 (Lnet/minecraft/world/phys/Vec3;)Ljava/lang/Double;
+		ARG 0 vec
+	METHOD d method_7593 (Lnet/minecraft/sounds/SoundEvent;)Ljava/lang/String;
+	METHOD h parseHexColor (Ljava/lang/String;)I
 		ARG 0 hexColor
-	METHOD method_8708 (Lnet/minecraft/world/phys/AABB;)Lnet/minecraft/world/phys/Vec3;
-		ARG 0 aabb
-	METHOD method_8709 (Lnet/minecraft/world/phys/AABB;)Lnet/minecraft/world/phys/Vec3;
-		ARG 0 aabb
-	METHOD method_8710 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD i method_6357 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
 		ARG 0 instance
+	METHOD l method_8710 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		ARG 0 instance
+	METHOD m method_6358 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		ARG 0 instance
+	METHOD r method_7594 (Ljava/lang/String;)Ljava/lang/String;

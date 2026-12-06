@@ -1,4 +1,30 @@
-CLASS com/boehmod/blockfront/unnamed/BF_2 com/boehmod/blockfront/client/corpse/render/RagdollRenderer
-	FIELD field_9 parts Ljava/util/List;
-	METHOD method_12 getParts ()Ljava/util/List;
-	METHOD method_13 clear ()V
+CLASS com/boehmod/blockfront/X com/boehmod/blockfront/client/corpse/render/RagdollRenderer
+	FIELD X field_3 Z
+	FIELD a bounds Lcom/boehmod/blockfront/af;
+	FIELD a parts Ljava/util/List;
+	FIELD ar SOUND_COOLDOWN_TICKS I
+	FIELD as MAX_DISTANCE I
+	FIELD at soundCooldown I
+	FIELD b textures Ljava/util/List;
+	FIELD i VISIBLE_LIFETIME_FANCY D
+	FIELD j VISIBLE_LIFETIME_FAST D
+	FIELD k HIDDEN_LIFETIME_FANCY D
+	FIELD k BLOOD_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD l HIDDEN_LIFETIME_FAST D
+	FIELD m visibleTime D
+	FIELD n hiddenTime D
+	FIELD n SOUND_DISTANCE F
+	FIELD o SOUND_OFFSET F
+	METHOD G updateBounds ()V
+	METHOD H clear ()V
+	METHOD I clearCameras ()V
+	METHOD a getBounds ()Lcom/boehmod/blockfront/ag;
+	METHOD a renderHitBoxes (Lcom/mojang/blaze3d/vertex/PoseStack;FLnet/minecraft/client/renderer/MultiBufferSource$BufferSource;)V
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/resources/ResourceLocation;Lcom/mojang/blaze3d/vertex/VertexConsumer;IF)V
+	METHOD a method_8 (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/Z;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/renderer/culling/Frustum;)Z
+	METHOD a isViewTimeExpired (Lnet/minecraft/client/renderer/culling/Frustum;)Z
+	METHOD a isFarFromBounds (Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD c getTextures ()Ljava/util/List;
+	METHOD d getParts ()Ljava/util/List;
+	METHOD v isFancyGraphics ()Z

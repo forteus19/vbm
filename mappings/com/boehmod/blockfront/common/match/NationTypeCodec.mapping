@@ -1,2 +1,26 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1274 com/boehmod/blockfront/common/match/NationTypeCodec
-	FIELD field_7478 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Bj com/boehmod/blockfront/common/match/NationTypeCodec
+	FIELD GV index I
+	FIELD V CODEC Lcom/mojang/serialization/Codec;
+	FIELD aC weapons Ljava/util/Map;
+	FIELD aD weaponOverrides Ljava/util/Map;
+	FIELD dl botVoices Ljava/util/List;
+	FIELD dm miscItems Ljava/util/List;
+	FIELD dn usernames Ljava/util/List;
+	FIELD eR tag Ljava/lang/String;
+	FIELD eS name Ljava/lang/String;
+	FIELD p warCrySound Ljava/util/Optional;
+	FIELD q warCrySoundDistant Ljava/util/Optional;
+	FIELD r warCryCrowdSound Ljava/util/Optional;
+	FIELD s warCrySoundCommander Ljava/util/Optional;
+	METHOD a method_6544 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD aO getTag ()Ljava/lang/String;
+	METHOD bw getBotVoices ()Ljava/util/List;
+	METHOD bx getMiscItems ()Ljava/util/List;
+	METHOD by getUsernames ()Ljava/util/List;
+	METHOD ds getIndex ()I
+	METHOD k getWarCrySound ()Ljava/util/Optional;
+	METHOD l getWarCrySoundDistant ()Ljava/util/Optional;
+	METHOD m getWeapons ()Ljava/util/Map;
+	METHOD m getWarCryCrowdSound ()Ljava/util/Optional;
+	METHOD n getWeaponOverrides ()Ljava/util/Map;
+	METHOD n getWarCrySoundCommander ()Ljava/util/Optional;

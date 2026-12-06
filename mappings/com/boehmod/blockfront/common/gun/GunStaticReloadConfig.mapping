@@ -1,13 +1,21 @@
-CLASS com/boehmod/blockfront/unnamed/BF_955 com/boehmod/blockfront/common/gun/GunStaticReloadConfig
-	FIELD field_3872 hasEmptyDuration Z
-	FIELD field_3873 seconds F
-	FIELD field_3874 secondsEmpty F
+CLASS com/boehmod/blockfront/FG com/boehmod/blockfront/common/gun/GunStaticReloadConfig
+	FIELD adB seconds F
+	FIELD adC secondsEmpty F
+	FIELD ah TIME Lcom/mojang/serialization/MapCodec;
+	FIELD hk SIMPLE Ljava/lang/String;
+	FIELD md hasEmptyDuration Z
+	METHOD a createReloadPlan (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;II)Lcom/boehmod/blockfront/Fb;
+	METHOD a appendReloadStages (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;IILjava/util/List;)V
+	METHOD a method_10390 (Lcom/boehmod/blockfront/FG;)Ljava/lang/Float;
+	METHOD a method_10391 (Lcom/boehmod/blockfront/FG;)Ljava/util/Optional;
+	METHOD a method_10392 (Ljava/lang/Float;)Lcom/boehmod/blockfront/FG;
+	METHOD a method_10393 (Ljava/lang/Float;Ljava/lang/Float;)Lcom/boehmod/blockfront/FG;
+	METHOD a method_10394 (Ljava/lang/Float;Ljava/util/Optional;)Lcom/boehmod/blockfront/FG;
+	METHOD bK getTypeId ()Ljava/lang/String;
+	METHOD g method_10395 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD ih hasEmptyDuration ()Z
+	METHOD j isEmptyReload (I)Z
 	METHOD <init> (F)V
-		ARG 1 seconds
-	METHOD <init> (FF)V
-		ARG 1 seconds
-		ARG 2 secondsEmpty
-	METHOD <init> (FFZ)V
 		ARG 1 seconds
 		ARG 2 secondsEmpty
 		ARG 3 hasEmptyDuration

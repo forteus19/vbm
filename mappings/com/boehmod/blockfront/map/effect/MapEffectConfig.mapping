@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/zo com/boehmod/blockfront/map/effect/MapEffectConfig
+	FIELD W uuid Ljava/util/UUID;
+	FIELD W enabled Z
+	FIELD a cameraFrame Lcom/boehmod/blockfront/zr;
+	FIELD ae cachedBoundsPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD d position Lnet/minecraft/world/phys/Vec3;
+	FIELD ev effectId Ljava/lang/String;
+	FIELD f cachedBounds Lnet/minecraft/world/phys/AABB;
+	FIELD gg DEFAULT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD jE moving Z
+	FIELD jF enabledByDefault Z
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD T setLinkSource (Ljava/lang/String;)V
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD b getC ()Lnet/minecraft/world/phys/Vec3;
+	METHOD b applyToAsset (Lcom/boehmod/blockfront/Dl;)V
+	METHOD fR requiresSync ()Z
+	METHOD h getBounds ()Lnet/minecraft/world/phys/AABB;
+	METHOD jL resetEnabledState ()V

@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/By com/boehmod/blockfront/game/impl/camp/CampLuaEnv
+	FIELD d game Lcom/boehmod/blockfront/Bw;
+	FIELD fh MISSION_SOURCE_NAME Ljava/lang/String;
+	METHOD a buildCommandSource (Lcom/boehmod/blockfront/By$a;Lorg/squiddev/cobalt/LuaValue;Ljava/lang/String;)Lnet/minecraft/commands/CommandSourceStack;
+	METHOD a getMissionLevel (Ljava/lang/String;)Lnet/minecraft/server/level/ServerLevel;
+	METHOD a runCommand (Ljava/lang/String;Lorg/squiddev/cobalt/LuaValue;)Lorg/squiddev/cobalt/Varargs;
+	METHOD a executeCommand (Ljava/lang/String;Lorg/squiddev/cobalt/LuaValue;Ljava/lang/String;)Lorg/squiddev/cobalt/Varargs;
+	METHOD a resolveEntity (Lorg/squiddev/cobalt/LuaValue;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+	METHOD b runFunction (Ljava/lang/String;Lorg/squiddev/cobalt/LuaValue;)Lorg/squiddev/cobalt/Varargs;
+	CLASS a CommandSource
+		FIELD kz success Z
+		FIELD py lastMessage Lnet/minecraft/network/chat/Component;
+		METHOD a toVarargs ()Lorg/squiddev/cobalt/Varargs;

@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/jS com/boehmod/blockfront/client/render/entity/VendorPlayerModel
+	METHOD a setupAnim (Lcom/boehmod/blockfront/wt;FFFFF)V

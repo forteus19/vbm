@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/kh com/boehmod/blockfront/client/particle/IColorableParticle
+	METHOD z setColor (I)V

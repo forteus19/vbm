@@ -1,5 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_905 com/boehmod/blockfront/util/CollisionUtils
-	METHOD method_3753 hitBlock (Lnet/minecraft/world/entity/Entity;DF)Lnet/minecraft/world/phys/HitResult;
+CLASS com/boehmod/blockfront/Et com/boehmod/blockfront/util/CollisionUtils
+	FIELD fr EPSILON D
+	METHOD a hitBlock (Lnet/minecraft/world/entity/Entity;DF)Lnet/minecraft/world/phys/HitResult;
 		ARG 0 entity
 		ARG 1 maxDistance
 		ARG 3 partialTick
+	METHOD a method_3754 (Lnet/minecraft/world/level/ClipContext;)Lnet/minecraft/world/phys/BlockHitResult;
+	METHOD a clipBlocks (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/ClipContext;)Lnet/minecraft/world/phys/BlockHitResult;
+	METHOD a clipBlocksForEntity (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/ClipContext;Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/phys/BlockHitResult;
+	METHOD a traverseBlocks (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/ClipContext;Lnet/minecraft/world/entity/Entity;Z)Lnet/minecraft/world/phys/BlockHitResult;
+	METHOD a method_12112 (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/ClipContext;Lnet/minecraft/world/entity/Entity;ZLnet/minecraft/world/level/ClipContext;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/BlockHitResult;
+	METHOD a clipBlockBelow (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/phys/BlockHitResult;

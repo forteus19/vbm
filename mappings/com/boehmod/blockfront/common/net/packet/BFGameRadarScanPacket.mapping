@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1722 com/boehmod/blockfront/common/net/packet/BFGameRadarScanPacket
+CLASS com/boehmod/blockfront/HT com/boehmod/blockfront/common/net/packet/BFGameRadarScanPacket
+	FIELD PM interval I
+	FIELD aG TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aJ STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD fb targets Ljava/util/List;
+	METHOD a method_10589 (Lnet/minecraft/network/FriendlyByteBuf;Lcom/boehmod/blockfront/CT;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cy targets ()Ljava/util/List;
+	METHOD gy getInterval ()I

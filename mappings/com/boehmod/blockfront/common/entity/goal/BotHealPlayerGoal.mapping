@@ -1,1 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_573 com/boehmod/blockfront/common/entity/goal/BotHealPlayerGoal
+CLASS com/boehmod/blockfront/wg com/boehmod/blockfront/common/entity/goal/BotHealPlayerGoal
+	FIELD CA cooldownTicks I
+	FIELD CB healDelayTicks I
+	FIELD Cy field_2424 I
+	FIELD Cz field_8085 I
+	FIELD XE field_2422 F
+	FIELD XF field_2423 F
+	FIELD dF field_2420 D
+	FIELD e target Lnet/minecraft/world/entity/LivingEntity;
+	METHOD a method_2050 (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/Entity;)Z
+	METHOD iM healTarget ()V

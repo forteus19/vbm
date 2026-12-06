@@ -1,1 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1542 com/boehmod/blockfront/client/update/BFClientUpdater
+CLASS com/boehmod/blockfront/o com/boehmod/blockfront/client/update/BFClientUpdater
+	FIELD G TITLE_UPDATE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD H UPDATE_CLICK_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD b updateLoopSound Lnet/minecraft/client/resources/sounds/SoundInstance;
+	FIELD p field_10605 Ljava/lang/String;
+	METHOD a onStatusChanged (Lcom/boehmod/blockfront/sA$a;)V
+	METHOD a method_8847 (Lcom/boehmod/blockfront/sA$a;Lnet/minecraft/client/Minecraft;)V
+	METHOD d getTextColor ()I
+	METHOD e getAccentColor ()I
+	METHOD e playPreparingSound (Lnet/minecraft/client/Minecraft;)V
+	METHOD f playReadySound (Lnet/minecraft/client/Minecraft;)V
+	METHOD g playFailedSound (Lnet/minecraft/client/Minecraft;)V
+	METHOD h stopUpdateSound (Lnet/minecraft/client/Minecraft;)V
+	METHOD r onUpdateAvailable ()V
+	METHOD s shutdownForInstall ()V
+	METHOD t method_9999 ()V

@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_508 com/boehmod/blockfront/common/block/WallLampBlock
+CLASS com/boehmod/blockfront/uq com/boehmod/blockfront/common/block/WallLampBlock
+	FIELD A FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD s SHAPE Lcom/boehmod/blockfront/uY;

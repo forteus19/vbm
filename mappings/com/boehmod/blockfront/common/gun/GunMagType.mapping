@@ -1,6 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_994 com/boehmod/blockfront/common/gun/GunMagType
-	FIELD field_11023 INTERNAL_CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_11024 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_4071 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_994;
-	FIELD field_4072 DEFAULT_ID Ljava/lang/String;
-	FIELD field_4075 DEFAULT_NAME Lnet/minecraft/network/chat/Component;
+CLASS com/boehmod/blockfront/EY com/boehmod/blockfront/common/gun/GunMagType
+	FIELD Nd capacity I
+	FIELD Ne maxAmmo I
+	FIELD a DEFAULT Lcom/boehmod/blockfront/EY;
+	FIELD ay INTERNAL_CODEC Lcom/mojang/serialization/Codec;
+	FIELD az CODEC Lcom/mojang/serialization/Codec;
+	FIELD hc DEFAULT_ID Ljava/lang/String;
+	FIELD lI isDefault Z
+	FIELD qv displayName Lnet/minecraft/network/chat/Component;
+	FIELD qw DEFAULT_NAME Lnet/minecraft/network/chat/Component;
+	METHOD L displayName ()Lnet/minecraft/network/chat/Component;
+	METHOD a method_10343 (Lit/unimi/dsi/fastutil/objects/Object2ObjectLinkedOpenHashMap;Ljava/lang/String;Lcom/boehmod/blockfront/EY;)V
+	METHOD a method_10344 (Ljava/util/Map;)Ljava/util/Map;
+	METHOD a method_10345 (Lnet/minecraft/network/chat/Component;Ljava/lang/Integer;Ljava/lang/Integer;)Lcom/boehmod/blockfront/EY;
+	METHOD b method_10346 (Ljava/util/Map;)Ljava/util/Map;
+	METHOD c method_10347 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD cd isDefault ()Z
+	METHOD fx getCapacity ()I
+	METHOD fy getMaxAmmo ()I

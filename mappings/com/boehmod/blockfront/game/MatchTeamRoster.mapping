@@ -1,0 +1,26 @@
+CLASS com/boehmod/blockfront/yx com/boehmod/blockfront/game/MatchTeamRoster
+	FIELD EF TICKS_PER_SECOND I
+	FIELD EG joinThresholdTicks I
+	FIELD bd swapDeadlineNanos J
+	FIELD e teamAPlayers Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	FIELD f teamBPlayers Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	FIELD g joinedPlayers Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	FIELD h earlyJoinPlayers Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	FIELD i joinAttempts Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	FIELD jw teamsSwapped Z
+	FIELD jx strict Z
+	METHOD E markTeamsSwapped ()V
+	METHOD a getAutoJoinCountdowns (Ljava/util/Set;)Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	METHOD a getPlayersExcluding (Ljava/util/Set;)Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	METHOD b processJoinRequests (Ljava/util/Set;)Ljava/util/List;
+	METHOD cx getSecondsUntilSwap ()I
+	METHOD e getTeamName (Ljava/util/UUID;)Ljava/lang/String;
+	METHOD fK isSwapDue ()Z
+	METHOD fL areTeamsSwapped ()Z
+	METHOD fM getLx ()Z
+	METHOD j permitEarlyJoin (Ljava/util/Set;)V
+	METHOD jE swapTeams ()V
+	METHOD u isOnTeam (Ljava/util/UUID;)Z
+	METHOD v canJoinTeam (Ljava/util/UUID;)Z
+	METHOD w joinTeam (Ljava/util/UUID;)Z
+	METHOD x hasJoinedTeam (Ljava/util/UUID;)Z

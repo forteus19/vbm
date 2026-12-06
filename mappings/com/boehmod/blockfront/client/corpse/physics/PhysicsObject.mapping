@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/client/corpse/physics/d com/boehmod/blockfront/client/corpse/physics/PhysicsObject
+	FIELD Z nativePoseAvailable Z
+	FIELD a poseBuffer Ljava/lang/ThreadLocal;
+	FIELD aN handle I
+	METHOD M remove ()V
+	METHOD a method_6972 ()[D
+	METHOD a multiplyVelocities (D)V
+	METHOD a getPose (Lcom/boehmod/blockfront/aj;)Lcom/boehmod/blockfront/aj;
+	METHOD a addConstraint (Lcom/boehmod/blockfront/client/corpse/physics/d;Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;Lorg/joml/Quaterniondc;Lorg/joml/Quaterniondc;Lorg/joml/Vector3dc;D)V
+	METHOD b addVelocities (Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;)V
+	METHOD p getHandle ()I

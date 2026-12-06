@@ -1,7 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_742 com/boehmod/blockfront/map/effect/PositionedRocketMapEffect
-	FIELD field_3183 pitch F
-	FIELD field_3184 yaw F
-	FIELD field_3185 pitchWidth F
-	FIELD field_3186 yawWidth F
-	FIELD field_3187 interval I
-	FIELD field_7502 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/cU com/boehmod/blockfront/map/effect/PositionedRocketMapEffect
+	FIELD b rocketStack Lnet/minecraft/world/item/ItemStack;
+	FIELD eY interval I
+	METHOD a launchRocket (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V

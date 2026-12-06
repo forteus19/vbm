@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_658 com/boehmod/blockfront/common/entity/FlamethrowerFireEntity
+CLASS com/boehmod/blockfront/wG com/boehmod/blockfront/common/entity/FlamethrowerFireEntity
+	FIELD Dp bounceCount I
+	FIELD Yd bounceFactor F
+	FIELD a weapon Lnet/minecraft/world/item/ItemStack;
+	FIELD d owner Lnet/minecraft/world/entity/player/Player;
+	FIELD iI stopped Z
+	FIELD ib burning Z
+	METHOD a shootFromPlayer (Lnet/minecraft/world/entity/player/Player;FLnet/minecraft/world/item/ItemStack;FF)V
+	METHOD a launch (Lnet/minecraft/world/phys/Vec3;FFDD)V
+	METHOD a shootFromPos (Lnet/minecraft/world/phys/Vec3;FLnet/minecraft/world/item/ItemStack;FF)V
+	METHOD iZ reignite ()V
+	METHOD ja maybeStop ()V
+	CLASS 1 1_2
+		FIELD ac field_2776 [I

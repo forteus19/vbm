@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/jR com/boehmod/blockfront/client/render/entity/InfectedPlayerModel
+	METHOD a setupAnim (Lcom/boehmod/blockfront/wn;FFFFF)V

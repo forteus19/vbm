@@ -1,4 +1,27 @@
-CLASS com/boehmod/blockfront/unnamed/BF_382 com/boehmod/blockfront/client/render/entity/BFPlayerRenderer
-	FIELD field_1789 renderLayer Lcom/boehmod/blockfront/unnamed/BF_359;
+CLASS com/boehmod/blockfront/mD com/boehmod/blockfront/client/render/entity/BFPlayerRenderer
+	FIELD a renderLayer Lcom/boehmod/blockfront/np;
+	FIELD eJ BURNED_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createCorpseParts (Lcom/boehmod/blockfront/Y;Lcom/boehmod/blockfront/Hr$a;Lnet/minecraft/client/player/AbstractClientPlayer;Lcom/boehmod/blockfront/al;)Ljava/util/Collection;
+	METHOD a createParts (Lcom/boehmod/blockfront/Y;Lcom/boehmod/blockfront/Hr$a;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/al;)Ljava/util/Collection;
+	METHOD a createCorpsePart (Lcom/boehmod/blockfront/ab;Lcom/boehmod/blockfront/al;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;Ljava/util/function/Function;Ljava/util/function/Function;D)Lcom/boehmod/blockfront/Z;
+	METHOD a renderArm (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/AbstractClientPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IZ)V
+	METHOD a renderArmUniform (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;ILnet/minecraft/client/model/geom/ModelPart;Lnet/minecraft/client/model/geom/ModelPart;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/AbstractClientPlayer;)V
+	METHOD a getUniformTexture (Ljava/util/UUID;Lcom/boehmod/blockfront/bX;Ljava/lang/String;Ljava/util/Set;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_1359 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD a resetPartPose (Lnet/minecraft/client/model/geom/ModelPart;Lnet/minecraft/client/model/geom/ModelPart;)V
+	METHOD a getShadowRadius (Lnet/minecraft/client/player/AbstractClientPlayer;)F
+	METHOD a getSkinTexture (Lnet/minecraft/client/player/AbstractClientPlayer;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getCorpseTextureLocation (Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b method_1363 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD c method_1364 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD d method_1365 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD e method_1366 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD f method_1367 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD g method_1368 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD h method_1369 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD i method_1370 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD j method_1371 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD k method_1372 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD l method_1373 (Lnet/minecraft/client/model/PlayerModel;)Lnet/minecraft/client/model/geom/ModelPart;
 	METHOD getTextureLocation (Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;
 		ARG 1 entity

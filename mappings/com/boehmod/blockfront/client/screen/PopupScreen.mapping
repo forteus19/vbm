@@ -1,1 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_49 com/boehmod/blockfront/client/screen/PopupScreen
+CLASS com/boehmod/blockfront/dA com/boehmod/blockfront/client/screen/PopupScreen
+	FIELD a popupType Lcom/boehmod/bflib/cloud/common/PopupType;
+	FIELD aD texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD au title Lnet/minecraft/network/chat/Component;
+	FIELD av message Lnet/minecraft/network/chat/Component;
+	FIELD fm field_11230 F
+	FIELD fn field_11231 F
+	FIELD gb field_247 I
+	FIELD gc field_248 I
+	FIELD x buttons Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a pressButton (Lcom/boehmod/blockfront/dz;)V
+	METHOD f buildContent (Lcom/boehmod/blockfront/pL;)V

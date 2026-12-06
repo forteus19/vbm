@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_542 com/boehmod/blockfront/common/block/LongPlanksBlock
+CLASS com/boehmod/blockfront/tL com/boehmod/blockfront/common/block/LongPlanksBlock
+	METHOD d getStepSound ()Lnet/minecraft/sounds/SoundEvent;

@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/oZ com/boehmod/blockfront/client/sound/CampAmbienceLoop
+	FIELD Qn VOLUME_FADE_SPEED F
+	FIELD Qo targetVolume F
+	FIELD Qp fadeOutSpeed F
+	METHOD cG isFadingOut ()Z
+	METHOD u beginFadeOut (F)V

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/kE com/boehmod/blockfront/client/particle/AbstractSmokePuffParticle
+	FIELD LT sizeJitter F
+	FIELD LU targetSize F
+	METHOD W getFadeRate ()F

@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/hK com/boehmod/blockfront/client/gui/menu/SplashText
+	FIELD AA field_12935 F
+	FIELD AB field_12936 F
+	FIELD AC field_12929 F
+	FIELD AD field_12930 F
+	FIELD AE field_12931 F
+	FIELD AF field_12932 F
+	FIELD AG field_12933 F
+	FIELD AH field_12934 F
+	FIELD aN splash Ljava/lang/String;
+	FIELD ds SPLASHES_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD qC field_12928 I
+	METHOD d method_11212 (F)D
+	METHOD g method_11213 (Ljava/lang/String;)Z
+	METHOD x randomSplash ()Ljava/lang/String;

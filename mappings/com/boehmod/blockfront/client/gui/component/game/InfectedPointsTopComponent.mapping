@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_101 com/boehmod/blockfront/client/gui/component/game/InfectedPointsTopComponent
+CLASS com/boehmod/blockfront/ee com/boehmod/blockfront/client/gui/component/game/InfectedPointsTopComponent
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Cm;Lcom/boehmod/blockfront/Cn;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V

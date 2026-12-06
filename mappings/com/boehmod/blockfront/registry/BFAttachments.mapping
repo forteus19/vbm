@@ -1,5 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1110 com/boehmod/blockfront/registry/BFAttachments
-	FIELD field_5286 SERVER_PLAYER_DATA_ID Ljava/lang/String;
-	FIELD field_5287 CLIENT_PLAYER_DATA_ID Ljava/lang/String;
-	FIELD field_5288 CLOUD_PLAYER_DATA_ID Ljava/lang/String;
-	FIELD field_5290 DR Lnet/neoforged/neoforge/registries/DeferredRegister;
+CLASS com/boehmod/blockfront/Ja com/boehmod/blockfront/registry/BFAttachments
+	FIELD i DR Lnet/neoforged/neoforge/registries/DeferredRegister;
+	FIELD kx SERVER_PLAYER_DATA_ID Ljava/lang/String;
+	FIELD ky CLIENT_PLAYER_DATA_ID Ljava/lang/String;
+	FIELD kz CLOUD_PLAYER_DATA_ID Ljava/lang/String;
+	FIELD nP SERVER_PLAYER_DATA Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD nQ CLIENT_PLAYER_DATA Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD nR CLOUD_PLAYER_DATA Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a method_5435 ()Lnet/neoforged/neoforge/attachment/AttachmentType;
+	METHOD a method_5438 (Lnet/neoforged/neoforge/attachment/IAttachmentHolder;)Lcom/boehmod/blockfront/KO;
+	METHOD a method_5436 (Lnet/neoforged/neoforge/attachment/IAttachmentHolder;)Lcom/boehmod/blockfront/ln;
+	METHOD a method_5437 (Lnet/neoforged/neoforge/attachment/IAttachmentHolder;)Lcom/boehmod/blockfront/rP;
+	METHOD b method_5439 ()Lnet/neoforged/neoforge/attachment/AttachmentType;
+	METHOD c method_5440 ()Lnet/neoforged/neoforge/attachment/AttachmentType;

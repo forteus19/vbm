@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/BD com/boehmod/blockfront/game/impl/camp/CampScriptDumper
+	FIELD a luaEnv Lcom/boehmod/blockfront/By;
+	FIELD b actors Lcom/boehmod/blockfront/Bx;
+	FIELD e game Lcom/boehmod/blockfront/Bw;
+	FIELD fx PRELUDE_LUA_SOURCE Ljava/lang/String;
+	METHOD a formatPosRef (Lorg/squiddev/cobalt/LuaTable;)Ljava/lang/String;
+	METHOD a parseVec3 (Lorg/squiddev/cobalt/LuaTable;)Lnet/minecraft/world/phys/Vec3;
+	METHOD a luaValueToString (Lorg/squiddev/cobalt/LuaValue;)Ljava/lang/String;
+	METHOD a sendZoneShapes (Lorg/squiddev/cobalt/LuaValue;Lcom/boehmod/blockfront/Ga;)V
+	METHOD a toTextComponent (Lorg/squiddev/cobalt/LuaValue;Z)Lnet/minecraft/network/chat/Component;
+	METHOD b estimateSpeechSeconds (Ljava/lang/String;)D
+	METHOD b clampVoiceTicks (Ljava/lang/String;I)I
+	METHOD bj getLuaSource ()Ljava/lang/String;

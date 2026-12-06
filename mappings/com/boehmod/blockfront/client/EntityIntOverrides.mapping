@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/ly com/boehmod/blockfront/client/EntityIntOverrides
+	FIELD e overrides Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
+	METHOD D removeOverride (I)V
+	METHOD a setOverride (ILjava/util/function/IntSupplier;)V
+	METHOD a getOverride (Lnet/minecraft/world/entity/Entity;I)I
+	METHOD c hasOverride (Lnet/minecraft/world/entity/Entity;)Z
+	METHOD q clearOverrides ()V

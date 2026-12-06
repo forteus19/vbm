@@ -1,9 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_515 com/boehmod/blockfront/registry/gen/BarrierGenerator
-	FIELD field_2177 INSTANCES Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_2178 block Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2179 slab Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2180 stair Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2181 wall Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD <init> (Ljava/lang/String;ZZLcom/boehmod/blockfront/unnamed/BF_513;)V
+CLASS com/boehmod/blockfront/uB com/boehmod/blockfront/registry/gen/BarrierGenerator
+	FIELD N INSTANCES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD h block Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD i slab Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD j stair Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD k wall Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a method_1812 (ZZLcom/boehmod/blockfront/uz;)Lnet/minecraft/world/level/block/Block;
+	METHOD b method_1813 (ZZLcom/boehmod/blockfront/uz;)Lnet/minecraft/world/level/block/Block;
+	METHOD c method_1814 (ZZLcom/boehmod/blockfront/uz;)Lnet/minecraft/world/level/block/Block;
+	METHOD d method_1815 (ZZLcom/boehmod/blockfront/uz;)Lnet/minecraft/world/level/block/Block;
+	METHOD <init> (Ljava/lang/String;ZZLcom/boehmod/blockfront/uz;)V
 		ARG 1 id
 		ARG 4 predicate

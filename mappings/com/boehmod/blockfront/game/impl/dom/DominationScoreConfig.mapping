@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/Ca com/boehmod/blockfront/game/impl/dom/DominationScoreConfig
+	FIELD JG scorePerCapturePoint I
+	FIELD JH botsPerTeam I
+	FIELD ai CODEC Lcom/mojang/serialization/Codec;
+	METHOD a lambda$codec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD er getScorePerCapturePoint ()I
+	METHOD es getGR ()I

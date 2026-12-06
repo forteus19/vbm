@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/kY com/boehmod/blockfront/client/particle/SimpleParticleProvider
+	FIELD a factory Lcom/boehmod/blockfront/kY$a;
+	FIELD t sprites Lnet/minecraft/client/particle/SpriteSet;
+	METHOD a createRegistration (Lcom/boehmod/blockfront/kY$a;)Lnet/minecraft/client/particle/ParticleEngine$SpriteParticleRegistration;
+	METHOD a lambda$createRegistration (Lcom/boehmod/blockfront/kY$a;Lnet/minecraft/client/particle/SpriteSet;)Lnet/minecraft/client/particle/ParticleProvider;
+	METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;
+	CLASS a Factory

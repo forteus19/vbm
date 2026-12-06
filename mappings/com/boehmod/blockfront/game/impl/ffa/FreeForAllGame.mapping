@@ -1,6 +1,29 @@
-CLASS com/boehmod/blockfront/unnamed/BF_863 com/boehmod/blockfront/game/impl/ffa/FreeForAllGame
-	FIELD field_3488 outroSequence Lcom/boehmod/blockfront/unnamed/BF_597;
-	FIELD field_3489 command Lcom/boehmod/blockfront/unnamed/BF_462;
-	METHOD method_3558 setOutroSequence (Lcom/boehmod/blockfront/unnamed/BF_597;)V
+CLASS com/boehmod/blockfront/Ce com/boehmod/blockfront/game/impl/ffa/FreeForAllGame
+	FIELD d outroSequence Lcom/boehmod/blockfront/vB;
+	FIELD g command Lcom/boehmod/blockfront/sX;
+	METHOD a getVictoryAchievement ()Lcom/boehmod/bflib/cloud/common/player/achievement/CloudAchievement;
+	METHOD a getCodecData ()Lcom/boehmod/blockfront/Bi;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/Cf;
+	METHOD a getScoreConfig ()Lcom/boehmod/blockfront/Cg;
+	METHOD a createFirstStage ()Lcom/boehmod/blockfront/DB;
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/yl;
+	METHOD a readCodecData (Lcom/boehmod/blockfront/Bi;)V
+	METHOD a createMatchReportData (Lcom/boehmod/blockfront/yQ;)Lcom/boehmod/bflib/cloud/common/mm/report/IMatchReportData;
+	METHOD a pickJoinTeam (Lnet/minecraft/server/level/ServerPlayer;)Lcom/boehmod/blockfront/ys;
+	METHOD b setOutroSequence (Lcom/boehmod/blockfront/vB;)V
 		ARG 1 sequence
-	METHOD method_3559 getOutroSequence ()Lcom/boehmod/blockfront/unnamed/BF_597;
+	METHOD b getMaximumPlayerSounds (Lnet/minecraft/server/level/ServerPlayer;)I
+	METHOD c getPrimaryStat_2 ()Lcom/boehmod/blockfront/DP;
+	METHOD d getOutroSequence ()Lcom/boehmod/blockfront/vB;
+	METHOD dp getSoundboardCooldown ()I
+	METHOD e lambda$createFirstStage ()Lcom/boehmod/blockfront/DB;
+	METHOD e lambda$addSpawnCommand (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD f lambda$clearSpawnsCommand (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD gk hasClassLimits ()Z
+	METHOD gl shouldClassesRequireExp ()Z
+	METHOD gm shouldClassesRequireRank ()Z
+	METHOD gn shouldForceClassSelection ()Z
+	METHOD j getBannedClasses ()Ljava/util/Set;
+	METHOD l getErrorTypes ()Ljava/util/Set;
+	METHOD p getErrorMessages (Ljava/util/List;)V

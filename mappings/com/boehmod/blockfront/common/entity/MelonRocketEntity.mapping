@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_651 com/boehmod/blockfront/common/entity/MelonRocketEntity
+CLASS com/boehmod/blockfront/wy com/boehmod/blockfront/common/entity/MelonRocketEntity
+	FIELD CX ageTicks I
+	METHOD a shootFromPlayer (Lnet/minecraft/world/entity/player/Player;FLnet/minecraft/world/item/ItemStack;FF)V
+	METHOD a shootFromPos (Lnet/minecraft/world/phys/Vec3;FLnet/minecraft/world/item/ItemStack;FF)V
+	METHOD bW getMaxLifetimeTicks ()I
+	METHOD cE getVehicleDamage ()F
+	METHOD cF getVehicleDamageRadius ()F
+	METHOD el damagesVehicles ()Z
+	METHOD ik explode ()V

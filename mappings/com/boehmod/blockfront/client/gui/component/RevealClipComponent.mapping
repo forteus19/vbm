@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/pW com/boehmod/blockfront/client/gui/component/RevealClipComponent
+	FIELD e revealAmount Ljava/util/function/DoubleSupplier;
+	FIELD fX fromEnd Z
+	FIELD fY vertical Z
+	FIELD gb smooth Z
+	METHOD J method_11842 ()D
+	METHOD a fromEnd ()Lcom/boehmod/blockfront/pW;
+	METHOD a revealAmount (Ljava/util/function/DoubleSupplier;)Lcom/boehmod/blockfront/pW;
+	METHOD b vertical ()Lcom/boehmod/blockfront/pW;
+	METHOD c smooth ()Lcom/boehmod/blockfront/pW;
+	CLASS a ClipAddon
+		FIELD e field_14248 Lcom/boehmod/blockfront/pW;
+		FIELD gc scissorEnabled Z
+		METHOD a postDraw (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+		METHOD b postScissor (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/vS com/boehmod/blockfront/common/entity/ai/HumanLookAtGoal
+	FIELD Xd LOOK_YAW_SPEED F
+	FIELD Xe LOOK_PITCH_SPEED F
+	FIELD d human Lcom/boehmod/blockfront/vP;

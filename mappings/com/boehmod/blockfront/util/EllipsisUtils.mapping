@@ -1,4 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_44 com/boehmod/blockfront/util/EllipsisUtils
-	FIELD field_194 SB Ljava/lang/StringBuilder;
-	METHOD method_174 cyclingEllipsis (F)Ljava/lang/String;
+CLASS com/boehmod/blockfront/dt com/boehmod/blockfront/util/EllipsisUtils
+	FIELD a SB Ljava/lang/StringBuilder;
+	FIELD fD field_195 I
+	METHOD a cyclingEllipsis (F)Ljava/lang/String;
 		ARG 0 time
+	METHOD a createEllipsisComponent (F)Lnet/minecraft/network/chat/Component;

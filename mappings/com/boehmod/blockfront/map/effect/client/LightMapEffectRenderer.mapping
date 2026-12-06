@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/cV com/boehmod/blockfront/map/effect/client/LightMapEffectRenderer
+	FIELD a lightHandle Lfoundry/veil/api/client/render/light/renderer/LightRenderHandle;
+	FIELD er flickerSeed F
+	METHOD a updateLightPlacement (Lfoundry/veil/api/client/render/light/data/SpotLightData;)V
+	METHOD a onChunkLoaded (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	METHOD aa reset ()V
+	METHOD ac freeLight ()V
+	METHOD b onChunkUnloaded (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD b updateClient_2 (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V

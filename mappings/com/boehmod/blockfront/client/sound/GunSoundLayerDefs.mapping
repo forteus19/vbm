@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/oA com/boehmod/blockfront/client/sound/GunSoundLayerDefs
+	FIELD bF GUN_SOUND_LAYERS Ljava/util/List;
+	FIELD f IS_SELF Ljava/util/function/Predicate;
+	FIELD g IS_NOT_SELF Ljava/util/function/Predicate;

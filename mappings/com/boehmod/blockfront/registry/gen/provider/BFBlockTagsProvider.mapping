@@ -1,4 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_593 com/boehmod/blockfront/registry/gen/provider/BFBlockTagsProvider
+CLASS com/boehmod/blockfront/vv com/boehmod/blockfront/registry/gen/provider/BFBlockTagsProvider
 	METHOD <init> (Lnet/minecraft/data/PackOutput;Ljava/util/concurrent/CompletableFuture;Lnet/neoforged/neoforge/common/data/ExistingFileHelper;)V
 		ARG 1 packOutput
 		ARG 2 completableFuture

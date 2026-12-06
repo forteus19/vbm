@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/qw com/boehmod/blockfront/client/gui/component/IntDisplayRenderAddon
+	FIELD d valueSupplier Ljava/util/function/IntSupplier;
+	METHOD b postScissor (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+	METHOD d preDraw (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V

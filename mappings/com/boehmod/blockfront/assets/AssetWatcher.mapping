@@ -1,12 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_456 com/boehmod/blockfront/assets/AssetWatcher
-	FIELD field_2063 basePath Ljava/nio/file/Path;
-	FIELD field_2064 fileWatchService Ljava/nio/file/WatchService;
-	FIELD field_2065 fileWatcherPaused Z
-	METHOD method_1597 setAssetWatcherPaused (Z)V
-		ARG 1 paused
-	METHOD method_1598 onFileChanged (Ljava/nio/file/WatchKey;Ljava/nio/file/WatchEvent;)Z
+CLASS com/boehmod/blockfront/sG com/boehmod/blockfront/assets/AssetWatcher
+	FIELD a fileWatchService Ljava/nio/file/WatchService;
+	FIELD aV field_7993 J
+	FIELD ab fileTimestamps Ljava/util/Map;
+	FIELD d basePath Ljava/nio/file/Path;
+	FIELD fx fileWatcherPaused Z
+	METHOD B markFileChanged (Ljava/lang/String;)V
+	METHOD a onFileChanged (Ljava/nio/file/WatchKey;Ljava/nio/file/WatchEvent;)Z
 		ARG 1 key
 		ARG 2 event
-	METHOD method_1599 startAssetWatcher ()V
-	METHOD method_1600 stopAssetWatcher ()V
-	METHOD method_1601 initFileWatcher ()V
+	METHOD a method_7166 (Lnet/minecraft/server/MinecraftServer;Lnet/minecraft/network/chat/MutableComponent;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD ae setAssetWatcherPaused (Z)V
+		ARG 1 paused
+	METHOD hS startAssetWatcher ()V
+	METHOD hT stopAssetWatcher ()V
+	METHOD hU initFileWatcher ()V
+	CLASS 1 1
+		FIELD a field_2066 Lcom/boehmod/blockfront/sG;
+		METHOD b visitFile (Ljava/nio/file/Path;Ljava/nio/file/attribute/BasicFileAttributes;)Ljava/nio/file/FileVisitResult;

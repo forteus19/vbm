@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/kA com/boehmod/blockfront/client/particle/FallingSnowFastParticle
+	FIELD LR field_7055 F
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	CLASS a Provider_2
+		FIELD k sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

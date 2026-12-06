@@ -1,2 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1049 com/boehmod/blockfront/common/net/packet/BFSpawnCorpsePacket
-	CLASS BF_1050 Context
+CLASS com/boehmod/blockfront/HW com/boehmod/blockfront/common/net/packet/BFSpawnCorpsePacket
+	FIELD PO playerId I
+	FIELD aJ TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aM STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD b context Lcom/boehmod/blockfront/Di;
+	METHOD a handle (Lcom/boehmod/blockfront/HW;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD d getB ()Lcom/boehmod/blockfront/Di;
+	METHOD fd getPlayerId ()I

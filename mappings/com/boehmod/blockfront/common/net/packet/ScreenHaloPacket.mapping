@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/Ib com/boehmod/blockfront/common/net/packet/ScreenHaloPacket
+	FIELD PR color I
+	FIELD PS durationTicks I
+	FIELD PT fadeTicks I
+	FIELD aO TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aR STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD bo getMk ()I
+	METHOD gA getLM ()I
+	METHOD gB getLN ()I

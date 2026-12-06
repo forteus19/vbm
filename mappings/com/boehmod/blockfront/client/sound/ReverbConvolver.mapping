@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/pl com/boehmod/blockfront/client/sound/ReverbConvolver
+	METHOD a convolve ([FIILcom/boehmod/blockfront/pn;)[F

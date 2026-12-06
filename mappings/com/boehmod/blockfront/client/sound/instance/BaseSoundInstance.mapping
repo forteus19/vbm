@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/oU com/boehmod/blockfront/client/sound/instance/BaseSoundInstance
+	FIELD Qf lastXRot F
+	FIELD Qg lastYRot F
+	FIELD xA lastPlayerId I
+	METHOD c updateVolume (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/AbstractClientPlayer;)V
+	METHOD c updatePosition (Lnet/minecraft/client/player/AbstractClientPlayer;)V
+	METHOD d addGunfireVolume (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/AbstractClientPlayer;)V
+	METHOD f addMotionVolume (FF)V

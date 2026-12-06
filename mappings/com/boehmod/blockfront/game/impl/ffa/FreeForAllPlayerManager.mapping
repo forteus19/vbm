@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_865 com/boehmod/blockfront/game/impl/ffa/FreeForAllPlayerManager
+CLASS com/boehmod/blockfront/Cf com/boehmod/blockfront/game/impl/ffa/FreeForAllPlayerManager
+	FIELD JI field_6721 I
+	FIELD dG spawnPoses Ljava/util/List;
+	METHOD a onPlayerRespawn (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a onPlayerJoin (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lcom/boehmod/blockfront/ys;)V
+	METHOD a pickRandomSpawn (Ljava/util/Random;)Lcom/boehmod/blockfront/yH;
+	METHOD a pickSpawnAwayFromPlayers (Lnet/minecraft/server/level/ServerLevel;)Lcom/boehmod/blockfront/yH;
+	METHOD a getWinningTeam (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yt;)Lcom/boehmod/blockfront/yQ;
+	METHOD b scatterPlayers (Lcom/boehmod/blockfront/common/player/c;)V
+	METHOD b onPlayerKilled (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/world/damagesource/DamageSource;Ljava/util/Set;)V
+	METHOD bO getTeamsView ()Ljava/util/List;
+	METHOD c getNextJoiningTeam ()Lcom/boehmod/blockfront/ys;
+	METHOD d addLobbySpawn (Lcom/boehmod/blockfront/yH;)V
+	METHOD kH clearSpawnPoses ()V

@@ -1,2 +1,1 @@
-CLASS com/boehmod/blockfront/unnamed/BF_291 com/boehmod/blockfront/client/particle/AcidGroundSplatParticle
-	CLASS BF_292 Provider
+CLASS com/boehmod/blockfront/kG com/boehmod/blockfront/client/particle/AcidGroundSplatParticle

@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1365 com/boehmod/blockfront/common/block/CeilingAlarmBlock
+CLASS com/boehmod/blockfront/tn com/boehmod/blockfront/common/block/CeilingAlarmBlock
+	FIELD b SHAPE Lcom/boehmod/blockfront/uY;
+	FIELD b HORIZONTAL_FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD b blockEntityType Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a method_7197 (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lcom/boehmod/blockfront/uW;)V

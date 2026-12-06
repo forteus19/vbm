@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/server/maps/c com/boehmod/blockfront/server/maps/MapDirectory
+	FIELD a manifest Lcom/boehmod/blockfront/server/maps/MapManifest;
+	FIELD lp name Ljava/lang/String;
+	FIELD m GSON Lcom/google/gson/Gson;
+	FIELD m root Ljava/nio/file/Path;
+	FIELD oS hasRegionFiles Z
+	METHOD a saveManifest (Lcom/boehmod/blockfront/server/maps/MapManifest;)V
+	METHOD b getManifest ()Lcom/boehmod/blockfront/server/maps/MapManifest;
+	METHOD j getM ()Ljava/nio/file/Path;
+	METHOD k getWorldDirectory ()Ljava/nio/file/Path;
+	METHOD ki hasRegionFiles ()Z
+	METHOD l getRegionDirectory ()Ljava/nio/file/Path;
+	METHOD m getEntitiesDirectory ()Ljava/nio/file/Path;
+	METHOD n getAssetsDirectory ()Ljava/nio/file/Path;
+	METHOD o getManifestPath ()Ljava/nio/file/Path;

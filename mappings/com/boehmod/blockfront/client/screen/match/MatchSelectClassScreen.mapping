@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_196 com/boehmod/blockfront/client/screen/match/MatchSelectClassScreen
+CLASS com/boehmod/blockfront/gh com/boehmod/blockfront/client/screen/match/MatchSelectClassScreen
+	FIELD oo field_12225 F
+	METHOD b selectClass (Lcom/boehmod/blockfront/gi;)V
+	METHOD j buildUiContent (Lcom/boehmod/blockfront/pL;)V

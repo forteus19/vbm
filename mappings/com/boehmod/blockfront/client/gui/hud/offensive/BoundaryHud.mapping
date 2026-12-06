@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/eU com/boehmod/blockfront/client/gui/hud/offensive/BoundaryHud
+	FIELD I titleLabel Lcom/boehmod/blockfront/qb;
+	FIELD J countdownLabel Lcom/boehmod/blockfront/qb;
+	FIELD an ABANDON_TRANSLATION_KEY Ljava/lang/String;
+	FIELD ao countdownTranslationKey Ljava/lang/String;
+	FIELD cH BOUNDARY_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD iK LABEL_SCALE F
+	FIELD jS TITLE_Y_OFFSET I
+	FIELD jT COUNTDOWN_Y_OFFSET I
+	FIELD jU lastCountdownValue I
+	FIELD k backdrop Lcom/boehmod/blockfront/pH;
+	METHOD a lambda$onFrameBackdropOpacity (Ljava/util/function/DoubleSupplier;Lcom/boehmod/blockfront/py;)V
+	METHOD b setVisible (ZI)V

@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/gt com/boehmod/blockfront/client/gui/component/ChallengeRewardComponent
+	FIELD cj CHECK_LONG_WHITE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD d accentFill Lcom/boehmod/blockfront/pG;
+	FIELD pL bannerHeight F
+	FIELD pM checkIconSize F
+	FIELD pN iconInset F
+	FIELD pO textX F
+	FIELD pP textY F
+	FIELD pQ accentStartOpacity F
+	FIELD pR accentFadeDuration F
+	FIELD pS showFadeDuration F
+	METHOD cr playShowAnimation ()V

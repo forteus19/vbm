@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_491 com/boehmod/blockfront/client/render/item/CloudItemPrestigeCardRenderer
+CLASS com/boehmod/blockfront/se com/boehmod/blockfront/client/render/item/CloudItemPrestigeCardRenderer
+	FIELD Wm field_14436 F
+	METHOD a method_12038 (Lcom/boehmod/bflib/cloud/common/item/CloudItem;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Z)Lcom/boehmod/blockfront/px;
+	METHOD a renderGuiItem (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemPrestigeCard;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;IIIIF)V
+	METHOD a drawFixedSize (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemPrestigeCard;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIF)V
+	METHOD a drawBuffered (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemPrestigeCard;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIFFF)V
+	METHOD a createIcon (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemPrestigeCard;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Z)Lcom/boehmod/blockfront/px;

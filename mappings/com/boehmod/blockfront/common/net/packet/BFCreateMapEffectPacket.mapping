@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1444 com/boehmod/blockfront/common/net/packet/BFCreateMapEffectPacket
+CLASS com/boehmod/blockfront/Gy com/boehmod/blockfront/common/net/packet/BFCreateMapEffectPacket
+	FIELD m TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD p STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD p effectData [B
+	METHOD a handle (Lcom/boehmod/blockfront/Gy;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD g effectData ()[B

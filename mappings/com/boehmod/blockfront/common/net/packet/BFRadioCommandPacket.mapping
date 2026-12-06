@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1040 com/boehmod/blockfront/common/net/packet/BFRadioCommandPacket
+CLASS com/boehmod/blockfront/Hb com/boehmod/blockfront/common/net/packet/BFRadioCommandPacket
+	FIELD O TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD Pe field_7043 I
+	FIELD R STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD ael field_4253 F
+	FIELD c gameEventType Lcom/boehmod/blockfront/Bq;
+	FIELD qC FAIL_SPAWNCLOSE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD r blockPos Lnet/minecraft/core/BlockPos;
+	METHOD a blockPos ()Lnet/minecraft/core/BlockPos;
+	METHOD a handle (Lcom/boehmod/blockfront/Hb;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a isNearSpawn (Lnet/minecraft/core/BlockPos;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yl;)Z
+	METHOD b gameEventType ()Lcom/boehmod/blockfront/Bq;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V

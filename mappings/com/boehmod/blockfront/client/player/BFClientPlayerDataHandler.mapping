@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/lp com/boehmod/blockfront/client/player/BFClientPlayerDataHandler
+	FIELD b localPlayerData Lcom/boehmod/blockfront/ln;
+	FIELD k localCloudData Lcom/boehmod/blockfront/rP;
+	METHOD a createCacheLoader ()Lcom/boehmod/blockfront/common/player/PlayerDataCacheLoader;
+	METHOD a createPlayerData (Ljava/util/UUID;)Lcom/boehmod/blockfront/ln;
+	METHOD a getLocalPlayerData (Lnet/minecraft/client/Minecraft;)Lcom/boehmod/blockfront/ln;
+	METHOD a getLocalCloudData (Lnet/minecraft/client/Minecraft;)Lcom/boehmod/blockfront/rP;
+	METHOD a isPlayerInLevel (Lnet/minecraft/client/Minecraft;Ljava/util/UUID;)Z
+	METHOD a getClientPlayerData (Lnet/minecraft/client/player/LocalPlayer;)Lcom/boehmod/blockfront/ln;
+	METHOD a getPlayerData (Lnet/minecraft/world/entity/player/Player;)Lcom/boehmod/blockfront/ln;
+	METHOD a getCloudData (Lnet/minecraft/world/entity/player/Player;)Lcom/boehmod/blockfront/rP;
+	METHOD c isPlayerVisible (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Ljava/util/UUID;)Z
+	METHOD e isPlayerOnline (Ljava/util/UUID;)Z

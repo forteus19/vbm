@@ -1,2 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1476 com/boehmod/blockfront/common/data/ClassTemplateSlot
-	FIELD field_8835 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/yX com/boehmod/blockfront/common/data/ClassTemplateSlot
+	FIELD a count Ljava/lang/Integer;
+	FIELD es weapon Ljava/lang/String;
+	FIELD ge itemId Lnet/minecraft/resources/ResourceLocation;
+	FIELD u CODEC Lcom/mojang/serialization/Codec;
+	METHOD K itemId ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getCount ()Ljava/lang/Integer;
+	METHOD a toItemStack (Lcom/boehmod/blockfront/Dn;Ljava/util/Map;)Lnet/minecraft/world/item/ItemStack;
+	METHOD a method_8243 (Lcom/boehmod/blockfront/yX;)Ljava/util/Optional;
+	METHOD a method_8245 (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;)Lcom/boehmod/blockfront/yX;
+	METHOD av getWeapon ()Ljava/lang/String;
+	METHOD b method_8246 (Lcom/boehmod/blockfront/yX;)Ljava/util/Optional;
+	METHOD c method_8247 (Lcom/boehmod/blockfront/yX;)Ljava/util/Optional;
+	METHOD f method_8248 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

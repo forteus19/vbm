@@ -1,36 +1,34 @@
-CLASS com/boehmod/blockfront/unnamed/BF_27 com/boehmod/blockfront/BlockFront
-	COMMENT BlockFront mod entry point
-	FIELD field_105 CLOUD_PORT I
-	FIELD field_106 INSTANCE Lcom/boehmod/blockfront/unnamed/BF_27;
-		COMMENT Singleton instance
-	FIELD field_107 modManager Lcom/boehmod/blockfront/unnamed/BF_445;
-	FIELD field_108 RELEASE_STAGE Lcom/boehmod/blockfront/unnamed/BF_448;
-	FIELD field_109 DISPLAY_NAME Ljava/lang/String;
-	FIELD field_110 VERSION_COMPONENT Lnet/minecraft/network/chat/Component;
-	FIELD field_111 MOD_ID Ljava/lang/String;
-	FIELD field_112 DISPLAY_NAME_COMPONENT Lnet/minecraft/network/chat/Component;
-	FIELD field_113 VERSION Ljava/lang/String;
-	FIELD field_114 RELEASE_STAGE_COMPONENT Lnet/minecraft/network/chat/Component;
-	FIELD field_115 CLOUD_HOST Ljava/lang/String;
-	FIELD field_116 DATA_FOLDER Ljava/lang/String;
-	FIELD field_9695 API_URL Ljava/lang/String;
+CLASS com/boehmod/blockfront/a com/boehmod/blockfront/BlockFront
+	FIELD a CLOUD_PORT I
+	FIELD a INSTANCE_2 Lcom/boehmod/blockfront/Kg;
+	FIELD a INSTANCE Lcom/boehmod/blockfront/a;
+	FIELD a modManager Lcom/boehmod/blockfront/sw;
+	FIELD a RELEASE_STAGE Lcom/boehmod/blockfront/sz;
+	FIELD a DISPLAY_NAME Ljava/lang/String;
+	FIELD a DISPLAY_NAME_COMPONENT Lnet/minecraft/network/chat/Component;
+	FIELD b MOD_ID Ljava/lang/String;
+	FIELD c VERSION Ljava/lang/String;
+	FIELD d CLOUD_HOST Ljava/lang/String;
+	FIELD e API_URL Ljava/lang/String;
+	FIELD f DATA_FOLDER Ljava/lang/String;
+	METHOD a getInstance_2 ()Lcom/boehmod/blockfront/Kg;
+	METHOD a getInstance ()Lcom/boehmod/blockfront/a;
+	METHOD a getManager ()Lcom/boehmod/blockfront/sw;
+	METHOD a setManager_2 (Lcom/boehmod/blockfront/Kg;)V
+	METHOD a setManager (Lcom/boehmod/blockfront/sw;)V
+		ARG 1 manager
+	METHOD a method_149 (Lnet/neoforged/fml/event/lifecycle/FMLClientSetupEvent;)V
+		ARG 1 clientSetupEvent
+	METHOD a commonSetup (Lnet/neoforged/fml/event/lifecycle/FMLCommonSetupEvent;)V
+		ARG 1 event
+	METHOD a method_151 (Lnet/neoforged/fml/event/lifecycle/FMLDedicatedServerSetupEvent;)V
+		ARG 1 serverSetupEvent
+	METHOD a gatherData (Lnet/neoforged/neoforge/data/event/GatherDataEvent;)V
+		ARG 1 event
+	METHOD a onRegisterCommands (Lnet/neoforged/neoforge/event/RegisterCommandsEvent;)V
+		ARG 1 event
+	METHOD b getA ()Lcom/boehmod/blockfront/Kg;
+	METHOD b getManager_2 ()Lcom/boehmod/blockfront/sw;
+	METHOD c getInstance_3 ()Lcom/boehmod/blockfront/sw;
 	METHOD <init> (Lnet/neoforged/bus/api/IEventBus;)V
 		ARG 1 modBus
-	METHOD method_146 getInstance ()Lcom/boehmod/blockfront/unnamed/BF_27;
-		COMMENT Returns the mod instance, which can then be used to retrieve the mod manager.
-		COMMENT
-		COMMENT Note that the instance is only present after BlockFront has been initialized.
-	METHOD method_147 getManager ()Lcom/boehmod/blockfront/unnamed/BF_445;
-		COMMENT Retrieves the mod manager, which is either an instance of {@link com.boehmod.blockfront.client.BFClientManager} or {@link com.boehmod.blockfront.server.BFServerManager} depending on the dist.
-	METHOD method_148 setManager (Lcom/boehmod/blockfront/unnamed/BF_445;)V
-		ARG 1 manager
-	METHOD method_149 (Lnet/neoforged/fml/event/lifecycle/FMLClientSetupEvent;)V
-		ARG 1 clientSetupEvent
-	METHOD method_150 commonSetup (Lnet/neoforged/fml/event/lifecycle/FMLCommonSetupEvent;)V
-		ARG 1 event
-	METHOD method_151 (Lnet/neoforged/fml/event/lifecycle/FMLDedicatedServerSetupEvent;)V
-		ARG 1 serverSetupEvent
-	METHOD method_152 gatherData (Lnet/neoforged/neoforge/data/event/GatherDataEvent;)V
-		ARG 1 event
-	METHOD method_153 registerCommands (Lnet/neoforged/neoforge/event/RegisterCommandsEvent;)V
-		ARG 1 event

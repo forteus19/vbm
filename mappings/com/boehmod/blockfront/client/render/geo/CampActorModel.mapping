@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/jP com/boehmod/blockfront/client/render/geo/CampActorModel
+	FIELD j jacket Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD k leftSleeve Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD l rightSleeve Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD m leftPants Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD n rightPants Lnet/minecraft/client/model/geom/ModelPart;
+	METHOD a setupAnim (Lcom/boehmod/blockfront/vP;FFFFF)V
+	METHOD a setupHeldItemPose (Lcom/boehmod/blockfront/vP;Lnet/minecraft/world/item/ItemStack;F)V

@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/od com/boehmod/blockfront/client/settings/ScopedClientSetting
+	FIELD bS syncKey Ljava/lang/String;
+	FIELD eY synced Z
+	METHOD I getScopeId ()Ljava/lang/String;
+	METHOD J getScopeValue ()Ljava/lang/String;
+	METHOD a setET ()Lcom/boehmod/blockfront/od;
+	METHOD ce shouldSync ()Z
+	METHOD j applyValue (Ljava/lang/String;)Z

@@ -1,3 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_816 com/boehmod/blockfront/game/tag/IAnnounceFirstBlood
-	METHOD method_3410 shouldAnnounceFirstBlood (Lnet/minecraft/server/level/ServerPlayer;)Z
+CLASS com/boehmod/blockfront/AO com/boehmod/blockfront/game/tag/IAnnounceFirstBlood
+	METHOD e shouldAnnounceFirstBlood (Lnet/minecraft/server/level/ServerPlayer;)Z
 		ARG 1 player

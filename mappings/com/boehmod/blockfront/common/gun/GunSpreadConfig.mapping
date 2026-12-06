@@ -1,7 +1,27 @@
-CLASS com/boehmod/blockfront/unnamed/BF_900 com/boehmod/blockfront/common/gun/GunSpreadConfig
-	FIELD field_3602 currentSpread F
-	FIELD field_3603 prevSpread F
-	FIELD field_8422 NONE Lcom/boehmod/blockfront/unnamed/BF_900;
-	FIELD field_8423 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_7917 getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_900;
+CLASS com/boehmod/blockfront/Ek com/boehmod/blockfront/common/gun/GunSpreadConfig
+	FIELD a NONE Lcom/boehmod/blockfront/Ek;
+	FIELD abW jumpingSpread F
+	FIELD abX walkingSpread F
+	FIELD abY walkingSpreadAiming F
+	FIELD abZ idleSpread F
+	FIELD aca idleSpreadAiming F
+	FIELD acb crawlingSpread F
+	FIELD acc crawlingSpreadAiming F
+	FIELD acd field_6773 F
+	FIELD ace currentSpread F
+	FIELD acf prevSpread F
+	FIELD aw CODEC Lcom/mojang/serialization/Codec;
+	FIELD bk CONFIGS Ljava/util/Map;
+	METHOD a scale (FFFFFFF)Lcom/boehmod/blockfront/Ek;
+	METHOD a method_7916 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD a getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Ek;
 		ARG 0 rl
+	METHOD a register (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/Ek;)V
+	METHOD ej getJumpingSpread ()F
+	METHOD ek getWalkingSpread ()F
+	METHOD el getWalkingSpreadAiming ()F
+	METHOD em getIdleSpread ()F
+	METHOD en getIdleSpreadAiming ()F
+	METHOD eo getCrawlingSpread ()F
+	METHOD ep getCrawlingSpreadAiming ()F
+	METHOD gz clearInstances ()V

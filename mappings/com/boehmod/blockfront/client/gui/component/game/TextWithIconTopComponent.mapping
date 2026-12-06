@@ -1,2 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_99 com/boehmod/blockfront/client/gui/component/game/TextWithIconTopComponent
-	METHOD method_10797 setIcon (Lnet/minecraft/resources/ResourceLocation;)V
+CLASS com/boehmod/blockfront/dZ com/boehmod/blockfront/client/gui/component/game/TextWithIconTopComponent
+	FIELD f icon Lcom/boehmod/blockfront/pT;
+	FIELD gv ICON_EXTRA_WIDTH I
+	FIELD gw TEXT_X_WITH_ICON I
+	METHOD A getExtraWidth ()I
+	METHOD a setIcon (Lnet/minecraft/resources/ResourceLocation;)V

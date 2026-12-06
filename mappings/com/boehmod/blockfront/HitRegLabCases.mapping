@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/KC com/boehmod/blockfront/HitRegLabCases
+	FIELD Uw BASE_PING_MS I
+	FIELD c CROUCH_POSE Lnet/minecraft/world/entity/Pose;
+	FIELD d PRONE_POSE Lnet/minecraft/world/entity/Pose;
+	FIELD gT STRAFE_SNEAK_SPEED D
+	FIELD gU STRAFE_WALK_SPEED D
+	FIELD gV STRAFE_SPRINT_SPEED D
+	METHOD t createCases ()Lit/unimi/dsi/fastutil/objects/ObjectList;

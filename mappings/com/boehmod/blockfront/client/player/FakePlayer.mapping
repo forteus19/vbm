@@ -1,3 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_94 com/boehmod/blockfront/client/player/FakePlayer
-	FIELD field_441 DIVISION Lcom/boehmod/blockfront/unnamed/BF_929;
-	FIELD field_442 playerInfo Lnet/minecraft/client/multiplayer/PlayerInfo;
+CLASS com/boehmod/blockfront/dU com/boehmod/blockfront/client/player/FakePlayer
+	FIELD a DIVISION Lcom/boehmod/blockfront/Do;
+	FIELD a DIVISION_2 Lcom/boehmod/blockfront/dW;
+	FIELD a playerInfo Lnet/minecraft/client/multiplayer/PlayerInfo;
+	FIELD a targetRotation Lnet/minecraft/world/phys/Vec2;
+	FIELD a loadout Lorg/apache/commons/lang3/tuple/Pair;
+	FIELD b prevRotation Lnet/minecraft/world/phys/Vec2;
+	FIELD c currentRotation Lnet/minecraft/world/phys/Vec2;
+	FIELD gQ walkSpeed F
+	FIELD gn itemRefreshTimer I
+	FIELD go lookAroundTimer I
+	METHOD Z isLayerHidden ()Z
+	METHOD a getSkinTextures ()Lcom/boehmod/blockfront/dW;
+	METHOD a getA ()Lorg/apache/commons/lang3/tuple/Pair;
+	METHOD a getLerpedLookRotation (F)Lit/unimi/dsi/fastutil/floats/FloatFloatPair;
+	METHOD a setSkinTextures (Lcom/boehmod/blockfront/dW;)V

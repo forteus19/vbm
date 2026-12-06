@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/io com/boehmod/blockfront/client/gui/stats/MatchDetailsText
+	FIELD aQ field_13798 Ljava/lang/String;
+	FIELD rd field_13799 I
+	FIELD re field_13800 I
+	METHOD a getResultLine (Lcom/boehmod/bflib/cloud/common/mm/report/MatchResult;)Lnet/minecraft/network/chat/Component;
+	METHOD a buildDetailLines (Lcom/boehmod/bflib/cloud/common/mm/report/MatchSummary;)Ljava/util/List;
+	METHOD a getMapTitle (Lcom/boehmod/bflib/cloud/common/mm/report/MatchSummary;)Lnet/minecraft/network/chat/Component;
+	METHOD a getGameModeLine (Lcom/boehmod/bflib/cloud/common/mm/report/MatchSummary;Lcom/boehmod/blockfront/Dk;)Lnet/minecraft/network/chat/Component;
+	METHOD a formatLine (Ljava/lang/String;Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/Component;

@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/BU com/boehmod/blockfront/game/impl/defuse/VestPurchase
+	FIELD Jt price I
+	FIELD Ju killReward I
+	FIELD a kind Lcom/boehmod/blockfront/BU$a;
+	FIELD pX BUY_VEST_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD pY VEST_HELMET_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD x stack Lnet/minecraft/world/item/ItemStack;
+	METHOD a getKind ()Lcom/boehmod/blockfront/BU$a;
+	METHOD en getPrice ()I
+	METHOD eo getKillReward ()I
+	METHOD m stack ()Lnet/minecraft/world/item/ItemStack;
+	CLASS a EquipmentType

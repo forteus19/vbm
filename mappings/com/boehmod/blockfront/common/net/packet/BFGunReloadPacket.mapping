@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1024 com/boehmod/blockfront/common/net/packet/BFGunReloadPacket
+CLASS com/boehmod/blockfront/Ig com/boehmod/blockfront/common/net/packet/BFGunReloadPacket
+	FIELD aT TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aW STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD bT reloadStartTick J
+	METHOD a handle (Lcom/boehmod/blockfront/Ig;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD z reloadStartTick ()J

@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/iT com/boehmod/blockfront/client/screen/scene/SceneTimelineModel
+	FIELD Cq zoomFactor F
+	FIELD g changeListener Ljava/lang/Runnable;
+	FIELD tk length I
+	FIELD tl position I
+	FIELD tm anchor I
+	METHOD a pixelToValue (DF)I
+	METHOD a zoom (FDF)V
+	METHOD a valueToPixel (IF)F
+	METHOD ai getLength ()I
+	METHOD aj getPosition ()I
+	METHOD ak getAnchor ()I
+	METHOD al getVisibleLength ()I
+	METHOD b setChangeListener (Ljava/lang/Runnable;)V
+	METHOD ff reset ()V
+	METHOD fg clampPosition ()V
+	METHOD fh fireChange ()V
+	METHOD t setLength (I)V
+	METHOD u setAnchor (I)V
+	METHOD v setPosition (I)V

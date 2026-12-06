@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_237 com/boehmod/blockfront/client/screen/title/ClanScoreboardTitleScreen
+CLASS com/boehmod/blockfront/id com/boehmod/blockfront/client/screen/title/ClanScoreboardTitleScreen
+	METHOD a getType ()Lcom/boehmod/blockfront/ig$a;
+	METHOD a getScores ()Lit/unimi/dsi/fastutil/objects/Object2IntMap;

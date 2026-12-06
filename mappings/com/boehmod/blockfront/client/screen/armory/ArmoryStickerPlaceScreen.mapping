@@ -1,1 +1,41 @@
-CLASS com/boehmod/blockfront/unnamed/BF_170 com/boehmod/blockfront/client/screen/armory/ArmoryStickerPlaceScreen
+CLASS com/boehmod/blockfront/hU com/boehmod/blockfront/client/screen/armory/ArmoryStickerPlaceScreen
+	FIELD CA field_13599 F
+	FIELD CB NAME_SCALE F
+	FIELD CC NAME_Y_OFFSET F
+	FIELD CD BACK_BUTTON_X F
+	FIELD Cm rotationZ F
+	FIELD Cn rotationY F
+	FIELD Cs ARROW_X F
+	FIELD Ct BUTTON_ROW_Y F
+	FIELD Cu SMALL_BUTTON_SIZE F
+	FIELD Cv SET_BUTTON_WIDTH F
+	FIELD Cw REMOVE_BUTTON_WIDTH F
+	FIELD Cx FADE_SIZE F
+	FIELD Cy PREVIEW_DEPTH F
+	FIELD Cz field_13598 F
+	FIELD cO $assertionsDisabled Z
+	FIELD cp returnToTitle Z
+	FIELD e item Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	FIELD f selectedSticker Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	FIELD kf PLACE_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD kg BACK Lnet/minecraft/network/chat/Component;
+	FIELD q TITLE Lnet/minecraft/network/chat/MutableComponent;
+	FIELD qN STICKER_SLOT_COUNT I
+	FIELD qO stickerSlot I
+	FIELD s setButton Lcom/boehmod/blockfront/hm;
+	FIELD t removeButton Lcom/boehmod/blockfront/hm;
+	METHOD A onPlaceStickerConfirmed (Z)V
+	METHOD B onRemoveStickerConfirmed (Z)V
+	METHOD a lambda$getManager (Lcom/boehmod/blockfront/hU;)Lcom/boehmod/blockfront/k;
+	METHOD c getItem ()Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	METHOD dA updateButtons ()V
+	METHOD dB openStickerSelect ()V
+	METHOD dC removeSticker ()V
+	METHOD dD method_11798_2 ()V
+	METHOD dE nextSlot ()V
+	METHOD dF previousSlot ()V
+	METHOD j acceptSelected (Ljava/util/List;)V
+	METHOD m openCategory (Lcom/boehmod/blockfront/pL;)V
+	CLASS a StickerPreview
+		FIELD a field_13603 Lcom/boehmod/blockfront/hU;
+		METHOD h draw (Lcom/boehmod/blockfront/py;)V

@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/ry com/boehmod/blockfront/client/voice/VoiceLimiter
+	FIELD VQ inputGain F
+	FIELD VR threshold F
+	FIELD VS smoothingCoefficient F
+	FIELD VT targetGain F
+	FIELD VU currentGain F
+	FIELD VV attackStep F
+	FIELD ab sampleDelayBuffer [F
+	FIELD ac gainDelayBuffer [F
+	FIELD cj TIME_CONSTANT D
+	FIELD jc writeIndex I
+	FIELD zS DELAY_BUFFER_SIZE I
+	METHOD a process ([FI)V
+	METHOD ag reset ()V
+	METHOD cn minBufferedGain ()F

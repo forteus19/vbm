@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_492 com/boehmod/blockfront/client/render/item/CloudItemStickerRenderer
+CLASS com/boehmod/blockfront/sf com/boehmod/blockfront/client/render/item/CloudItemStickerRenderer
+	METHOD a renderGuiItem (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemSticker;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;IIIIF)V
+	METHOD a drawFixedSize (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemSticker;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIF)V
+	METHOD a drawBuffered (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemSticker;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIFFF)V

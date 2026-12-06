@@ -1,0 +1,18 @@
+tiny -> enigma conversion report
+========================================
+args_in: 3909
+args_out: 3909
+classes_identity_inferred: 15
+classes_in: 2580
+classes_out: 2595
+depth_mismatch: 5
+field_identity_skipped: 42
+fields_in: 16404
+fields_out: 16362
+inference_skipped: 1
+members_dropped_unmapped: 3
+method_identity_skipped: 29
+methods_in: 17102
+methods_out: 17286
+no_toplevel: 12
+files written: 2049

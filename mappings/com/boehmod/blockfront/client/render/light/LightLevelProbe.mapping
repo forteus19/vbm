@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/cy com/boehmod/blockfront/client/render/light/LightLevelProbe
+	FIELD dT LIGHT_BOOST F
+	FIELD dU FADE_REFERENCE_RANGE F
+	FIELD dV MIN_LIGHT_THRESHOLD F
+	METHOD a computeFadedLightLevel (Lnet/minecraft/client/Minecraft;DDDF)F

@@ -1,13 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1256 com/boehmod/blockfront/common/data/NationTypeLoader
-	FIELD field_7366 DIRECTORY Ljava/lang/String;
-	FIELD field_7367 data Ljava/util/Map;
+CLASS com/boehmod/blockfront/sT com/boehmod/blockfront/common/data/NationTypeLoader
+	FIELD ak data Ljava/util/Map;
+	FIELD cZ DIRECTORY Ljava/lang/String;
+	METHOD F boostrap ()V
+	METHOD a getCodec ()Lcom/mojang/serialization/Codec;
+	METHOD a method_7116 (Lcom/boehmod/blockfront/Bj;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getKey (Lcom/boehmod/blockfront/Bj;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_7122 (Ljava/lang/Object;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a apply (Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
+	METHOD b method_6258 (Ljava/util/Map$Entry;)I
+		ARG 0 entry
+	METHOD h populate (Ljava/util/Map;)V
+		ARG 0 data
+	METHOD k getDirectory ()Ljava/lang/String;
+	METHOD k getData ()Ljava/util/Map;
 	METHOD apply (Ljava/lang/Object;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
 		ARG 1 data
 		ARG 2 resourceManager
 		ARG 3 profiler
-	METHOD method_6256 boostrap ()V
-	METHOD method_6258 (Ljava/util/Map$Entry;)I
-		ARG 0 entry
-	METHOD method_6260 populate (Ljava/util/Map;)V
-		ARG 0 data
-	METHOD method_6262 getData ()Ljava/util/Map;

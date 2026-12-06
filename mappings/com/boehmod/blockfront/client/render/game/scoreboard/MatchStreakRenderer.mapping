@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_931 com/boehmod/blockfront/client/render/game/scoreboard/MatchStreakRenderer
+CLASS com/boehmod/blockfront/do com/boehmod/blockfront/client/render/game/scoreboard/MatchStreakRenderer
+	METHOD a createHeaderComponent (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/fu;

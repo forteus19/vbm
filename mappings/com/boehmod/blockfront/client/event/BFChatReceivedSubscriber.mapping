@@ -1,2 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1288 com/boehmod/blockfront/client/event/BFChatReceivedSubscriber
-	METHOD method_6785 onChatReceived (Lnet/neoforged/neoforge/client/event/ClientChatReceivedEvent$Player;)V
+CLASS com/boehmod/blockfront/aL com/boehmod/blockfront/client/event/BFChatReceivedSubscriber
+	METHOD a onClientChat (Lnet/neoforged/neoforge/client/event/ClientChatEvent;)V
+	METHOD a onClientChatReceivedPlayer (Lnet/neoforged/neoforge/client/event/ClientChatReceivedEvent$Player;)V
+	METHOD a onSystemChat (Lnet/neoforged/neoforge/client/event/ClientChatReceivedEvent$System;)V
+	METHOD a onChatClick (Lnet/neoforged/neoforge/client/event/ScreenEvent$MouseButtonPressed$Pre;)V

@@ -1,8 +1,39 @@
-CLASS com/boehmod/blockfront/unnamed/BF_523 com/boehmod/blockfront/common/block/entity/BFBlockEntity
-	FIELD field_2225 vehicleEntity Lcom/boehmod/blockfront/unnamed/BF_617;
-	FIELD field_2228 queuedAnimations Ljava/util/List;
-	METHOD method_1883 getVehicleEntity ()Lcom/boehmod/blockfront/unnamed/BF_617;
-	METHOD method_1884 setVehicleEntity (Lcom/boehmod/blockfront/unnamed/BF_617;)V
+CLASS com/boehmod/blockfront/uQ com/boehmod/blockfront/common/block/entity/BFBlockEntity
+	FIELD O instructionPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD Wy muzzleFlashTicks F
+	FIELD a preset Lcom/boehmod/blockfront/uU;
+	FIELD a vehicleEntity Lcom/boehmod/blockfront/wU;
+	FIELD b animatableCache Lsoftware/bernie/geckolib/animatable/instance/AnimatableInstanceCache;
+	FIELD ck queuedAnimations Ljava/util/List;
+	FIELD cl sounds Ljava/util/List;
+	FIELD dn BLOCK_CONTROLLER Ljava/lang/String;
+	FIELD do animationName Ljava/lang/String;
+	FIELD fA texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD fB textureOverride Lnet/minecraft/resources/ResourceLocation;
+	FIELD h threadLocalCache Ljava/lang/ThreadLocal;
+	FIELD hD realtime Z
+	FIELD hE bypassCulling Z
+	METHOD I setAnimation (Ljava/lang/String;)V
+	METHOD a getPreset ()Lcom/boehmod/blockfront/uU;
+	METHOD a getVehicleEntity ()Lcom/boehmod/blockfront/wU;
+	METHOD a setPreset (Lcom/boehmod/blockfront/uU;I)V
+	METHOD a animationPredicate (Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;
+	METHOD aE getSounds ()Ljava/util/List;
+	METHOD ah getAnimationPrefix ()Ljava/lang/String;
+	METHOD b handleCustomInstruction (Lsoftware/bernie/geckolib/animation/keyframe/event/CustomInstructionKeyframeEvent;)V
+	METHOD c setVehicleEntity (Lcom/boehmod/blockfront/wU;)V
 		ARG 1 entity
-	METHOD method_1889 queueAnimation (Ljava/lang/String;)V
+	METHOD cr getRotationDegrees ()F
+	METHOD cs getYawOffset ()F
+	METHOD ct getMuzzleFlashTicks ()F
+	METHOD d addSound (Lnet/minecraft/client/resources/sounds/SoundInstance;)V
+	METHOD dU isRealtime ()Z
+	METHOD dV isBypassCulling ()Z
+	METHOD h setTextureOverride (Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD h setInstructionPosition (Lnet/minecraft/world/phys/Vec3;)V
+	METHOD ie setRealtime ()V
+	METHOD if setBypassCulling ()V
+	METHOD t queueAnimation (Ljava/lang/String;)V
 		ARG 1 id
+	METHOD u getTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD v getTextureOverride ()Lnet/minecraft/resources/ResourceLocation;

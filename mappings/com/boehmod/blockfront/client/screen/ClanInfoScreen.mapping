@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/ik com/boehmod/blockfront/client/screen/ClanInfoScreen
+	FIELD Fw field_14901 F
+	FIELD cU clanDataRequested Z
+	FIELD j parentScreen Lnet/minecraft/client/gui/screens/Screen;
+	FIELD lb CLAN_INFORMATION_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD lc BUTTON_BACK_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD v clanId Ljava/util/UUID;
+	METHOD a method_12215 ()Lcom/boehmod/bflib/cloud/common/AbstractClanData;
+	METHOD c openClanInfo (Ljava/util/UUID;)V
+	METHOD dF method_11798_2 ()V
+	METHOD m openCategory (Lcom/boehmod/blockfront/pL;)V

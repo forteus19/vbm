@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/Bu com/boehmod/blockfront/game/DefaultDamageRules
+	FIELD a bootCampDropListener Lcom/boehmod/blockfront/Dq;
+	FIELD a bootCampDamageRule Lcom/boehmod/blockfront/Dr;
+	FIELD a BOOT_CAMP_RULES Lcom/boehmod/blockfront/Ds;
+	FIELD eI ZOOM_SOUND_CHANCE D
+	METHOD a lambda_allowsBootCampDamage (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/damagesource/DamageSource;)Z
+	CLASS 1 1
+		METHOD a onItemEntityDropped (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/item/ItemEntity;Lnet/minecraft/world/item/ItemStack;)Z

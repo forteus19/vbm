@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/le com/boehmod/blockfront/client/render/particle/ParticleCameraMatrix
+	METHOD a updateCameraMatrix (Lnet/minecraft/client/Camera;Lorg/joml/Matrix4f;)Z
+	CLASS a ModelViewCameraMatrix
+		FIELD c modelViewMatrix Lorg/joml/Matrix4f;
+		FIELD ej dirty Z
+		METHOD a updateCameraMatrix (Lnet/minecraft/client/Camera;Lorg/joml/Matrix4f;)Z
+	CLASS b StaticCameraMatrix
+		METHOD a updateCameraMatrix (Lnet/minecraft/client/Camera;Lorg/joml/Matrix4f;)Z
+	CLASS c YawBillboardCameraMatrix
+		FIELD Mm lastYaw F
+		FIELD ej dirty Z
+		METHOD a updateCameraMatrix (Lnet/minecraft/client/Camera;Lorg/joml/Matrix4f;)Z

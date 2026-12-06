@@ -1,18 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_941 com/boehmod/blockfront/common/stat/BFStat
-	FIELD field_3785 listener Lcom/boehmod/blockfront/unnamed/BF_941$BF_942;
-	FIELD field_3786 key Ljava/lang/String;
-	FIELD field_3787 listenerEnabled Z
-	METHOD <init> (Ljava/lang/String;)V
-		ARG 1 key
-	METHOD method_3919 onGlobalStat (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;IILnet/minecraft/world/item/ItemStack;I)V
-		ARG 1 manager
-		ARG 2 game
-		ARG 3 uuid
-		ARG 4 change
-		ARG 5 amount
-		ARG 6 heldStack
-		ARG 7 classIndex
-	METHOD method_3920 (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_941;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;IILnet/minecraft/world/item/ItemStack;I)V
+CLASS com/boehmod/blockfront/DP com/boehmod/blockfront/common/stat/BFStat
+	FIELD a listener Lcom/boehmod/blockfront/DP$a;
+	FIELD a listener_2 Lcom/boehmod/blockfront/DP$b;
+	FIELD bi REGISTRY Ljava/util/Map;
+	FIELD go key Ljava/lang/String;
+	FIELD gp cloudStatId Ljava/lang/String;
+	FIELD lp listenerEnabled Z
+	METHOD a setListener (Lcom/boehmod/blockfront/DP$a;)Lcom/boehmod/blockfront/DP;
+		ARG 1 trigger
+	METHOD a setListener_2 (Lcom/boehmod/blockfront/DP$b;)Lcom/boehmod/blockfront/DP;
+	METHOD a method_3920 (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/DP;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;IILnet/minecraft/world/item/ItemStack;I)V
 		ARG 1 manager
 		ARG 2 stat
 		ARG 3 game
@@ -21,18 +17,21 @@ CLASS com/boehmod/blockfront/unnamed/BF_941 com/boehmod/blockfront/common/stat/B
 		ARG 6 amount
 		ARG 7 heldStack
 		ARG 8 classIndex
-	METHOD method_3921 setListener (Lcom/boehmod/blockfront/unnamed/BF_941$BF_942;)Lcom/boehmod/blockfront/unnamed/BF_941;
-		ARG 1 trigger
-	METHOD method_3922 listenerEnabled (Z)Lcom/boehmod/blockfront/unnamed/BF_941;
+	METHOD a onGlobalStat (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;IILnet/minecraft/world/item/ItemStack;I)V
+		ARG 1 manager
+		ARG 2 game
+		ARG 3 uuid
+		ARG 4 change
+		ARG 5 amount
+		ARG 6 heldStack
+		ARG 7 classIndex
+	METHOD a getListenerPolicy (Ljava/lang/String;)Lcom/boehmod/blockfront/DP$b;
+	METHOD a cloudStatId (Ljava/lang/String;)Lcom/boehmod/blockfront/DP;
+	METHOD a listenerEnabled (Z)Lcom/boehmod/blockfront/DP;
 		ARG 1 requiresCloudConnection
-	METHOD method_3923 isListenerEnabled ()Z
-	CLASS BF_942 Listener
-		METHOD onGlobalStat (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_941;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;IILnet/minecraft/world/item/ItemStack;I)V
-			ARG 1 manager
-			ARG 2 stat
-			ARG 3 game
-			ARG 4 uuid
-			ARG 5 change
-			ARG 6 amount
-			ARG 7 heldStack
-			ARG 8 classIndex
+	METHOD bw getCloudStatId ()Ljava/lang/String;
+	METHOD ht isListenerEnabled ()Z
+	METHOD <init> (Ljava/lang/String;)V
+		ARG 1 key
+	CLASS a GlobalListener
+	CLASS b LivingDamagePolicy

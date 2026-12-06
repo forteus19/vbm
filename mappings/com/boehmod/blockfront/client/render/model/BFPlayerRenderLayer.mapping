@@ -1,3 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_359 com/boehmod/blockfront/client/render/model/BFPlayerRenderLayer
-	FIELD field_1762 playerModel Lnet/minecraft/client/model/PlayerModel;
-	FIELD field_1763 backpackModel Lcom/boehmod/blockfront/unnamed/BF_223;
+CLASS com/boehmod/blockfront/np com/boehmod/blockfront/client/render/model/BFPlayerRenderLayer
+	FIELD K textureCache Ljava/util/Map;
+	FIELD a sharedModel Lcom/boehmod/blockfront/jT;
+	FIELD a playerModel Lnet/minecraft/client/model/PlayerModel;
+	FIELD b backpackModel Lcom/boehmod/blockfront/jN;
+	METHOD a getPlayerModel ()Lnet/minecraft/client/model/PlayerModel;
+	METHOD a renderModel (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;ILnet/minecraft/client/model/EntityModel;Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD c getTexture (Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;

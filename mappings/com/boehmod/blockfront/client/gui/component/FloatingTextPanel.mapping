@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/fo com/boehmod/blockfront/client/gui/component/FloatingTextPanel
+	FIELD a textComponent Lcom/boehmod/blockfront/qd;
+	FIELD c componentManager Lcom/boehmod/blockfront/pD;
+	METHOD a render (Lnet/minecraft/client/gui/GuiGraphics;)V
+	METHOD d setText (Ljava/util/List;)V

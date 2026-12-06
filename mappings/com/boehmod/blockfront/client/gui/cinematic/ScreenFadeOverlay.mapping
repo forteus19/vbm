@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/aq com/boehmod/blockfront/client/gui/cinematic/ScreenFadeOverlay
+	FIELD A fade F
+	FIELD B prevFade F
+	FIELD O fadeInTicks F
+	FIELD P fadeOutTicks F
+	FIELD Q holdTicks F
+	FIELD R totalTicks F
+	FIELD S progress F
+	FIELD aX color I
+	FIELD ag finished Z
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a setColor (I)Lcom/boehmod/blockfront/aq;
+	METHOD a method_12063 (Lcom/boehmod/blockfront/pH;Lcom/boehmod/blockfront/py;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD d getFade ()F
+	METHOD e getProgress ()F
+	METHOD e getAlpha (F)F
+	METHOD h getInterpolatedFade (F)F

@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/ja com/boehmod/blockfront/client/screen/voice/VoiceMutedScreen
+	FIELD Jl ROW_HEIGHT F
+	FIELD Jm SPACING F
+	FIELD Jn CONTENT_WIDTH F
+	FIELD Jo UNMUTE_BUTTON_WIDTH F
+	FIELD Jp UNMUTE_BUTTON_HEIGHT F
+	FIELD bj mutedEntries Ljava/util/List;
+	FIELD nS MUTED_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nT MUTED_EMPTY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nU MUTED_UNMUTE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nV BUTTON_CLOSE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD tq MAX_VISIBLE_ENTRIES I
+	METHOD V getExtraHeight ()I
+	METHOD a lambda_close (Lcom/boehmod/blockfront/ja;)V
+	METHOD a addContent (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+	METHOD a unmuteEntry (Lcom/boehmod/blockfront/rp$a;)V
+	METHOD b lambda_unmuteEntry (Lcom/boehmod/blockfront/rp$a;)V

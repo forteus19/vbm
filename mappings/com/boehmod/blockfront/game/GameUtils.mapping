@@ -1,496 +1,153 @@
-CLASS com/boehmod/blockfront/unnamed/BF_689 com/boehmod/blockfront/game/GameUtils
-	FIELD field_2950 TEAM_TYPING_PREFIX Ljava/lang/String;
-	FIELD field_2953 COMMAND_PREFIX Lnet/minecraft/network/chat/Component;
-	FIELD field_2954 ADMIN_PREFIX Lnet/minecraft/network/chat/Component;
-	FIELD field_2955 DEAD_PREFIX Lnet/minecraft/network/chat/Component;
-	FIELD field_2956 TEAM_PREFIX Lnet/minecraft/network/chat/Component;
-	FIELD field_7327 DISCORD_REMINDER Lnet/minecraft/network/chat/MutableComponent;
-	FIELD field_7328 VC_PREFIX Lnet/minecraft/network/chat/MutableComponent;
-	FIELD field_7395 DEFAULT_PLAYER_ATTRIBUTES Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;
-	FIELD field_7396 ATTRIBUTES_TO_RESET Ljava/util/List;
-	FIELD field_8994 SPECTATOR_PREFIX Lnet/minecraft/network/chat/Component;
-	METHOD method_10238 changeScoredPlayerStat (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;ILcom/boehmod/blockfront/unnamed/BF_1709;)V
+CLASS com/boehmod/blockfront/yA com/boehmod/blockfront/game/GameUtils
+	FIELD EO field_2957 I
+	FIELD EP field_11193 I
+	FIELD EQ field_11194 I
+	FIELD ER field_10290 I
+	FIELD ES field_10859 I
+	FIELD a DEFAULT_PLAYER_ATTRIBUTES Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;
+	FIELD cF ATTRIBUTES_TO_RESET_2 Ljava/util/List;
+	FIELD cG ATTRIBUTES_TO_RESET Ljava/util/List;
+	FIELD eh MATCH_ID_KEY Ljava/lang/String;
+	FIELD ei DISABLE_MOUNT_KEY Ljava/lang/String;
+	FIELD ej ENV_VERSION_KEY Ljava/lang/String;
+	FIELD ek TEAM_TYPING_PREFIX Ljava/lang/String;
+	FIELD i CONGRATS_WORDS Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	FIELD pc COMMAND_PREFIX Lnet/minecraft/network/chat/Component;
+	FIELD pd ADMIN_PREFIX Lnet/minecraft/network/chat/Component;
+	FIELD pe DEAD_PREFIX Lnet/minecraft/network/chat/Component;
+	FIELD pf TEAM_PREFIX Lnet/minecraft/network/chat/Component;
+	FIELD pg SPECTATOR_PREFIX Lnet/minecraft/network/chat/Component;
+	FIELD ph REPORT_HOVER_TEXT Lnet/minecraft/network/chat/Component;
+	FIELD pi REPORT_HOVER_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD pj CAPTURE_POINT_MESSAGE Lnet/minecraft/network/chat/Component;
+	FIELD x DISCORD_REMINDER Lnet/minecraft/network/chat/MutableComponent;
+	FIELD y VC_PREFIX Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a getServer ()Lnet/minecraft/server/MinecraftServer;
+	METHOD a formatKarmaMessage (IILjava/util/UUID;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a sendChatGraphic (Lcom/boehmod/bflib/cloud/common/ChatGraphic;Ljava/util/Set;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 chatGraphic
+		ARG 1 players
+		ARG 2 message
+	METHOD a sendChatGraphic (Lcom/boehmod/bflib/cloud/common/ChatGraphic;Ljava/util/UUID;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 chatGraphic
+		ARG 1 player
+		ARG 2 message
+	METHOD a method_2865 (Lcom/boehmod/bflib/cloud/common/ChatGraphic;Lnet/minecraft/network/chat/Component;Ljava/util/UUID;)V
+		ARG 2 uuid
+	METHOD a sendChatGraphic (Lcom/boehmod/bflib/cloud/common/ChatGraphic;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 chatGraphic
+		ARG 1 player
+		ARG 2 message
+	METHOD a method_2879 (Lcom/boehmod/blockfront/Go;Ljava/util/UUID;)V
+		ARG 1 uuid
+	METHOD a handlePlayerChat (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/blockfront/KQ;Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;Ljava/util/UUID;)V
+	METHOD a isChatAllowed (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/blockfront/KQ;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;)Z
+	METHOD a handleLobbyChat (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/blockfront/KQ;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
+	METHOD a handleChat (Lcom/boehmod/blockfront/Kg;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
+	METHOD a getActiveCutscene (Lcom/boehmod/blockfront/common/player/b;)Lcom/boehmod/blockfront/KL;
+	METHOD a formatChatMessage (Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Ljava/lang/String;Lnet/minecraft/network/chat/Component;Lcom/boehmod/blockfront/KO;Ljava/util/List;Ljava/util/UUID;)Lnet/minecraft/network/chat/Component;
+	METHOD a sortBySkillLevel (Lcom/boehmod/blockfront/common/player/c;Ljava/util/Set;)Ljava/util/Set;
+		ARG 0 dataHandler
+		ARG 1 players
+	METHOD a freezePlayers (Lcom/boehmod/blockfront/common/player/c;Ljava/util/Set;)V
+		ARG 0 datahandler
+		ARG 1 players
+	METHOD a method_2871 (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;)V
+		ARG 1 uuid
+	METHOD a teleportPlayerAndSync (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;Lcom/boehmod/blockfront/yH;)V
+		ARG 0 dataHandler
+		ARG 1 uuid
+		ARG 2 pose
+	METHOD a teleportToRandomPose (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;Ljava/util/List;)V
+		ARG 0 dataHandler
+		ARG 1 player
+		ARG 2 poses
+	METHOD a method_2874 (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Ljava/util/UUID;)V
+		ARG 2 uuid
+	METHOD a resetPlayer (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 0 dataHandler
+		ARG 1 level
+		ARG 2 player
+	METHOD a freezePlayer (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 0 dataHandler
+		ARG 1 player
+	METHOD a teleportPlayer (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yH;)V
+		ARG 0 dataHandler
+		ARG 1 player
+		ARG 2 pose
+	METHOD a handlePlayerRageQuit (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/yk;Ljava/util/Set;Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 0 manager
+		ARG 1 dataHandler
+		ARG 2 game
+		ARG 3 players
+		ARG 4 player
+	METHOD a initPlayerForGame (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 0 manager
+		ARG 1 dataHandler
+		ARG 2 level
+		ARG 3 player
+	METHOD a entitiesCanAttack (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;)Z
+		ARG 0 manager
+		ARG 1 dataHandler
+		ARG 2 attacker
+		ARG 3 attacking
+	METHOD a sendSequencePacket (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/vB;Lcom/boehmod/blockfront/vF;Ljava/util/Set;)V
+		ARG 0 manager
+		ARG 1 sequence
+		ARG 2 musicData
+		ARG 3 players
+	METHOD a sendSequencePacket (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/vB;Lcom/boehmod/blockfront/vF;Ljava/util/UUID;)V
+		ARG 0 manager
+		ARG 1 sequence
+		ARG 2 musicData
+		ARG 3 player
+	METHOD a sendSequencePacket (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/vB;Lcom/boehmod/blockfront/vF;Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 0 manager
+		ARG 1 sequence
+		ARG 2 musicData
+		ARG 3 player
+	METHOD a method_2886 (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/DP;ILjava/util/UUID;)V
+		ARG 4 uuid
+	METHOD a incrementPlayerStat (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/Set;Lcom/boehmod/blockfront/DP;)V
+		ARG 0 manager
+		ARG 1 game
+		ARG 2 players
+		ARG 3 stat
+	METHOD a changePlayerStat (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/Set;Lcom/boehmod/blockfront/DP;I)V
+		ARG 0 manager
+		ARG 1 game
+		ARG 2 players
+		ARG 3 stat
+		ARG 4 change
+	METHOD a handlePlayerCapture (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;)V
+		ARG 0 manager
+		ARG 1 game
+		ARG 2 playerUuid
+	METHOD a changeScoredPlayerStat (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;ILcom/boehmod/blockfront/DS;)V
 		ARG 0 manager
 		ARG 1 game
 		ARG 2 playerUuid
 		ARG 3 amount
 		ARG 4 telemetryKey
-	METHOD method_10643 handlePlayerCapture (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;)V
-		ARG 0 manager
-		ARG 1 game
-		ARG 2 playerUuid
-	METHOD method_2863 sendChatGraphic (Lcom/boehmod/bflib/cloud/common/ChatGraphic;Ljava/util/Set;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 chatGraphic
-		ARG 1 players
-		ARG 2 message
-	METHOD method_2864 sendChatGraphic (Lcom/boehmod/bflib/cloud/common/ChatGraphic;Ljava/util/UUID;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 chatGraphic
-		ARG 1 player
-		ARG 2 message
-	METHOD method_2865 (Lcom/boehmod/bflib/cloud/common/ChatGraphic;Lnet/minecraft/network/chat/Component;Ljava/util/UUID;)V
-		ARG 2 uuid
-	METHOD method_2866 sendChatGraphic (Lcom/boehmod/bflib/cloud/common/ChatGraphic;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 chatGraphic
-		ARG 1 player
-		ARG 2 message
-	METHOD method_2869 sortBySkillLevel (Lcom/boehmod/blockfront/common/player/c;Ljava/util/Set;)Ljava/util/Set;
-		ARG 0 dataHandler
-		ARG 1 players
-	METHOD method_2870 freezePlayers (Lcom/boehmod/blockfront/common/player/c;Ljava/util/Set;)V
-		ARG 0 datahandler
-		ARG 1 players
-	METHOD method_2871 (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_2872 teleportPlayerAndSync (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_692;)V
-		ARG 0 dataHandler
-		ARG 1 uuid
-		ARG 2 pose
-	METHOD method_2873 teleportToRandomPose (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;Ljava/util/List;)V
-		ARG 0 dataHandler
-		ARG 1 player
-		ARG 2 poses
-	METHOD method_2874 (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Ljava/util/UUID;)V
-		ARG 2 uuid
-	METHOD method_2875 resetPlayer (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 0 dataHandler
-		ARG 1 level
-		ARG 2 player
-	METHOD method_2876 freezePlayer (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 0 dataHandler
-		ARG 1 player
-	METHOD method_2877 teleportPlayer (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/unnamed/BF_692;)V
-		ARG 0 dataHandler
-		ARG 1 player
-		ARG 2 pose
-	METHOD method_2878 entitiesCanAttack (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;)Z
-		ARG 0 manager
-		ARG 1 dataHandler
-		ARG 2 attacker
-		ARG 3 attacking
-	METHOD method_2879 (Lcom/boehmod/blockfront/unnamed/BF_439;Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_2880 handlePlayerRageQuit (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/Set;Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 0 manager
-		ARG 1 dataHandler
-		ARG 2 game
-		ARG 3 players
-		ARG 4 player
-	METHOD method_2881 handlePlayerChat (Lcom/boehmod/blockfront/unnamed/BF_1067;Lcom/boehmod/blockfront/unnamed/BF_1119;Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;Ljava/util/UUID;)V
-		ARG 0 manager
-		ARG 1 dataHandler
-		ARG 2 game
-		ARG 3 level
-		ARG 4 player
-		ARG 5 message
-		ARG 6 uuid
-	METHOD method_2882 initPlayerForGame (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 0 manager
-		ARG 1 dataHandler
-		ARG 2 level
-		ARG 3 player
-	METHOD method_2883 sendSequencePacket (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_597;Lcom/boehmod/blockfront/unnamed/BF_603;Ljava/util/Set;)V
-		ARG 0 manager
-		ARG 1 sequence
-		ARG 2 musicData
-		ARG 3 players
-	METHOD method_2884 sendSequencePacket (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_597;Lcom/boehmod/blockfront/unnamed/BF_603;Ljava/util/UUID;)V
-		ARG 0 manager
-		ARG 1 sequence
-		ARG 2 musicData
-		ARG 3 player
-	METHOD method_2885 sendSequencePacket (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_597;Lcom/boehmod/blockfront/unnamed/BF_603;Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 0 manager
-		ARG 1 sequence
-		ARG 2 musicData
-		ARG 3 player
-	METHOD method_2886 (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_941;ILjava/util/UUID;)V
-		ARG 4 uuid
-	METHOD method_2887 incrementPlayerStat (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/Set;Lcom/boehmod/blockfront/unnamed/BF_941;)V
-		ARG 0 manager
-		ARG 1 game
-		ARG 2 players
-		ARG 3 stat
-	METHOD method_2888 changePlayerStat (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/Set;Lcom/boehmod/blockfront/unnamed/BF_941;I)V
-		ARG 0 manager
-		ARG 1 game
-		ARG 2 players
-		ARG 3 stat
-		ARG 4 change
-	METHOD method_2889 incrementPlayerStat (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_941;)V
+	METHOD a incrementPlayerStat (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;)V
 		ARG 0 manager
 		ARG 1 game
 		ARG 2 player
 		ARG 3 stat
-	METHOD method_2890 changePlayerStat (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_941;I)V
+	METHOD a changePlayerStat (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;I)V
 		ARG 0 manager
 		ARG 1 game
 		ARG 2 player
 		ARG 3 stat
 		ARG 4 change
-	METHOD method_2891 handlePostGameKarma (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/network/chat/Component;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
-		ARG 0 manager
-		ARG 1 game
-		ARG 2 message
-		ARG 3 player
-		ARG 4 uuid
-	METHOD method_2892 awardAchievement (Lcom/boehmod/blockfront/unnamed/BF_445;Ljava/util/UUID;Lcom/boehmod/bflib/cloud/common/player/achievement/CloudAchievement;)V
-		ARG 0 manager
-		ARG 1 uuid
-		ARG 2 achievement
-	METHOD method_2893 isSameTeam (Lcom/boehmod/blockfront/unnamed/BF_445;Ljava/util/UUID;Ljava/util/UUID;)Z
-		ARG 0 manager
-		ARG 1 uuid1
-		ARG 2 uuid2
-	METHOD method_2894 filterMessage (Lcom/boehmod/blockfront/unnamed/BF_445;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;Lcom/boehmod/blockfront/common/player/b;Lcom/boehmod/blockfront/unnamed/BF_476;)Z
-		ARG 0 manager
-		ARG 1 level
-		ARG 2 player
-		ARG 3 message
-		ARG 4 playerData
-		ARG 5 cloudData
-	METHOD method_2895 topPlayers (Lcom/boehmod/blockfront/unnamed/BF_677;ILcom/boehmod/blockfront/unnamed/BF_941;Lcom/boehmod/blockfront/unnamed/BF_686;)Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
-		ARG 0 game
-		ARG 1 max
-		ARG 2 stat
-		ARG 3 team
-	METHOD method_2896 topPlayers (Lcom/boehmod/blockfront/unnamed/BF_677;ILcom/boehmod/blockfront/unnamed/BF_941;Ljava/util/Set;)Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
-		ARG 0 game
-		ARG 1 max
-		ARG 2 stat
-		ARG 3 players
-	METHOD method_2897 topPlayers (Lcom/boehmod/blockfront/unnamed/BF_677;ILjava/lang/String;Ljava/util/Set;)Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
-		ARG 0 game
-		ARG 1 max
-		ARG 2 key
-		ARG 3 players
-	METHOD method_2900 sortStatData (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/Set;Lcom/boehmod/blockfront/unnamed/BF_941;)Ljava/util/SortedSet;
-		ARG 0 game
-		ARG 1 players
-		ARG 2 stat
-	METHOD method_2901 sortStatData (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/Set;Ljava/lang/String;)Ljava/util/SortedSet;
-		ARG 0 game
-		ARG 1 players
-		ARG 2 key
-	METHOD method_2902 getPlayerStat (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_941;)I
-		ARG 0 game
-		ARG 1 player
-		ARG 2 stat
-	METHOD method_2903 decrementPlayerStat (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_941;)V
-		ARG 0 game
-		ARG 1 player
-		ARG 2 stat
-	METHOD method_2904 getPlayerStat (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_941;I)I
-		ARG 0 game
-		ARG 1 player
-		ARG 2 stat
-		ARG 3 defaultValue
-	METHOD method_2905 setPlayerStat (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_941;I)V
-		ARG 0 game
-		ARG 1 uuid
-		ARG 2 stat
-		ARG 3 value
-	METHOD method_2906 spawnBot (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_686;Lorg/apache/commons/lang3/tuple/Pair;Z)V
-		ARG 0 game
-		ARG 1 level
-		ARG 2 team
-		ARG 3 loadout
-		ARG 4 respawnOnDeath
-	METHOD method_2907 spawnBot (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_686;Lorg/apache/commons/lang3/tuple/Pair;ZF)V
-		ARG 0 game
-		ARG 1 level
-		ARG 2 team
-		ARG 3 loadout
-		ARG 4 respawnOnDeath
-		ARG 5 maxHealth
-	METHOD method_2908 spawnBot (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_686;Z)V
-		ARG 0 game
-		ARG 1 level
-		ARG 2 team
-		ARG 3 respawnOnDeath
-	METHOD method_2909 (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_686;ZLorg/apache/commons/lang3/tuple/Pair;)V
-		ARG 4 pair
-	METHOD method_2910 broadcastKillFeedEntry (Lcom/boehmod/blockfront/unnamed/BF_682;Lcom/boehmod/blockfront/unnamed/BF_774;)V
-		ARG 0 manager
-		ARG 1 entry
-	METHOD method_2912 sendNoticeMessage (Lcom/boehmod/blockfront/unnamed/BF_682;Lcom/boehmod/blockfront/unnamed/BF_686;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 playerManager
-		ARG 1 team
-		ARG 2 message
-	METHOD method_2913 sendFancyMessage (Lcom/boehmod/blockfront/unnamed/BF_682;Lcom/boehmod/blockfront/unnamed/BF_686;Lcom/boehmod/blockfront/unnamed/BF_1541;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 playerManager
-		ARG 1 team
-		ARG 2 scope
-		ARG 3 prefix
-		ARG 4 message
-	METHOD method_2916 randomUUIDs (Ljava/util/Set;I)Ljava/util/Set;
-		ARG 0 uuids
-		ARG 1 amount
-	METHOD method_2917 queueMusic (Ljava/util/Set;Lcom/boehmod/blockfront/unnamed/BF_439;)V
-		ARG 0 players
-		ARG 1 music
-	METHOD method_2918 sendNoticeMessage (Ljava/util/Set;Ljava/lang/String;)V
-		ARG 0 players
-		ARG 1 message
-	METHOD method_2919 disconnectPlayers (Ljava/util/Set;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 players
-		ARG 1 reason
-	METHOD method_2920 sendFancyMessage (Ljava/util/Set;Lnet/minecraft/network/chat/Component;Ljava/lang/String;)V
-		ARG 0 players
-		ARG 1 prefix
-		ARG 2 message
-	METHOD method_2921 sendFancyMessage (Ljava/util/Set;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 players
-		ARG 1 prefix
-		ARG 2 message
-	METHOD method_2922 playSound (Ljava/util/Set;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;)V
-		ARG 0 uuids
-		ARG 1 sound
-		ARG 2 source
-	METHOD method_2923 playSound (Ljava/util/Set;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;F)V
-		ARG 0 uuids
-		ARG 1 sound
-		ARG 2 source
-		ARG 3 pitch
-	METHOD method_2924 playSound (Ljava/util/Set;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
-		ARG 0 uuids
-		ARG 1 sound
-		ARG 2 source
-		ARG 3 volume
-		ARG 4 pitch
-	METHOD method_2925 playPositionedSound (Ljava/util/Set;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;)V
-		ARG 0 players
-		ARG 1 sound
-		ARG 2 source
-		ARG 3 volume
-		ARG 4 position
-	METHOD method_2926 getPlayerByUUID (Ljava/util/UUID;)Lnet/minecraft/server/level/ServerPlayer;
-		ARG 0 uuid
-	METHOD method_2927 queueMusic (Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_439;)V
-		ARG 0 player
-		ARG 1 music
-	METHOD method_2928 sendPopupMessage (Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_921;)V
-		ARG 0 player
-		ARG 1 popup
-	METHOD method_2929 disconnectPlayer (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 uuid
-		ARG 1 reason
-	METHOD method_2930 sendFancyMessage (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 playerUUID
-		ARG 1 header
-		ARG 2 message
-	METHOD method_2932 playSound (Ljava/util/UUID;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;)V
-		ARG 0 uuid
-		ARG 1 sound
-		ARG 2 source
-	METHOD method_2933 playSound (Ljava/util/UUID;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;F)V
-		ARG 0 uuid
-		ARG 1 sound
-		ARG 2 source
-		ARG 3 volume
-	METHOD method_2934 playSound (Ljava/util/UUID;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
-		ARG 0 uuid
-		ARG 1 sound
-		ARG 2 source
-		ARG 3 volume
-		ARG 4 pitch
-	METHOD method_2935 playPositionedSound (Ljava/util/UUID;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;)V
-		ARG 0 player
-		ARG 1 sound
-		ARG 2 source
-		ARG 3 volume
-		ARG 4 position
-	METHOD method_2936 isKarmaMessage (Lnet/minecraft/network/chat/Component;)Z
-		ARG 0 message
-	METHOD method_2937 (Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/util/UUID;)V
-		ARG 2 uuid
-	METHOD method_2938 (Lnet/minecraft/network/chat/Component;Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_2940 (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;Ljava/util/UUID;)V
-		ARG 2 uuid
-	METHOD method_2941 discardMatchEntities (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_682;)V
-		ARG 0 level
-		ARG 1 game
-		ARG 2 playerHandler
-	METHOD method_2942 discardPlayerGrenades (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_682;Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 0 level
-		ARG 1 game
-		ARG 2 manager
-		ARG 3 player
-	METHOD method_2943 giveClassLoadout (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_686;)V
-		ARG 0 level
-		ARG 1 game
-		ARG 2 team
-	METHOD method_2946 resetPlayers (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/common/player/c;)V
-		ARG 0 level
-		ARG 1 players
-		ARG 2 dataHandler
-	METHOD method_2950 giveClassLoadout (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_686;)V
-		ARG 0 level
-		ARG 1 player
-		ARG 2 game
-		ARG 3 team
-	METHOD method_2951 giveLoadout (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/unnamed/BF_759;)V
-		ARG 0 level
-		ARG 1 player
-		ARG 2 loadout
-	METHOD method_2952 giveLoadout (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/unnamed/BF_759;Z)V
-		ARG 0 level
-		ARG 1 player
-		ARG 2 loadout
-		ARG 3 keepUnset
-	METHOD method_2953 sendPopupMessage (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/unnamed/BF_921;)V
-		ARG 0 player
-		ARG 1 popup
-	METHOD method_2954 sendKilledMessagePacket (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/unnamed/BF_922;)V
-		ARG 0 player
-		ARG 1 message
-	METHOD method_2955 sendFancyMessage (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 player
-		ARG 1 header
-		ARG 2 message
-	METHOD method_2956 playSound (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;)V
-		ARG 0 player
-		ARG 1 sound
-		ARG 2 source
-	METHOD method_2957 playSound (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;F)V
-		ARG 0 player
-		ARG 1 sound
-		ARG 2 source
-		ARG 3 volume
-	METHOD method_2958 playSound (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
-		ARG 0 player
-		ARG 1 sound
-		ARG 2 source
-		ARG 3 volume
-		ARG 4 pitch
-	METHOD method_2959 playPositionedSound (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;)V
-		ARG 0 player
-		ARG 1 sound
-		ARG 2 source
-		ARG 3 volume
-		ARG 4 position
-	METHOD method_2960 (Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FFLjava/util/UUID;)V
-		ARG 4 uuid
-	METHOD method_2961 (Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;Ljava/util/UUID;)V
-		ARG 4 uuid
-	METHOD method_2962 (Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;Ljava/util/UUID;)V
-		ARG 2 uuid
-	METHOD method_2965 isBehind (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;F)Z
-		ARG 0 sourceEntity
-		ARG 1 targetEntity
-		ARG 2 lenience
-	METHOD method_2966 isPlayerUnavailable (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/common/player/b;)Z
-		ARG 0 player
-		ARG 1 data
-	METHOD method_2969 playSound (Lnet/minecraft/world/level/Level;DDDLnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
-		ARG 0 level
-		ARG 1 x
-		ARG 3 y
-		ARG 5 z
-		ARG 7 sound
-		ARG 8 source
-		ARG 9 volume
-		ARG 10 pitch
-	METHOD method_2972 getNearestEntityOfType (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Ljava/lang/Class;F)Lnet/minecraft/world/entity/Entity;
-		ARG 0 level
-		ARG 1 originEntity
-		ARG 2 entityClass
-		ARG 3 inflateSize
-	METHOD method_2973 explosionFromPlayer (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/item/ItemStack;F)Lnet/minecraft/world/level/Explosion;
-		ARG 0 level
-		ARG 1 entity
-		ARG 2 position
-		ARG 3 itemStack
-		ARG 4 radius
-	METHOD method_2974 setInventoryFromLoadout (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/unnamed/BF_759;)V
-		ARG 0 level
-		ARG 1 entity
-		ARG 2 loadout
-	METHOD method_2975 playSound (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
-		ARG 0 level
-		ARG 1 pos
-		ARG 2 sound
-		ARG 3 category
-		ARG 4 volume
-		ARG 5 pitch
-	METHOD method_2976 botLoadoutPredicate (Lorg/apache/commons/lang3/tuple/Pair;)Z
-		ARG 0 pair
-	METHOD method_2977 unfreezePlayers (Lcom/boehmod/blockfront/common/player/c;Ljava/util/Set;)V
-		ARG 0 dataHandler
-		ARG 1 players
-	METHOD method_2978 (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_2979 unfreezePlayer (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 0 dataHandler
-		ARG 1 player
-	METHOD method_2980 (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_597;Lcom/boehmod/blockfront/unnamed/BF_603;Ljava/util/UUID;)V
-		ARG 3 uuid
-	METHOD method_2981 createPlayerStatsComponent (Lcom/boehmod/blockfront/unnamed/BF_476;)Lnet/minecraft/network/chat/MutableComponent;
-		ARG 0 cloudData
-	METHOD method_2982 decreasePlayerStat (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_941;I)V
-		ARG 0 game
-		ARG 1 player
-		ARG 2 stat
-		ARG 3 change
-	METHOD method_2983 sendNoticeMessage (Ljava/util/Set;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 players
-		ARG 1 message
-	METHOD method_2984 sendNoticeMessage (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 uuid
-		ARG 1 message
-	METHOD method_2985 (Lnet/minecraft/network/chat/Component;Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_2986 (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;Ljava/util/UUID;)V
-		ARG 2 uuid
-	METHOD method_2988 disconnectPlayer (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 player
-		ARG 1 reason
-	METHOD method_2990 clearInventories (Ljava/util/Set;)V
-		ARG 0 players
-	METHOD method_2991 playerHasUsedGuns (Lnet/minecraft/server/level/ServerPlayer;)Z
-		ARG 0 player
-	METHOD method_2992 sendNoticeMessage (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 player
-		ARG 1 message
-	METHOD method_2994 spawnLightningBolt (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;)V
-		ARG 0 level
-		ARG 1 pos
-	METHOD method_2995 sendNoticeIcon (Ljava/util/Set;)V
-		ARG 0 players
-	METHOD method_2996 clearClientRagdolls (Ljava/util/Set;)V
-		ARG 0 players
-	METHOD method_2999 restockAndSyncInventory (Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 0 player
-	METHOD method_3000 clearInventory (Ljava/util/UUID;)V
-		ARG 0 player
-	METHOD method_3001 (Ljava/util/UUID;)V
-		ARG 0 uuid
-	METHOD method_5847 (Lcom/boehmod/blockfront/unnamed/BF_1119;Lnet/minecraft/server/level/ServerPlayer;)Z
-		ARG 1 player
-	METHOD method_5848 (Lnet/minecraft/network/chat/Component;Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 1 player
-	METHOD method_5849 sendAdminMessage (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_1067;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 level
-		ARG 1 manager
-		ARG 2 message
-	METHOD method_6048 (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/lang/String;Ljava/util/UUID;Ljava/util/UUID;)I
-		ARG 2 uuid1
-		ARG 3 uuid2
-	METHOD method_6109 isBelowHeightmap (Lnet/minecraft/world/level/Level;III)Z
-		ARG 0 level
-		ARG 1 x
-		ARG 2 z
-		ARG 3 y
-	METHOD method_6421 resetPlayerAttributes (Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 0 player
-	METHOD method_7279 changePlayerStat (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_941;ILnet/minecraft/world/item/ItemStack;)V
+	METHOD a changePlayerStat (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;ILnet/minecraft/world/item/ItemStack;)V
 		ARG 0 manager
 		ARG 1 game
 		ARG 2 uuid
 		ARG 3 stat
 		ARG 4 amount
 		ARG 5 heldStack
-	METHOD method_7280 changePlayerStat (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;Lcom/boehmod/blockfront/unnamed/BF_941;ILnet/minecraft/world/item/ItemStack;I)V
+	METHOD a changePlayerStat (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;ILnet/minecraft/world/item/ItemStack;I)V
 		ARG 0 manager
 		ARG 1 game
 		ARG 2 uuid
@@ -498,136 +155,158 @@ CLASS com/boehmod/blockfront/unnamed/BF_689 com/boehmod/blockfront/game/GameUtil
 		ARG 4 amount
 		ARG 5 heldStack
 		ARG 6 classIndex
-	METHOD method_7283 sendNotification (Ljava/util/Set;Lnet/minecraft/network/chat/Component;I)V
-		ARG 0 players
+	METHOD a changePlayerStat (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;ILnet/minecraft/world/item/ItemStack;IZ)V
+	METHOD a handlePostGameKarma (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/network/chat/Component;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+		ARG 0 manager
+		ARG 1 game
+		ARG 2 message
+		ARG 3 player
+		ARG 4 uuid
+	METHOD a awardAchievement (Lcom/boehmod/blockfront/sw;Ljava/util/UUID;Lcom/boehmod/bflib/cloud/common/player/achievement/CloudAchievement;)V
+		ARG 0 manager
+		ARG 1 uuid
+		ARG 2 achievement
+	METHOD a isSameTeam (Lcom/boehmod/blockfront/sw;Ljava/util/UUID;Ljava/util/UUID;)Z
+		ARG 0 manager
+		ARG 1 uuid1
+		ARG 2 uuid2
+	METHOD a filterMessage (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;Lcom/boehmod/blockfront/common/player/b;Lcom/boehmod/blockfront/rP;)Z
+		ARG 0 manager
+		ARG 1 level
+		ARG 2 player
+		ARG 3 message
+		ARG 4 playerData
+		ARG 5 cloudData
+	METHOD a isSpectatingPlayer (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/UUID;)Z
+	METHOD a topPlayers (Lcom/boehmod/blockfront/yk;ILcom/boehmod/blockfront/DP;Lcom/boehmod/blockfront/ys;)Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+		ARG 0 game
+		ARG 1 max
+		ARG 2 stat
+		ARG 3 team
+	METHOD a topPlayers (Lcom/boehmod/blockfront/yk;ILcom/boehmod/blockfront/DP;Ljava/util/Set;)Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+		ARG 0 game
+		ARG 1 max
+		ARG 2 stat
+		ARG 3 players
+	METHOD a topPlayers (Lcom/boehmod/blockfront/yk;ILjava/lang/String;Ljava/util/Set;)Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+		ARG 0 game
+		ARG 1 max
+		ARG 2 key
+		ARG 3 players
+	METHOD a getClassPlayerCount (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/Di;Lcom/boehmod/blockfront/ys;)I
+	METHOD a getClassLoadout (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/Di;I)Lcom/boehmod/blockfront/yS;
+	METHOD a sendNoticeMessage (Lcom/boehmod/blockfront/yk;Ljava/lang/String;)V
+		ARG 0 game
+		ARG 1 message
+	METHOD a method_6048 (Lcom/boehmod/blockfront/yk;Ljava/lang/String;Ljava/util/UUID;Ljava/util/UUID;)I
+		ARG 2 uuid1
+		ARG 3 uuid2
+	METHOD a sendNotification (Lcom/boehmod/blockfront/yk;Ljava/util/List;ILjava/lang/String;)V
+		ARG 0 game
+		ARG 1 lines
+		ARG 2 time
+		ARG 3 key
+	METHOD a sortStatData (Lcom/boehmod/blockfront/yk;Ljava/util/Set;Lcom/boehmod/blockfront/DP;)Ljava/util/SortedSet;
+		ARG 0 game
+		ARG 1 players
+		ARG 2 stat
+	METHOD a sortStatData (Lcom/boehmod/blockfront/yk;Ljava/util/Set;Ljava/lang/String;)Ljava/util/SortedSet;
+		ARG 0 game
+		ARG 1 players
+		ARG 2 key
+	METHOD a hasPlayedMatch (Lcom/boehmod/blockfront/yk;Ljava/util/UUID;)Z
+	METHOD a getPlayerStat (Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;)I
+		ARG 0 game
+		ARG 1 player
+		ARG 2 stat
+	METHOD a decrementPlayerStat (Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;)V
+		ARG 0 game
+		ARG 1 player
+		ARG 2 stat
+	METHOD a getPlayerStat (Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;I)I
+		ARG 0 game
+		ARG 1 player
+		ARG 2 stat
+		ARG 3 defaultValue
+	METHOD a setPlayerStat (Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;I)V
+		ARG 0 game
+		ARG 1 uuid
+		ARG 2 stat
+		ARG 3 value
+	METHOD a sendNoticeMessage (Lcom/boehmod/blockfront/yk;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 game
+		ARG 1 message
+	METHOD a sendNotification (Lcom/boehmod/blockfront/yk;Lnet/minecraft/network/chat/Component;I)V
+		ARG 0 game
 		ARG 1 message
 		ARG 2 time
-	METHOD method_7284 sendNotification (Ljava/util/Set;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
-		ARG 0 players
+	METHOD a sendNotification (Lcom/boehmod/blockfront/yk;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
+		ARG 0 game
 		ARG 1 message
 		ARG 2 time
 		ARG 3 key
-	METHOD method_7285 sendNotification (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;I)V
-		ARG 0 uuid
-		ARG 1 message
-		ARG 2 time
-	METHOD method_7286 sendNotification (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
-		ARG 0 uuid
-		ARG 1 message
-		ARG 2 time
-		ARG 3 key
-	METHOD method_7287 (Lnet/minecraft/network/chat/Component;ILjava/lang/String;Ljava/util/UUID;)V
-		ARG 3 uuid
-	METHOD method_7289 (Lnet/minecraft/network/chat/Component;ILjava/lang/String;Ljava/util/UUID;)V
-		ARG 3 uuid
-	METHOD method_8345 (Ljava/util/List;ILjava/lang/String;Ljava/util/UUID;)V
-		ARG 3 uuid
-	METHOD method_8346 sendNotification (Ljava/util/Set;Ljava/util/List;I)V
-		ARG 0 players
-		ARG 1 lines
-		ARG 2 time
-	METHOD method_8347 sendNotification (Ljava/util/Set;Ljava/util/List;ILjava/lang/String;)V
-		ARG 0 players
-		ARG 1 lines
-		ARG 2 time
-		ARG 3 key
-	METHOD method_8348 sendNotification (Ljava/util/UUID;Ljava/util/List;I)V
-		ARG 0 uuid
-		ARG 1 lines
-		ARG 2 time
-	METHOD method_8349 sendNotification (Ljava/util/UUID;Ljava/util/List;ILjava/lang/String;)V
-		ARG 0 uuid
-		ARG 1 lines
-		ARG 2 time
-		ARG 3 key
-	METHOD method_8690 sendNotification (Ljava/util/Set;Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
-		ARG 0 players
+	METHOD a sendNotification (Lcom/boehmod/blockfront/yk;Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
+		ARG 0 game
 		ARG 1 message
 		ARG 2 time
 		ARG 3 key
 		ARG 4 position
 		ARG 5 pointerColor
 		ARG 6 backgroundColor
-	METHOD method_8691 sendNotification (Ljava/util/UUID;Ljava/util/List;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
-		ARG 0 uuid
-		ARG 1 lines
-		ARG 2 time
-		ARG 3 key
-		ARG 4 position
-		ARG 5 pointerColor
-		ARG 6 backgroundColor
-	METHOD method_8692 sendNotification (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
-		ARG 0 uuid
-		ARG 1 message
-		ARG 2 time
-		ARG 3 key
-		ARG 4 position
-		ARG 5 pointerColor
-		ARG 6 backgroundColor
-	METHOD method_8693 (Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;IILjava/util/UUID;)V
-		ARG 6 uuid
-	METHOD method_8694 (Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;IILjava/util/UUID;)V
-		ARG 6 uuid
-	METHOD method_8831 sendNoticeMessage (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/lang/String;)V
-		ARG 0 game
-		ARG 1 message
-	METHOD method_8832 sendNotification (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/List;ILjava/lang/String;)V
-		ARG 0 game
-		ARG 1 lines
-		ARG 2 time
-		ARG 3 key
-	METHOD method_8833 sendNoticeMessage (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 game
-		ARG 1 message
-	METHOD method_8834 sendNotification (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/network/chat/Component;I)V
-		ARG 0 game
-		ARG 1 message
-		ARG 2 time
-	METHOD method_8835 sendNotification (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
-		ARG 0 game
-		ARG 1 message
-		ARG 2 time
-		ARG 3 key
-	METHOD method_8836 sendNotification (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
-		ARG 0 game
-		ARG 1 message
-		ARG 2 time
-		ARG 3 key
-		ARG 4 position
-		ARG 5 pointerColor
-		ARG 6 backgroundColor
-	METHOD method_8837 sendFancyMessage (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/network/chat/Component;Ljava/lang/String;)V
+	METHOD a sendFancyMessage (Lcom/boehmod/blockfront/yk;Lnet/minecraft/network/chat/Component;Ljava/lang/String;)V
 		ARG 0 game
 		ARG 1 prefix
 		ARG 2 message
-	METHOD method_8838 sendFancyMessage (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
+	METHOD a sendFancyMessage (Lcom/boehmod/blockfront/yk;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
 		ARG 0 game
 		ARG 1 prefix
 		ARG 2 message
-	METHOD method_8839 playSound (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;)V
+	METHOD a spawnBot (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/ys;Lorg/apache/commons/lang3/tuple/Pair;Z)V
+		ARG 0 game
+		ARG 1 level
+		ARG 2 team
+		ARG 3 loadout
+		ARG 4 respawnOnDeath
+	METHOD a spawnBot (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/ys;Lorg/apache/commons/lang3/tuple/Pair;ZF)V
+		ARG 0 game
+		ARG 1 level
+		ARG 2 team
+		ARG 3 loadout
+		ARG 4 respawnOnDeath
+		ARG 5 maxHealth
+	METHOD a spawnBotWithLoadout (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/ys;Lorg/apache/commons/lang3/tuple/Pair;ZFLcom/boehmod/blockfront/yH;)Lcom/boehmod/blockfront/vV;
+	METHOD a spawnBot (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/ys;Z)V
+		ARG 0 game
+		ARG 1 level
+		ARG 2 team
+		ARG 3 respawnOnDeath
+	METHOD a spawnBotAt (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/ys;ZLcom/boehmod/blockfront/yH;)Lcom/boehmod/blockfront/vV;
+	METHOD a method_2909 (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/ys;ZLorg/apache/commons/lang3/tuple/Pair;)V
+		ARG 4 pair
+	METHOD a playSound (Lcom/boehmod/blockfront/yk;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;)V
 		ARG 0 game
 		ARG 1 event
 		ARG 2 source
-	METHOD method_8840 playPositionedSound (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;)V
+	METHOD a playPositionedSound (Lcom/boehmod/blockfront/yk;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;)V
 		ARG 0 game
 		ARG 1 event
 		ARG 2 source
 		ARG 3 volume
 		ARG 4 position
-	METHOD method_8841 sendNotification (Lcom/boehmod/blockfront/unnamed/BF_682;Lcom/boehmod/blockfront/unnamed/BF_686;Lcom/boehmod/blockfront/unnamed/BF_1541;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
+	METHOD a sendNotification (Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/yC;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
 		ARG 0 playerManager
 		ARG 1 team
 		ARG 2 scope
 		ARG 3 message
 		ARG 4 time
 		ARG 5 key
-	METHOD method_8843 sendNotification (Lcom/boehmod/blockfront/unnamed/BF_682;Lcom/boehmod/blockfront/unnamed/BF_686;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
+	METHOD a sendNotification (Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/ys;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
 		ARG 0 playerManager
 		ARG 1 team
 		ARG 2 message
 		ARG 3 time
 		ARG 4 key
-	METHOD method_8844 sendNotification (Lcom/boehmod/blockfront/unnamed/BF_682;Lcom/boehmod/blockfront/unnamed/BF_686;Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
+	METHOD a sendNotification (Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/ys;Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
 		ARG 0 playerManager
 		ARG 1 team
 		ARG 2 message
@@ -636,10 +315,350 @@ CLASS com/boehmod/blockfront/unnamed/BF_689 com/boehmod/blockfront/game/GameUtil
 		ARG 5 position
 		ARG 6 pointerColor
 		ARG 7 backgroundColor
-	METHOD method_8845 sendFancyMessage (Lcom/boehmod/blockfront/unnamed/BF_682;Lcom/boehmod/blockfront/unnamed/BF_686;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
-		ARG 0 playerManager
-		ARG 1 team
-		ARG 2 prefix
-		ARG 3 message
-	METHOD method_8846 sendNoticeIcon (Lcom/boehmod/blockfront/unnamed/BF_677;)V
+	METHOD a broadcastKillFeedEntry (Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/zd;)V
+		ARG 0 manager
+		ARG 1 entry
+	METHOD a isSameTeam (Lcom/boehmod/blockfront/yl;Ljava/util/UUID;Ljava/util/UUID;)Z
+	METHOD a method_8345 (Ljava/util/List;ILjava/lang/String;Ljava/util/UUID;)V
+		ARG 3 uuid
+	METHOD a randomUUIDs (Ljava/util/Set;I)Ljava/util/Set;
+		ARG 0 uuids
+		ARG 1 amount
+	METHOD a queueMusic (Ljava/util/Set;Lcom/boehmod/blockfront/Go;)V
+		ARG 0 players
+		ARG 1 music
+	METHOD a sendNoticeMessage (Ljava/util/Set;Ljava/lang/String;)V
+		ARG 0 players
+		ARG 1 message
+	METHOD a sendNotification (Ljava/util/Set;Ljava/util/List;I)V
+		ARG 0 players
+		ARG 1 lines
+		ARG 2 time
+	METHOD a sendNotification (Ljava/util/Set;Ljava/util/List;ILjava/lang/String;)V
+		ARG 0 players
+		ARG 1 lines
+		ARG 2 time
+		ARG 3 key
+	METHOD a disconnectPlayers (Ljava/util/Set;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 players
+		ARG 1 reason
+	METHOD a sendNotification (Ljava/util/Set;Lnet/minecraft/network/chat/Component;I)V
+		ARG 0 players
+		ARG 1 message
+		ARG 2 time
+	METHOD a sendNotification (Ljava/util/Set;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
+		ARG 0 players
+		ARG 1 message
+		ARG 2 time
+		ARG 3 key
+	METHOD a sendNotification (Ljava/util/Set;Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
+		ARG 0 players
+		ARG 1 message
+		ARG 2 time
+		ARG 3 key
+		ARG 4 position
+		ARG 5 pointerColor
+		ARG 6 backgroundColor
+	METHOD a sendFancyMessage (Ljava/util/Set;Lnet/minecraft/network/chat/Component;Ljava/lang/String;)V
+		ARG 0 players
+		ARG 1 prefix
+		ARG 2 message
+	METHOD a sendFancyMessage (Ljava/util/Set;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 players
+		ARG 1 prefix
+		ARG 2 message
+	METHOD a playSound (Ljava/util/Set;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;)V
+		ARG 0 uuids
+		ARG 1 sound
+		ARG 2 source
+	METHOD a playSound (Ljava/util/Set;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;F)V
+		ARG 0 uuids
+		ARG 1 sound
+		ARG 2 source
+		ARG 3 pitch
+	METHOD a playSound (Ljava/util/Set;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+		ARG 0 uuids
+		ARG 1 sound
+		ARG 2 source
+		ARG 3 volume
+		ARG 4 pitch
+	METHOD a playPositionedSound (Ljava/util/Set;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;)V
+		ARG 0 players
+		ARG 1 sound
+		ARG 2 source
+		ARG 3 volume
+		ARG 4 position
+	METHOD a getPlayerByUUID (Ljava/util/UUID;)Lnet/minecraft/server/level/ServerPlayer;
+		ARG 0 uuid
+	METHOD a sendPopupMessage (Ljava/util/UUID;Lcom/boehmod/blockfront/De;)V
+		ARG 0 player
+		ARG 1 popup
+	METHOD a queueMusic (Ljava/util/UUID;Lcom/boehmod/blockfront/Go;)V
+		ARG 0 player
+		ARG 1 music
+	METHOD a sendNotification (Ljava/util/UUID;Ljava/util/List;I)V
+		ARG 0 uuid
+		ARG 1 lines
+		ARG 2 time
+	METHOD a sendNotification (Ljava/util/UUID;Ljava/util/List;ILjava/lang/String;)V
+		ARG 0 uuid
+		ARG 1 lines
+		ARG 2 time
+		ARG 3 key
+	METHOD a sendNotification (Ljava/util/UUID;Ljava/util/List;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
+		ARG 0 uuid
+		ARG 1 lines
+		ARG 2 time
+		ARG 3 key
+		ARG 4 position
+		ARG 5 pointerColor
+		ARG 6 backgroundColor
+	METHOD a sendNotification (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;I)V
+		ARG 0 uuid
+		ARG 1 message
+		ARG 2 time
+	METHOD a sendNotification (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;ILjava/lang/String;)V
+		ARG 0 uuid
+		ARG 1 message
+		ARG 2 time
+		ARG 3 key
+	METHOD a sendNotification (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
+		ARG 0 uuid
+		ARG 1 message
+		ARG 2 time
+		ARG 3 key
+		ARG 4 position
+		ARG 5 pointerColor
+		ARG 6 backgroundColor
+	METHOD a sendFancyMessage (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 playerUUID
+		ARG 1 header
+		ARG 2 message
+	METHOD a playSound (Ljava/util/UUID;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;)V
+		ARG 0 uuid
+		ARG 1 sound
+		ARG 2 source
+	METHOD a playSound (Ljava/util/UUID;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;F)V
+		ARG 0 uuid
+		ARG 1 sound
+		ARG 2 source
+		ARG 3 volume
+	METHOD a playSound (Ljava/util/UUID;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+		ARG 0 uuid
+		ARG 1 sound
+		ARG 2 source
+		ARG 3 volume
+		ARG 4 pitch
+	METHOD a playPositionedSound (Ljava/util/UUID;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;)V
+		ARG 0 player
+		ARG 1 sound
+		ARG 2 source
+		ARG 3 volume
+		ARG 4 position
+	METHOD a containsCongratulation (Lnet/minecraft/network/chat/Component;)Z
+	METHOD a method_7287 (Lnet/minecraft/network/chat/Component;ILjava/lang/String;Ljava/util/UUID;)V
+		ARG 3 uuid
+	METHOD a method_8693 (Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;IILjava/util/UUID;)V
+		ARG 6 uuid
+	METHOD a method_2937 (Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/util/UUID;)V
+		ARG 2 uuid
+	METHOD a method_2940 (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;Ljava/util/UUID;)V
+		ARG 2 uuid
+	METHOD a method_5848 (Lnet/minecraft/network/chat/Component;Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 1 player
+	METHOD a sendAdminMessage (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/Kg;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 level
+		ARG 1 manager
+		ARG 2 message
+	METHOD a discardMatchEntities (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;)V
+		ARG 0 level
+		ARG 1 game
+		ARG 2 playerHandler
+	METHOD a discardPlayerGrenades (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 0 level
+		ARG 1 game
+		ARG 2 manager
+		ARG 3 player
+	METHOD a restorePlayerLoadouts (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD a restorePlayerLoadout (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;)V
+	METHOD a resetPlayers (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/common/player/c;)V
+		ARG 0 level
+		ARG 1 players
+		ARG 2 dataHandler
+	METHOD a getSurfacePosition (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/core/BlockPos;
+	METHOD a giveLoadout (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yS;)V
+		ARG 0 level
+		ARG 1 player
+		ARG 2 loadout
+	METHOD a giveLoadout (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yS;Z)V
+		ARG 0 level
+		ARG 1 player
+		ARG 2 loadout
+		ARG 3 keepUnset
+	METHOD a giveClassLoadout (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/ys;)V
+		ARG 0 level
+		ARG 1 player
+		ARG 2 game
+		ARG 3 team
+	METHOD a sendPopupMessage (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/De;)V
+		ARG 0 player
+		ARG 1 popup
+	METHOD a sendKilledMessagePacket (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/Df;)V
+		ARG 0 player
+		ARG 1 message
+	METHOD a isMissingLoadoutItems (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yS;)Z
+	METHOD a sendFancyMessage (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 player
+		ARG 1 header
+		ARG 2 message
+	METHOD a playSound (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;)V
+		ARG 0 player
+		ARG 1 sound
+		ARG 2 source
+	METHOD a playSound (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;F)V
+		ARG 0 player
+		ARG 1 sound
+		ARG 2 source
+		ARG 3 volume
+	METHOD a playSound (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+		ARG 0 player
+		ARG 1 sound
+		ARG 2 source
+		ARG 3 volume
+		ARG 4 pitch
+	METHOD a playSoundForPlayer (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FFLnet/minecraft/world/phys/Vec3;)V
+	METHOD a playPositionedSound (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;)V
+		ARG 0 player
+		ARG 1 sound
+		ARG 2 source
+		ARG 3 volume
+		ARG 4 position
+	METHOD a method_2960 (Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FFLjava/util/UUID;)V
+		ARG 4 uuid
+	METHOD a method_2961 (Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FLnet/minecraft/world/phys/Vec3;Ljava/util/UUID;)V
+		ARG 4 uuid
+	METHOD a method_2962 (Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;Ljava/util/UUID;)V
+		ARG 2 uuid
+	METHOD a getLookAlignmentToEntity (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/Entity;)F
+	METHOD a getLookAlignment (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;)F
+	METHOD a spawnParticlesAtEntity (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/util/RandomSource;FFFI)V
+	METHOD a isBehind (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;F)Z
+		ARG 0 sourceEntity
+		ARG 1 targetEntity
+		ARG 2 lenience
+	METHOD a findNextNonEmptySlot (Lnet/minecraft/world/entity/player/Inventory;II)I
+	METHOD a isPlayerUnavailable (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/common/player/b;)Z
+		ARG 0 player
+		ARG 1 data
+	METHOD a playSound (Lnet/minecraft/world/level/Level;DDDLnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+		ARG 0 level
+		ARG 1 x
+		ARG 3 y
+		ARG 5 z
+		ARG 7 sound
+		ARG 8 source
+		ARG 9 volume
+		ARG 10 pitch
+	METHOD a isBelowHeightmap (Lnet/minecraft/world/level/Level;III)Z
+		ARG 0 level
+		ARG 1 x
+		ARG 2 z
+		ARG 3 y
+	METHOD a hasOpenSky (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)Z
+	METHOD a getNearestEntityOfType (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Ljava/lang/Class;F)Lnet/minecraft/world/entity/Entity;
+		ARG 0 level
+		ARG 1 originEntity
+		ARG 2 entityClass
+		ARG 3 inflateSize
+	METHOD a explosionFromPlayer (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/item/ItemStack;F)Lnet/minecraft/world/level/Explosion;
+		ARG 0 level
+		ARG 1 entity
+		ARG 2 position
+		ARG 3 itemStack
+		ARG 4 radius
+	METHOD a setInventoryFromLoadout (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yS;)V
+		ARG 0 level
+		ARG 1 entity
+		ARG 2 loadout
+	METHOD a playSound (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+		ARG 0 level
+		ARG 1 pos
+		ARG 2 sound
+		ARG 3 category
+		ARG 4 volume
+		ARG 5 pitch
+	METHOD a botLoadoutPredicate (Lorg/apache/commons/lang3/tuple/Pair;)Z
+		ARG 0 pair
+	METHOD b unfreezePlayers (Lcom/boehmod/blockfront/common/player/c;Ljava/util/Set;)V
+		ARG 0 dataHandler
+		ARG 1 players
+	METHOD b method_2978 (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;)V
+		ARG 1 uuid
+	METHOD b unfreezePlayer (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 0 dataHandler
+		ARG 1 player
+	METHOD b teleportPlayer_2 (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yH;)V
+	METHOD b createPlayerStatsComponent (Lcom/boehmod/blockfront/rP;)Lnet/minecraft/network/chat/MutableComponent;
+		ARG 0 cloudData
+	METHOD b method_2980 (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/vB;Lcom/boehmod/blockfront/vF;Ljava/util/UUID;)V
+		ARG 3 uuid
+	METHOD b handleCongratulationKarma (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/network/chat/Component;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD b decreasePlayerStat (Lcom/boehmod/blockfront/yk;Ljava/util/UUID;Lcom/boehmod/blockfront/DP;I)V
 		ARG 0 game
+		ARG 1 player
+		ARG 2 stat
+		ARG 3 change
+	METHOD b method_8688 (Lcom/boehmod/blockfront/yk;Lorg/apache/commons/lang3/tuple/Pair;)Z
+	METHOD b sendNoticeMessage (Ljava/util/Set;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 players
+		ARG 1 message
+	METHOD b sendClearRagdolls (Ljava/util/Set;Z)V
+	METHOD b isKarmaMessage (Lnet/minecraft/network/chat/Component;)Z
+		ARG 0 message
+	METHOD b method_7289 (Lnet/minecraft/network/chat/Component;ILjava/lang/String;Ljava/util/UUID;)V
+		ARG 3 uuid
+	METHOD b method_8694 (Lnet/minecraft/network/chat/Component;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;IILjava/util/UUID;)V
+		ARG 6 uuid
+	METHOD b method_2987 (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;)V
+	METHOD b disconnectPlayer (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 player
+		ARG 1 reason
+	METHOD b sendHitMarker (Lnet/minecraft/server/level/ServerPlayer;Z)V
+	METHOD b isLookingAt (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;F)Z
+	METHOD c disconnectPlayer (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 uuid
+		ARG 1 reason
+	METHOD c centerText (Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/Component;
+	METHOD c playerHasUsedGuns (Lnet/minecraft/server/level/ServerPlayer;)Z
+		ARG 0 player
+	METHOD c sendNoticeMessage (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 player
+		ARG 1 message
+	METHOD c spawnLightningBolt (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;)V
+		ARG 0 level
+		ARG 1 pos
+	METHOD d sendNoticeMessage (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;)V
+		ARG 0 uuid
+		ARG 1 message
+	METHOD d refillGunAmmo (Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD d isSolidBlock (Lnet/minecraft/world/level/block/state/BlockState;)Z
+	METHOD h resetPlayerAttributes (Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 0 player
+	METHOD h isHotbarEmpty (Lnet/minecraft/world/entity/player/Player;)Z
+	METHOD i sendNoticeIcon (Lcom/boehmod/blockfront/yk;)V
+		ARG 0 game
+	METHOD i restockAndSyncInventory (Lnet/minecraft/server/level/ServerPlayer;)V
+		ARG 0 player
+	METHOD k clearInventories (Ljava/util/Set;)V
+		ARG 0 players
+	METHOD l sendNoticeIcon (Ljava/util/Set;)V
+		ARG 0 players
+	METHOD m clearClientRagdolls (Ljava/util/Set;)V
+		ARG 0 players
+	METHOD n clearInventories_2 (Ljava/util/Set;)V
+	METHOD v clearInventory (Ljava/util/UUID;)V
+		ARG 0 player
+	METHOD w method_3001 (Ljava/util/UUID;)V
+		ARG 0 uuid
+	CLASS 1 1
+		FIELD ag field_2958 [I

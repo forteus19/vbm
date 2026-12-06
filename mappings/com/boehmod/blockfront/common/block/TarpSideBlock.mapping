@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1178 com/boehmod/blockfront/common/block/TarpSideBlock
+CLASS com/boehmod/blockfront/ug com/boehmod/blockfront/common/block/TarpSideBlock
+	FIELD B FULL Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD C BACK_FULL Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD D LEFT_FULL Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD E RIGHT_FULL Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD c SHAPE Lcom/boehmod/blockfront/uZ;
+	FIELD t FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	METHOD a updateFullFlags (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/world/level/block/state/BlockState;

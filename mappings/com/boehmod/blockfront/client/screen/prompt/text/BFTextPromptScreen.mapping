@@ -1,21 +1,47 @@
-CLASS com/boehmod/blockfront/unnamed/BF_251 com/boehmod/blockfront/client/screen/prompt/text/BFTextPromptScreen
-	FIELD field_1533 filters Ljava/util/EnumSet;
-	FIELD field_1543 CLOSE_LABEL Lnet/minecraft/network/chat/Component;
-	FIELD field_1544 CONFIRM_LABEL Lnet/minecraft/network/chat/Component;
-	FIELD field_1545 EMPTY Lnet/minecraft/network/chat/Component;
-	FIELD field_1546 ERROR_ANYTHING Lnet/minecraft/network/chat/Component;
-	FIELD field_1547 ERROR_ALPHANUMERIC Lnet/minecraft/network/chat/Component;
-	FIELD field_1548 ERROR_NUMERIC Lnet/minecraft/network/chat/Component;
-	FIELD field_1549 ERROR_COMMON Lnet/minecraft/network/chat/Component;
-	FIELD field_1550 ERROR_MC_UUID Lnet/minecraft/network/chat/Component;
-	FIELD field_1551 ERROR_MC_USERNAME Lnet/minecraft/network/chat/Component;
-	FIELD field_1552 ERROR_UPPERCASE Lnet/minecraft/network/chat/Component;
-	FIELD field_1553 ERROR_LOWERCASE Lnet/minecraft/network/chat/Component;
-	FIELD field_1554 ERROR_MC_RESOURCE Lnet/minecraft/network/chat/Component;
-	FIELD field_1555 ERROR_IP_ADDRESS Lnet/minecraft/network/chat/Component;
-	FIELD field_1556 ERROR_CLAN_NAME Lnet/minecraft/network/chat/Component;
-	METHOD method_1089 confirm ()V
-	METHOD method_1091 setMaxLength (I)Lcom/boehmod/blockfront/unnamed/BF_251;
-	METHOD method_1092 addFilter (Lcom/boehmod/blockfront/unnamed/BF_251$BF_252;)Lcom/boehmod/blockfront/unnamed/BF_251;
+CLASS com/boehmod/blockfront/iG com/boehmod/blockfront/client/screen/prompt/text/BFTextPromptScreen
+	FIELD Ij textFieldWidth F
+	FIELD Ik textFieldHeight F
+	FIELD Il errorLabelOffset F
+	FIELD Im confirmButtonScale F
+	FIELD a filters Ljava/util/EnumSet;
+	FIELD aU initialValue Ljava/lang/String;
+	FIELD ah errorLabel Lcom/boehmod/blockfront/qb;
+	FIELD dh allowOwnUsername Z
+	FIELD di allowEmpty Z
+	FIELD h textField Lcom/boehmod/blockfront/qc;
+	FIELD mC CLOSE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mD CONFIRM_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mE EMPTY Lnet/minecraft/network/chat/Component;
+	FIELD mF ERROR_ANYTHING Lnet/minecraft/network/chat/Component;
+	FIELD mG ERROR_ALPHANUMERIC Lnet/minecraft/network/chat/Component;
+	FIELD mH ERROR_NUMERIC Lnet/minecraft/network/chat/Component;
+	FIELD mI ERROR_COMMON Lnet/minecraft/network/chat/Component;
+	FIELD mJ ERROR_MC_UUID Lnet/minecraft/network/chat/Component;
+	FIELD mK ERROR_MC_USERNAME Lnet/minecraft/network/chat/Component;
+	FIELD mL ERROR_UPPERCASE Lnet/minecraft/network/chat/Component;
+	FIELD mM ERROR_LOWERCASE Lnet/minecraft/network/chat/Component;
+	FIELD mN ERROR_MC_RESOURCE Lnet/minecraft/network/chat/Component;
+	FIELD mO ERROR_IP_ADDRESS Lnet/minecraft/network/chat/Component;
+	FIELD mP ERROR_CLAN_NAME Lnet/minecraft/network/chat/Component;
+	FIELD mQ CLAN_TAG_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mR validationError Lnet/minecraft/network/chat/Component;
+	FIELD rB defaultMaxLength I
+	FIELD rC maxLength I
+	METHOD V getExtraHeight ()I
+	METHOD a emphasizeConfirm ()Lcom/boehmod/blockfront/iG;
+	METHOD a setMaxLength (I)Lcom/boehmod/blockfront/iG;
+	METHOD a addFilter (Lcom/boehmod/blockfront/iG$a;)Lcom/boehmod/blockfront/iG;
 		ARG 1 filter
-	CLASS BF_252 Filter
+	METHOD a addContent (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+	METHOD a handleCharTyped (Lcom/boehmod/blockfront/qA;)V
+	METHOD a setPlaceholder (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/iG;
+	METHOD a setAllowOwnUsername (Z)Lcom/boehmod/blockfront/iG;
+	METHOD a addFilters ([Lcom/boehmod/blockfront/iG$a;)Lcom/boehmod/blockfront/iG;
+	METHOD ae getMaxLength ()I
+	METHOD co confirm ()V
+	METHOD e getValidationError (Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD eu applyTextInput ()V
+	METHOD l onTextChanged (Ljava/lang/String;)V
+	METHOD m setText (Ljava/lang/String;)V
+	METHOD z getText ()Ljava/lang/String;
+	CLASS a InputValidation

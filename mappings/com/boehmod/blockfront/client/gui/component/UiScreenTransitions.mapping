@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/qG com/boehmod/blockfront/client/gui/component/UiScreenTransitions
+	METHOD a fade (F)Lcom/boehmod/blockfront/qF;
+	METHOD a slide (FFF)Lcom/boehmod/blockfront/qF;
+	METHOD a withSound (Lcom/boehmod/blockfront/qF;Ljava/util/function/Supplier;F)Lcom/boehmod/blockfront/qF;
+	CLASS a Fade
+		FIELD Tc seconds F
+		METHOD b apply (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+		METHOD bZ getDuration ()F
+	CLASS b Slide
+		FIELD Td dx F
+		FIELD Te dy F
+		FIELD Tf seconds F
+		METHOD b apply (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+		METHOD bZ getDuration ()F
+		METHOD ca duration ()F
+		METHOD cb duration2 ()F
+	CLASS c SoundTransition
+		FIELD Tg pitch F
+		FIELD c transition Lcom/boehmod/blockfront/qF;
+		FIELD y sound Ljava/util/function/Supplier;
+		METHOD a transition ()Lcom/boehmod/blockfront/qF;
+		METHOD b apply (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+		METHOD bZ getDuration ()F
+		METHOD c sound ()Ljava/util/function/Supplier;
+		METHOD cc getPitch ()F

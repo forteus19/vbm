@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/gZ com/boehmod/blockfront/client/gui/social/SocialSlotInfo
+	METHOD a getOnlineStatusColor (Lcom/boehmod/bflib/cloud/common/player/status/OnlineStatus;Z)I
+	METHOD a getUsername (Lcom/boehmod/blockfront/lp;Ljava/util/UUID;)Lnet/minecraft/network/chat/Component;
+	METHOD a getStatusColor (Lcom/boehmod/blockfront/lp;Ljava/util/UUID;Z)I
+	METHOD a getStatusComponent (Lcom/boehmod/blockfront/lp;Ljava/util/UUID;Z)Lnet/minecraft/network/chat/Component;

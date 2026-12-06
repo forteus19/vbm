@@ -1,0 +1,33 @@
+CLASS com/boehmod/blockfront/common/player/f com/boehmod/blockfront/common/player/RegionSelection
+	FIELD Ra field_9248 I
+	FIELD a mode Lcom/boehmod/blockfront/common/player/f$a;
+	FIELD al points Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD br firstCorner Lnet/minecraft/world/phys/Vec3;
+	FIELD bs secondCorner Lnet/minecraft/world/phys/Vec3;
+	FIELD gr field_9246 D
+	FIELD wW revision I
+	METHOD A setFirstCorner (Lnet/minecraft/world/phys/Vec3;)V
+	METHOD B setSecondCorner (Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a getMode ()Lcom/boehmod/blockfront/common/player/f$a;
+	METHOD a setMode (Lcom/boehmod/blockfront/common/player/f$a;)V
+	METHOD a extendCorner (Lnet/minecraft/core/Direction;Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD a withAxisValue (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/Direction$Axis;D)Lnet/minecraft/world/phys/Vec3;
+	METHOD aU getRevision ()I
+	METHOD ah getFirstCorner ()Lnet/minecraft/world/phys/Vec3;
+	METHOD ai getSecondCorner ()Lnet/minecraft/world/phys/Vec3;
+	METHOD aj getLastPoint ()Lnet/minecraft/world/phys/Vec3;
+	METHOD b setPoint (ILnet/minecraft/world/phys/Vec3;)V
+	METHOD b copyFrom (Lcom/boehmod/blockfront/common/player/f;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD b snapToGrid (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+	METHOD e buildBoundary ()Lcom/boehmod/blockfront/yJ;
+	METHOD f read (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD f addPoint (Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD h snapCoordinate (D)D
+	METHOD j getAABB ()Lnet/minecraft/world/phys/AABB;
+	METHOD lO clear ()V
+	METHOD n isEmpty ()Z
+	METHOD s getPoints ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	CLASS 1 1_2
+		FIELD as field_9250 [I
+	CLASS a a

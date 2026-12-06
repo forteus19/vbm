@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_351 com/boehmod/blockfront/client/render/geo/gun/OverheatGunGeoPart
+CLASS com/boehmod/blockfront/nf com/boehmod/blockfront/client/render/geo/gun/OverheatGunGeoPart
+	FIELD Op field_10785 F
+	FIELD fc OVERHEAT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a renderOverheatGlow (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lsoftware/bernie/geckolib/cache/object/GeoBone;FIF)V
+	METHOD a shouldSkipRendering (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;ZIIIFFF)Z
+	METHOD a renderBoneOverride (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/Ew;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)Z
+	METHOD a renderCustomParts (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/item/ItemStack;Lorg/apache/commons/lang3/mutable/MutableInt;Lcom/boehmod/blockfront/Fv;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/ln;)Z
+	METHOD a renderBoneEffect (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;FFFF)V

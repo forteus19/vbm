@@ -1,1 +1,20 @@
-CLASS com/boehmod/blockfront/unnamed/BF_657 com/boehmod/blockfront/common/entity/PlayerDeployableEntity
+CLASS com/boehmod/blockfront/wF com/boehmod/blockfront/common/entity/PlayerDeployableEntity
+	FIELD Dn activeTimer I
+	FIELD Do applyEffectTimer I
+	FIELD aF hasBurst Z
+	FIELD dU effectRadius D
+	FIELD iH hasStopped Z
+	FIELD z DATA_OWNER_UUID Lnet/minecraft/network/syncher/EntityDataAccessor;
+	METHOD a method_2514 (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD a applyToPlayer (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;)V
+	METHOD a throwFromPlayer (Lnet/minecraft/server/level/ServerPlayer;FLnet/minecraft/world/item/ItemStack;)V
+	METHOD a getBounceSound (Lnet/minecraft/world/level/block/SoundType;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD b applyEffect (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;)V
+	METHOD cC getMaxThrowPower ()F
+	METHOD cD getMaxThrowPitch ()F
+	METHOD cE getVehicleDamage ()F
+	METHOD d getOwnerUuid ()Ljava/util/Optional;
+	METHOD g setOwnerUuid (Ljava/util/UUID;)V
+	METHOD iX tickClient ()V
+	METHOD iY onStoppedMoving ()V
+	METHOD ik explode ()V

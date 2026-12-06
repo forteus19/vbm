@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/jo com/boehmod/blockfront/client/gui/component/CompassComponent
+	FIELD A targetPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD b COMPASS [Lnet/minecraft/resources/ResourceLocation;
+	FIELD c COMPASS_POINTER [Lnet/minecraft/resources/ResourceLocation;
+	FIELD eg COMPASS_BACKGROUND_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD gd backgroundColor I
+	FIELD tu field_14123 I
+	FIELD tv field_14124 I
+	FIELD tw pointerColor I
+	METHOD a colors (II)Lcom/boehmod/blockfront/jo;
+	METHOD a loadTextures (Ljava/lang/String;)[Lnet/minecraft/resources/ResourceLocation;
+	METHOD a target (Lnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/jo;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD c withRgb (II)I
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

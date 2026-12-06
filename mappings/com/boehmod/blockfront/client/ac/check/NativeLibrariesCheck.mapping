@@ -1,1 +1,21 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1566 com/boehmod/blockfront/client/ac/check/NativeLibrariesCheck
+CLASS com/boehmod/blockfront/B com/boehmod/blockfront/client/ac/check/NativeLibrariesCheck
+	FIELD U IS_WINDOWS Z
+	FIELD ab recheckDelay I
+	FIELD ac field_9556 I
+	FIELD ad field_9557 I
+	FIELD ae field_9558 I
+	FIELD h field_9764 J
+	FIELD s LIBRARY_EXTENSION Ljava/lang/String;
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a getDiscreteness ()Lcom/boehmod/blockfront/u$b;
+	METHOD a getTempDirectory ()Ljava/nio/file/Path;
+	METHOD a scanLoadedModules (Ljava/nio/file/Path;)Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a isFileNewerThan (Ljava/nio/file/Path;J)Z
+	METHOD a describeLibrary (Ljava/nio/file/Path;Ljava/lang/String;)Ljava/lang/String;
+	METHOD a scanProcMaps (Ljava/nio/file/Path;Ljava/nio/file/Path;)Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD b scanForNewLibraries (Ljava/nio/file/Path;)Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD e findSuspiciousLibraries ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD g getLibraryExtension ()Ljava/lang/String;
+	METHOD i getId ()I

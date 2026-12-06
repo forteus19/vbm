@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/sq com/boehmod/blockfront/cloud/common/CloudDataKey
+	FIELD G uuid Ljava/util/UUID;
+	FIELD a category Lcom/boehmod/blockfront/ss;
+	METHOD a getCategory ()Lcom/boehmod/blockfront/ss;
+	METHOD j getV ()Ljava/util/UUID;

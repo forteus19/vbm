@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_469 com/boehmod/blockfront/common/block/LargeBellBlock
+CLASS com/boehmod/blockfront/tk com/boehmod/blockfront/common/block/LargeBellBlock
+	FIELD Ap field_2102 I
+	FIELD b lastRingTimes Lit/unimi/dsi/fastutil/objects/Object2LongMap;
+	FIELD b SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;
+	METHOD a onShotClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)V
+	METHOD dS showParticle ()Z

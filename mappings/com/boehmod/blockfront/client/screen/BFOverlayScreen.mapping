@@ -1,4 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_185 com/boehmod/blockfront/client/screen/BFOverlayScreen
+CLASS com/boehmod/blockfront/qD com/boehmod/blockfront/client/screen/BFOverlayScreen
+	FIELD j uiManager Lcom/boehmod/blockfront/pD;
+	FIELD p parentScreen Lnet/minecraft/client/gui/screens/Screen;
+	METHOD a getUiManager ()Lcom/boehmod/blockfront/pD;
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V
 	METHOD <init> (Lnet/minecraft/client/gui/screens/Screen;Lnet/minecraft/network/chat/Component;)V
 		ARG 1 parentScreen
 		ARG 2 title

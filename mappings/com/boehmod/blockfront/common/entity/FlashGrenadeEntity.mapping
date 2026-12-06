@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_611 com/boehmod/blockfront/common/entity/FlashGrenadeEntity
+CLASS com/boehmod/blockfront/wN com/boehmod/blockfront/common/entity/FlashGrenadeEntity
+	FIELD Yl flashRadius F
+	FIELD Ym maxFlashIntensity F
+	FIELD Yn blindTicksFacing F
+	FIELD Yo blindTicksSide F
+	FIELD Yp blindTicksEdge F
+	FIELD Yq blindTicksBehind F
+	FIELD dV lookDotFacingThreshold D
+	FIELD dW lookDotSideThreshold D
+	FIELD dX lookDotEdgeThreshold D
+	METHOD b blindNearbyPlayers (Lnet/minecraft/world/level/Level;)V
+	METHOD cE getVehicleDamage ()F
+	METHOD ik explode ()V

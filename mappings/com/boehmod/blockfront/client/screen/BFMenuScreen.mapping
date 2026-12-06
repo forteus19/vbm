@@ -1,5 +1,21 @@
-CLASS com/boehmod/blockfront/unnamed/BF_186 com/boehmod/blockfront/client/screen/BFMenuScreen
-	METHOD method_770 openUrl (Lnet/minecraft/client/Minecraft;Ljava/lang/String;)V
+CLASS com/boehmod/blockfront/hp com/boehmod/blockfront/client/screen/BFMenuScreen
+	FIELD aA FILTER_HOVER_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD aM menuParticles Ljava/util/List;
+	FIELD j playerDataHandler Lcom/boehmod/blockfront/lp;
+	FIELD r minecraft Lnet/minecraft/client/Minecraft;
+	FIELD x clientManager Lcom/boehmod/blockfront/k;
+	FIELD xu FILTER_BUTTON_SIZE F
+	FIELD xv FILTER_BUTTON_Y F
+	METHOD E getLogoScale ()F
+	METHOD S getMenuParticles ()Ljava/util/List;
+	METHOD a lambda$shouldRemoveParticle (FLcom/boehmod/blockfront/dO;)Z
+	METHOD a addMenuParticle (Lcom/boehmod/blockfront/dO;)V
+	METHOD a createFilterIcon (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/ql;
+	METHOD d openUrl (Lnet/minecraft/client/Minecraft;Ljava/lang/String;)V
 		ARG 0 minecraft
 		ARG 1 url
-	METHOD method_9182 isHttpUri (Ljava/lang/String;)Z
+	METHOD e addContent (Lcom/boehmod/blockfront/pL;)V
+	METHOD f isHttpUri (Ljava/lang/String;)Z
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V
+	METHOD i lambda$updateMenuOverlaysVisibility (Ljava/util/List;)V
+	METHOD m openCategory (Lcom/boehmod/blockfront/pL;)V

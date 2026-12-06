@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/bK com/boehmod/blockfront/client/event/tick/WeaponSoundTickListener
+	FIELD a currentGun Lcom/boehmod/blockfront/EX;
+	FIELD a foleySound Lcom/boehmod/blockfront/oO;
+	FIELD a heatSound Lcom/boehmod/blockfront/oP;
+	FIELD a saleLoopSound Lcom/boehmod/blockfront/oU;
+	FIELD ad BIPOD_CLIP_DEPTH D
+	FIELD cA SWAY_CLAMP F
+	FIELD cB FUSE_PULSE_DECAY F
+	FIELD cD SPRINT_POSE_RATE F
+	FIELD cE AIM_POSE_RATE F
+	FIELD cx BIPOD_MAX_PITCH F
+	FIELD cy BIPOD_LERP_SPEED F
+	FIELD de WALL_CHECK_RESET_TICKS I
+	FIELD j BIPOD_CHECK_OFFSET Lnet/minecraft/world/phys/Vec3;
+	METHOD a fusePulseValue (FII)F
+	METHOD a updateGunSounds (Lnet/minecraft/client/sounds/SoundManager;Lnet/minecraft/world/item/ItemStack;)V
+	METHOD a updateBipodDeployment (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/sounds/SoundManager;Ljava/util/Random;)V
+	METHOD a updateBipodSound (ZLnet/minecraft/client/sounds/SoundManager;Ljava/util/Random;)V

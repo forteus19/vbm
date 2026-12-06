@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/fP com/boehmod/blockfront/client/gui/notification/NotificationEntry
+	FIELD t ratingComponents Ljava/util/Map;
+	FIELD x panel Lcom/boehmod/blockfront/pL;
+	METHOD a updateRatings (Ljava/util/List;Lnet/minecraft/client/gui/Font;F)V
+	CLASS a Tooltip
+		FIELD b field_12572 Lcom/boehmod/blockfront/fP;
+		METHOD h draw (Lcom/boehmod/blockfront/py;)V

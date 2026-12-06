@@ -1,6 +1,25 @@
-CLASS com/boehmod/blockfront/unnamed/BF_427 com/boehmod/blockfront/util/math/ShakeNodeData
-	FIELD field_10876 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_1495 readBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/unnamed/BF_427;
+CLASS com/boehmod/blockfront/Jr com/boehmod/blockfront/util/math/ShakeNodeData
+	FIELD RU idleTime I
+	FIELD afn pitchAmplitude F
+	FIELD afo yawAmplitude F
+	FIELD afp rollAmplitude F
+	FIELD afq pitchFrequency F
+	FIELD afr yawFrequency F
+	FIELD afs rollFrequency F
+	FIELD aft easeInLerp F
+	FIELD afu easeOutLerp F
+	FIELD bD CODEC Lcom/mojang/serialization/Codec;
+	METHOD a method_10212 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD a readBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/Jr;
 		ARG 0 buf
-	METHOD method_1496 writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD a writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
 		ARG 1 buf
+	METHOD fA getPitchAmplitude ()F
+	METHOD fB getYawAmplitude ()F
+	METHOD fC getRollAmplitude ()F
+	METHOD fD getPitchFrequency ()F
+	METHOD fE getYawFrequency ()F
+	METHOD fF getRollFrequency ()F
+	METHOD fG getEaseInLerp ()F
+	METHOD fH getEaseOutLerp ()F
+	METHOD hm getIdleTime ()I

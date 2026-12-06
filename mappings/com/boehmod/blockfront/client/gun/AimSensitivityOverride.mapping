@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/jF com/boehmod/blockfront/client/gun/AimSensitivityOverride
+	FIELD bM sensitivityMultiplier F
+	FIELD dC overrideActive Z
+	METHOD bh isOverrideActive ()Z
+	METHOD c applySensitivity (D)D
+	METHOD fs clearOverride ()V
+	METHOD m setOverride (F)V

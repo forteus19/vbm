@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_963 com/boehmod/blockfront/common/net/packet/BFAimingPacket
+CLASS com/boehmod/blockfront/HB com/boehmod/blockfront/common/net/packet/BFAimingPacket
+	FIELD Pn AIMING_BIT I
+	FIELD Pp INSPECTING_BIT I
+	FIELD ao TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ar STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD nb aiming Z
+	FIELD nc scoped Z
+	FIELD nd inspecting Z
+	METHOD a handle (Lcom/boehmod/blockfront/HB;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a packPoseFlags (ZZZ)I
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD iZ aiming ()Z
+	METHOD ja getPi ()Z
+	METHOD jb getPj ()Z

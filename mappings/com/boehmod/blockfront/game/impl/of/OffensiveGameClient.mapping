@@ -1,7 +1,47 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1513 com/boehmod/blockfront/game/impl/of/OffensiveGameClient
-	FIELD field_9280 regroupCageSettings Lcom/boehmod/blockfront/unnamed/BF_47$BF_1528;
-	METHOD method_8766 renderRegroupCage (Lnet/minecraft/client/Camera;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/AABB;)V
+CLASS com/boehmod/blockfront/cl com/boehmod/blockfront/game/impl/of/OffensiveGameClient
+	FIELD R NEUTRAL_WAYPOINT_ICON Lnet/minecraft/resources/ResourceLocation;
+	FIELD ab RESPAWN_NOTIFICATION_KEY Ljava/lang/String;
+	FIELD ac RALLY_REGROUP_NOTIFICATION_KEY Ljava/lang/String;
+	FIELD ad BOUNDARY_GRACE_NOTIFICATION_KEY Ljava/lang/String;
+	FIELD ae PREPARE_NOTIFICATION_KEY Ljava/lang/String;
+	FIELD am field_9279 D
+	FIELD dK field_9282 F
+	FIELD dL field_9283 F
+	FIELD dM field_9284 F
+	FIELD dN field_9285 F
+	FIELD dO field_9286 F
+	FIELD dP field_9131 F
+	FIELD dQ field_9287 F
+	FIELD es field_14547 I
+	FIELD et field_9136 I
+	FIELD h regroupCageSettings Lcom/boehmod/blockfront/dx$d;
+	FIELD i boundaryCageSettings Lcom/boehmod/blockfront/dx$d;
+	FIELD m regroupPoint Lnet/minecraft/world/phys/Vec3;
+	METHOD Q updateRegroupMarker ()Z
+	METHOD a createScoreboard ()Lcom/boehmod/blockfront/bX$a;
+	METHOD a formatWaveCountdown (I)Lnet/minecraft/network/chat/Component;
+	METHOD a setEditorSession (Lcom/boehmod/blockfront/eH;)V
+	METHOD a method_12101 (Lcom/boehmod/blockfront/jy;)V
+	METHOD a method_8578 (Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/PlayerInfo;Lcom/boehmod/blockfront/yp;)Ljava/lang/String;
+	METHOD a getDisplayTeam (Lcom/boehmod/blockfront/yF;Lcom/boehmod/blockfront/ys;)Lcom/boehmod/blockfront/ys;
+	METHOD a renderWorld (Lcom/boehmod/blockfront/yl;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;ZFF)V
+	METHOD a renderBoundaryCage (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lcom/boehmod/blockfront/yJ;Ljava/lang/String;DI)V
+	METHOD a renderRegroupCage (Lnet/minecraft/client/Camera;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/AABB;)V
 		ARG 1 camera
 		ARG 2 poseStack
 		ARG 3 frustum
 		ARG 5 aabb
+	METHOD a update (Lnet/minecraft/client/Minecraft;Ljava/util/Random;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/ln;Ljava/util/Set;FLnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;)V
+	METHOD a addLocalNotifications (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Ljava/util/List;)V
+	METHOD a shouldRenderNameTag (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD a setNameTagState (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a renderObjectiveBoundaries (Lnet/minecraft/client/player/LocalPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;)V
+	METHOD b getSpecificMinimapWaypoints (Lnet/minecraft/client/Minecraft;Ljava/util/Set;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Ljava/util/List;
+	METHOD c method_12104 ()Lnet/minecraft/world/phys/Vec3;
+	METHOD c canChangePerspective (Lnet/minecraft/world/entity/player/Player;)Z
+	METHOD h getTips ()Ljava/util/List;
+	METHOD h method_8576 (Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/PlayerInfo;Lcom/boehmod/blockfront/yp;)Ljava/lang/String;
+	METHOD i method_8577 (Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/PlayerInfo;Lcom/boehmod/blockfront/yp;)Ljava/lang/String;
+	METHOD j createTopComponents ()Ljava/util/List;
+	METHOD j method_8569 (Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/PlayerInfo;Lcom/boehmod/blockfront/yp;)Ljava/lang/String;
+	METHOD k method_8574 (Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/PlayerInfo;Lcom/boehmod/blockfront/yp;)Ljava/lang/String;

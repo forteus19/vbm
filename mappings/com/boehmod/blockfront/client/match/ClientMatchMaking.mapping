@@ -1,30 +1,84 @@
-CLASS com/boehmod/blockfront/unnamed/BF_550 com/boehmod/blockfront/client/match/ClientMatchMaking
-	FIELD field_2273 searchGame Lcom/boehmod/bflib/cloud/common/mm/SearchGame;
-	FIELD field_2274 searchRegion Lcom/boehmod/bflib/cloud/common/mm/SearchRegion;
-	FIELD field_2275 address Ljava/net/InetSocketAddress;
-	FIELD field_2279 searching Z
-	FIELD field_2280 inMatch Z
-	METHOD method_1900 getSearchGame ()Lcom/boehmod/bflib/cloud/common/mm/SearchGame;
-	METHOD method_1901 getSearchRegion ()Lcom/boehmod/bflib/cloud/common/mm/SearchRegion;
-	METHOD method_1902 setSearchGame (Lcom/boehmod/bflib/cloud/common/mm/SearchGame;)V
-		ARG 1 searchGame
-	METHOD method_1903 setSearchRegion (Lcom/boehmod/bflib/cloud/common/mm/SearchRegion;)V
-		ARG 1 searchRegion
-	METHOD method_1905 join (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Ljava/net/InetSocketAddress;)V
-		ARG 1 minecraft
-		ARG 2 manager
-		ARG 3 address
-	METHOD method_1906 update (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_273;)V
-	METHOD method_1907 setSearching (Z)V
-		ARG 1 searching
-	METHOD method_1908 isSearching ()Z
-	METHOD method_1909 getFadeAlpha (F)F
+CLASS com/boehmod/blockfront/j com/boehmod/blockfront/client/match/ClientMatchMaking
+	FIELD D searching Z
+	FIELD E searchNotificationShown Z
+	FIELD F wasInParty Z
+	FIELD G inMatch Z
+	FIELD a RECONNECT_PROMPT_DELAY_MS J
+	FIELD a gameConfig Lcom/boehmod/bflib/cloud/common/mm/GameConfig;
+	FIELD a searchRegion Lcom/boehmod/bflib/cloud/common/mm/SearchRegion;
+	FIELD a lobbyInfo Lcom/boehmod/blockfront/s;
+	FIELD a SEARCH_NOTIFICATION_KEY Ljava/lang/Object;
+	FIELD a address Ljava/net/InetSocketAddress;
+	FIELD a readySound Lnet/minecraft/client/resources/sounds/SoundInstance;
+	FIELD a joinData [B
+	FIELD b MIN_CHIME_PITCH F
+	FIELD b reconnectDeadline J
+	FIELD c MAX_CHIME_PITCH F
+	FIELD c lastReconnectChoiceTime J
+	FIELD d joinProgress F
+	FIELD e prevJoinProgress F
+	FIELD f searchProgress F
+	FIELD f JOIN_DELAY_TICKS I
+	FIELD g prevSearchProgress F
+	FIELD g NOTIFICATION_DURATION I
+	FIELD h ERROR_NOTIFICATION_DURATION I
+	FIELD i CONFIRMED_COUNTDOWN_TICKS I
+	FIELD j readyCountdown I
+	FIELD k joinDelayTicks I
+	FIELD q CANCEL_ACTION Lnet/minecraft/network/chat/Component;
+	FIELD r FOUND_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD s JOINING_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD t CANCELLED_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD u FAILED_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD v LEFT_SUBTITLE Lnet/minecraft/network/chat/Component;
+	FIELD w UNACCEPTED_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD x UNACCEPTED_SUBTITLE Lnet/minecraft/network/chat/Component;
+	FIELD y MISSED_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD z MISSED_SUBTITLE Lnet/minecraft/network/chat/Component;
+	METHOD a getGameConfig ()Lcom/boehmod/bflib/cloud/common/mm/GameConfig;
+	METHOD a getSearchRegion ()Lcom/boehmod/bflib/cloud/common/mm/SearchRegion;
+	METHOD a getLobbyInfo ()Lcom/boehmod/blockfront/s;
+	METHOD a getA ()[B
+	METHOD a getFadeAlpha (F)F
 		ARG 1 delta
-	METHOD method_1911 reset ()V
-	METHOD method_1913 search (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;)V
-		ARG 1 minecraft
-		ARG 2 manager
-	METHOD method_9990 showSearchingNotification (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_476;)V
+	METHOD a updateQueueFullStatus (II)V
+	METHOD a setGameConfig (Lcom/boehmod/bflib/cloud/common/mm/GameConfig;)V
+	METHOD a startSearch (Lcom/boehmod/bflib/cloud/common/mm/GameConfig;Lcom/boehmod/bflib/cloud/common/mm/SearchRegion;)V
+	METHOD a setSearchRegion (Lcom/boehmod/bflib/cloud/common/mm/SearchRegion;)V
+		ARG 1 searchRegion
+	METHOD a sendReconnectChoice (Lcom/boehmod/blockfront/k;Z)V
+	METHOD a playReadyChime (Lnet/minecraft/client/Minecraft;II)V
+	METHOD a cancelSearch (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;)V
+	METHOD a showSearchingNotification (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/rP;)V
 		ARG 1 minecraft
 		ARG 2 manager
 		ARG 3 cloudData
+	METHOD a onMatchJoin (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Ljava/net/InetSocketAddress;Ljava/lang/String;[B)V
+	METHOD a onMatchFound (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/s;)V
+	METHOD a handleReadyState (Lnet/minecraft/client/Minecraft;Ljava/util/UUID;ILcom/boehmod/bflib/cloud/common/mm/MatchReadyState;)V
+	METHOD a disconnectForMatchJoin (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/lp;)V
+	METHOD a tick (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/lp;)V
+	METHOD a showSearchFailed (Lnet/minecraft/network/chat/Component;)V
+	METHOD a setSearching (Z)V
+		ARG 1 searching
+	METHOD a updateReconnectTimer (ZI)V
+	METHOD b shouldShowReconnectPrompt ()Z
+	METHOD b getSearchFadeAlpha (F)F
+	METHOD b tickMatchReady (Lnet/minecraft/client/Minecraft;)V
+	METHOD b connectToMatch (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;)V
+	METHOD b tickReconnectPrompt (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD b tickMatchJoin (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/lp;)V
+	METHOD c getReconnectSecondsLeft ()I
+	METHOD c isMatchJoinPending ()Z
+	METHOD c acceptMatch (Lcom/boehmod/blockfront/k;)V
+	METHOD c search (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;)V
+		ARG 1 minecraft
+		ARG 2 manager
+	METHOD d isSearching ()Z
+	METHOD d lambda_cancelSearch (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;)V
+	METHOD h resetLobby ()V
+	METHOD i onSearchCanceledByCloud ()V
+	METHOD j showCancelledNotification ()V
+	METHOD k reset ()V
+	CLASS 1 1
+		FIELD a field_14944 [I

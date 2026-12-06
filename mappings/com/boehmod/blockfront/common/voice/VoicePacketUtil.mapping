@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/JR com/boehmod/blockfront/common/voice/VoicePacketUtil
+	METHOD a createHeader (BI)[B
+	METHOD a encrypt (Lcom/boehmod/blockfront/JP;BI[BI)[B
+	METHOD a decrypt (Lcom/boehmod/blockfront/JP;[BI)[B
+	METHOD a readSessionId ([B)I
+	METHOD a readType ([BI)B
+	METHOD a readShort ([BI)I
+	METHOD a writeShort ([BII)V
+	METHOD c concat ([B[B)[B

@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/ky com/boehmod/blockfront/client/particle/FallingSnowHeavyParticle
+	FIELD LP field_7887 F
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	CLASS a Provider
+		FIELD i sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

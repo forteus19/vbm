@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/yW com/boehmod/blockfront/game/shop/GameShopManager
+	FIELD Y sessions Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a tickSessions (Lcom/boehmod/blockfront/common/player/c;)V
+	METHOD a method_10250 (Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/yV;)Z
+	METHOD a closeSession (Lcom/boehmod/blockfront/yV;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD a hasSession (Ljava/util/UUID;Ljava/lang/String;)Z
+	METHOD a openSession (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yV;)V
+	METHOD q closeAllSessions ()V

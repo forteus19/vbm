@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_509 com/boehmod/blockfront/common/block/WallPostboxBlock
+CLASS com/boehmod/blockfront/ur com/boehmod/blockfront/common/block/WallPostboxBlock
+	FIELD B FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD G WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD t SHAPE Lcom/boehmod/blockfront/uY;
+	METHOD a onShotClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)V
+	METHOD dS showParticle ()Z

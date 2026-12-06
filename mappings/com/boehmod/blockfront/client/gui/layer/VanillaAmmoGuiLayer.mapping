@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1300 com/boehmod/blockfront/client/gui/layer/VanillaAmmoGuiLayer
+CLASS com/boehmod/blockfront/fz com/boehmod/blockfront/client/gui/layer/VanillaAmmoGuiLayer
+	METHOD a render (Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/DeltaTracker;Lcom/boehmod/blockfront/k;)V

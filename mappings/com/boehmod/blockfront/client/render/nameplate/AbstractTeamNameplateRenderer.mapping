@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/mB com/boehmod/blockfront/client/render/nameplate/AbstractTeamNameplateRenderer
+	FIELD Nn NAMEPLATE_MAX_DISTANCE F
+	FIELD eG WAYPOINT_PLAYER_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eH WAYPOINT_PLAYER_MINIMAL_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD g nameCache Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
+	METHOD a drawNameplate (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/Vec2;IIIFFFFF)V
+	METHOD a renderNameplate (Lcom/boehmod/blockfront/k;Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/client/gui/GuiGraphics;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/ys;IFF)V
+	METHOD a getNameplateComponent (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;)Lnet/minecraft/network/chat/Component;
+	METHOD a getClassType (Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/Di;
+	METHOD a getTeamName (Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;)Ljava/lang/String;
+	METHOD a shouldRenderNameplate (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lcom/boehmod/blockfront/ys;)Z
+	METHOD a setNameplateContent (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;)V

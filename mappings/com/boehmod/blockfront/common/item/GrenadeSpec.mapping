@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/EQ com/boehmod/blockfront/common/item/GrenadeSpec
+	FIELD T entityType Ljava/util/function/Supplier;
+	FIELD U throwSound Ljava/util/function/Supplier;
+	FIELD V bounceSound Ljava/util/function/Supplier;
+	FIELD a type Lcom/boehmod/blockfront/ER$a;
+	FIELD lB allowsFuseClamp Z
+	METHOD a create (Ljava/util/function/Supplier;Lcom/boehmod/blockfront/ER$a;IZ)Lcom/boehmod/blockfront/EQ;
+	METHOD b getType ()Lcom/boehmod/blockfront/ER$a;
+	METHOD fq getMW ()I
+	METHOD hD getLB ()Z
+	METHOD j getT ()Ljava/util/function/Supplier;
+	METHOD k getU ()Ljava/util/function/Supplier;
+	METHOD l getV ()Ljava/util/function/Supplier;

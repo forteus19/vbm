@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/wR com/boehmod/blockfront/common/entity/SignalSmokeGrenadeEntity
+	FIELD DB BURN_DURATION_TICKS I
+	METHOD cP getMaxRadius ()F
+	METHOD jd spawnSmokeParticles ()V
+	METHOD jg ignite ()V

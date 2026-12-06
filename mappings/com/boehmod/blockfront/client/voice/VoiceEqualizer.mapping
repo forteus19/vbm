@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/rz com/boehmod/blockfront/client/voice/VoiceEqualizer
+	FIELD a filters [Lcom/boehmod/blockfront/rw;
+	FIELD ck Q_FACTOR D
+	FIELD k FREQUENCIES [D
+	METHOD a apply ([FI)V

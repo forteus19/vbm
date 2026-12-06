@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/qa com/boehmod/blockfront/client/gui/component/AnimatedTextureComponent
+	FIELD c frameIndex Ljava/util/function/IntSupplier;
+	FIELD fw texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD yD frameCount I
+	METHOD a frameIndex (Ljava/util/function/IntSupplier;)Lcom/boehmod/blockfront/qa;
+	METHOD am method_11880 ()I
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V
