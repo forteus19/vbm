@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/eO com/boehmod/blockfront/client/gui/hud/KillMessage
+	FIELD A slideProgress F
+	FIELD F killerLabel Lcom/boehmod/blockfront/qb;
+	FIELD G healthLabel Lcom/boehmod/blockfront/qb;
+	FIELD H weaponLabel Lcom/boehmod/blockfront/qb;
+	FIELD a coinBadge Lcom/boehmod/blockfront/jm;
+	FIELD a playerHead Lcom/boehmod/blockfront/ju;
+	FIELD a callingCard Lcom/boehmod/blockfront/jx;
+	FIELD c sourceMessage Lcom/boehmod/blockfront/Df;
+	FIELD iv SLIDE_DISTANCE F
+	FIELD jA WIDTH I
+	FIELD jB HEIGHT I
+	FIELD jC BADGE_HEIGHT I
+	FIELD jD LABEL_X I
+	FIELD jE field_11518 I
+	FIELD jF field_11519 I
+	FIELD jG field_11520 I
+	FIELD jH COIN_BADGE_SIZE I
+	METHOD I translateYSupplier ()D
+	METHOD J zeroTranslateXSupplier ()D
+	METHOD a updateFrom (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/Df;)V
+	METHOD aV reset ()V
+	METHOD aj buildContents ()V
+	METHOD b tickSlide (F)Z
+	METHOD x getParentHeight ()F

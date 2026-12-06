@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/ho com/boehmod/blockfront/client/screen/AbstractModalScreen
+	FIELD aL backdropLayers Ljava/util/List;
+	FIELD az backdropColor Lcom/boehmod/blockfront/qM;
+	FIELD cz isBlurEnabled Z
+	FIELD i playerDataHandler Lcom/boehmod/blockfront/lp;
+	FIELD w manager Lcom/boehmod/blockfront/k;
+	METHOD D getFadeDuration ()F
+	METHOD aH closesOnBackdropClick ()Z
+	METHOD an closeSilently ()V
+	METHOD d fadeBackdrop (FF)V
+	METHOD e buildUiContent (Lcom/boehmod/blockfront/pL;)V
+	METHOD f handleBackdropClick (Lcom/boehmod/blockfront/qB;)V
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V

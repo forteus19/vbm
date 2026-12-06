@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/HN com/boehmod/blockfront/common/net/packet/DefusalBuyPacket
+	FIELD PD index I
+	FIELD aA TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aD STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD d category Lcom/boehmod/blockfront/BT;
+	FIELD nf refund Z
+	METHOD a category ()Lcom/boehmod/blockfront/BT;
+	METHOD a handle (Lcom/boehmod/blockfront/HN;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD ds getIndex ()I
+	METHOD jd refund ()Z

@@ -1,0 +1,27 @@
+CLASS com/boehmod/blockfront/Fc com/boehmod/blockfront/common/gun/GunAmmoState
+	FIELD No loadedAmmo I
+	FIELD Np reserveAmmo I
+	FIELD Nq credited I
+	FIELD Nr endAt I
+	FIELD Ns pausedElapsed I
+	FIELD aA CODEC Lcom/mojang/serialization/Codec;
+	FIELD bz startTime J
+	FIELD g STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a withCredited (I)Lcom/boehmod/blockfront/Fc;
+	METHOD a elapsedTicks (J)I
+	METHOD a resumeAt (J)Lcom/boehmod/blockfront/Fc;
+	METHOD a of (JII)Lcom/boehmod/blockfront/Fc;
+	METHOD a reloadDuration (Lcom/boehmod/blockfront/Fb;)I
+	METHOD a creditedAt (Lcom/boehmod/blockfront/Fb;I)I
+	METHOD a ticksRemaining (Lcom/boehmod/blockfront/Fb;J)I
+	METHOD b withEndAt (I)Lcom/boehmod/blockfront/Fc;
+	METHOD c withPausedElapsed (I)Lcom/boehmod/blockfront/Fc;
+	METHOD fJ getRemainingTicks ()I
+	METHOD fK getLoadedAmmo ()I
+	METHOD fL getReserveAmmo ()I
+	METHOD fM getEndAt ()I
+	METHOD fN getPausedElapsed ()I
+	METHOD fw isPaused ()Z
+	METHOD hW hasEndAt ()Z
+	METHOD k matches (Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD s getStartTime ()J

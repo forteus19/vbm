@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/wf com/boehmod/blockfront/common/entity/goal/BotAimGoal
+	FIELD Cu scanDirectionCount I
+	FIELD Cv wanderDelayBaseTicks I
+	FIELD Cw wanderDelayExtraTicks I
+	FIELD Cx aimTicks I
+	FIELD XA wanderLookSpeed F
+	FIELD XB targetLookSpeed F
+	FIELD XC scanConeAngle F
+	FIELD XD wanderAmplitude F
+	FIELD aY nextWanderTime J
+	FIELD dE probeDistance D
+	FIELD hE wanderYaw F
+	METHOD c pointAtYaw (F)Lnet/minecraft/world/phys/Vec3;
+	METHOD cO findOpenYaw ()F

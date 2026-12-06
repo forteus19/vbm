@@ -1,0 +1,39 @@
+CLASS com/boehmod/blockfront/server/maps/a com/boehmod/blockfront/server/maps/MapExportJob
+	FIELD a state Lcom/boehmod/blockfront/server/maps/a$a;
+	FIELD b ticketBatch Lcom/boehmod/blockfront/server/level/a$a;
+	FIELD b region Lcom/boehmod/blockfront/server/maps/ChunkRegion;
+	FIELD b directory Lcom/boehmod/blockfront/server/maps/c;
+	FIELD c TICKET_TYPE Lnet/minecraft/server/level/TicketType;
+	FIELD g level Lnet/minecraft/server/level/ServerLevel;
+	FIELD k chunkData Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+	FIELD k resultConsumer Ljava/util/function/Consumer;
+	FIELD l entityData Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+	FIELD li exportedBy Ljava/lang/String;
+	FIELD p startCallback Ljava/lang/Runnable;
+	FIELD yK chunkIndex I
+	METHOD a complete (Lcom/boehmod/blockfront/server/maps/a$b;)V
+	METHOD a setP (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/server/maps/a;
+	METHOD a isChunkEmpty (Lnet/minecraft/world/level/chunk/LevelChunk;)Z
+	METHOD ay startWriting (I)V
+	METHOD b getDirectory ()Lcom/boehmod/blockfront/server/maps/c;
+	METHOD b getLevel ()Lnet/minecraft/server/level/ServerLevel;
+	METHOD b hashDirectory (Lcom/boehmod/blockfront/server/maps/c;)Ljava/lang/String;
+	METHOD bV isDone ()Z
+	METHOD ft onCancel ()V
+	METHOD mq onStart ()V
+	METHOD mr pollLoading ()V
+	METHOD ms exportChunks ()V
+	METHOD mt exportEntities ()V
+	CLASS a State
+	CLASS b Result
+		FIELD a manifest Lcom/boehmod/blockfront/server/maps/MapManifest;
+		FIELD cS bytesWritten J
+		FIELD lj error Ljava/lang/String;
+		FIELD oR success Z
+		METHOD H bytesWritten ()J
+		METHOD a manifest ()Lcom/boehmod/blockfront/server/maps/MapManifest;
+		METHOD a failure (Ljava/lang/String;)Lcom/boehmod/blockfront/server/maps/a$b;
+		METHOD cI error ()Ljava/lang/String;
+		METHOD hw getChunkCount ()I
+		METHOD hx getEntityCount ()I
+		METHOD kh success ()Z

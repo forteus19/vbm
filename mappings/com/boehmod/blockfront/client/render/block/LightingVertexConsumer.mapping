@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/ml com/boehmod/blockfront/client/render/block/LightingVertexConsumer
+	FIELD a delegate Lcom/mojang/blaze3d/vertex/VertexConsumer;
+	FIELD a uvMin Lorg/joml/Vector2dc;
+	FIELD b uvMax Lorg/joml/Vector2dc;
+	FIELD d level Lnet/minecraft/client/multiplayer/ClientLevel;

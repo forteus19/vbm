@@ -1,2 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1333 com/boehmod/blockfront/map/MapCloudsCodec
-	FIELD field_7917 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Az com/boehmod/blockfront/map/MapCloudsCodec
+	FIELD J CODEC Lcom/mojang/serialization/Codec;
+	FIELD cO layers Ljava/util/List;
+	METHOD bc layers ()Ljava/util/List;

@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/xe com/boehmod/blockfront/client/render/vehicle/VehicleEngineParticleEmitter
+	FIELD c particleType Lnet/minecraft/core/particles/SimpleParticleType;
+	FIELD fY VEHICLE_ENGINE_PARTICLE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD J getTextureLocation ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_2433 (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/wU;)Lnet/minecraft/core/particles/ParticleOptions;
+	METHOD a getParticle (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/wU;)Lnet/minecraft/core/particles/SimpleParticleType;
+	METHOD b shouldEmit (Lcom/boehmod/blockfront/wU;)Z

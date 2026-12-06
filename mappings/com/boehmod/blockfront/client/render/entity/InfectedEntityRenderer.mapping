@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_371 com/boehmod/blockfront/client/render/entity/InfectedEntityRenderer
+CLASS com/boehmod/blockfront/ms com/boehmod/blockfront/client/render/entity/InfectedEntityRenderer
+	METHOD a getTexture (Lcom/boehmod/blockfront/wn;)Lnet/minecraft/resources/ResourceLocation;

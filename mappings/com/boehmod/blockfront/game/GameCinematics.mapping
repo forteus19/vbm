@@ -1,17 +1,78 @@
-CLASS com/boehmod/blockfront/unnamed/BF_599 com/boehmod/blockfront/game/GameCinematics
-	FIELD field_2505 sequence Lcom/boehmod/blockfront/unnamed/BF_597;
-	FIELD field_2506 musicData Lcom/boehmod/blockfront/unnamed/BF_603;
-	FIELD field_2509 camera Lcom/boehmod/blockfront/unnamed/BF_642;
-	FIELD field_2510 isSequencePlaying Z
-	FIELD field_2518 manager Lcom/boehmod/blockfront/unnamed/BF_606;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_606;)V
-		ARG 1 manager
-	METHOD method_2194 isSequencePlaying ()Z
-	METHOD method_2196 getCamera ()Lcom/boehmod/blockfront/unnamed/BF_642;
-	METHOD method_2204 getSequence ()Lcom/boehmod/blockfront/unnamed/BF_597;
-	METHOD method_2206 render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;)V
-	METHOD method_2208 update (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
-	METHOD method_2213 getCurrentRoll (F)F
+CLASS com/boehmod/blockfront/an com/boehmod/blockfront/game/GameCinematics
+	FIELD A shotFadeAlpha F
+	FIELD B prevShotFadeAlpha F
+	FIELD C fadeOutAlpha F
+	FIELD D prevFadeOutAlpha F
+	FIELD E shotYaw F
+	FIELD F prevShotYaw F
+	FIELD G shotPitch F
+	FIELD H prevShotPitch F
+	FIELD I shotRoll F
+	FIELD J prevShotRoll F
+	FIELD N SKIP_MOUSE_HINT Lnet/minecraft/network/chat/Component;
+	FIELD O SKIP_HINT Lnet/minecraft/network/chat/Component;
+	FIELD a componentManager Lcom/boehmod/blockfront/pD;
+	FIELD a fadeOutOverlay Lcom/boehmod/blockfront/pH;
+	FIELD a shadowOverlay Lcom/boehmod/blockfront/pT;
+	FIELD a skipHintLabel Lcom/boehmod/blockfront/qb;
+	FIELD a currentShot Lcom/boehmod/blockfront/vA;
+	FIELD a sequence Lcom/boehmod/blockfront/vB;
+	FIELD a musicData Lcom/boehmod/blockfront/vF;
+	FIELD aO SKIP_DELAY_TICKS I
+	FIELD aP field_2527 I
+	FIELD aQ CHUNK_RADIUS I
+	FIELD aR MAX_CHUNK_WAIT_TICKS I
+	FIELD aS shotIndex I
+	FIELD aT skipDelayTicks I
+	FIELD aU field_14511 I
+	FIELD aV chunkWaitTicks I
+	FIELD ad isSequencePlaying Z
+	FIELD ae skipRequested Z
+	FIELD af waitingForChunks Z
+	FIELD b loadingOverlay Lcom/boehmod/blockfront/pH;
+	FIELD b camera Lcom/boehmod/blockfront/wu;
+	FIELD b shotPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD c shotFadeOverlay Lcom/boehmod/blockfront/pH;
+	FIELD c prevShotPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD d manager Lcom/boehmod/blockfront/k;
+	FIELD g overlayElements Ljava/util/List;
+	FIELD h hudElements Ljava/util/List;
+	FIELD i hudElementsView Ljava/util/List;
+	FIELD m SHADOW_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD y shotProgress F
+	FIELD z SKIP_HINT_MIN_ALPHA F
+	METHOD a getA ()Lcom/boehmod/blockfront/vA;
+	METHOD a getSequence ()Lcom/boehmod/blockfront/vB;
+	METHOD a getCamera ()Lcom/boehmod/blockfront/wu;
+	METHOD a lambda$elementComponent (Lcom/boehmod/blockfront/ap;)Lcom/boehmod/blockfront/px;
+	METHOD a addOverlayElement (Lcom/boehmod/blockfront/ap;)V
+	METHOD a applyInstructions (Lcom/boehmod/blockfront/vA;)V
+	METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;)V
+	METHOD a requestSkip (Lnet/minecraft/client/Minecraft;)Z
+	METHOD a updateOverlays (Lnet/minecraft/client/Minecraft;F)V
+	METHOD a startShot (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/vA;)V
+	METHOD a start (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/vB;Lcom/boehmod/blockfront/vF;)V
+	METHOD a renderFrame (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;IIF)V
+	METHOD a tickElements (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a lambda$elementExpired (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/ap;)Z
+	METHOD a isAreaLoaded (Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD b computeShotFade ()F
+	METHOD b addHudElement (Lcom/boehmod/blockfront/ap;)V
+	METHOD b update (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD b lambda$elementExpired_2 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/ap;)Z
+	METHOD c getShotProgress ()F
+	METHOD c lambda$hudElementsView ()Ljava/util/Collection;
+	METHOD c getElementOpacity (F)F
+	METHOD d getCurrentRoll (F)F
 		ARG 1 delta
-	METHOD method_2214 stop (Lnet/minecraft/client/Minecraft;)V
+	METHOD e getHudElements ()Ljava/util/List;
+	METHOD e spawnCamera (Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD k stop (Lnet/minecraft/client/Minecraft;)V
 		ARG 1 minecraft
+	METHOD l reset (Lnet/minecraft/client/Minecraft;)V
+	METHOD m tickShot (Lnet/minecraft/client/Minecraft;)V
+	METHOD n refreshLevelRenderer (Lnet/minecraft/client/Minecraft;)V
+	METHOD q getShotIndex ()I
+	METHOD y isSequencePlaying ()Z
+	METHOD <init> (Lcom/boehmod/blockfront/k;)V
+		ARG 1 manager

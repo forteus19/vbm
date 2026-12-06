@@ -1,7 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1404 com/boehmod/blockfront/map/effect/edit/AbstractPromptField
-	FIELD field_8259 setter Ljava/util/function/Consumer;
-	FIELD field_8260 getter Ljava/util/function/Supplier;
-	FIELD field_8261 displayName Lnet/minecraft/network/chat/Component;
+CLASS com/boehmod/blockfront/zF com/boehmod/blockfront/map/effect/edit/AbstractPromptField
+	FIELD B getter Ljava/util/function/Supplier;
+	FIELD FT field_8262 I
+	FIELD FU color I
+	FIELD aj COLORS [I
+	FIELD j setter Ljava/util/function/Consumer;
+	FIELD ps displayName Lnet/minecraft/network/chat/Component;
+	METHOD a color (I)Lcom/boehmod/blockfront/zF;
+	METHOD cJ getHeight ()I
 	METHOD <init> (Lnet/minecraft/network/chat/Component;Ljava/util/function/Supplier;Ljava/util/function/Consumer;)V
 		ARG 1 displayName
 		ARG 2 getter

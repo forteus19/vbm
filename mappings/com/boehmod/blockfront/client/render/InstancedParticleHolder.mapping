@@ -1,2 +1,26 @@
-CLASS com/boehmod/blockfront/unnamed/BF_267 com/boehmod/blockfront/client/render/InstancedParticleHolder
-	FIELD field_1591 VERTEX_FORMAT Lcom/mojang/blaze3d/vertex/VertexFormat;
+CLASS com/boehmod/blockfront/lE com/boehmod/blockfront/client/render/InstancedParticleHolder
+	FIELD Mu leftX F
+	FIELD Mv rightX F
+	FIELD a vertexBuffer Lcom/mojang/blaze3d/vertex/VertexBuffer;
+	FIELD a bandLayouts [Lcom/boehmod/blockfront/lE$a;
+	FIELD c VERTEX_FORMAT Lcom/mojang/blaze3d/vertex/VertexFormat;
+	FIELD eg initialized Z
+	FIELD uX strideBytes I
+	FIELD uY instanceBufferId I
+	METHOD E bindInstanceAttributes (I)V
+	METHOD F drawInstanced (I)V
+	METHOD a uploadInstanceData (Ljava/nio/ByteBuffer;II)V
+	METHOD a computeStrideBytes ([Lcom/boehmod/blockfront/lE$a;)I
+	METHOD ay getInstanceBufferId ()I
+	METHOD fT ensureInitialized ()V
+	METHOD ge bindVertexBuffer ()V
+	CLASS a TabBandOffsetLayout
+		FIELD es normalized Z
+		FIELD uZ index I
+		FIELD va index_2 I
+		METHOD a color ()Lcom/boehmod/blockfront/lE$a;
+		METHOD a floats (I)Lcom/boehmod/blockfront/lE$a;
+		METHOD aA getUE ()I
+		METHOD az getUE_2 ()I
+		METHOD b halfFloats (I)Lcom/boehmod/blockfront/lE$a;
+		METHOD bM getEo ()Z

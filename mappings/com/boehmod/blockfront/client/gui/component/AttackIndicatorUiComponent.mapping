@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1891 com/boehmod/blockfront/client/gui/component/AttackIndicatorUiComponent
+CLASS com/boehmod/blockfront/jk com/boehmod/blockfront/client/gui/component/AttackIndicatorUiComponent
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

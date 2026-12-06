@@ -1,1 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1454 com/boehmod/blockfront/common/gun/GunDamageConfigs
+CLASS com/boehmod/blockfront/Fx com/boehmod/blockfront/common/gun/GunDamageConfigs
+	FIELD id NONE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ie PISTOL Lnet/minecraft/resources/ResourceLocation;
+	FIELD if REVOLVER Lnet/minecraft/resources/ResourceLocation;
+	FIELD ig WELROD Lnet/minecraft/resources/ResourceLocation;
+	FIELD ih RIFLE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ii CARBINE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ij M1_CARBINE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ik SMG Lnet/minecraft/resources/ResourceLocation;
+	FIELD il SMG_PPSH Lnet/minecraft/resources/ResourceLocation;
+	FIELD im SMG_HEAVY Lnet/minecraft/resources/ResourceLocation;
+	FIELD in LMG Lnet/minecraft/resources/ResourceLocation;
+	FIELD io ANTI_TANK Lnet/minecraft/resources/ResourceLocation;
+	FIELD ip MG_ID Lnet/minecraft/resources/ResourceLocation;
+	FIELD iq MG_TYPE_92 Lnet/minecraft/resources/ResourceLocation;
+	FIELD ir SHOTGUN Lnet/minecraft/resources/ResourceLocation;

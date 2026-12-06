@@ -1,3 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_338 com/boehmod/blockfront/client/render/geo/GenericGeoRenderer
-	FIELD field_1701 model Lcom/boehmod/blockfront/unnamed/BF_230;
-	FIELD field_1702 item Lcom/boehmod/blockfront/unnamed/BF_895;
+CLASS com/boehmod/blockfront/mN com/boehmod/blockfront/client/render/geo/GenericGeoRenderer
+	FIELD a item Lcom/boehmod/blockfront/Ec;
+	FIELD a model Lcom/boehmod/blockfront/jU;
+	METHOD a getItem ()Lcom/boehmod/blockfront/Ec;
+	METHOD a getModel ()Lcom/boehmod/blockfront/jU;
+	METHOD a updateItemTextureFrame (Lcom/boehmod/blockfront/Ec;)V
+	METHOD d getTexture (Lcom/boehmod/blockfront/Ec;)Lnet/minecraft/resources/ResourceLocation;

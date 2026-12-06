@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/Jj com/boehmod/blockfront/game/impl/scene/SceneCameraTimeline
+	METHOD a sampleCameraTrack (Lcom/boehmod/blockfront/Ji;F)Lcom/boehmod/blockfront/Jl$e;
+	METHOD a lambda_compareSegments (Lcom/boehmod/blockfront/Jj$b;Lcom/boehmod/blockfront/Jj$b;)I
+	METHOD a evaluateKeyframe (Ljava/util/List;F)Lcom/boehmod/blockfront/Jj$a;
+	METHOD a interpolatePose (Ljava/util/List;F)Lcom/boehmod/blockfront/yH;
+	METHOD a collectSegments (Ljava/util/List;I)Ljava/util/List;
+	CLASS a Keyframe
+		FIELD a dof Lcom/boehmod/blockfront/Jl$e;
+		FIELD b track Lcom/boehmod/blockfront/Ji;
+		FIELD u pose Lcom/boehmod/blockfront/yH;
+		METHOD a getDof ()Lcom/boehmod/blockfront/Jl$e;
+		METHOD b getTrack ()Lcom/boehmod/blockfront/Ji;
+		METHOD p getPose ()Lcom/boehmod/blockfront/yH;
+	CLASS b Segment
+		FIELD Rj startTick I
+		FIELD Rk endTick I
+		FIELD c track Lcom/boehmod/blockfront/Ji;
+		METHOD b getTrack ()Lcom/boehmod/blockfront/Ji;
+		METHOD he getStartTick ()I
+		METHOD hf getEndTick ()I

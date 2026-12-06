@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/tl com/boehmod/blockfront/common/block/WoodBoardBlock
+	FIELD a SHAPE Lcom/boehmod/blockfront/uZ;

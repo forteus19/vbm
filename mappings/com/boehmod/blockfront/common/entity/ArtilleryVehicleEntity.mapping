@@ -1,1 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_619 com/boehmod/blockfront/common/entity/ArtilleryVehicleEntity
+CLASS com/boehmod/blockfront/wW com/boehmod/blockfront/common/entity/ArtilleryVehicleEntity
+	FIELD DM turretFireCooldown I
+	FIELD cs SYNCHED_DATA Ljava/util/List;
+	FIELD iV playerZooming Z
+	FIELD iW zoomOutSoundPlayed Z
+	FIELD iX alarmSoundPlayed Z
+	METHOD a getSoundConfig ()Lcom/boehmod/blockfront/xo;
+	METHOD a getSynchedData (I)Lcom/boehmod/blockfront/wW$a;
+	METHOD a getSynchedData (Lcom/boehmod/blockfront/xh;)Lcom/boehmod/blockfront/wW$a;
+	METHOD cS getSpeedRatio ()F
+	METHOD jq tickSeatSounds ()V

@@ -1,5 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_778 com/boehmod/blockfront/common/match/kill/KillSectionText
-	FIELD field_3317 component Lnet/minecraft/network/chat/Component;
-	FIELD field_8106 width I
+CLASS com/boehmod/blockfront/zh com/boehmod/blockfront/common/match/kill/KillSectionText
+	FIELD FN field_14525 I
+	FIELD FO field_14526 I
+	FIELD FP width I
+	FIELD aaa field_14524 F
+	FIELD as component Lnet/minecraft/network/chat/Component;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/zd;)V
+	METHOD a init (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/Font;)V
+	METHOD a getWidth (Lnet/minecraft/client/gui/Font;)I
+	METHOD a buildUi (Lnet/minecraft/client/gui/Font;)Lcom/boehmod/blockfront/px;
+	METHOD cI getDebugColor ()I
+	METHOD d read (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD e write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
 	METHOD <init> (Lnet/minecraft/network/chat/Component;)V
 		ARG 1 component

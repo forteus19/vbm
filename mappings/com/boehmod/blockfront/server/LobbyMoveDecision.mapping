@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/yz com/boehmod/blockfront/server/LobbyMoveDecision
+	FIELD a action Lcom/boehmod/blockfront/yz$a;
+	FIELD jz disconnectPlayers Z
+	FIELD pb disbandMessage Lnet/minecraft/network/chat/Component;
+	FIELD q targetGame Lcom/boehmod/blockfront/yk;
+	METHOD a getA ()Lcom/boehmod/blockfront/yz$a;
+	METHOD a replay ()Lcom/boehmod/blockfront/yz;
+	METHOD a moveTo (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/yz;
+	METHOD a apply (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD a moveLobby (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;)V
+	METHOD a disbandGame (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/network/chat/Component;Z)V
+	METHOD a disband (Lnet/minecraft/network/chat/Component;Z)Lcom/boehmod/blockfront/yz;
+	METHOD b transfer ()Lcom/boehmod/blockfront/yz;
+	METHOD b transferLobby (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;)V
+	CLASS a Action

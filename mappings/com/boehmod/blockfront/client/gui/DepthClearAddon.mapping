@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/qp com/boehmod/blockfront/client/gui/DepthClearAddon
+	METHOD d preDraw (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V

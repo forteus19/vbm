@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/ji com/boehmod/blockfront/client/gui/social/SocialPlayerRow
+	FIELD a statusRow Lcom/boehmod/blockfront/hz;
+	FIELD ab highlight Lcom/boehmod/blockfront/pH;
+	FIELD c playerHead Lcom/boehmod/blockfront/ju;
+	FIELD d callingCard Lcom/boehmod/blockfront/jx;
+	FIELD da selected Z
+	FIELD q actionRow Lcom/boehmod/blockfront/pX;
+	FIELD y uuid Ljava/util/UUID;
+	METHOD a showCallingCard ()Lcom/boehmod/blockfront/ji;
+	METHOD a addHeight (F)Lcom/boehmod/blockfront/ji;
+	METHOD a labelOffsets (FF)Lcom/boehmod/blockfront/ji;
+	METHOD a addAction (Lcom/boehmod/blockfront/px;)Lcom/boehmod/blockfront/ji;
+	METHOD a username (Ljava/lang/String;)Lcom/boehmod/blockfront/ji;
+	METHOD a onlineSupplier (Ljava/util/function/BooleanSupplier;)Lcom/boehmod/blockfront/ji;
+	METHOD a onClick (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/ji;
+	METHOD a username (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/ji;
+	METHOD a selected (Z)Lcom/boehmod/blockfront/ji;
+	METHOD aS updateHighlight ()V
+	METHOD b statusTooltip ()Lcom/boehmod/blockfront/ji;
+	METHOD b isInActionRow (Lcom/boehmod/blockfront/px;)Z
+	METHOD b status (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/ji;

@@ -1,0 +1,37 @@
+CLASS com/boehmod/blockfront/kq com/boehmod/blockfront/client/particle/SoftParticle
+	FIELD LA GRAVITY F
+	FIELD LC BOUNCE_HORIZONTAL_FACTOR F
+	FIELD LD MIN_BOUNCE_SPEED F
+	FIELD LE MIN_IMPACT_SPEED F
+	FIELD LI WATER_SPIN_DAMPING F
+	FIELD LJ spinSpeed F
+	FIELD LK spinAngle F
+	FIELD LL prevSpinAngle F
+	FIELD Lw BASE_QUAD_SIZE F
+	FIELD Lx SPIN_SPEED_BASE F
+	FIELD Ly SPIN_SPEED_VARIANCE F
+	FIELD Lz BOUNCE_VERTICAL_FACTOR F
+	FIELD a gunSoundConfig Lcom/boehmod/blockfront/FH;
+	FIELD aT IMPACT_PROBE_DISTANCE D
+	FIELD aU MAX_COLLIDE_DISTANCE_SQ D
+	FIELD aV prevXd D
+	FIELD aW prevYd D
+	FIELD aX prevZd D
+	FIELD d rotation Lorg/joml/Quaternionf;
+	FIELD ec inWater Z
+	FIELD ug WHITE_COLOR I
+	FIELD uk MAX_BOUNCES I
+	FIELD ul MAX_IMPACT_SOUNDS I
+	FIELD um bounceCount I
+	FIELD un impactSoundCount I
+	METHOD a getRotation (F)Lorg/joml/Quaternionf;
+	METHOD a setGunSoundConfig (Lcom/boehmod/blockfront/FH;)V
+	METHOD a casingParticleFor (Ljava/lang/String;)Lnet/minecraft/core/particles/SimpleParticleType;
+	METHOD a playImpactSound (Lnet/minecraft/core/BlockPos;D)V
+	METHOD ap speed ()D
+	METHOD c findWaterPosition ()Lnet/minecraft/core/BlockPos;
+	METHOD fS probeImpact ()V
+	METHOD n updatePartialTick (F)V
+	CLASS a Provider
+		FIELD c sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

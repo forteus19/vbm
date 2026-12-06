@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_345 com/boehmod/blockfront/client/render/geo/gun/EjectGunGeoPart
+CLASS com/boehmod/blockfront/mY com/boehmod/blockfront/client/render/geo/gun/EjectGunGeoPart
+	FIELD S lastUpdateMillis J
+	FIELD bs sprites Ljava/util/List;
+	FIELD e ejectPosition Lorg/joml/Vector3d;
+	FIELD l rightAxis Lorg/joml/Vector3f;
+	FIELD m upAxis Lorg/joml/Vector3f;
+	METHOD a ejectCasing (Ljava/util/Random;Ljava/lang/String;ZFLcom/boehmod/blockfront/FH;)Z
+	METHOD a updateEjectTransform (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;F)V
+	METHOD a shouldSkipRendering (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;ZIIIFFF)Z
+	METHOD a renderBoneOverride (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/Ew;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)Z
+	METHOD a renderCustomParts (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/item/ItemStack;Lorg/apache/commons/lang3/mutable/MutableInt;Lcom/boehmod/blockfront/Fv;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/ln;)Z
+	METHOD a renderBoneEffect (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;FFFF)V
+	METHOD b spawnCasingParticle (Ljava/util/Random;Ljava/lang/String;ZFLcom/boehmod/blockfront/FH;)Z
+	METHOD gn tickSprites ()V

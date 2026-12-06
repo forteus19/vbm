@@ -1,10 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1717 com/boehmod/blockfront/common/gun/GunConfigRegistry
-	FIELD field_11026 LOADED Ljava/util/Map;
-	METHOD method_10354 register (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/unnamed/BF_1719;)V
+CLASS com/boehmod/blockfront/FL com/boehmod/blockfront/common/gun/GunConfigRegistry
+	FIELD by LOADED Ljava/util/Map;
+	METHOD a method_10350 (Ljava/util/List;Ljava/lang/String;Lnet/neoforged/neoforge/registries/DeferredHolder;)V
+	METHOD a method_10351 (Ljava/util/List;Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/FK;)V
+	METHOD a method_10352 (Ljava/util/function/Consumer;Lcom/boehmod/blockfront/ES;)V
+	METHOD a getOrNull (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/FK;
+	METHOD a register (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/FK;)V
 		ARG 0 id
 		ARG 1 config
-	METHOD method_10355 get (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_1719;
+	METHOD at method_10349 (Ljava/lang/String;)V
+	METHOD b get (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/FK;
 		ARG 0 id
-	METHOD method_10356 clear ()V
-	METHOD method_10357 validate ()V
-	METHOD method_10358 getKeys ()Ljava/util/Set;
+	METHOD gz clear ()V
+	METHOD lv validate ()V
+	METHOD v getKeys ()Ljava/util/Set;

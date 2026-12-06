@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_402 com/boehmod/blockfront/client/sound/instance/EntitySoundInstance
+CLASS com/boehmod/blockfront/pc com/boehmod/blockfront/client/sound/instance/EntitySoundInstance
+	FIELD f entity Lnet/minecraft/world/entity/Entity;
+	FIELD fB keepWhenRemoved Z
+	METHOD cI shouldStop ()Z

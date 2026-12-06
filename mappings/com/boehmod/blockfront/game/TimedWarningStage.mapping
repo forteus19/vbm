@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/DN com/boehmod/blockfront/game/TimedWarningStage
+	FIELD j stageTimer Lcom/boehmod/blockfront/yt;
+	METHOD a getStatus ()Lcom/boehmod/blockfront/yr;
+	METHOD a getStatus_2 ()Lcom/boehmod/blockfront/yw;
+	METHOD a onStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD a canAdvanceStage (Lcom/boehmod/blockfront/DC;)Z
+	METHOD a createNextStage (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/DB;
+	METHOD a getStageTimer (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/yt;
+	METHOD b onSecond (Lcom/boehmod/blockfront/DC;)V

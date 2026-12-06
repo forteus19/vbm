@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_699 com/boehmod/blockfront/common/entity/LanciaCarEntity
+CLASS com/boehmod/blockfront/xv com/boehmod/blockfront/common/entity/LanciaCarEntity
+	FIELD a soundConfig Lcom/boehmod/blockfront/xo;
+	METHOD a createConfig ()Lcom/boehmod/blockfront/xb;
+	METHOD a getSoundConfig ()Lcom/boehmod/blockfront/xo;
+	METHOD a getSoundConfig ()Lcom/boehmod/blockfront/xp;
+	METHOD a createAddEntityPacket (Lnet/minecraft/server/level/ServerEntity;)Lnet/minecraft/network/protocol/Packet;

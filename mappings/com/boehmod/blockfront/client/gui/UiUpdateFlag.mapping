@@ -1,4 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1859 com/boehmod/blockfront/client/gui/UiUpdateFlag
-	FIELD field_14031 value I
-	METHOD method_11643 value ()I
-	METHOD method_11644 flag ()V
+CLASS com/boehmod/blockfront/pz com/boehmod/blockfront/client/gui/UiUpdateFlag
+	FIELD a lastLanguage Lnet/minecraft/locale/Language;
+	FIELD b INSTANCE Lcom/boehmod/blockfront/pz;
+	FIELD kO currentVersion I
+	FIELD xP value I
+	FIELD xQ globalVersion I
+	FIELD xR languageEpoch I
+	METHOD b getInstance ()Lcom/boehmod/blockfront/pz;
+	METHOD gV flag ()V
+	METHOD gW flag_2 ()V
+	METHOD gX invalidateAll ()V
+	METHOD gY checkLanguageChanged ()V

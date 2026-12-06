@@ -1,16 +1,25 @@
-CLASS com/boehmod/blockfront/unnamed/BF_683 com/boehmod/blockfront/assets/impl/GameAsset
-	FIELD field_2919 game Lcom/boehmod/blockfront/unnamed/BF_677;
-	FIELD field_2920 command Lcom/boehmod/blockfront/unnamed/BF_462;
-	FIELD field_2921 isInRotation Z
-	FIELD field_2922 manager Lcom/boehmod/blockfront/unnamed/BF_445;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_445;)V
-		ARG 1 game
-		ARG 2 manager
-	METHOD method_2799 getGame ()Lcom/boehmod/blockfront/unnamed/BF_677;
-	METHOD method_2801 isInRotation ()Z
-	METHOD method_6417 getCodecData ()Lcom/boehmod/blockfront/unnamed/BF_1264;
-	METHOD method_6418 (Lcom/boehmod/blockfront/unnamed/BF_686;)Lcom/boehmod/blockfront/unnamed/BF_1275;
-		ARG 0 team
-	METHOD method_6419 createFromCodecData (Lcom/boehmod/blockfront/unnamed/BF_1264;Lcom/boehmod/blockfront/unnamed/BF_445;)Lcom/boehmod/blockfront/unnamed/BF_683;
+CLASS com/boehmod/blockfront/yn com/boehmod/blockfront/assets/impl/GameAsset
+	FIELD c command Lcom/boehmod/blockfront/sX;
+	FIELD cC games Ljava/util/List;
+	FIELD h manager Lcom/boehmod/blockfront/sw;
+	FIELD js isInRotation Z
+	METHOD a getCodecData ()Lcom/boehmod/blockfront/Bh;
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD a getGame ()Lcom/boehmod/blockfront/yk;
+	METHOD a getGameTypesForMode (Lcom/boehmod/bflib/cloud/common/mm/GameMode;)Ljava/util/List;
+	METHOD a create (Lcom/boehmod/bflib/cloud/common/mm/GameMode;Ljava/lang/String;Lcom/boehmod/blockfront/sw;)Lcom/boehmod/blockfront/yn;
+	METHOD a createFromCodecData (Lcom/boehmod/blockfront/Bh;Lcom/boehmod/blockfront/sw;)Lcom/boehmod/blockfront/yn;
 		ARG 0 data
 		ARG 1 manager
+	METHOD a createFromCodecData_2 (Lcom/boehmod/blockfront/Dk;Lcom/boehmod/blockfront/sw;)Lcom/boehmod/blockfront/yk;
+	METHOD a applyCodecData (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/Bh;)V
+	METHOD a getGameTypeForConfig (Lcom/boehmod/blockfront/ys;)Lcom/boehmod/blockfront/Bk;
+		ARG 0 team
+	METHOD aM getCl ()Ljava/util/List;
+	METHOD b collectGames (Ljava/util/Collection;)Ljava/util/List;
+	METHOD c suggestRotationValues (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)Ljava/util/Collection;
+	METHOD c sendErrorMessages (Lnet/minecraft/commands/CommandSource;)V
+	METHOD f setRotationFromCommand (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD fC isInRotation ()Z
+	METHOD ic resetState ()V
+	METHOD id syncExtraGames ()V

@@ -1,2 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_297 com/boehmod/blockfront/client/particle/BloodImpactSmokeParticle
-	CLASS BF_298 Provider
+CLASS com/boehmod/blockfront/kT com/boehmod/blockfront/client/particle/BloodImpactSmokeParticle
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD e setVelocity (Lnet/minecraft/world/phys/Vec3;)V
+	CLASS a Provider
+		FIELD s sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

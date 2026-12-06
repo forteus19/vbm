@@ -1,2 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1475 com/boehmod/blockfront/common/data/ClassTemplate
-	FIELD field_8831 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/yL com/boehmod/blockfront/common/data/ClassTemplate
+	FIELD Fv cost I
+	FIELD Fw exp I
+	FIELD cH items Ljava/util/List;
+	FIELD cI slots Ljava/util/List;
+	FIELD q CODEC Lcom/mojang/serialization/Codec;
+	METHOD a createLoadout (Lcom/boehmod/blockfront/Dn;Ljava/util/Map;)Lcom/boehmod/blockfront/yS;
+	METHOD a method_8238 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD aO getItems ()Ljava/util/List;
+	METHOD aP getSlots ()Ljava/util/List;
+	METHOD cB getCost ()I
+	METHOD cC getExp ()I

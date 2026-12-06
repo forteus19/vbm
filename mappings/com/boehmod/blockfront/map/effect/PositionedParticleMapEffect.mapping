@@ -1,6 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_740 com/boehmod/blockfront/map/effect/PositionedParticleMapEffect
-	FIELD field_3165 particleType Lnet/minecraft/core/particles/SimpleParticleType;
-	FIELD field_3166 soundVolume F
-	FIELD field_3167 sound Ljava/util/function/Supplier;
-	FIELD field_3168 maxTick I
-	FIELD field_7500 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/cS com/boehmod/blockfront/map/effect/PositionedParticleMapEffect
+	FIELD eX maxTick I
+	METHOD T requiresFancyGraphics ()Z
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	METHOD a renderDebug (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;Z)V
+	METHOD b updateClientActive (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V

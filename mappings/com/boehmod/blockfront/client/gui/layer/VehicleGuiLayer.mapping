@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_178 com/boehmod/blockfront/client/gui/layer/VehicleGuiLayer
+CLASS com/boehmod/blockfront/fH com/boehmod/blockfront/client/gui/layer/VehicleGuiLayer
+	FIELD L damageOverlay Lcom/boehmod/blockfront/pT;
+	FIELD bV VEHICLEDAMAGE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD h componentManager Lcom/boehmod/blockfront/pD;
+	FIELD la DAMAGE_PULSE_PERIOD F
+	FIELD lb DAMAGE_OVERLAY_MAX_OPACITY F
+	METHOD a findAimTurret (Lcom/boehmod/blockfront/wU;Lnet/minecraft/client/player/LocalPlayer;)Lcom/boehmod/blockfront/xh;
+	METHOD a renderVehiclePanorama (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/wU;FF)V
+	METHOD a render (Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/DeltaTracker;Lcom/boehmod/blockfront/k;)V

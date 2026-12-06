@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/zv com/boehmod/blockfront/game/tag/IHasKillFeed
+	METHOD fU hasKillFeed ()Z

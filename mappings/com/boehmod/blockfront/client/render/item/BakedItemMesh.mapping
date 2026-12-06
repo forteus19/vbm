@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/mO com/boehmod/blockfront/client/render/item/BakedItemMesh
+	FIELD c normalFlags [B
+	FIELD d field_10767 B
+	FIELD e field_10768 B
+	FIELD f field_10770 B
+	FIELD o vertexData [F
+	FIELD wl field_10772 I
+	FIELD wm color I
+	METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack$Pose;Lcom/mojang/blaze3d/vertex/VertexConsumer;II)V
+	METHOD aL getVertexCount ()I
+	CLASS a Builder
+		FIELD a normalFlags Lit/unimi/dsi/fastutil/bytes/ByteArrayList;
+		FIELD b vertexData Lit/unimi/dsi/fastutil/floats/FloatArrayList;
+		FIELD wm color I
+		METHOD a build ()Lcom/boehmod/blockfront/mO;
+		METHOD a addVertex (FFFFFFFFBI)V
+		METHOD a computeNormalFlags (Lsoftware/bernie/geckolib/cache/object/GeoCube;)B

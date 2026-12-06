@@ -1,3 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_536 com/boehmod/blockfront/common/block/base/IShootAction
-	COMMENT Implemented by blocks that perform a special action when hit by a bullet tracer.
-	METHOD method_1894 showParticle ()Z
+CLASS com/boehmod/blockfront/tC com/boehmod/blockfront/common/block/base/IShootAction
+	METHOD a onShotClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)V
+	METHOD a onShotServer (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD dS showParticle ()Z

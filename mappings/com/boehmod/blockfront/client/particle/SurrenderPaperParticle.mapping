@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_264 com/boehmod/blockfront/client/particle/SurrenderPaperParticle
+CLASS com/boehmod/blockfront/kb com/boehmod/blockfront/client/particle/SurrenderPaperParticle
+	FIELD Le prevRotX F
+	FIELD Lf prevRotY F
+	FIELD Lg prevRotZ F
+	FIELD b rotation Lorg/joml/Quaternionf;
+	FIELD bO rotX F
+	FIELD bP rotY F
+	FIELD bQ rotZ F
+	FIELD ea landed Z
+	FIELD ua groundTicks I
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD a getRotation (F)Lorg/joml/Quaternionf;
+	METHOD fM tickOnGround ()V

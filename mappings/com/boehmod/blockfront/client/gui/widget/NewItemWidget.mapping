@@ -1,1 +1,35 @@
-CLASS com/boehmod/blockfront/unnamed/BF_122 com/boehmod/blockfront/client/gui/widget/NewItemWidget
+CLASS com/boehmod/blockfront/hP com/boehmod/blockfront/client/gui/widget/NewItemWidget
+	FIELD Bf WIDTH F
+	FIELD Bg HEIGHT F
+	FIELD Bh GRID_X F
+	FIELD Bi GRID_Y F
+	FIELD Bj GRID_GAP_X F
+	FIELD Bk GRID_GAP_Y F
+	FIELD Bl NAV_BUTTON_SIZE F
+	FIELD Bm NAV_BUTTON_X F
+	FIELD Bn NAV_BUTTON_Y F
+	FIELD Bo LOADING_WIDTH F
+	FIELD a badge Lcom/boehmod/blockfront/hQ;
+	FIELD a loadingIndicator Lcom/boehmod/blockfront/hh;
+	FIELD a grid Lcom/boehmod/blockfront/pS;
+	FIELD aU particles Ljava/util/List;
+	FIELD cJ newItemsSoundPlayed Z
+	FIELD jS TEXT_NONE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD q prevButton Lcom/boehmod/blockfront/hm;
+	FIELD qD GRID_COLUMNS I
+	FIELD qE field_13478 I
+	FIELD qF PAGE_SIZE I
+	FIELD qG currentPage I
+	FIELD r nextButton Lcom/boehmod/blockfront/hm;
+	METHOD G lambda_getNegatedX ()D
+	METHOD H lambda_getNegatedY ()D
+	METHOD Y lambda_getParticles ()Ljava/util/List;
+	METHOD Z lambda_getParticles_2 ()Ljava/util/List;
+	METHOD ap refresh ()V
+	METHOD ar lambda_nextPage ()V
+	METHOD as lambda_prevPage ()V
+	METHOD b lambda_shouldRemove (FLcom/boehmod/blockfront/dO;)Z
+	METHOD dw resetPage ()V
+	METHOD dx resetSoundPlayed ()V
+	METHOD dy lambda_removeExpiredParticles ()V
+	METHOD o changePage (I)V

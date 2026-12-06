@@ -1,1 +1,21 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1170 com/boehmod/blockfront/client/render/type/WeaponOverlayRenderType
+CLASS com/boehmod/blockfront/nA com/boehmod/blockfront/client/render/type/WeaponOverlayRenderType
+	FIELD H REGISTERED_RENDER_TYPES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD a BF_GENERIC_WEAPON_STATE Lnet/minecraft/client/renderer/RenderStateShard$TexturingStateShard;
+	FIELD b STATE_SHARD Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;
+	FIELD bL WEAPON_OVERLAY Ljava/lang/String;
+	FIELD f RENDER_TYPE_CONSTRUCTOR Ljava/util/function/Function;
+	FIELD fm RENDERTYPE_WEAPON_OVERLAY Lnet/minecraft/resources/ResourceLocation;
+	FIELD fn BLOOD0_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD fo MUD0_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD g GENERIC_RENDER_TYPE_CONSTRUCTOR Ljava/util/function/Function;
+	FIELD h instance Lnet/minecraft/client/renderer/ShaderInstance;
+	METHOD b endBatches (Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;)V
+	METHOD b createRenderType (Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/renderer/RenderType;
+	METHOD c getInstance ()Lnet/minecraft/client/renderer/ShaderInstance;
+	METHOD c createGenericRenderType (Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/renderer/RenderType;
+	METHOD c registerRenderBuffers (Lnet/neoforged/neoforge/client/event/RegisterRenderBuffersEvent;)V
+	METHOD d method_5634 ()Lnet/minecraft/client/renderer/ShaderInstance;
+	METHOD e onRegisterShaders (Lnet/neoforged/neoforge/client/event/RegisterShadersEvent;)V
+	METHOD go method_10117 ()V
+	METHOD gp method_10118 ()V
+	METHOD i set (Lnet/minecraft/client/renderer/ShaderInstance;)V

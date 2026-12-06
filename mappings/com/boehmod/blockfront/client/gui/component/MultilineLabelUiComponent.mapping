@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/qg com/boehmod/blockfront/client/gui/component/MultilineLabelUiComponent
+	FIELD P lines Ljava/util/List;
+	FIELD Sz lineHeightOverride F
+	FIELD a alignment Lcom/boehmod/blockfront/qg$a;
+	FIELD a cachedLanguage Lnet/minecraft/locale/Language;
+	FIELD as text Lnet/minecraft/network/chat/Component;
+	FIELD bM scale F
+	FIELD gf shadow Z
+	METHOD E getAh ()Lnet/minecraft/network/chat/Component;
+	METHOD a scale (F)Lcom/boehmod/blockfront/qg;
+	METHOD a alignment (Lcom/boehmod/blockfront/qg$a;)Lcom/boehmod/blockfront/qg;
+	METHOD a text (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/qg;
+	METHOD a shadow (Z)Lcom/boehmod/blockfront/qg;
+	METHOD ay getLines ()Ljava/util/List;
+	METHOD b lineHeight (F)Lcom/boehmod/blockfront/qg;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD bj getLineCount ()I
+	METHOD c lineHeightOverride (F)Lcom/boehmod/blockfront/qg;
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V
+	CLASS 1 1
+		FIELD k field_14337 Lcom/boehmod/blockfront/qg;
+	CLASS a TextAlignment

@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/vo com/boehmod/blockfront/game/impl/scene/SequenceCommands
+	METHOD a rebindTrack (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;ILjava/lang/String;)V
+	METHOD a startRecording (Lcom/boehmod/blockfront/vp$b;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD a stopRecording (Lcom/boehmod/blockfront/vp$b;Z)V
+	METHOD a lambda_startRecording (Lcom/mojang/brigadier/context/CommandContext;Lcom/boehmod/blockfront/vp$b;)V
+	METHOD aL lambda_runRemoveSequence (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD aM lambda_runRebindTrack (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD aN lambda_runStopRecording (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD aO lambda_runAbortRecording (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD aP lambda_runStartRecording (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD d lambda_saveRecording (Lcom/boehmod/blockfront/vp$b;)V
+	METHOD e lambda_abortRecording (Lcom/boehmod/blockfront/vp$b;)V
+	METHOD j buildCommand ()Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD l removeSequence (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;)V
+	METHOD s lambda_removeSequence (Lcom/mojang/brigadier/context/CommandContext;Lcom/boehmod/blockfront/vp$a;)V
+	METHOD t lambda_rebindTrack (Lcom/mojang/brigadier/context/CommandContext;Lcom/boehmod/blockfront/vp$a;)V

@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/eT com/boehmod/blockfront/client/match/ClientBoundaryTracker
+	FIELD A opacity F
+	FIELD B prevOpacity F
+	FIELD am abandonMessageKey Ljava/lang/String;
+	FIELD bB insideBoundary Z
+	FIELD cN abandonCountdownTicks I
+	FIELD iI INSIDE_OPACITY F
+	FIELD iJ OPACITY_LERP_SPEED F
+	METHOD M lambda_opacitySupplier ()D
+	METHOD a lambda_tickBoundaryHud (Lcom/boehmod/blockfront/eU;)V
+	METHOD ab getBR ()Z
+	METHOD b setInsideBoundary (ZI)V
+	METHOD h attachBoundaryHud (Lcom/boehmod/blockfront/pL;)V

@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/kr com/boehmod/blockfront/client/particle/BulletSparkParticle
+	FIELD d sprites Lnet/minecraft/client/particle/SpriteSet;
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;

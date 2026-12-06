@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/ku com/boehmod/blockfront/client/particle/SmallCloudParticle
+	FIELD LM field_7838 F
+	FIELD V fade F
+	METHOD aq getLightColor ()I
+	CLASS a Provider
+		FIELD g sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

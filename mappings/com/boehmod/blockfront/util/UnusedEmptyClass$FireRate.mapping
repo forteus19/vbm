@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/yf$a com/boehmod/blockfront/util/UnusedEmptyClass$FireRate
+	FIELD tI fireRate I
+	METHOD ae setFireRate (I)V
+	METHOD b method_2576 ()Lcom/boehmod/blockfront/EX;
+	METHOD b method_2577 ()Lnet/minecraft/world/item/ItemStack;
+	METHOD ck getFireRate ()I

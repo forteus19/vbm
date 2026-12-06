@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/nI com/boehmod/blockfront/game/impl/scene/SceneDofState
+	FIELD Pc focusDistance F
+	FIELD Pd focusRange F
+	FIELD Pe focusStrength F
+	FIELD W enabled Z
+	METHOD D isEnabled ()Z
+	METHOD a set (ZFFF)V
+	METHOD aA getFocusStrength ()F
+	METHOD ay getFocusDistance ()F
+	METHOD az getFocusRange ()F
+	METHOD q disable ()V

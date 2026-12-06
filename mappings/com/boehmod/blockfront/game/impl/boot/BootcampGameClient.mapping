@@ -1,1 +1,20 @@
-CLASS com/boehmod/blockfront/unnamed/BF_789 com/boehmod/blockfront/game/impl/boot/BootcampGameClient
+CLASS com/boehmod/blockfront/cd com/boehmod/blockfront/game/impl/boot/BootcampGameClient
+	FIELD D 0_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD U RELOAD_TIP Ljava/lang/String;
+	FIELD aA musicStarted Z
+	METHOD a createScoreboard_2 ()Lcom/boehmod/blockfront/ap;
+	METHOD a createScoreboard ()Lcom/boehmod/blockfront/bX$a;
+	METHOD a method_3253 (Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/PlayerInfo;Lcom/boehmod/blockfront/yp;)Ljava/lang/String;
+	METHOD a renderWorld (Lcom/boehmod/blockfront/yl;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;ZFF)V
+	METHOD a method_3254 (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;FLcom/boehmod/blockfront/yY;)V
+	METHOD a getUniformTexture (Ljava/util/UUID;Ljava/lang/String;Ljava/util/Set;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Ljava/util/Random;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/ln;Ljava/util/Set;FLnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;)V
+	METHOD a addLocalNotifications (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Ljava/util/List;)V
+	METHOD a shouldRenderNameTag (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD a setNameTagState (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a shouldRenderBackpack (Lnet/minecraft/client/player/AbstractClientPlayer;)Z
+	METHOD b method_3255 (Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/PlayerInfo;Lcom/boehmod/blockfront/yp;)Ljava/lang/String;
+	METHOD b getSpecificMinimapWaypoints (Lnet/minecraft/client/Minecraft;Ljava/util/Set;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Ljava/util/List;
+	METHOD c canChangePerspective (Lnet/minecraft/world/entity/player/Player;)Z
+	METHOD h getTips ()Ljava/util/List;
+	METHOD j createTopComponents ()Ljava/util/List;

@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/Ji com/boehmod/blockfront/game/impl/scene/SceneCameraTrack
+	FIELD AO fov I
+	FIELD bv codec Lcom/mojang/serialization/Codec;
+	FIELD fx points Ljava/util/List;
+	FIELD fy events Ljava/util/List;
+	FIELD nC freeLook Z
+	FIELD nD smoothCamera Z
+	FIELD x name Ljava/lang/String;
+	METHOD a codecGetFreeLook (Lcom/boehmod/blockfront/Ji;)Ljava/lang/Boolean;
+	METHOD a codecGetFov (Lcom/boehmod/blockfront/Ji;)Ljava/lang/Integer;
+	METHOD a codecGetName (Lcom/boehmod/blockfront/Ji;)Ljava/lang/String;
+	METHOD a codecGetPoints (Lcom/boehmod/blockfront/Ji;)Ljava/util/List;
+	METHOD aW setFreeLook (Z)V
+	METHOD aX setSmoothCamera (Z)V
+	METHOD aq getFc ()Ljava/util/List;
+	METHOD aq setName (Ljava/lang/String;)V
+	METHOD au setFov (I)V
+	METHOD b codecGetSmoothCamera (Lcom/boehmod/blockfront/Ji;)Ljava/lang/Boolean;
+	METHOD b codecGetEvents (Lcom/boehmod/blockfront/Ji;)Ljava/util/List;
+	METHOD b codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD bC getYH ()I
+	METHOD cO getFd ()Ljava/util/List;
+	METHOD jG getOS ()Z
+	METHOD jH getOT ()Z

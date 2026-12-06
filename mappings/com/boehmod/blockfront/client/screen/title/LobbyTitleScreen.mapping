@@ -1,7 +1,20 @@
-CLASS com/boehmod/blockfront/unnamed/BF_166 com/boehmod/blockfront/client/screen/title/LobbyTitleScreen
-	FIELD field_6963 PATREON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_6964 PATREON_TIP Lnet/minecraft/network/chat/Component;
-	FIELD field_919 BACKPACK_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	METHOD method_6125 setQueuedScreen ()V
-	METHOD method_702 updateDisplayTextures (Lcom/boehmod/blockfront/unnamed/BF_273;)V
-		ARG 0 dataHandler
+CLASS com/boehmod/blockfront/hs com/boehmod/blockfront/client/screen/title/LobbyTitleScreen
+	FIELD aB ICON_HOVER_BACKGROUND Lcom/boehmod/blockfront/qM;
+	FIELD aK DEFAULT_TEAM_KEY Ljava/lang/String;
+	FIELD b skinTexturesCache Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;
+	FIELD dd PATREON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD de DISCORD_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD g lobbyDisplayIds Ljava/util/Set;
+	FIELD iM MENU_LOBBY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD iN TEXT_LOBBY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD iO PATREON_TIP Lnet/minecraft/network/chat/Component;
+	FIELD iP TOOLTIP_CLICK_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD iQ DISCORD_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD iR TIP_CLICK_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a addProfileWidgets (Lcom/boehmod/blockfront/pX;)V
+	METHOD a getTeamSkinTextures (Lcom/boehmod/blockfront/rP;)Lcom/boehmod/blockfront/dW;
+	METHOD a createLinkButton (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;ILjava/lang/Runnable;)Lcom/boehmod/blockfront/ql;
+	METHOD c addSideWidgets (Lcom/boehmod/blockfront/pK;)V
+	METHOD d getDisplayIds ()Ljava/util/Set;
+	METHOD da method_11798_2 ()V
+	METHOD db method_117982_2 ()V

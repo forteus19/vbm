@@ -1,5 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1426 com/boehmod/blockfront/game/GameStageContext
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_682;Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+CLASS com/boehmod/blockfront/DC com/boehmod/blockfront/game/GameStageContext
+	FIELD L players Ljava/util/Set;
+	FIELD b serverLevel Lnet/minecraft/server/level/ServerLevel;
+	FIELD c playerHandler Lcom/boehmod/blockfront/yl;
+	FIELD d playerDataHandler Lcom/boehmod/blockfront/common/player/c;
+	FIELD i manager Lcom/boehmod/blockfront/sw;
+	FIELD u game Lcom/boehmod/blockfront/yk;
+	METHOD b playerDataHandler ()Lcom/boehmod/blockfront/common/player/c;
+	METHOD b game ()Lcom/boehmod/blockfront/yk;
+	METHOD c getPlayerHandler ()Lcom/boehmod/blockfront/yl;
+	METHOD d manager ()Lcom/boehmod/blockfront/sw;
+	METHOD d serverLevel ()Lnet/minecraft/server/level/ServerLevel;
+	METHOD u players ()Ljava/util/Set;
+	METHOD <init> (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
 		ARG 1 game
 		ARG 2 playerHandler
 		ARG 3 manager

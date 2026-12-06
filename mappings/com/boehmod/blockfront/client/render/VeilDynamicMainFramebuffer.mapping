@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/lJ com/boehmod/blockfront/client/render/VeilDynamicMainFramebuffer
+	FIELD ev FRAMEBUFFER_PATH Lnet/minecraft/resources/ResourceLocation;
+	FIELD vn boundFramebufferId I
+	METHOD I bindFramebuffer (Lnet/minecraft/client/Minecraft;)V
+	METHOD gh restoreFramebuffer ()V

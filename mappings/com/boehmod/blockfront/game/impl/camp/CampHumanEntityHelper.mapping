@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/CA com/boehmod/blockfront/game/impl/camp/CampHumanEntityHelper
+	METHOD a onPlayerRespawn (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a getWinningTeam (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yt;)Lcom/boehmod/blockfront/yQ;
+	METHOD a canSwitchClassWithoutRespawn (Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lcom/boehmod/blockfront/yS;)Z
+	METHOD e onRemovePlayer (Lnet/minecraft/server/level/ServerPlayer;)V

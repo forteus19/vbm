@@ -1,1 +1,30 @@
-CLASS com/boehmod/blockfront/unnamed/BF_156 com/boehmod/blockfront/client/screen/match/summary/MatchTopPlayersSummaryScreen
+CLASS com/boehmod/blockfront/gG com/boehmod/blockfront/client/screen/match/summary/MatchTopPlayersSummaryScreen
+	FIELD K contentPanel Lcom/boehmod/blockfront/pL;
+	FIELD aG pendingPlayers Ljava/util/List;
+	FIELD aH playerPanels Ljava/util/List;
+	FIELD aI revealedPlayers Ljava/util/List;
+	FIELD aJ podiumPanels Ljava/util/List;
+	FIELD b stat Lcom/boehmod/blockfront/DP;
+	FIELD gw TOP_SUBTITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gx SUBTITLE_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gy TOP_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD pt field_810 I
+	FIELD pu field_811 I
+	FIELD pv field_13123 I
+	FIELD px playerRevealDelayTicks I
+	FIELD py trophiesRevealed I
+	FIELD pz trophyRevealDelayTicks I
+	FIELD sZ field_13124 F
+	METHOD W getDuration ()I
+	METHOD a layoutPanels (Lcom/boehmod/blockfront/gF;)V
+	METHOD a getTopPlayers (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/DP;)Ljava/util/List;
+	METHOD aw isFinished_2 ()Z
+	METHOD b getIntroSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD cD playTrophySound ()V
+	METHOD j revealTrophy (I)V
+	METHOD l buildSummaryContent (Lcom/boehmod/blockfront/pL;)V
+	METHOD q getSummaryTitle ()Lnet/minecraft/network/chat/Component;
+	METHOD q revealNextPlayer (Z)V
+	METHOD r getSubtitle ()Lnet/minecraft/network/chat/Component;
+	METHOD r playFinishSound (Z)V
+	METHOD s getSubtitleTooltip ()Lnet/minecraft/network/chat/Component;

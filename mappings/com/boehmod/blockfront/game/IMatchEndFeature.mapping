@@ -1,0 +1,26 @@
+CLASS com/boehmod/blockfront/DL com/boehmod/blockfront/game/IMatchEndFeature
+	METHOD a tickHoldStage (Lcom/boehmod/blockfront/DC;Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/yt;)Z
+	METHOD a endRound_2 (Lcom/boehmod/blockfront/DC;Lcom/boehmod/blockfront/yt;)V
+	METHOD b createBonusStage ()Lcom/boehmod/blockfront/DB;
+	METHOD b tickPreRoundTimer (Lcom/boehmod/blockfront/DC;Lcom/boehmod/blockfront/yt;)V
+	METHOD c onPreRoundPlayerJoin (Lcom/boehmod/blockfront/DC;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD du getPreRoundSeconds ()I
+	METHOD dv getRoundSeconds ()I
+	METHOD dw getPostRoundSeconds ()I
+	METHOD dx getRoundEndSeconds ()I
+	METHOD dy getMatchEndSeconds ()I
+	METHOD f onPreRoundStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD g onPreRoundStageEnd (Lcom/boehmod/blockfront/DC;)V
+	METHOD gK isRoundTimerActive ()Z
+	METHOD gL isMatchOver ()Z
+	METHOD gM isHalfTime ()Z
+	METHOD gN isRoundEnded ()Z
+	METHOD gW hasRoundTimer ()Z
+	METHOD gX continuesAfterMatchOver ()Z
+	METHOD h getAttackingTeam_2 ()Lcom/boehmod/blockfront/ys;
+	METHOD h onRoundStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD hd isStageTimed ()Z
+	METHOD i tickRound (Lcom/boehmod/blockfront/DC;)V
+	METHOD j onRoundStageTick (Lcom/boehmod/blockfront/DC;)V
+	METHOD k onSideSwapStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD n onPostRoundStageStart (Lcom/boehmod/blockfront/DC;)V

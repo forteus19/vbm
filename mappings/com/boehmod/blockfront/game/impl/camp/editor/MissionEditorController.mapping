@@ -1,0 +1,49 @@
+CLASS com/boehmod/blockfront/jL com/boehmod/blockfront/game/impl/camp/editor/MissionEditorController
+	FIELD B lastHitPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD H lastChangeTick J
+	FIELD O missionId Ljava/lang/String;
+	FIELD W enabled Z
+	FIELD a sceneData Lcom/boehmod/blockfront/FW;
+	FIELD a currentTool Lcom/boehmod/blockfront/jL$a;
+	FIELD a selectedTarget Lcom/boehmod/blockfront/jL$c;
+	FIELD aP MIN_RADIUS D
+	FIELD aQ MAX_RADIUS D
+	FIELD aR DEFAULT_RADIUS D
+	FIELD aS toolRadius D
+	FIELD b hoveredTarget Lcom/boehmod/blockfront/jL$c;
+	FIELD dU targetDirty Z
+	FIELD dV enabledByUs Z
+	FIELD dW disableSent Z
+	METHOD D isEnabled ()Z
+	METHOD H toggle (Lnet/minecraft/client/Minecraft;)V
+	METHOD P setTargetDirty (Z)V
+	METHOD a getSceneData ()Lcom/boehmod/blockfront/FW;
+	METHOD a getCurrentTool ()Lcom/boehmod/blockfront/jL$a;
+	METHOD a getTool ()Lcom/boehmod/blockfront/jL$c;
+	METHOD a generateName (Lcom/boehmod/blockfront/jL$a;)Ljava/lang/String;
+	METHOD a getHighlightBox (Lcom/boehmod/blockfront/jL$c;)Lnet/minecraft/world/phys/AABB;
+	METHOD a setSelected (Lcom/boehmod/blockfront/jL$c;)V
+	METHOD a isTargetValid (Lcom/boehmod/blockfront/jL$c;)Z
+	METHOD a setMission (Ljava/lang/String;Lcom/boehmod/blockfront/FW;)V
+	METHOD ao getToolRadius ()D
+	METHOD b getHoveredTarget ()Lcom/boehmod/blockfront/jL$c;
+	METHOD b getPickBox (Lcom/boehmod/blockfront/jL$c;)Lnet/minecraft/world/phys/AABB;
+	METHOD b setHovered (Lcom/boehmod/blockfront/jL$c;)V
+	METHOD bA isDeleteArmed ()Z
+	METHOD bx canUse ()Z
+	METHOD by isTargetDirty ()Z
+	METHOD bz tryConfirmDelete ()Z
+	METHOD c adjustToolRadius (D)V
+	METHOD d setLastHitPosition (Lnet/minecraft/world/phys/Vec3;)V
+	METHOD fJ resetEditState ()V
+	METHOD fK cycleTool ()V
+	METHOD fL resetTool ()V
+	METHOD g getLastHitPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD q reset ()V
+	METHOD r getMissionId ()Ljava/lang/String;
+	CLASS a Tool
+	CLASS b GizmoMode
+	CLASS c Target
+		FIELD a mode Lcom/boehmod/blockfront/jL$b;
+		FIELD bi name Ljava/lang/String;
+		METHOD a mode ()Lcom/boehmod/blockfront/jL$b;

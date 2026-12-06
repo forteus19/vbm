@@ -1,6 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_18 com/boehmod/blockfront/discord/BFDiscordEventAdapter
-	FIELD field_88 manager Lcom/boehmod/blockfront/unnamed/BF_606;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_606;)V
+CLASS com/boehmod/blockfront/au com/boehmod/blockfront/discord/BFDiscordEventAdapter
+	FIELD e manager Lcom/boehmod/blockfront/k;
+	METHOD <init> (Lcom/boehmod/blockfront/k;)V
 		ARG 1 manager
 	METHOD onActivityJoin (Ljava/lang/String;)V
 		ARG 1 secret

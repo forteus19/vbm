@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/kd com/boehmod/blockfront/client/particle/AbstractImpactFlashParticle
+	METHOD fR applyPhysics ()V

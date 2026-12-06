@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/rn com/boehmod/blockfront/common/voice/VoiceListenerState
+	FIELD Vc gain F
+	FIELD Vd occlusionFactor F
+	FIELD a DEFAULT Lcom/boehmod/blockfront/rn;
+	FIELD b MUTED Lcom/boehmod/blockfront/rn;
+	FIELD cf x D
+	FIELD cg y D
+	FIELD ch z D
+	FIELD gA listening Z
+	METHOD a withGain (F)Lcom/boehmod/blockfront/rn;
+	METHOD au getBP ()D
+	METHOD av getBQ ()D
+	METHOD aw getBR ()D
+	METHOD cg getRD ()F
+	METHOD ch getRE ()F
+	METHOD dp getGn ()Z

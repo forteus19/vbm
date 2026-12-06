@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/jg com/boehmod/blockfront/client/social/ClanMemberStatusHelper
+	METHOD e updateClanMemberStatuses (Lcom/boehmod/bflib/cloud/common/AbstractClanData;)V

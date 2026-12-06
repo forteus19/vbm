@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/qZ com/boehmod/blockfront/client/render/LineOfSightCache
+	FIELD a CACHE Lit/unimi/dsi/fastutil/longs/Long2BooleanMap;
+	METHOD a hasLineOfSight (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/Entity;)Z

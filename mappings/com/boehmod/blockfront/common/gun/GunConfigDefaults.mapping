@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/FN com/boehmod/blockfront/common/gun/GunConfigDefaults
+	METHOD a getSpread (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)F
+	METHOD a getDryFireShake (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)Lcom/boehmod/blockfront/Jr;
+	METHOD a getDistantEchoSound (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	CLASS 1 1
+		FIELD aq field_9395 [I

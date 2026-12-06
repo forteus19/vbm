@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1036 com/boehmod/blockfront/common/net/packet/BFPlayerDataPacket
+CLASS com/boehmod/blockfront/GX com/boehmod/blockfront/common/net/packet/BFPlayerDataPacket
+	FIELD K TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD N STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD av uuid Ljava/util/UUID;
+	FIELD t data [B
+	METHOD a writeData (Lcom/boehmod/blockfront/common/player/b;)[B
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD h getK ()[B
+	METHOD l getAi ()Ljava/util/UUID;

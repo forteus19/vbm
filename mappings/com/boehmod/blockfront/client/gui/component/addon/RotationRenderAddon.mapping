@@ -1,11 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1961 com/boehmod/blockfront/client/gui/component/addon/RotationRenderAddon
-	FIELD field_14430 centerNormalX F
-	FIELD field_14431 centerNormalY F
-	FIELD field_14432 rotationSupplier Ljava/util/function/DoubleSupplier;
-	METHOD <init> (F)V
-		ARG 1 rotation
-	METHOD <init> (Ljava/util/function/DoubleSupplier;)V
-		ARG 1 rotationSupplier
-	METHOD method_12031 centerAt (FF)Lcom/boehmod/blockfront/unnamed/BF_1961;
+CLASS com/boehmod/blockfront/qt com/boehmod/blockfront/client/gui/component/addon/RotationRenderAddon
+	FIELD Ta centerNormalX F
+	FIELD Tb centerNormalY F
+	FIELD f rotationSupplier Ljava/util/function/DoubleSupplier;
+	METHOD a centerAt (FF)Lcom/boehmod/blockfront/qt;
 		ARG 1 normalX
 		ARG 2 normalY
+	METHOD b postScissor (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+	METHOD d method_12032 (F)D
+	METHOD d preDraw (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
+	METHOD <init> (F)V
+		ARG 1 rotationSupplier

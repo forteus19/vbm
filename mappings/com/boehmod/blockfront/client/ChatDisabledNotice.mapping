@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/qS com/boehmod/blockfront/client/ChatDisabledNotice
+	FIELD cj field_8771 Ljava/lang/String;
+	FIELD op CHAT_DISABLED_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a showDisabledNotice (Lnet/minecraft/client/Minecraft;Lnet/minecraft/network/chat/Component;)V
+	METHOD a getVisibleNames (Lnet/minecraft/client/multiplayer/ClientPacketListener;)Ljava/util/Collection;
+	METHOD a getVisibleProfiles (Lnet/minecraft/client/multiplayer/ClientPacketListener;)Ljava/util/List;
+	METHOD dk isGameActive ()Z
+	METHOD l isChatAllowed (Lnet/minecraft/client/Minecraft;)Z

@@ -1,6 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1083 com/boehmod/blockfront/server/player/PlayerAfkTracker
-	FIELD field_4361 playerData Lcom/boehmod/blockfront/unnamed/BF_1117;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1117;)V
+CLASS com/boehmod/blockfront/KK com/boehmod/blockfront/server/player/PlayerAfkTracker
+	FIELD Vn WARN_TICKS I
+	FIELD Vo KICK_TICKS I
+	FIELD Vp MAX_AFK_MINUTES I
+	FIELD Vq afkTicks I
+	FIELD b playerData Lcom/boehmod/blockfront/KO;
+	FIELD bO lastCheckPos Lnet/minecraft/world/phys/Vec3;
+	FIELD oV movedThisTick Z
+	FIELD rc AFK_KICK_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD rd AFK_RESET_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD O resetAfkTimer (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD P sendAfkWarning (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD a tick (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/yk;)V
+	METHOD c kickAfkPlayer (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yk;)V
+	METHOD mx playerMoved ()V
+	METHOD <init> (Lcom/boehmod/blockfront/KO;)V
 		ARG 1 palyerData
-	METHOD method_4607 update (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/unnamed/BF_677;)V
-	METHOD method_4608 playerMoved ()V

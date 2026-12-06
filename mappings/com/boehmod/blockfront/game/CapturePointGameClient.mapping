@@ -1,14 +1,24 @@
-CLASS com/boehmod/blockfront/unnamed/BF_681 com/boehmod/blockfront/game/CapturePointGameClient
-	FIELD field_2906 currentCapturePoint Lcom/boehmod/blockfront/unnamed/BF_754;
-	FIELD field_2907 CAPTURING_MESSAGE Ljava/lang/String;
-	FIELD field_2908 DEFENDING_MESSAGE Ljava/lang/String;
-	FIELD field_8128 currentStatusMessage Lnet/minecraft/network/chat/Component;
-	FIELD field_8762 PROGRESS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_8763 PROGRESS_AXIS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_8764 PROGRESS_ALLIES_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_8765 currentProgressTexture Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_9798 BLOCKING_MESSAGE Ljava/lang/String;
-	FIELD field_9898 flagPoleRenderer Lcom/boehmod/blockfront/unnamed/BF_1600;
-	METHOD method_7277 updateRenderFields (Lcom/boehmod/blockfront/unnamed/BF_754;Lcom/boehmod/blockfront/unnamed/BF_686;)V
+CLASS com/boehmod/blockfront/bY com/boehmod/blockfront/game/CapturePointGameClient
+	FIELD A PROGRESS_ALLIES_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD B currentProgressTexture Lnet/minecraft/resources/ResourceLocation;
+	FIELD R CAPTURING_MESSAGE Ljava/lang/String;
+	FIELD S DEFENDING_MESSAGE Ljava/lang/String;
+	FIELD T BLOCKING_MESSAGE Ljava/lang/String;
+	FIELD a flagPoleRenderer Lcom/boehmod/blockfront/mM;
+	FIELD a currentCapturePoint Lcom/boehmod/blockfront/yF;
+	FIELD ad currentStatusMessage Lnet/minecraft/network/chat/Component;
+	FIELD ay isOwningTeam Z
+	FIELD az showProgressHud Z
+	FIELD cW PROGRESS_MAX F
+	FIELD cX PROGRESS_MIN F
+	FIELD y PROGRESS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD z PROGRESS_AXIS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a setEditorSession (Lcom/boehmod/blockfront/eH;)V
+	METHOD a method_12080 (Lcom/boehmod/blockfront/ev;)V
+	METHOD a getDisplayTeam (Lcom/boehmod/blockfront/yF;Lcom/boehmod/blockfront/ys;)Lcom/boehmod/blockfront/ys;
+	METHOD a updateRenderFields (Lcom/boehmod/blockfront/yF;Lcom/boehmod/blockfront/ys;)V
 		ARG 1 capturePoint
 		ARG 2 team
+	METHOD a update (Lnet/minecraft/client/Minecraft;Ljava/util/Random;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/ln;Ljava/util/Set;FLnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;)V
+	METHOD a renderLevel (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;F)V
+	METHOD s normalizeProgress (F)F

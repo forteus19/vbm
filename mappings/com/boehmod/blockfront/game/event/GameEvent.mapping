@@ -1,6 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_830 com/boehmod/blockfront/game/event/GameEvent
-	METHOD method_3444 update (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/Set;)Z
+CLASS com/boehmod/blockfront/Bm com/boehmod/blockfront/game/event/GameEvent
+	FIELD GX delayTicks I
+	FIELD GY durationTicks I
+	FIELD i player Lnet/minecraft/server/level/ServerPlayer;
+	FIELD kp started Z
+	METHOD J getMessage ()Lnet/minecraft/network/chat/Component;
+	METHOD a update (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)Z
 		ARG 1 level
 		ARG 2 game
 		ARG 3 players
-	METHOD method_3448 getMessage ()Lnet/minecraft/network/chat/Component;
+	METHOD a end (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD c begin (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V
+	METHOD d tick (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/yk;Ljava/util/Set;)V

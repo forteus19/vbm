@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_255 com/boehmod/blockfront/client/screen/prompt/text/ClanKickPromptScreen
+CLASS com/boehmod/blockfront/iJ com/boehmod/blockfront/client/screen/prompt/text/ClanKickPromptScreen
+	FIELD dj isTag Z
+	FIELD mZ NAME_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD na RENAME_NAME_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nb TAG_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nc RENAME_TAG_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD co confirm ()V

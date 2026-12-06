@@ -1,7 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_463 com/boehmod/blockfront/assets/AssetCommandValidator
-	FIELD field_2095 predicate Ljava/util/function/BiPredicate;
-	FIELD field_2096 message Lnet/minecraft/network/chat/Component;
+CLASS com/boehmod/blockfront/sY com/boehmod/blockfront/assets/AssetCommandValidator
+	FIELD a predicate Ljava/util/function/BiPredicate;
+	FIELD oH message Lnet/minecraft/network/chat/Component;
+	METHOD a getPredicate ()Ljava/util/function/BiPredicate;
 	METHOD <init> (Ljava/util/function/BiPredicate;Lnet/minecraft/network/chat/Component;)V
 		ARG 1 predicate
 		ARG 2 message
-	METHOD method_1662 getPredicate ()Ljava/util/function/BiPredicate;

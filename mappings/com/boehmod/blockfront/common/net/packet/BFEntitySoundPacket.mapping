@@ -1,1 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_972 com/boehmod/blockfront/common/net/packet/BFEntitySoundPacket
+CLASS com/boehmod/blockfront/GK com/boehmod/blockfront/common/net/packet/BFEntitySoundPacket
+	FIELD A STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD OV livingEntityID I
+	FIELD OW flags I
+	FIELD OX field_9062 I
+	FIELD OY field_9063 I
+	FIELD OZ field_9064 I
+	FIELD aei pitch F
+	FIELD aej volume F
+	FIELD b soundSource Lnet/minecraft/sounds/SoundSource;
+	FIELD d soundEvent Lnet/minecraft/core/Holder;
+	FIELD x TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	METHOD aJ getVolume ()F
+	METHOD b getSoundSource ()Lnet/minecraft/sounds/SoundSource;
+	METHOD cc getPitch ()F
+	METHOD d getSoundEvent ()Lnet/minecraft/core/Holder;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD gl getLivingEntityID ()I
+	METHOD gm getFlags ()I
+	METHOD iK stopsCurrentSound ()Z
+	METHOD iL persistsAfterRemoval ()Z
+	METHOD iM usesReverbWhenFar ()Z

@@ -1,0 +1,45 @@
+CLASS com/boehmod/blockfront/An com/boehmod/blockfront/map/effect/SearchlightSweepMapEffect
+	FIELD Gu sweepTicks I
+	FIELD J CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD Pu distance F
+	FIELD Q graceTicks I
+	FIELD Ry brightness F
+	FIELD a detectionTarget Lcom/boehmod/blockfront/An$a;
+	FIELD aX color I
+	FIELD aaC size F
+	FIELD aae inscattering F
+	FIELD aas angle F
+	FIELD b detectionTicks Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;
+	FIELD bh sweepStartTime J
+	FIELD cM caughtNames Ljava/util/List;
+	FIELD cN sweep Ljava/util/List;
+	FIELD gK LIGHT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD jI defaultOn Z
+	FIELD jJ enabled Z
+	FIELD jK occlude Z
+	FIELD jV detect Z
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a getSweepDirection (J)Lnet/minecraft/world/phys/Vec3;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD a isPlayerInBeam (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/player/Player;)Z
+	METHOD a isInBeam (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD aH setEnabled (Z)V
+	METHOD aY drainCaughtNames ()Ljava/util/List;
+	METHOD c directionFromAngles (FF)Lnet/minecraft/world/phys/Vec3;
+	METHOD dj getVC ()F
+	METHOD dl getVG ()F
+	METHOD dq getVF ()F
+	METHOD dr getMw ()F
+	METHOD dy getVQ ()F
+	METHOD fT isEnabled ()Z
+	METHOD fV getKY ()Z
+	METHOD jL resetEnabledState ()V
+	METHOD jM applyDefaultEnabled ()V
+	CLASS a Mode
+	CLASS b Angles
+		FIELD G CODEC Lcom/mojang/serialization/Codec;
+		FIELD aaD yaw F
+		FIELD aaE pitch F
+		METHOD ae yaw ()F
+		METHOD cc pitch ()F

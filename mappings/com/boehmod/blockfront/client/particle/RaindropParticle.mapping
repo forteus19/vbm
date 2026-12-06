@@ -1,2 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1141 com/boehmod/blockfront/client/particle/RaindropParticle
-	CLASS BF_1142 Provider
+CLASS com/boehmod/blockfront/kL com/boehmod/blockfront/client/particle/RaindropParticle
+	FIELD n sprites Lnet/minecraft/client/particle/SpriteSet;
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;

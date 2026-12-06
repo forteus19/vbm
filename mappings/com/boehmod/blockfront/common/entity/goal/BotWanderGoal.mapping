@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/wl com/boehmod/blockfront/common/entity/goal/BotWanderGoal
+	FIELD ab destination Lnet/minecraft/world/phys/Vec3;
+	FIELD c targetPos Lnet/minecraft/core/BlockPos;
+	FIELD c navigation Lnet/minecraft/world/entity/ai/navigation/PathNavigation;
+	FIELD dL speedModifier D
+	FIELD dM speedMultiplier D
+	FIELD iB shouldStart Z
+	FIELD iC scripted Z
+	FIELD iD movesTowardObjective Z

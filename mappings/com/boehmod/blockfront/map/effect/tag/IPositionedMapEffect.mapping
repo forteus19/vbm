@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/zy com/boehmod/blockfront/map/effect/tag/IPositionedMapEffect
+	METHOD C getDirectionVector ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a setRotation (FFF)V
+	METHOD dg getRotationX ()F
+	METHOD dh getRotationY ()F
+	METHOD di getRotationZ ()F
+	METHOD r setFacingDirection (Lnet/minecraft/world/phys/Vec3;)V

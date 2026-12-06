@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/IF com/boehmod/blockfront/common/net/packet/VoiceFramePacket
+	FIELD C opusData [B
+	FIELD az codecId B
+	FIELD bs packetType Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bw streamCodec Lnet/minecraft/network/codec/StreamCodec;
+	FIELD d senderId S
+	FIELD e channelId S
+	METHOD b getB ()[B
+	METHOD b handle (Lcom/boehmod/blockfront/IF;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD d getSender ()S
+	METHOD e getAy ()B
+	METHOD e getChannelId ()S

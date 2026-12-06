@@ -1,5 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_813 com/boehmod/blockfront/game/tag/IHasClasses
-	METHOD method_12085 hasClassLimits ()Z
-	METHOD method_12086 shouldClassesRequireRank ()Z
-	METHOD method_3402 shouldClassesRequireExp ()Z
-	METHOD method_3404 shouldForceClassSelection ()Z
+CLASS com/boehmod/blockfront/AL com/boehmod/blockfront/game/tag/IHasClasses
+	METHOD a getClassTypeLimit (Lcom/boehmod/blockfront/Di;)Lcom/boehmod/blockfront/Dh;
+	METHOD a getMaxPlayers (Lcom/boehmod/blockfront/Di;I)I
+	METHOD gk hasClassLimits ()Z
+	METHOD gl shouldClassesRequireExp ()Z
+	METHOD gm shouldClassesRequireRank ()Z
+	METHOD gn shouldForceClassSelection ()Z

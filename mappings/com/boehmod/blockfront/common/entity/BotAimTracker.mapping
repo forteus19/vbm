@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/vY com/boehmod/blockfront/common/entity/BotAimTracker
+	FIELD Ci memoryTicks I
+	FIELD aa lastKnownPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD b bot Lcom/boehmod/blockfront/vV;
+	FIELD dA targetEyeY D
+	METHOD aH getTargetEyeY ()D
+	METHOD ag clear ()V
+	METHOD c tick (Lnet/minecraft/util/RandomSource;)V
+	METHOD eA hasTarget ()Z
+	METHOD v getTargetPosition ()Lnet/minecraft/world/phys/Vec3;

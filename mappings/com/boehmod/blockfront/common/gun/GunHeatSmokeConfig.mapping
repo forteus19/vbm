@@ -1,2 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1644 com/boehmod/blockfront/common/gun/GunHeatSmokeConfig
-	FIELD field_11039 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/FA com/boehmod/blockfront/common/gun/GunHeatSmokeConfig
+	FIELD NL maxTime I
+	FIELD NM ticksPerShot I
+	FIELD aM CODEC Lcom/mojang/serialization/Codec;
+	METHOD D isValid ()Z
+	METHOD a method_10380 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD fS getMaxTime ()I
+	METHOD fT getTicksPerShot ()I

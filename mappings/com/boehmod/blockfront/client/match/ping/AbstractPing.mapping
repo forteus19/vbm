@@ -1,18 +1,24 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1229 com/boehmod/blockfront/client/match/ping/AbstractPing
-	FIELD field_7135 playerUuid Ljava/util/UUID;
-	FIELD field_7136 uuid Ljava/util/UUID;
-	FIELD field_7137 position Lnet/minecraft/world/phys/Vec3;
-	FIELD field_7139 isTriggered Z
+CLASS com/boehmod/blockfront/dl com/boehmod/blockfront/client/match/ping/AbstractPing
+	FIELD aO isTriggered Z
+	FIELD d position Lnet/minecraft/world/phys/Vec3;
+	FIELD e playerUuid Ljava/util/UUID;
+	FIELD f uuid Ljava/util/UUID;
+	FIELD fq ageTicks I
+	METHOD U isTriggered ()Z
+	METHOD a render (Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/Camera;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;F)V
+	METHOD a shouldRender (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/bX;)Z
+	METHOD ad onRemove ()V
+	METHOD ae trigger ()V
+	METHOD af onTrigger ()V
+	METHOD b getPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD b isNear (Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD c setPosition (Lnet/minecraft/world/phys/Vec3;)V
+		ARG 1 position
+	METHOD f getPlayerUuid ()Ljava/util/UUID;
+	METHOD g getUuid ()Ljava/util/UUID;
+	METHOD v getMaxAgeTicks ()I
+	METHOD w getTextureScale ()I
 	METHOD <init> (Ljava/util/UUID;Ljava/util/UUID;Lnet/minecraft/world/phys/Vec3;)V
 		ARG 1 playerUuid
 		ARG 2 uuid
 		ARG 3 position
-	METHOD method_6059 getTextureScale ()I
-	METHOD method_6060 isTriggered ()Z
-	METHOD method_6061 trigger ()V
-	METHOD method_6062 onTrigger ()V
-	METHOD method_6063 getPosition ()Lnet/minecraft/world/phys/Vec3;
-	METHOD method_6064 setPosition (Lnet/minecraft/world/phys/Vec3;)V
-		ARG 1 position
-	METHOD method_6065 getPlayerUuid ()Ljava/util/UUID;
-	METHOD method_6066 getUuid ()Ljava/util/UUID;

@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/mR com/boehmod/blockfront/client/render/MuzzleFlashTracker
+	FIELD a flashTimers Lit/unimi/dsi/fastutil/ints/Int2IntOpenHashMap;
+	FIELD wr FLASH_TICKS I
+	METHOD d isFlashing (Lnet/minecraft/world/entity/Entity;)Z
+	METHOD e startFlash (I)V

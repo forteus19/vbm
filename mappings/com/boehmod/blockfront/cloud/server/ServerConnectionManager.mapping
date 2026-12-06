@@ -1,1 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1065 com/boehmod/blockfront/cloud/server/ServerConnectionManager
+CLASS com/boehmod/blockfront/Kd com/boehmod/blockfront/cloud/server/ServerConnectionManager
+	FIELD Tb MAX_HELD_PACKETS I
+	FIELD Tc droppedPacketCount I
+	FIELD a heldPackets Lit/unimi/dsi/fastutil/objects/ObjectArrayFIFOQueue;
+	FIELD b heldStatIncreases Lit/unimi/dsi/fastutil/objects/ObjectArrayFIFOQueue;
+	METHOD a getMinecraftPort ()I
+	METHOD a getLocation ()Ljava/lang/String;
+	METHOD a getUUID ()Ljava/util/UUID;
+	METHOD a updateMatchMaking ()Z
+	METHOD a bufferPacket (Lcom/boehmod/bflib/cloud/packet/IPacket;)V
+	METHOD a createRequestManager (Lcom/boehmod/blockfront/Kg;)Lcom/boehmod/blockfront/rK;
+	METHOD a createRequester (Lcom/boehmod/blockfront/sw;)Lcom/boehmod/blockfront/rK;
+	METHOD a enqueue (Lit/unimi/dsi/fastutil/objects/ObjectArrayFIFOQueue;Lcom/boehmod/bflib/cloud/packet/IPacket;)V
+	METHOD b getCloudPort ()I
+	METHOD b getServerId ()Ljava/lang/String;
+	METHOD c flushStatIncreases (Ljava/util/function/Predicate;)V
+	METHOD hB shutdown ()V
+	METHOD jT updateMatchMaking_2 ()Z

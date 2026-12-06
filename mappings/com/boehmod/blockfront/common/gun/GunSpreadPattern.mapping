@@ -1,1 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1457 com/boehmod/blockfront/common/gun/GunSpreadPattern
+CLASS com/boehmod/blockfront/FR com/boehmod/blockfront/common/gun/GunSpreadPattern
+	FIELD adV jitter F
+	FIELD bi POINT_CODEC Lcom/mojang/serialization/Codec;
+	FIELD bj POINTS Lcom/mojang/serialization/Codec;
+	FIELD bz PATTERNS Ljava/util/Map;
+	FIELD eH points Ljava/util/List;
+	FIELD mu randomRotation Z
+	METHOD a getPoint (I)Lnet/minecraft/world/phys/Vec2;
+	METHOD a samplePoint (IJ)Lnet/minecraft/world/phys/Vec2;
+	METHOD a method_8040 (Ljava/util/List;)Lcom/mojang/serialization/DataResult;
+	METHOD a getPattern (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/FR;
+	METHOD a register (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/FR;)V
+	METHOD a method_8043 (Lnet/minecraft/world/phys/Vec2;)Ljava/util/List;
+	METHOD bM method_8046 ()Ljava/lang/String;
+	METHOD d method_8049 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD f points ()Ljava/util/List;
+	METHOD fa jitter ()F
+	METHOD gz clear ()V
+	METHOD it randomRotation ()Z

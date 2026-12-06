@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/nN com/boehmod/blockfront/client/settings/BFClientSettingString
+	FIELD b valueNormalizer Ljava/util/function/UnaryOperator;
+	FIELD q value Ljava/lang/String;
+	FIELD t optionsSupplier Ljava/util/function/Supplier;
+	METHOD G getQ ()Ljava/lang/String;
+	METHOD H getQ_2 ()Ljava/lang/String;
+	METHOD a createWidget ()Lcom/boehmod/blockfront/jb;
+	METHOD a read (Lcom/google/gson/JsonObject;)V
+	METHOD a onClick (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/screens/Screen;I)V
+	METHOD ag resetToDefault ()V
+	METHOD b write (Lcom/google/gson/JsonObject;)V
+	METHOD cd isAtDefault ()Z
+	METHOD g normalizeValue (Ljava/lang/String;)Ljava/lang/String;
+	METHOD v setValue (Ljava/lang/String;)V

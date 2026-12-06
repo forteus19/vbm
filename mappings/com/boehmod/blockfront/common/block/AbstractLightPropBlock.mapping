@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/tE com/boehmod/blockfront/common/block/AbstractLightPropBlock
+	FIELD e WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD f LIT Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD g SPARKING Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD i FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;

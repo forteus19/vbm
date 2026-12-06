@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_372 com/boehmod/blockfront/client/render/entity/PanzerknackerEntityRenderer
+CLASS com/boehmod/blockfront/mt com/boehmod/blockfront/client/render/entity/PanzerknackerEntityRenderer
+	FIELD eF TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getTexture (Lcom/boehmod/blockfront/wr;)Lnet/minecraft/resources/ResourceLocation;

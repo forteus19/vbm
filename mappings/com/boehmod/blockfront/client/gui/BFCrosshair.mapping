@@ -1,13 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1124 com/boehmod/blockfront/client/gui/BFCrosshair
-	FIELD field_6281 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_1124;
-	FIELD field_6282 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_6288 DEFAULT_TOP Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_6289 DEFAULT_BOTTOM Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_6290 DEFAULT_LEFT Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_6291 DEFAULT_RIGHT Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_6292 DEFAULT_MIDDLE Lnet/minecraft/resources/ResourceLocation;
-	METHOD method_5473 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+CLASS com/boehmod/blockfront/J com/boehmod/blockfront/client/gui/BFCrosshair
+	FIELD a DEFAULT Lcom/boehmod/blockfront/J;
+	FIELD a CODEC Lcom/mojang/serialization/Codec;
+	FIELD a top Lnet/minecraft/resources/ResourceLocation;
+	FIELD b bottom Lnet/minecraft/resources/ResourceLocation;
+	FIELD c left Lnet/minecraft/resources/ResourceLocation;
+	FIELD d right Lnet/minecraft/resources/ResourceLocation;
+	FIELD e middle Lnet/minecraft/resources/ResourceLocation;
+	FIELD f DEFAULT_TOP Lnet/minecraft/resources/ResourceLocation;
+	FIELD g DEFAULT_BOTTOM Lnet/minecraft/resources/ResourceLocation;
+	FIELD h DEFAULT_LEFT Lnet/minecraft/resources/ResourceLocation;
+	FIELD i DEFAULT_RIGHT Lnet/minecraft/resources/ResourceLocation;
+	FIELD j DEFAULT_MIDDLE Lnet/minecraft/resources/ResourceLocation;
+	FIELD x name Ljava/lang/String;
+	METHOD a getTop ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_5473 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
 		ARG 0 instance
-	CLASS BF_1125 Resource
-		METHOD <init> (Lnet/minecraft/client/Minecraft;)V
-			ARG 1 minecraft
+	METHOD b getBottom ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD c getLeft ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD d getRight ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD e getMiddle ()Lnet/minecraft/resources/ResourceLocation;
+	CLASS a AssetLoader

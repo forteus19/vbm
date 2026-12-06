@@ -1,6 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_851 com/boehmod/blockfront/game/impl/ttt/TroubleTownPlayerManager
-	FIELD field_3474 playerSpawns Ljava/util/List;
-	FIELD field_3475 DETECTIVE_LOADOUT Lcom/boehmod/blockfront/unnamed/BF_759;
-	METHOD method_3539 teleportPlayersToRandomSpawns (Lcom/boehmod/blockfront/common/player/c;)V
+CLASS com/boehmod/blockfront/CP com/boehmod/blockfront/game/impl/ttt/TroubleTownPlayerManager
+	FIELD KC TEAM_KILL_ACHIEVEMENT_ID I
+	FIELD dW playerSpawns Ljava/util/List;
+	FIELD e DETECTIVE_LOADOUT Lcom/boehmod/blockfront/yS;
+	METHOD a onPlayerRespawn (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a onPlayerJoin (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lcom/boehmod/blockfront/ys;)V
+	METHOD a getWinningTeam (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yt;)Lcom/boehmod/blockfront/yQ;
+	METHOD a shouldCancelDeath (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/damagesource/DamageSource;)Z
+	METHOD b teleportPlayersToRandomSpawns (Lcom/boehmod/blockfront/common/player/c;)V
 		ARG 1 dataHandler
-	METHOD method_3541 getRandomPlayerSpawn ()Lcom/boehmod/blockfront/unnamed/BF_692;
+	METHOD b onPlayerKilled (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/world/damagesource/DamageSource;Ljava/util/Set;)V
+	METHOD c getNextJoiningTeam ()Lcom/boehmod/blockfront/ys;
+	METHOD k getRandomPlayerSpawn ()Lcom/boehmod/blockfront/yH;

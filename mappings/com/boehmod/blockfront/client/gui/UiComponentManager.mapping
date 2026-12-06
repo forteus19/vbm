@@ -1,23 +1,58 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1864 com/boehmod/blockfront/client/gui/UiComponentManager
-	FIELD field_14052 activeInterpolations Ljava/util/List;
-	FIELD field_14055 componentGraphics Lcom/boehmod/blockfront/unnamed/BF_1858;
-	FIELD field_14056 root Lcom/boehmod/blockfront/unnamed/BF_1871;
-	FIELD field_14057 vanillaTooltips Z
-	FIELD field_14063 prevNanos J
-	METHOD method_11677 getRoot ()Lcom/boehmod/blockfront/unnamed/BF_1871;
-	METHOD method_11684 render (Lnet/minecraft/client/gui/GuiGraphics;DD)V
+CLASS com/boehmod/blockfront/pD com/boehmod/blockfront/client/gui/UiComponentManager
+	FIELD Rl MAX_DELTA_TIME F
+	FIELD Rm HOVER_SOUND_BASE_VOLUME F
+	FIELD Rn HOVER_SOUND_VOLUME_RANGE F
+	FIELD Ro TOOLTIP_OFFSET F
+	FIELD Rp MAX_DELTA_TIME_2 F
+	FIELD Rq lastWidth F
+	FIELD a componentGraphics Lcom/boehmod/blockfront/py;
+	FIELD al prevNanos J
+	FIELD bZ activeInterpolations Ljava/util/List;
+	FIELD ca hoveredComponents Ljava/util/List;
+	FIELD cb previousHoveredComponents Ljava/util/List;
+	FIELD cg currentLanguage Ljava/lang/String;
+	FIELD fV vanillaTooltips Z
+	FIELD fW mouseIgnored Z
+	FIELD g focusedComponent Lcom/boehmod/blockfront/px;
+	FIELD h pressedComponent Lcom/boehmod/blockfront/px;
+	FIELD x root Lcom/boehmod/blockfront/pL;
+	FIELD xT field_14061 I
+	FIELD xV cloudLayerId I
+	FIELD xl lastHeight F
+	METHOD a getTopmostComponent (DD)Lcom/boehmod/blockfront/px;
+	METHOD a handleKeyInput (IIIC)Z
+	METHOD a startInterpolation (Lcom/boehmod/blockfront/pw;)V
+	METHOD a cancelInterpolation (Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/pw$c;)V
+	METHOD a isInterpolationDescendant (Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/pw;)Z
+	METHOD a isLayerDescendant (Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/py$a;)Z
+	METHOD a render (Lnet/minecraft/client/gui/GuiGraphics;DD)V
 		ARG 1 guiGraphics
 		ARG 2 mouseX
 		ARG 4 mouseY
-	METHOD method_11686 enableVanillaTooltips ()Lcom/boehmod/blockfront/unnamed/BF_1864;
-	METHOD method_11687 getComponentAtPosition (DD)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a ignoreMouse (Z)Lcom/boehmod/blockfront/pD;
+	METHOD b enableVanillaTooltips ()Lcom/boehmod/blockfront/pD;
+	METHOD b getComponentAtPosition (DD)Lcom/boehmod/blockfront/px;
 		ARG 1 x
 		ARG 3 y
-	METHOD method_11688 handleMouse (DD)V
+	METHOD b handleMouse (DD)V
 		ARG 1 mouseX
 		ARG 3 mouseY
-	METHOD method_11693 renderTooltip (DD)V
+	METHOD b isInteractiveAt (DD)Z
+	METHOD b mouseScrolled (DDD)Z
+	METHOD b mouseDragged (DDI)Z
+	METHOD b isComponentOrDescendant (Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/px;)Z
+	METHOD c renderTooltip (DD)V
 		ARG 1 mouseX
 		ARG 3 mouseY
-	METHOD method_11694 removeComponent (Lcom/boehmod/blockfront/unnamed/BF_1856;)V
+	METHOD c filterUnhoverDescendants (Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/px;)Z
+	METHOD cZ checkLanguageChanged ()Z
+	METHOD d getX ()Lcom/boehmod/blockfront/pL;
+	METHOD gJ markRootDirty ()V
+	METHOD h resize (FF)V
+	METHOD ha rebuildRoot ()V
+	METHOD hb disposeComponents ()V
+	METHOD m getFocusedComponent ()Lcom/boehmod/blockfront/px;
+	METHOD t removeComponent (Lcom/boehmod/blockfront/px;)V
 		ARG 1 component
+	METHOD u setFocusedComponent (Lcom/boehmod/blockfront/px;)V
+	METHOD x updateInterpolations (F)V

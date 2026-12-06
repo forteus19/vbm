@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/ra com/boehmod/blockfront/client/player/SprintController
+	FIELD gu sprintSuppressed Z
+	METHOD a isSprintSuppressed (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)Z
+	METHOD h stopSprinting (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)V

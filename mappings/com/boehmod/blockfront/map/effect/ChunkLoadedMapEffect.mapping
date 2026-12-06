@@ -1,1 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1469 com/boehmod/blockfront/map/effect/ChunkLoadedMapEffect
+CLASS com/boehmod/blockfront/cp com/boehmod/blockfront/map/effect/ChunkLoadedMapEffect
+	FIELD aF chunkLoaded Z
+	FIELD eA CHECK_INTERVAL_TICKS I
+	FIELD eB checkTimer I
+	METHOD S isChunkLoaded ()Z
+	METHOD a onChunkLoaded (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	METHOD b onChunkUnloaded (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD b updateClient_2 (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD b isPositionLoaded (Lnet/minecraft/client/multiplayer/ClientLevel;)Z

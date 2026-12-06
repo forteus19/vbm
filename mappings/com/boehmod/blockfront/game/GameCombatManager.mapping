@@ -1,39 +1,42 @@
-CLASS com/boehmod/blockfront/unnamed/BF_684 com/boehmod/blockfront/game/GameCombatManager
-	FIELD field_2924 game Lcom/boehmod/blockfront/unnamed/BF_677;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_677;)V
-		ARG 1 game
-	METHOD method_2803 handlePlayerDeath (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/entity/Entity;)V
-		ARG 1 manager
-		ARG 2 dataHandler
-		ARG 3 player
-		ARG 4 sourceEntity
-	METHOD method_2804 handlePlayerKill (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/world/entity/LivingEntity;)V
+CLASS com/boehmod/blockfront/yo com/boehmod/blockfront/game/GameCombatManager
+	FIELD Er KILLFEED_LONG_DISTANCE I
+	FIELD Es LONG_SHOT_SCORE I
+	FIELD Et HEAL_ASSIST_SCORE I
+	FIELD Eu field_2923 I
+	FIELD Ev field_2925 I
+	FIELD Ew field_2926 I
+	FIELD m game Lcom/boehmod/blockfront/yk;
+	METHOD a addMedicAssistSection (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/zd;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/entity/Entity;Ljava/util/UUID;)V
+	METHOD a recordPlayerDeath (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/damagesource/DamageSource;)V
+	METHOD a handlePlayerKill (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/world/entity/LivingEntity;)V
 		ARG 1 manager
 		ARG 2 dataHandler
 		ARG 3 source
 		ARG 4 player
 		ARG 5 uuid
 		ARG 6 killedEntity
-	METHOD method_2805 addAssistSections (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/unnamed/BF_774;Lnet/minecraft/world/entity/Entity;)V
+	METHOD a addAssistSections (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/zd;Lnet/minecraft/world/entity/Entity;)V
 		ARG 1 manager
 		ARG 2 dataHandler
-	METHOD method_2806 addKillFeedEntry (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/damagesource/DamageSource;ZZ)V
+	METHOD a addKillFeedEntry (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/damagesource/DamageSource;ZZ)V
 		ARG 1 manager
 		ARG 2 dataHandler
 		ARG 3 entity
 		ARG 4 source
 		ARG 5 broadcast
 		ARG 6 sendKilledMessage
-	METHOD method_2807 incrementKillStreak (Lcom/boehmod/blockfront/unnamed/BF_445;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a incrementKillStreak (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
 		ARG 1 manager
 		ARG 2 killedPlayer
 		ARG 3 player
 		ARG 4 uuid
-	METHOD method_2808 onPlayerDeath (Lcom/boehmod/blockfront/unnamed/BF_445;Lnet/neoforged/neoforge/event/entity/living/LivingDeathEvent;)V
-		ARG 1 manager
-		ARG 2 event
-	METHOD method_5492 handleStreakLost (Lcom/boehmod/blockfront/unnamed/BF_445;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a handleStreakLost (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
 		ARG 1 manager
 		ARG 2 sourceEntity
 		ARG 3 killedPlayer
 		ARG 4 killedUuid
+	METHOD a onPlayerDeath (Lcom/boehmod/blockfront/sw;Lnet/neoforged/neoforge/event/entity/living/LivingDeathEvent;)V
+		ARG 1 manager
+		ARG 2 event
+	METHOD <init> (Lcom/boehmod/blockfront/yk;)V
+		ARG 1 game

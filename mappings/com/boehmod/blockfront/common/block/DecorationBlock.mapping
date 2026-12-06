@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_527 com/boehmod/blockfront/common/block/DecorationBlock
+CLASS com/boehmod/blockfront/ts com/boehmod/blockfront/common/block/DecorationBlock
+	FIELD f CODEC Lcom/mojang/serialization/MapCodec;

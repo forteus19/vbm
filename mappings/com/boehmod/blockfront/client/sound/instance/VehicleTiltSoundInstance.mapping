@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/pe com/boehmod/blockfront/client/sound/instance/VehicleTiltSoundInstance
+	FIELD b vehicle Lcom/boehmod/blockfront/wU;
+	METHOD r setPitch (F)V
+	METHOD s setVolume (F)V

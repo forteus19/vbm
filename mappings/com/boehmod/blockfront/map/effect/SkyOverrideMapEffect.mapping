@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/Aq com/boehmod/blockfront/map/effect/SkyOverrideMapEffect
+	FIELD M CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD gO SKY_SETTINGS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD jW disableSky Z
+	FIELD jX disableClouds Z
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a lambda$getDisableClouds (Lcom/boehmod/blockfront/Aq;)Ljava/lang/Boolean;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD b lambda$getDisableSky (Lcom/boehmod/blockfront/Aq;)Ljava/lang/Boolean;
+	METHOD jL resetEnabledState ()V
+	METHOD p access$setDisableClouds (Ljava/lang/Boolean;)V
+	METHOD q access$getDisableClouds ()Ljava/lang/Boolean;
+	METHOD q access$setDisableSky (Ljava/lang/Boolean;)V
+	METHOD r access$getDisableSky ()Ljava/lang/Boolean;
+	METHOD r codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

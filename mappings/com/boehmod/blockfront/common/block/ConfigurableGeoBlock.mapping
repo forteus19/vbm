@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/tp com/boehmod/blockfront/common/block/ConfigurableGeoBlock
+	FIELD c FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD c BODY_ROTATION Lnet/minecraft/world/level/block/state/properties/IntegerProperty;
+	FIELD d CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD d HEAD_ROTATION Lnet/minecraft/world/level/block/state/properties/IntegerProperty;
+	FIELD e TEXTURE_INDEX Lnet/minecraft/world/level/block/state/properties/IntegerProperty;
+	METHOD a isSolidAt (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Z
+	CLASS a ConfigScreenOpener
+		METHOD a openConfigScreen (Lcom/boehmod/blockfront/uR;)V

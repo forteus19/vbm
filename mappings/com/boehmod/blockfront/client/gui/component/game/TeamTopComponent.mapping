@@ -1,5 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_104 com/boehmod/blockfront/client/gui/component/game/TeamTopComponent
-	FIELD field_470 ALLIES_ICON Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_471 AXIS_ICON Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_472 NO_TEAM_COMPONENT Lnet/minecraft/network/chat/Component;
-	FIELD field_8976 SPECTATING_COMPONENT Lnet/minecraft/network/chat/Component;
+CLASS com/boehmod/blockfront/ek com/boehmod/blockfront/client/gui/component/game/TeamTopComponent
+	FIELD be ALLIES_ICON Lnet/minecraft/resources/ResourceLocation;
+	FIELD bf AXIS_ICON Lnet/minecraft/resources/ResourceLocation;
+	FIELD cl NO_TEAM_COMPONENT Lnet/minecraft/network/chat/Component;
+	FIELD cm SPECTATING_COMPONENT Lnet/minecraft/network/chat/Component;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V

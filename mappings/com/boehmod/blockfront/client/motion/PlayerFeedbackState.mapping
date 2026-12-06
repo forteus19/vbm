@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/rg com/boehmod/blockfront/client/motion/PlayerFeedbackState
+	FIELD c deathFade Lcom/boehmod/blockfront/re;
+	FIELD d health Lcom/boehmod/blockfront/re;
+	FIELD e damageShake Lcom/boehmod/blockfront/re;
+	FIELD f tunnelVision Lcom/boehmod/blockfront/re;
+	FIELD gv lastHitWasKill Z
+	FIELD zs hitMarkerTicks I

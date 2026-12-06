@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/JV com/boehmod/blockfront/common/player/ITeleportAwaiting
+	METHOD j isAwaitingTeleport (Lnet/minecraft/server/level/ServerPlayer;)Z

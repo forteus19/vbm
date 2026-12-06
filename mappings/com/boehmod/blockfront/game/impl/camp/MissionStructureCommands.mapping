@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/vq com/boehmod/blockfront/game/impl/camp/MissionStructureCommands
+	METHOD a warnInconsistentVariants (Lcom/boehmod/blockfront/vp$a;Lcom/boehmod/blockfront/FW$c;)V
+	METHOD a declareVariant (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/core/BlockPos;)V
+	METHOD a setAnchor (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Lnet/minecraft/core/BlockPos;)V
+	METHOD b lambda_structureListEntry (Ljava/util/Map$Entry;)Ljava/lang/String;
+	METHOD f idArgument ()Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+	METHOD f placeVariant (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD g variantArgument ()Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+	METHOD g setDefaultVariant (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD h removeVariant (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD i lambda_idSuggestions (Lcom/boehmod/blockfront/FS;)Ljava/lang/Iterable;
+	METHOD j lambda_structureListEntries (Lcom/boehmod/blockfront/FS;)Ljava/lang/Iterable;
+	METHOD k buildCommand ()Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD n lambda_variantSuggestions (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;

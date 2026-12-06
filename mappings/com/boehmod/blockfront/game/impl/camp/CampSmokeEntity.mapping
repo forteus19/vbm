@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/xy com/boehmod/blockfront/game/impl/camp/CampSmokeEntity
+	FIELD a soundConfig Lcom/boehmod/blockfront/xo;
+	METHOD a createConfig ()Lcom/boehmod/blockfront/xb;
+	METHOD a getSoundConfig ()Lcom/boehmod/blockfront/xo;
+	METHOD a createAddEntityPacket (Lnet/minecraft/server/level/ServerEntity;)Lnet/minecraft/network/protocol/Packet;

@@ -1,3 +1,46 @@
-CLASS com/boehmod/blockfront/unnamed/BF_584 com/boehmod/blockfront/common/command/AssetsCommand
-	METHOD method_2087 register (Lcom/mojang/brigadier/CommandDispatcher;)V
+CLASS com/boehmod/blockfront/va com/boehmod/blockfront/common/command/AssetsCommand
+	FIELD dK messageKeyPrefix Ljava/lang/String;
+	METHOD A executeSaveAll (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD B executeTest (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD C executeCreate (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD D executeEdit (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD E executeEditWithArgs (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD a assetTypeArgument ()Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+	METHOD a reloadAssets (Lcom/boehmod/blockfront/va$a;)V
+	METHOD a listAssets (Lcom/boehmod/blockfront/va$a;Ljava/lang/String;)V
+	METHOD a removeAsset (Lcom/boehmod/blockfront/va$a;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD a createAsset (Lcom/boehmod/blockfront/va$a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD a editAsset (Lcom/boehmod/blockfront/va$a;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)V
+	METHOD a register (Lcom/mojang/brigadier/CommandDispatcher;)V
 		ARG 0 dispatcher
+	METHOD a runListAssets (Lcom/mojang/brigadier/context/CommandContext;Lcom/boehmod/blockfront/va$a;)V
+	METHOD a suggestAssetTypes (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+	METHOD a runWithContext (Lcom/mojang/brigadier/context/CommandContext;Ljava/util/function/Consumer;)I
+	METHOD a highlightedText (Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a hasPermission (Lnet/minecraft/commands/CommandSourceStack;)Z
+	METHOD b assetNameArgument ()Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+	METHOD b saveAllAssets (Lcom/boehmod/blockfront/va$a;)V
+	METHOD b runRemoveAsset (Lcom/mojang/brigadier/context/CommandContext;Lcom/boehmod/blockfront/va$a;)V
+	METHOD b suggestAssetCommands (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+	METHOD c testAllAssets (Lcom/boehmod/blockfront/va$a;)V
+	METHOD c runCreateAsset (Lcom/mojang/brigadier/context/CommandContext;Lcom/boehmod/blockfront/va$a;)V
+	METHOD c suggestAssetTypeValues (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+	METHOD d showUsage (Lcom/boehmod/blockfront/va$a;)V
+	METHOD d runEditAsset (Lcom/mojang/brigadier/context/CommandContext;Lcom/boehmod/blockfront/va$a;)V
+	METHOD d suggestAssetNameValues (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+	METHOD e runEditAssetArgs (Lcom/mojang/brigadier/context/CommandContext;Lcom/boehmod/blockfront/va$a;)V
+	METHOD w executeUsage (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD x executeList (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD y executeRemove (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD z executeReload (Lcom/mojang/brigadier/context/CommandContext;)I
+	CLASS a Context
+		FIELD a context Lcom/mojang/brigadier/context/CommandContext;
+		FIELD d assetStore Lcom/boehmod/blockfront/sK;
+		METHOD a context ()Lcom/mojang/brigadier/context/CommandContext;
+		METHOD a getSource ()Lnet/minecraft/commands/CommandSource;
+		METHOD a getAsset (Lcom/boehmod/blockfront/sI;Ljava/lang/String;)Lcom/boehmod/blockfront/sR;
+		METHOD b sendMessage (Ljava/lang/String;[Ljava/lang/Object;)V
+		METHOD c getRegistry (Ljava/lang/String;)Lcom/boehmod/blockfront/sI;
+		METHOD c sendWarning (Ljava/lang/String;[Ljava/lang/Object;)V
+		METHOD d assetStore ()Lcom/boehmod/blockfront/sK;
+		METHOD o sendComponent (Lnet/minecraft/network/chat/Component;)V

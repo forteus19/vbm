@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_285 com/boehmod/blockfront/client/render/block/SwingingLogBlockRenderer
+CLASS com/boehmod/blockfront/mf com/boehmod/blockfront/client/render/block/SwingingLogBlockRenderer
+	METHOD a shouldAnimate (Lnet/minecraft/world/level/block/entity/BlockEntity;)Z

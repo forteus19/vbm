@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/Ki com/boehmod/blockfront/util/StallWatchdog
+	FIELD Tg maxStallSamples I
+	FIELD Th maxStackFrames I
+	FIELD aD gamesSummarySupplier Ljava/util/function/Supplier;
+	FIELD cg stallThresholdMs J
+	FIELD ch stallEscalationMs J
+	FIELD ci pollIntervalMs J
+	FIELD cj lastHeartbeatNanos J
+	FIELD e watchedThread Ljava/lang/Thread;
+	FIELD f watchdogThread Ljava/lang/Thread;
+	METHOD a logStallReport (JI)V
+	METHOD me heartbeat ()V

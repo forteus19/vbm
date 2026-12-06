@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/lA com/boehmod/blockfront/client/render/light/ShaderLightSampler
+	FIELD a uploadBuffer Ljava/nio/FloatBuffer;
+	FIELD aD lightCount I
+	FIELD bf cameraX D
+	FIELD bg cameraY D
+	FIELD bh cameraZ D
+	FIELD h lightData [F
+	FIELD i slotDistances [F
+	FIELD uW textureId I
+	METHOD a writeLightData (IFLfoundry/veil/api/client/render/light/data/LightData;Lorg/joml/Vector3dc;FLorg/joml/Quaternionfc;FFF)V
+	METHOD a acquireLightSlot (Lfoundry/veil/api/client/render/light/data/LightData;Lorg/joml/Vector3dc;F)I
+	METHOD b sampleLights (Lnet/minecraft/client/Camera;)V
+	METHOD e applyToShader (Lnet/minecraft/client/renderer/ShaderInstance;)V
+	METHOD f clearFromShader (Lnet/minecraft/client/renderer/ShaderInstance;)V
+	METHOD gd uploadTexture ()V

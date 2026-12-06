@@ -1,1 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1442 com/boehmod/blockfront/common/net/packet/BFConvertToTemplatePacket
+CLASS com/boehmod/blockfront/Gw com/boehmod/blockfront/common/net/packet/BFConvertToTemplatePacket
+	FIELD an effectUUID Ljava/util/UUID;
+	FIELD iG templateName Ljava/lang/String;
+	FIELD k TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD n STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/Gw;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a method_7964 (Lcom/mojang/serialization/DataResult$Error;)Ljava/lang/String;
+	METHOD af getTemplateName ()Ljava/lang/String;
+	METHOD b method_7965 (Lcom/mojang/serialization/DataResult$Error;)Ljava/lang/String;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD z effectUUID ()Ljava/util/UUID;

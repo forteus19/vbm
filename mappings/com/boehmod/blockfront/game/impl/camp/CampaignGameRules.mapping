@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/BB com/boehmod/blockfront/game/impl/camp/CampaignGameRules
+	FIELD a INTERACTION_RULE Lcom/boehmod/blockfront/Dt;
+	FIELD b DROP_LISTENER Lcom/boehmod/blockfront/Dq;
+	FIELD b GAME_RULES Lcom/boehmod/blockfront/Ds;
+	METHOD a lambda$interactionRule (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/entity/Entity;)Z
+	CLASS 1 1
+		METHOD a onItemEntityDropped (Lcom/boehmod/blockfront/yl;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/item/ItemEntity;Lnet/minecraft/world/item/ItemStack;)Z

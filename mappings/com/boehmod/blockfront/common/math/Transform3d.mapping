@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/aj com/boehmod/blockfront/common/math/Transform3d
+	FIELD a rotation Lorg/joml/Quaterniond;
+	FIELD a position Lorg/joml/Vector3d;
+	FIELD b pivot Lorg/joml/Vector3d;
+	FIELD c scale Lorg/joml/Vector3d;
+	METHOD a getRotation ()Lorg/joml/Quaterniond;
+	METHOD a rotation ()Lorg/joml/Quaterniondc;
+	METHOD a getPosition ()Lorg/joml/Vector3d;
+	METHOD a set (Lcom/boehmod/blockfront/ak;)Lcom/boehmod/blockfront/aj;
+	METHOD a lerp (Lcom/boehmod/blockfront/ak;D)Lcom/boehmod/blockfront/aj;
+	METHOD a transformPoint (Lorg/joml/Vector3d;)Lorg/joml/Vector3dc;
+	METHOD b getPivot ()Lorg/joml/Vector3d;
+	METHOD b scale ()Lorg/joml/Vector3dc;
+	METHOD b transformPointInverse (Lorg/joml/Vector3d;)Lorg/joml/Vector3dc;
+	METHOD c getScale ()Lorg/joml/Vector3d;
+	METHOD c pivot ()Lorg/joml/Vector3dc;
+	METHOD c transformVector (Lorg/joml/Vector3d;)Lorg/joml/Vector3dc;
+	METHOD d position ()Lorg/joml/Vector3dc;
+	METHOD d transformVectorInverse (Lorg/joml/Vector3d;)Lorg/joml/Vector3dc;

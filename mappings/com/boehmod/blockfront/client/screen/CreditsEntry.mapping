@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/ga com/boehmod/blockfront/client/screen/CreditsEntry
+	FIELD A opacity F
+	FIELD B prevOpacity F
+	FIELD aF name Ljava/lang/String;
+	FIELD aG role Ljava/lang/String;
+	FIELD fz displayTicks I
+	FIELD nt field_1139 I
+	FIELD o uuid Ljava/util/UUID;
+	METHOD d tick (Lnet/minecraft/client/Minecraft;)Z
+	METHOD i getOpacity (F)F
+	METHOD u getRole ()Ljava/lang/String;

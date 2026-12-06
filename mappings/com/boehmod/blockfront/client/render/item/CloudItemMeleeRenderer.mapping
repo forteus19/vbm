@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_490 com/boehmod/blockfront/client/render/item/CloudItemMeleeRenderer
+CLASS com/boehmod/blockfront/sd com/boehmod/blockfront/client/render/item/CloudItemMeleeRenderer
+	METHOD a renderPreview (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemMelee;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;IIIIF)V
+	METHOD cp getItemScale ()F
+	METHOD cq getFixedItemScale ()F
+	METHOD dG showInspectHint ()Z

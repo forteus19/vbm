@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1030 com/boehmod/blockfront/common/net/packet/BFFrozenPacket
+CLASS com/boehmod/blockfront/GN com/boehmod/blockfront/common/net/packet/BFFrozenPacket
+	FIELD A TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD D STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD p blockLocation Lcom/boehmod/blockfront/yH;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD l blockLocation ()Lcom/boehmod/blockfront/yH;

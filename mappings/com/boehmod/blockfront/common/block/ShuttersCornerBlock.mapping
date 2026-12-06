@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/ux com/boehmod/blockfront/common/block/ShuttersCornerBlock
+	FIELD G HORIZONTAL_FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD b generator Lcom/boehmod/blockfront/uM;
+	FIELD d shapeCache Lcom/boehmod/blockfront/uZ;
+	FIELD e HALF Lnet/minecraft/world/level/block/state/properties/EnumProperty;
+	FIELD f SIDE_HALF Lnet/minecraft/world/level/block/state/properties/EnumProperty;
+	METHOD a getStateForSides (Lnet/minecraft/core/Direction;Lcom/boehmod/blockfront/tW;Lnet/minecraft/core/Direction;Lcom/boehmod/blockfront/tW;)Lnet/minecraft/world/level/block/state/BlockState;

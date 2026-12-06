@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/iU com/boehmod/blockfront/client/gui/settings/SettingsActionPanel
+	FIELD IP valueWidth F
+	FIELD a setting Lcom/boehmod/blockfront/nM;
+	FIELD ba lastText Ljava/lang/String;
+	FIELD bx valueLabel Lcom/boehmod/blockfront/qb;
+	METHOD K getValueColumnWidth ()F
+	METHOD ap onSectionTick ()V

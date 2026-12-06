@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/server/maps/b com/boehmod/blockfront/server/maps/MapRegionLocator
+	FIELD gX maxSpawnDistance D
+	METHOD a listSpawnsOutsideRegion (Lcom/boehmod/blockfront/server/maps/ChunkRegion;Lcom/boehmod/blockfront/yk;)Ljava/util/List;
+	METHOD a isGameInRegion (Lcom/boehmod/blockfront/server/maps/ChunkRegion;Lcom/boehmod/blockfront/yk;)Z
+	METHOD a regionContains (Lcom/boehmod/blockfront/server/maps/ChunkRegion;Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD a findMapRegion (Lcom/boehmod/blockfront/sw;Ljava/lang/String;)Lcom/boehmod/blockfront/server/maps/ChunkRegion;
+	METHOD a findGamesOutsideRegion (Lcom/boehmod/blockfront/sw;Ljava/lang/String;Lcom/boehmod/blockfront/server/maps/ChunkRegion;)Ljava/util/List;
+	METHOD a collectPositions (Lcom/google/gson/JsonElement;Lnet/minecraft/world/phys/Vec3;Ljava/util/List;)V
+	METHOD a hasNumberField (Lcom/google/gson/JsonObject;Ljava/lang/String;)Z
+	METHOD a readPositionsFromFile (Ljava/nio/file/Path;Lnet/minecraft/world/phys/Vec3;Ljava/util/List;)V
+	METHOD a formatPosition (Lnet/minecraft/world/phys/Vec3;)Ljava/lang/String;
+	METHOD a isWithinDistance (Lnet/minecraft/world/phys/Vec3;DD)Z

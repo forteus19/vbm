@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1569 com/boehmod/blockfront/client/ac/check/AimHackCheck
+CLASS com/boehmod/blockfront/F com/boehmod/blockfront/client/ac/check/AimHackCheck
+	FIELD ab cooldownTicks I
+	FIELD ai field_9611 I
+	FIELD aj field_9612 I
+	FIELD i field_9613 J
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a getDiscreteness ()Lcom/boehmod/blockfront/u$b;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD i getId ()I

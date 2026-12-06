@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1362 com/boehmod/blockfront/common/block/TypewriterBlock
+CLASS com/boehmod/blockfront/um com/boehmod/blockfront/common/block/TypewriterBlock
+	FIELD F WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD Wt field_8012 F
+	FIELD p SHAPE Lcom/boehmod/blockfront/uY;
+	FIELD x FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	METHOD a onShotClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)V
+	METHOD dS showParticle ()Z

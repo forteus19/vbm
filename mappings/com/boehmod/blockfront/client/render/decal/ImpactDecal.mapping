@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/lQ com/boehmod/blockfront/client/render/decal/ImpactDecal
+	FIELD a kind Lcom/boehmod/blockfront/lR;
+	FIELD a blockState Lnet/minecraft/world/level/block/state/BlockState;
+	FIELD b sprite Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+	FIELD bo patches Ljava/util/List;
+	FIELD e blockPos Lnet/minecraft/core/BlockPos;
+	FIELD eA punching Z
+	FIELD eB overlay Z
+	FIELD vP spawnTick I
+	FIELD vQ sequence I
+	METHOD a sprite ()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+	METHOD a blockPos ()Lnet/minecraft/core/BlockPos;
+	METHOD a getBlockState ()Lnet/minecraft/world/level/block/state/BlockState;
+	METHOD aG getSpawnTick ()I
+	METHOD aH getSequence ()I
+	METHOD ap patches ()Ljava/util/List;
+	METHOD b kind ()Lcom/boehmod/blockfront/lR;
+	METHOD bP isPunching ()Z
+	METHOD bQ isOverlay ()Z

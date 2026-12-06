@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_387 com/boehmod/blockfront/client/render/entity/AbstractVehicleEntityRenderer
+CLASS com/boehmod/blockfront/mH com/boehmod/blockfront/client/render/entity/AbstractVehicleEntityRenderer
+	FIELD e normalMatrix Lorg/joml/Matrix4f;
+	FIELD g tempNormal Lorg/joml/Vector3f;
+	METHOD a getTextureLocation (Lcom/boehmod/blockfront/wU;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lcom/boehmod/blockfront/wU;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V
+	METHOD a renderImpactDecals (Lcom/boehmod/blockfront/wU;FLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V
+	METHOD a applyTransform (Lcom/boehmod/blockfront/wU;Lcom/boehmod/blockfront/xb;Lcom/mojang/blaze3d/vertex/PoseStack;)V

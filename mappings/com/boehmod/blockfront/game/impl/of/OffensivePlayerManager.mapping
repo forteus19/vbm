@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1515 com/boehmod/blockfront/game/impl/of/OffensivePlayerManager
+CLASS com/boehmod/blockfront/CG com/boehmod/blockfront/game/impl/of/OffensivePlayerManager
+	METHOD a onPlayerRespawn (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a getWinningTeam (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yt;)Lcom/boehmod/blockfront/yQ;
+	METHOD b onPlayerKilled (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/world/damagesource/DamageSource;Ljava/util/Set;)V

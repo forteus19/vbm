@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/hv com/boehmod/blockfront/client/screen/title/TitleScreenTabButton
+	FIELD V hoverOverlay Lcom/boehmod/blockfront/pT;
+	FIELD a hoverTriangle Lcom/boehmod/blockfront/qf;
+	FIELD aS label Lcom/boehmod/blockfront/qb;
+	FIELD cC active Z
+	FIELD df STARBURST_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createStarburst ()Lcom/boehmod/blockfront/pT;
+	METHOD t setHovered_2 (Z)V

@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/dN com/boehmod/blockfront/client/feed/FeedReactionParticle
+	FIELD a reaction Lcom/boehmod/bflib/cloud/common/feed/FeedReaction;
+	FIELD bM scale F
+	FIELD gA swayPeriod F
+	FIELD gB offsetX F
+	FIELD gC offsetY F
+	FIELD gk delayTicks I
+	FIELD gl age I
+	FIELD gm previousAge I
+	FIELD gv x F
+	FIELD gw y F
+	FIELD gx phase F
+	FIELD gy riseSpeed F
+	FIELD gz swayAmplitude F
+	METHOD a getType ()Lcom/boehmod/blockfront/dO$a;
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a shouldRemove (F)Z
+	METHOD a jitterFactor (Ljava/util/concurrent/ThreadLocalRandom;)F

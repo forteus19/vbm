@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_403 com/boehmod/blockfront/client/sound/instance/VehicleSoundInstance
+CLASS com/boehmod/blockfront/pd com/boehmod/blockfront/client/sound/instance/VehicleSoundInstance
+	FIELD Qq field_1837 F
+	FIELD Qr field_1838 F
+	FIELD Qs warmupFactor F
+	FIELD a vehicle Lcom/boehmod/blockfront/wU;
+	FIELD fC movingSound Z
+	FIELD fD steeringSound Z
+	FIELD fE destroyedSound Z
+	METHOD r setPitch (F)V
+	METHOD s setVolume (F)V

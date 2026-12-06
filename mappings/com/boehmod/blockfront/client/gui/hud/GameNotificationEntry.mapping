@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/eC com/boehmod/blockfront/client/gui/hud/GameNotificationEntry
+	FIELD U textLines Ljava/util/List;
+	FIELD a translateAddon Lcom/boehmod/blockfront/jo;
+	FIELD a notification Lcom/boehmod/blockfront/yM;
+	FIELD b background Lcom/boehmod/blockfront/pG;
+	FIELD d compass Lcom/boehmod/blockfront/pK;
+	FIELD ga appearanceProgress F
+	FIELD is field_11900 I
+	FIELD it field_11901 I
+	FIELD iu field_11902 I
+	FIELD iv field_11903 I
+	FIELD iw GRAY_TEXT_COLOR I
+	FIELD ix textWidth I
+	METHOD I method_10844 ()D
+	METHOD J method_10845 ()D
+	METHOD a updateTextLines (Lnet/minecraft/client/gui/Font;)V
+	METHOD d updateProgress (F)V

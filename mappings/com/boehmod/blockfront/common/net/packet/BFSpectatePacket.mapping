@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1495 com/boehmod/blockfront/common/net/packet/BFSpectatePacket
+CLASS com/boehmod/blockfront/Hs com/boehmod/blockfront/common/net/packet/BFSpectatePacket
+	FIELD a action Lcom/boehmod/blockfront/Hs$a;
+	FIELD aD targetUuid Ljava/util/UUID;
+	FIELD af TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ai STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/Hs;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	CLASS a Action

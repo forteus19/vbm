@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/Ex com/boehmod/blockfront/common/gun/GunBalanceConstants
+	FIELD acn field_11223 F
+	FIELD aco field_11213 F
+	FIELD acp field_11214 F
+	FIELD acq field_11215 F
+	FIELD acr field_11216 F
+	FIELD acs field_11217 F
+	FIELD act field_11218 F
+	FIELD acu field_11219 F
+	FIELD acv field_11220 F
+	FIELD acw field_11221 F
+	FIELD acx field_11222 F

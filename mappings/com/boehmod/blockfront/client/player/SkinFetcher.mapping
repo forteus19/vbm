@@ -1,12 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_410 com/boehmod/blockfront/client/player/SkinFetcher
-	FIELD field_1858 URL Ljava/lang/String;
-	FIELD field_1859 cache Lcom/google/common/cache/Cache;
-	FIELD field_1860 executor Ljava/util/concurrent/ExecutorService;
-	METHOD method_1453 (Lcom/google/common/cache/RemovalNotification;)V
+CLASS com/boehmod/blockfront/rd com/boehmod/blockfront/client/player/SkinFetcher
+	FIELD a cache Lcom/google/common/cache/Cache;
+	FIELD a executor Ljava/util/concurrent/ExecutorService;
+	FIELD ck URL Ljava/lang/String;
+	FIELD zq field_9778 I
+	METHOD a method_1453 (Lcom/google/common/cache/RemovalNotification;)V
 		ARG 0 notification
-	METHOD method_1456 fetchSkinCached (Lnet/minecraft/client/Minecraft;Ljava/util/UUID;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_1455 (Lnet/minecraft/client/Minecraft;Ljava/util/UUID;)Ljava/util/concurrent/CompletableFuture;
+	METHOD a fetchSkinCached (Lnet/minecraft/client/Minecraft;Ljava/util/UUID;)Lnet/minecraft/resources/ResourceLocation;
 		ARG 1 minecraft
 		ARG 2 playerId
-	METHOD method_1457 fetchSkin (Lnet/minecraft/client/Minecraft;Ljava/util/UUID;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_1454 (Lnet/minecraft/client/Minecraft;Ljava/util/UUID;Lcom/mojang/blaze3d/platform/NativeImage;Ljava/util/concurrent/CompletableFuture;)V
+	METHOD a method_7095 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/resources/ResourceLocation;Ljava/util/UUID;)V
+	METHOD b fetchSkin (Lnet/minecraft/client/Minecraft;Ljava/util/UUID;)Lnet/minecraft/resources/ResourceLocation;
 		ARG 1 minecraft
 		ARG 2 playerId
+	METHOD c method_1458 (Lnet/minecraft/client/Minecraft;Ljava/util/UUID;)Lnet/minecraft/resources/ResourceLocation;

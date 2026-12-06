@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/Iu com/boehmod/blockfront/game/impl/camp/net/MissionScreenFadePacket
+	FIELD aeG fadeDurationSeconds F
+	FIELD bh TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bk STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD nv showWarQuote Z
+	METHOD bZ getZJ ()F
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD jn getOL ()Z

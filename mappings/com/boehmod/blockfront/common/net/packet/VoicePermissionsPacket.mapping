@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/IG com/boehmod/blockfront/common/net/packet/VoicePermissionsPacket
+	FIELD aA NULL_MUTE_REASON B
+	FIELD bt TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bx STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD d proximityMuteReason Lcom/boehmod/blockfront/JS;
+	FIELD e teamMuteReason Lcom/boehmod/blockfront/JS;
+	METHOD a readMuteReason (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/JS;
+	METHOD b getD ()Lcom/boehmod/blockfront/JS;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD c getE ()Lcom/boehmod/blockfront/JS;

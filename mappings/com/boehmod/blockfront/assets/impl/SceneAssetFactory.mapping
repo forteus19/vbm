@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/te com/boehmod/blockfront/assets/impl/SceneAssetFactory
+	METHOD a getCodec (Lcom/boehmod/blockfront/sw;)Lcom/mojang/serialization/Codec;
+	METHOD a create (ZLcom/boehmod/blockfront/sw;Ljava/lang/String;Ljava/lang/String;)Lcom/boehmod/blockfront/Jf;

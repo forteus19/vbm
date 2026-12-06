@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/hN com/boehmod/blockfront/client/gui/component/TitleBanner
+	FIELD Ba CORNER_SIZE F
+	FIELD Bb LABEL_Y F
+	FIELD bb label Lcom/boehmod/blockfront/qb;
+	METHOD a setText (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/hN;

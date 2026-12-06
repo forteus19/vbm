@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/BV com/boehmod/blockfront/game/impl/defuse/DefuseVestPurchases
+	FIELD Jv field_15154 I
+	FIELD Jw field_15155 I
+	FIELD Jx field_15156 I
+	FIELD Jy field_15157 I
+	FIELD Jz field_15158 I
+	FIELD fO GRENADE_SMOKE Ljava/lang/String;
+	FIELD fP GRENADE_FRAG Ljava/lang/String;
+	FIELD fQ GRENADE_FIRE Ljava/lang/String;
+	METHOD a buildGearPurchases (Lcom/boehmod/blockfront/BK;)Ljava/util/List;
+	METHOD a getPurchases (Lcom/boehmod/blockfront/BK;Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/BT;)Ljava/util/List;
+	METHOD a getPurchase (Lcom/boehmod/blockfront/BK;Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/BT;I)Lcom/boehmod/blockfront/BU;
+	METHOD a buildGrenadePurchases (Lcom/boehmod/blockfront/BK;Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/Dn;)Ljava/util/List;
+	METHOD a createGrenadePurchase (Lnet/minecraft/world/item/ItemStack;I)Lcom/boehmod/blockfront/BU;
+	METHOD d buildWeaponPurchases (Ljava/util/List;)Ljava/util/List;
+	METHOD d getKillReward (Lnet/minecraft/world/item/ItemStack;)I
+	CLASS 1 1
+		FIELD al field_9367 [I

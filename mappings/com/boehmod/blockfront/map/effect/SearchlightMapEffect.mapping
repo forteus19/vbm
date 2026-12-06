@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/zt com/boehmod/blockfront/map/effect/SearchlightMapEffect
+	FIELD jI defaultEnabled Z
+	FIELD jJ enabled Z
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD aG setBothEnabled (Z)V
+	METHOD aH setEnabled (Z)V
+	METHOD b access$setDefaultEnabled (Ljava/lang/Boolean;)V
+	METHOD c access$getDefaultEnabled ()Ljava/lang/Boolean;
+	METHOD fS getKQ ()Z
+	METHOD fT isEnabled ()Z
+	METHOD jL resetEnabledState ()V
+	METHOD jM applyDefaultEnabled ()V

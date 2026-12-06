@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/fv com/boehmod/blockfront/client/gui/UiSpriteAnimation
+	FIELD au field_12383 Ljava/lang/String;
+	FIELD av field_14556 Ljava/lang/String;
+	FIELD c widths [F
+	FIELD c headings [Ljava/lang/String;
+	FIELD d lefts [F
+	FIELD jK field_12387 F
+	FIELD jL field_12388 F
+	FIELD jM field_12389 F
+	FIELD jN field_14557 F
+	FIELD jO field_12390 F
+	FIELD jP field_14558 F
+	FIELD lF player I
+	FIELD lG classColumn I
+	FIELD lH field_14560 I
+	METHOD G getColumnCount ()I
+	METHOD H getStatColumnCount ()I
+	METHOD I getSpecialColumnCount ()I
+	METHOD J getPlayer ()I
+	METHOD K getClassColumn ()I
+	METHOD a getWidths ()[F
+	METHOD a getHeadings ()[Ljava/lang/String;
+	METHOD a create (Ljava/util/Collection;Z)Lcom/boehmod/blockfront/fv;
+	METHOD b getLefts ()[F
+	METHOD d getDisplayColumn (I)I

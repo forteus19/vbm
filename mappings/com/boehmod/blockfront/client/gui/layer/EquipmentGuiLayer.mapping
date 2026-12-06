@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_117 com/boehmod/blockfront/client/gui/layer/EquipmentGuiLayer
+CLASS com/boehmod/blockfront/fG com/boehmod/blockfront/client/gui/layer/EquipmentGuiLayer
+	FIELD b radioStatus Lcom/boehmod/blockfront/es;
+	FIELD g componentManager Lcom/boehmod/blockfront/pD;
+	FIELD md field_12561 I
+	FIELD me field_12562 I
+	METHOD a render (Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/DeltaTracker;Lcom/boehmod/blockfront/k;)V

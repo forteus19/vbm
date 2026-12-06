@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/Gv com/boehmod/blockfront/common/net/packet/ClearSurfaceDecalsPacket
+	FIELD j TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD m STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;

@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1516 com/boehmod/blockfront/game/impl/of/OffensivePostStage
+CLASS com/boehmod/blockfront/Cx com/boehmod/blockfront/game/impl/of/OffensivePostStage
+	METHOD c finishMatch (Lcom/boehmod/blockfront/DC;)V

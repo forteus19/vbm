@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/nP com/boehmod/blockfront/client/gui/settings/ISettingsScope
+	METHOD I getScopeId ()Ljava/lang/String;
+	METHOD J getScopeValue ()Ljava/lang/String;
+	METHOD ce shouldSync ()Z
+	METHOD j applyValue (Ljava/lang/String;)Z

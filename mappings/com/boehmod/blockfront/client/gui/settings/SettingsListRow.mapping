@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/jc com/boehmod/blockfront/client/gui/settings/SettingsListRow
+	FIELD aa highlightRect Lcom/boehmod/blockfront/pH;
+	FIELD b widget Lcom/boehmod/blockfront/jb;
+	FIELD b setting Lcom/boehmod/blockfront/nV;
+	FIELD bA nameLabel Lcom/boehmod/blockfront/qb;
+	FIELD bG HIGHLIGHT_BACKGROUND Lcom/boehmod/blockfront/qM;
+	FIELD bH GRADIENT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD bI INDICATOR_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD eb INDICATOR_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD i descriptionLabel Lcom/boehmod/blockfront/qg;
+	FIELD nW SYNCED_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD fn addSyncedIndicator ()V
+	METHOD p updateHover (Z)V
+	CLASS a Row
+	CLASS b TextWidthProvider

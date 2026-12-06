@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/Je com/boehmod/blockfront/game/impl/scene/ISceneActorMob
+	METHOD R applyShotTicks (I)V
+	METHOD S applyTalkTicks (I)V
+	METHOD a asMob ()Lnet/minecraft/world/entity/Mob;
+	METHOD a applyActorPose (Lcom/boehmod/blockfront/Jn;I)V
+	METHOD a applyActorPose (Lnet/minecraft/world/entity/Mob;Lcom/boehmod/blockfront/Jn;I)V
+	METHOD am applyScripted (Z)V
+	METHOD c getHeldItemStack_2 ()Lnet/minecraft/world/item/ItemStack;
+	METHOD d setHeldItemStack_2 (Lnet/minecraft/world/item/ItemStack;)V
+	METHOD iv flinch ()V

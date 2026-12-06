@@ -1,2 +1,36 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1439 com/boehmod/blockfront/common/item/MapEffectWandItem
-	CLASS BF_1440 Mode
+CLASS com/boehmod/blockfront/Eo com/boehmod/blockfront/common/item/MapEffectWandItem
+	FIELD MI PLACEMENT_ANIM_TICKS I
+	FIELD fn REACH_DISTANCE D
+	FIELD fo field_8442 D
+	FIELD fp field_8443 D
+	FIELD fq GRID_SNAP_STEP D
+	CLASS a PlacementMode
+	CLASS b PlacementState
+		FIELD MJ dropAnimTicks I
+		FIELD a releaseMode Lcom/boehmod/blockfront/Eo$a;
+		FIELD aB originalPosition Lnet/minecraft/world/phys/Vec3;
+		FIELD aC previousPosition Lnet/minecraft/world/phys/Vec3;
+		FIELD aD targetPosition Lnet/minecraft/world/phys/Vec3;
+		FIELD aE dropPosition Lnet/minecraft/world/phys/Vec3;
+		FIELD aS reachDistance D
+		FIELD ak selectedEffectId Ljava/util/UUID;
+		METHOD L updateRenderPosition (F)V
+		METHOD R getOriginalPosition ()Lnet/minecraft/world/phys/Vec3;
+		METHOD S getDropPosition ()Lnet/minecraft/world/phys/Vec3;
+		METHOD a getGrabMode ()Lcom/boehmod/blockfront/Eo$a;
+		METHOD a playUiSound (Lnet/minecraft/core/Holder;F)V
+		METHOD a clipPosition (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+		METHOD a snapToGrid (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+		METHOD au getDropAnimProgress (F)F
+		METHOD b getReleaseMode ()Lcom/boehmod/blockfront/Eo$a;
+		METHOD b findTargetedEffect (Lnet/minecraft/world/entity/player/Player;)Lcom/boehmod/blockfront/zo;
+		METHOD c getMapEnvironment ()Lcom/boehmod/blockfront/Dm;
+		METHOD c adjustReach (D)V
+		METHOD eJ releaseSelection ()V
+		METHOD f handleUse (Lnet/minecraft/world/entity/player/Player;)V
+		METHOD g tick (Lnet/minecraft/world/entity/player/Player;)V
+		METHOD lo cycleGrabMode ()V
+		METHOD lp saveSettings ()V
+		METHOD lq deleteSelectedEffect ()V
+		METHOD lr resetPosition ()V
+		METHOD y getSelectedEffectId ()Ljava/util/UUID;

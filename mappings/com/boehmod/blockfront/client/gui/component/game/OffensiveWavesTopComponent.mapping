@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1507 com/boehmod/blockfront/client/gui/component/game/OffensiveWavesTopComponent
+CLASS com/boehmod/blockfront/ej com/boehmod/blockfront/client/gui/component/game/OffensiveWavesTopComponent
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/CD;Lcom/boehmod/blockfront/CG;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V

@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/rr com/boehmod/blockfront/client/voice/VoiceSession
+	FIELD a crypto Lcom/boehmod/blockfront/JP;
+	FIELD a voiceIdByUuid Lit/unimi/dsi/fastutil/objects/Object2ShortOpenHashMap;
+	FIELD a uuidByVoiceId Lit/unimi/dsi/fastutil/shorts/Short2ObjectOpenHashMap;
+	FIELD a sessionId S
+	FIELD zM udpPort I
+	FIELD zN minVoiceExp I
+	FIELD zO minVoicePrestige I
+	METHOD a getCrypto ()Lcom/boehmod/blockfront/JP;
+	METHOD a getSessionId ()S
+	METHOD a getPlayerByVoiceId (I)Ljava/util/UUID;
+	METHOD b applyRoster (Lcom/boehmod/blockfront/II;)V
+	METHOD bu getYN ()I
+	METHOD bv getYO ()I
+	METHOD bw getYP ()I

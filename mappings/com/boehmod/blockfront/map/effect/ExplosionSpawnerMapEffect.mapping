@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/Am com/boehmod/blockfront/map/effect/ExplosionSpawnerMapEffect
+	FIELD Gt explodeInterval I
+	FIELD I MAP_CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD gJ RANDOM_EXPLOSION_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD h startPos Lnet/minecraft/world/phys/Vec2;
+	FIELD i endPos Lnet/minecraft/world/phys/Vec2;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a lambda_codecGetExplodeInterval (Lcom/boehmod/blockfront/Am;)Ljava/lang/Integer;
+	METHOD a lambda_codecGetEndPos (Lcom/boehmod/blockfront/Am;)Lnet/minecraft/world/phys/Vec2;
+	METHOD a lambda_setExplodeInterval (Ljava/lang/Integer;)V
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD a lambda_codecCreate (Lnet/minecraft/world/phys/Vec2;Lnet/minecraft/world/phys/Vec2;Ljava/lang/Integer;)Lcom/boehmod/blockfront/Am;
+	METHOD b lambda_getExplodeInterval ()Ljava/lang/Integer;
+	METHOD b lambda_codecGetStartPos (Lcom/boehmod/blockfront/Am;)Lnet/minecraft/world/phys/Vec2;
+	METHOD b lambda_setEndPos (Lnet/minecraft/world/phys/Vec2;)V
+	METHOD c lambda_setStartPos (Lnet/minecraft/world/phys/Vec2;)V
+	METHOD cZ getDE ()I
+	METHOD e getStartPos ()Lnet/minecraft/world/phys/Vec2;
+	METHOD f getEndPos ()Lnet/minecraft/world/phys/Vec2;
+	METHOD f lambda_makeCodec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD g lambda_getEndPos ()Lnet/minecraft/world/phys/Vec2;
+	METHOD h lambda_getStartPos ()Lnet/minecraft/world/phys/Vec2;
+	METHOD jL resetEnabledState ()V

@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/KU com/boehmod/blockfront/client/voice/OpusRecordingWriter
+	FIELD F SILENCE_FRAME [B
+	FIELD G VENDOR [B
+	FIELD ax FRAME_SAMPLES [I
+	FIELD ay CRC_TABLE [I
+	METHOD a writePage (Ljava/io/ByteArrayOutputStream;IIJZZLjava/util/List;)V
+	METHOD a writeRecording (Ljava/util/List;)[B
+	METHOD a writeLong ([BIJ)V
+	METHOD b getFrameSamples ([B)I
+	METHOD b writeInt ([BII)V
+	METHOD c buildCrcTable ()[I
+	METHOD c computeCrc ([B)I
+	METHOD n createOpusHead ()[B
+	METHOD o createOpusTags ()[B

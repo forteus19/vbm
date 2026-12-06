@@ -1,0 +1,27 @@
+CLASS com/boehmod/blockfront/eF com/boehmod/blockfront/client/gui/hud/HealthHud
+	FIELD C healthLabel Lcom/boehmod/blockfront/qb;
+	FIELD bp HEALTH_BAR_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bq HEALTH_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bx starving Z
+	FIELD d regenBar Lcom/boehmod/blockfront/pO;
+	FIELD e staminaBar Lcom/boehmod/blockfront/pO;
+	FIELD iJ WIDTH I
+	FIELD iK HEIGHT I
+	FIELD iL BAR_X I
+	FIELD iM BAR_Y I
+	FIELD iN BAR_WIDTH I
+	FIELD iO BAR_HEIGHT I
+	FIELD iP LABEL_X I
+	FIELD iQ field_11412 I
+	FIELD iR lastHealth I
+	FIELD ia MAX_HEALTH F
+	FIELD ib REGEN_BAR_THRESHOLD F
+	FIELD ic MAX_STAMINA F
+	FIELD id healthProgress F
+	FIELD ie staminaProgress F
+	FIELD j REGEN_BAR_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD k STAMINA_LOW_COLOR Lcom/boehmod/blockfront/qM;
+	METHOD H method_10708 ()D
+	METHOD I method_10709 ()D
+	METHOD J method_10710 ()D
+	METHOD a update (Lcom/boehmod/blockfront/bX;Lnet/minecraft/world/entity/player/Player;ZF)V

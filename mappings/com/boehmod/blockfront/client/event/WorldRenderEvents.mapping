@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/aU com/boehmod/blockfront/client/event/WorldRenderEvents
+	METHOD a onInputInteractionKeyMappingTriggered (Lnet/neoforged/neoforge/client/event/InputEvent$InteractionKeyMappingTriggered;)V
+	METHOD a onRenderLevelStage (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;)V

@@ -1,9 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1349 com/boehmod/blockfront/common/data/BFDefaultReloadListener
-	METHOD method_7118 getCodec ()Lcom/mojang/serialization/Codec;
-	METHOD method_7119 loadFromResources (Lnet/minecraft/server/packs/resources/ResourceManager;Ljava/lang/String;Lcom/mojang/serialization/Codec;Ljava/util/function/BiFunction;)Ljava/util/Map;
-	METHOD method_7121 loadFromClasspath (Ljava/lang/Class;Ljava/lang/String;Lcom/mojang/serialization/Codec;Ljava/util/function/BiFunction;)Ljava/util/Map;
+CLASS com/boehmod/blockfront/sU com/boehmod/blockfront/common/data/BFDefaultReloadListener
+	METHOD a getCodec ()Lcom/mojang/serialization/Codec;
+	METHOD a method_7120 (Lcom/mojang/serialization/Codec;Lcom/google/gson/Gson;Ljava/util/Map;Ljava/util/function/BiFunction;Ljava/nio/file/Path;)V
+	METHOD a loadFromClasspath (Ljava/lang/Class;Ljava/lang/String;Lcom/mojang/serialization/Codec;Ljava/util/function/BiFunction;)Ljava/util/Map;
 		ARG 0 resourceClass
 		ARG 1 path
 		ARG 2 codec
 		ARG 3 rlGetter
-	METHOD method_7128 getDirectory ()Ljava/lang/String;
+	METHOD a getKey (Ljava/lang/Object;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_7123 (Ljava/lang/String;Lnet/minecraft/resources/ResourceLocation;Ljava/lang/String;)Ljava/lang/RuntimeException;
+	METHOD a loadFromResources (Lnet/minecraft/server/packs/resources/ResourceManager;Ljava/lang/String;Lcom/mojang/serialization/Codec;Ljava/util/function/BiFunction;)Ljava/util/Map;
+	METHOD b prepare (Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)Ljava/util/Map;
+	METHOD c method_7126 (Ljava/nio/file/Path;Ljava/lang/String;)Ljava/lang/RuntimeException;
+	METHOD d method_7124 (Lnet/minecraft/resources/ResourceLocation;)Z
+	METHOD f method_7127 (Ljava/nio/file/Path;)Z
+	METHOD k getDirectory ()Ljava/lang/String;

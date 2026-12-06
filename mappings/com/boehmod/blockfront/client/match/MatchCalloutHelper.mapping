@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/qQ com/boehmod/blockfront/client/match/MatchCalloutHelper
+	METHOD a getModeSlotEntry (Lcom/boehmod/blockfront/yK;)Lcom/boehmod/blockfront/yT;
+	METHOD a sendCallout (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yK;)V
+	METHOD a canSendCallout (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yK;)Z
+	METHOD a sendCalloutInternal (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yK;Z)V
+	METHOD i canUseCallouts (Lnet/minecraft/client/Minecraft;)Z
+	METHOD j isPlayerUnavailable (Lnet/minecraft/client/Minecraft;)Z
+	METHOD k isGameActive (Lnet/minecraft/client/Minecraft;)Z

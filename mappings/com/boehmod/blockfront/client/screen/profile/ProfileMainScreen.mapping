@@ -1,1 +1,21 @@
-CLASS com/boehmod/blockfront/unnamed/BF_241 com/boehmod/blockfront/client/screen/profile/ProfileMainScreen
+CLASS com/boehmod/blockfront/im com/boehmod/blockfront/client/screen/profile/ProfileMainScreen
+	FIELD FG field_13772 F
+	FIELD FH field_13773 F
+	FIELD FI field_13774 F
+	FIELD a killsStat Lcom/boehmod/blockfront/it;
+	FIELD b kdStat Lcom/boehmod/blockfront/it;
+	FIELD bl showcaseEmptyLabel Lcom/boehmod/blockfront/qb;
+	FIELD c trophiesStat Lcom/boehmod/blockfront/it;
+	FIELD d playtimeStat Lcom/boehmod/blockfront/it;
+	FIELD e gamesStat Lcom/boehmod/blockfront/it;
+	FIELD f capturesStat Lcom/boehmod/blockfront/it;
+	FIELD l showcaseRow Lcom/boehmod/blockfront/pX;
+	FIELD ll BASE_SHOWCASE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD lm SHOWCASE_EMPTY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qZ field_6348 I
+	FIELD ra field_6351 I
+	FIELD rb STAT_TILE_COLUMNS I
+	FIELD rc field_13769 I
+	METHOD a createStatBox (Lcom/boehmod/blockfront/pS;Ljava/lang/String;)Lcom/boehmod/blockfront/it;
+	METHOD ap refreshStats ()V
+	METHOD d setFilter_2 (Lcom/boehmod/blockfront/pK;)V

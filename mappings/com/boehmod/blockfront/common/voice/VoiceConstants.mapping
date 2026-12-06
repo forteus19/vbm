@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/JQ com/boehmod/blockfront/common/voice/VoiceConstants
+	FIELD Si SAMPLE_RATE I
+	FIELD Sj FRAME_INTERVAL_MS I
+	FIELD Sk SAMPLES_PER_FRAME I
+	METHOD c smoothingFactorFor (D)F
+	METHOD c ticksForMillis (J)I

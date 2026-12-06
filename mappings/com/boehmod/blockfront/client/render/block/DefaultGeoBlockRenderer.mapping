@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_280 com/boehmod/blockfront/client/render/block/DefaultGeoBlockRenderer
+CLASS com/boehmod/blockfront/lY com/boehmod/blockfront/client/render/block/DefaultGeoBlockRenderer
+	FIELD wb field_1653 I
+	METHOD a shouldAnimate (Lnet/minecraft/world/level/block/entity/BlockEntity;)Z

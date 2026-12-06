@@ -1,2 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_356 com/boehmod/blockfront/client/render/model/InfectedEyesRenderLayer
-	FIELD field_1756 EYES Lnet/minecraft/client/model/geom/ModelLayerLocation;
+CLASS com/boehmod/blockfront/nl com/boehmod/blockfront/client/render/model/InfectedEyesRenderLayer
+	FIELD c eyesModel Lnet/minecraft/client/model/HumanoidModel;
+	FIELD e EYES Lnet/minecraft/client/model/geom/ModelLayerLocation;
+	METHOD a renderEyes (Lcom/boehmod/blockfront/wn;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lnet/minecraft/client/model/EntityModel;I)V
+	METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;ILcom/boehmod/blockfront/wn;FFFFFF)V

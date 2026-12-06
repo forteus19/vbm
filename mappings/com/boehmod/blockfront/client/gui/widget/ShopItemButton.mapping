@@ -1,1 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_157 com/boehmod/blockfront/client/gui/widget/ShopItemButton
+CLASS com/boehmod/blockfront/gJ com/boehmod/blockfront/client/gui/widget/ShopItemButton
+	FIELD aC priceLabel Lcom/boehmod/blockfront/qb;
+	FIELD aD eventLabel Lcom/boehmod/blockfront/qb;
+	FIELD gA EVENT_ACTIVE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD h button Lcom/boehmod/blockfront/hm;
+	FIELD pC price I
+	FIELD tg SIZE F
+	FIELD th EVENT_ICON_SIZE F
+	FIELD ti ITEM_ICON_SCALE F
+	FIELD tj BUTTON_SCALE F
+	FIELD tk NAME_LABEL_SCALE F
+	FIELD tl field_13141 F
+	FIELD tm PRICE_LABEL_SCALE F
+	FIELD tn field_13143 F
+	FIELD to EVENT_LABEL_SCALE F
+	FIELD tp field_13145 F
+	METHOD a setEventActiveSupplier (Ljava/util/function/BooleanSupplier;)Lcom/boehmod/blockfront/gJ;
+	METHOD a lambda$updateState (Ljava/util/function/BooleanSupplier;)V
+	METHOD s updateState (Z)V

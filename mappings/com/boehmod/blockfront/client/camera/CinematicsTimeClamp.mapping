@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/p com/boehmod/blockfront/client/camera/CinematicsTimeClamp
+	FIELD p MIN_FOV I
+	FIELD q MAX_FOV I
+	METHOD a getClampedFov (Lcom/boehmod/blockfront/k;D)D

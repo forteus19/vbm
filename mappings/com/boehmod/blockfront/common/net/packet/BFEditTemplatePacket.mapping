@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1449 com/boehmod/blockfront/common/net/packet/BFEditTemplatePacket
+CLASS com/boehmod/blockfront/GI com/boehmod/blockfront/common/net/packet/BFEditTemplatePacket
+	FIELD iK templateName Ljava/lang/String;
+	FIELD r effectData [B
+	FIELD v TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD y STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/GI;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD af getTemplateName ()Ljava/lang/String;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD g effectData ()[B

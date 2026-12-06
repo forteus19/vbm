@@ -1,27 +1,46 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1198 com/boehmod/blockfront/common/gun/bullet/PotentialBulletHitManager
-	FIELD field_6894 currentTick J
-	FIELD field_6895 ROTATION_SIZE I
-	FIELD field_7175 rotatingTickValues [J
-	FIELD field_7176 rotatingPotentialCollisions [Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
-	FIELD field_7177 SERVER_ENTITY_BOX_SIZE I
-	FIELD field_7224 tempServerEntities Lit/unimi/dsi/fastutil/objects/ObjectSet;
-	METHOD method_5837 getPotentialCollision (JI)Lcom/boehmod/blockfront/unnamed/BF_1193;
+CLASS com/boehmod/blockfront/Jx com/boehmod/blockfront/common/gun/bullet/PotentialBulletHitManager
+	FIELD Sa ROTATION_SIZE I
+	FIELD Sb SERVER_ENTITY_BOX_SIZE I
+	FIELD Sc GRID_ROTATION_SIZE_2 I
+	FIELD Sd CHUNK_EXPAND_RADIUS I
+	FIELD a expandedChunkSet Lit/unimi/dsi/fastutil/longs/LongSet;
+	FIELD a rotatingTickValues [J
+	FIELD a grids [Lcom/boehmod/blockfront/Jx$a;
+	FIELD bK currentTick J
+	FIELD d trackedChunksByLevel Lit/unimi/dsi/fastutil/objects/Reference2ObjectMap;
+	FIELD h chunkSetPool Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+	METHOD D getCurrentTick ()J
+	METHOD E shouldTrackEntity (Lnet/minecraft/world/entity/Entity;)Z
+		ARG 1 entity
+	METHOD a getGridForTick (J)Lcom/boehmod/blockfront/Jx$a;
+	METHOD a getEntriesForTick (J)Ljava/util/Collection;
+	METHOD a getPotentialCollision (JI)Lcom/boehmod/blockfront/Jt;
 		ARG 1 tick
 		ARG 3 entityId
-	METHOD method_5839 update (Lcom/boehmod/blockfront/unnamed/BF_445;Ljava/lang/Iterable;JLnet/minecraft/world/entity/LivingEntity;)V
+	METHOD a findNearestCollision (JII)Lcom/boehmod/blockfront/Jt;
+	METHOD a collectPotentialCollisions (JLnet/minecraft/world/phys/AABB;ILjava/util/List;)V
+	METHOD a fillGridFromServerLevels (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/Jx$a;Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD a update_2 (Lcom/boehmod/blockfront/sw;Ljava/lang/Iterable;J)V
+	METHOD a update (Lcom/boehmod/blockfront/sw;Ljava/lang/Iterable;JLnet/minecraft/world/entity/LivingEntity;)V
 		ARG 1 manager
 		ARG 2 entities
 		ARG 3 currentTick
 		ARG 5 centralPlayer
-	METHOD method_5842 getCurrentTick ()J
-	METHOD method_6087 populateTickServer (Lcom/boehmod/blockfront/unnamed/BF_445;Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;Lnet/minecraft/world/entity/LivingEntity;)V
-		ARG 1 manager
-		ARG 2 tickMap
-		ARG 3 centralPlayer
-	METHOD method_6088 populateTickClient (Lcom/boehmod/blockfront/unnamed/BF_445;Ljava/lang/Iterable;Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;Lnet/minecraft/world/entity/LivingEntity;)V
-		ARG 1 manager
-		ARG 2 entities
-		ARG 3 tickMap
-		ARG 4 centralPlayer
-	METHOD method_6089 shouldTrackEntity (Lnet/minecraft/world/entity/Entity;)Z
-		ARG 1 entity
+	METHOD a fillGridFromEntities (Lcom/boehmod/blockfront/sw;Ljava/lang/Iterable;Lcom/boehmod/blockfront/Jx$a;Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD a expandChunkSet (Lit/unimi/dsi/fastutil/longs/LongSet;)V
+	METHOD a getLevelChunks (Lnet/minecraft/server/level/ServerLevel;)Lit/unimi/dsi/fastutil/longs/LongSet;
+	METHOD b gridIndexForTick (J)I
+	METHOD c toChunkCoord (D)I
+	METHOD hn getCurrentEntryCount ()I
+	METHOD i isTickUntracked (J)Z
+	METHOD q clear ()V
+	METHOD u getTick ()J
+	CLASS a EntityGrid
+		FIELD h entriesByCell Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+		FIELD i cellListPool Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+		FIELD q entriesByEntityId Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
+		METHOD a getCellList (J)Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+		METHOD a add (Lcom/boehmod/blockfront/Jt;)V
+		METHOD a matches (Lcom/boehmod/blockfront/Jt;Lnet/minecraft/world/phys/AABB;I)Z
+		METHOD a collectEntries (Lnet/minecraft/world/phys/AABB;ILjava/util/List;)V
+		METHOD q clear ()V

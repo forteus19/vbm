@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/IB com/boehmod/blockfront/game/impl/camp/net/MissionSequencePacket
+	FIELD W action B
+	FIELD bo TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bs STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD jw argument Ljava/lang/String;
+	METHOD a handle (Lcom/boehmod/blockfront/IB;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b getU ()B
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cp getIr ()Ljava/lang/String;

@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/Ds com/boehmod/blockfront/game/GameRuleSet
+	FIELD be interactionRules Ljava/util/Map;
+	FIELD bf damageRules Ljava/util/Map;
+	FIELD bg dropRules Ljava/util/Map;
+	FIELD g EMPTY Lcom/boehmod/blockfront/Ds;
+	METHOD u getAQ ()Ljava/util/Map;
+	METHOD v getAR ()Ljava/util/Map;
+	METHOD w getAS ()Ljava/util/Map;

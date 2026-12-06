@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/bL com/boehmod/blockfront/client/event/tick/ClientManagerTickListener
+	FIELD dg TRACER_TICK_DIVISOR I
+	FIELD dh tracerTickCounter I
+	FIELD v bulletTracers Ljava/util/List;
+	METHOD a lambda$tickTracer (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/bD;Lcom/boehmod/blockfront/lK;)Z

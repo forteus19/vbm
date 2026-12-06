@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/Gi com/boehmod/blockfront/util/MemoryWatchdog
+	FIELD e gcPressureCount Ljava/util/concurrent/atomic/AtomicInteger;
+	FIELD ge MEMORY_THRESHOLD_RATIO D
+	FIELD mC installed Z
+	METHOD a lambda_onMemoryThreshold (Ljavax/management/Notification;Ljava/lang/Object;)V
+	METHOD gG install ()V
+	METHOD gf getGcPressureCount ()I

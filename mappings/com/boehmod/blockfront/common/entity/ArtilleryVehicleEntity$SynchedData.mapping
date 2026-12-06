@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/wW$a com/boehmod/blockfront/common/entity/ArtilleryVehicleEntity$SynchedData
+	FIELD L yaw Lnet/minecraft/network/syncher/EntityDataAccessor;
+	FIELD M pitch Lnet/minecraft/network/syncher/EntityDataAccessor;
+	FIELD N ammo Lnet/minecraft/network/syncher/EntityDataAccessor;
+	FIELD O rotating Lnet/minecraft/network/syncher/EntityDataAccessor;
+	METHOD a getYaw (Lnet/minecraft/network/syncher/SynchedEntityData;)F
+	METHOD a getAmmo (Lnet/minecraft/network/syncher/SynchedEntityData;)I
+	METHOD a isRotating (Lnet/minecraft/network/syncher/SynchedEntityData;)Z
+	METHOD a setYaw (Lnet/minecraft/network/syncher/SynchedEntityData;F)V
+	METHOD a setAmmo (Lnet/minecraft/network/syncher/SynchedEntityData;I)V
+	METHOD a setRotating (Lnet/minecraft/network/syncher/SynchedEntityData;Z)V
+	METHOD b getPitch (Lnet/minecraft/network/syncher/SynchedEntityData;)F
+	METHOD b setPitch (Lnet/minecraft/network/syncher/SynchedEntityData;F)V

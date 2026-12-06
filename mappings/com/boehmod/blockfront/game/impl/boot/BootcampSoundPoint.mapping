@@ -1,3 +1,20 @@
-CLASS com/boehmod/blockfront/unnamed/BF_762 com/boehmod/blockfront/game/impl/boot/BootcampSoundPoint
-	FIELD field_7402 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_3183 update (Lcom/boehmod/blockfront/unnamed/BF_677;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+CLASS com/boehmod/blockfront/yU com/boehmod/blockfront/game/impl/boot/BootcampSoundPoint
+	FIELD FC field_3277 I
+	FIELD aW message Ljava/lang/String;
+	FIELD c stat Lcom/boehmod/blockfront/DP;
+	FIELD eq soundId Ljava/lang/String;
+	FIELD jC hasMessage Z
+	FIELD t CODEC Lcom/mojang/serialization/Codec;
+	METHOD a copy ()Lcom/boehmod/blockfront/yU;
+	METHOD a method_6448 (Lcom/boehmod/blockfront/yU;)Ljava/lang/Boolean;
+	METHOD a method_6449 (Lcom/boehmod/blockfront/yU;)Ljava/lang/Double;
+	METHOD a method_6450 (Lcom/boehmod/blockfront/yU;)Ljava/lang/Float;
+	METHOD a method_6451 (Lcom/boehmod/blockfront/yU;)Ljava/lang/String;
+	METHOD a update (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+	METHOD a method_6452 (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)Lcom/boehmod/blockfront/yU;
+	METHOD b method_6453 (Lcom/boehmod/blockfront/yU;)Ljava/lang/Double;
+	METHOD b method_6454 (Lcom/boehmod/blockfront/yU;)Ljava/lang/Float;
+	METHOD b method_6455 (Lcom/boehmod/blockfront/yU;)Ljava/lang/String;
+	METHOD c method_6456 (Lcom/boehmod/blockfront/yU;)Ljava/lang/Double;
+	METHOD d copy ()Lcom/boehmod/blockfront/yH;
+	METHOD i method_6429 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

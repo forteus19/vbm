@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/jW com/boehmod/blockfront/client/render/block/ConfigurableTankModel
+	METHOD a getModelResource (Lcom/boehmod/blockfront/uR;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getAnimationResource (Lcom/boehmod/blockfront/uR;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD c getTextureId (Lcom/boehmod/blockfront/uR;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD d getTextureResource (Lcom/boehmod/blockfront/uR;)Lnet/minecraft/resources/ResourceLocation;

@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/wY com/boehmod/blockfront/common/entity/VehicleSurfaceHit
+	FIELD a hit Lcom/boehmod/blockfront/xn;
+	FIELD c vehicle Lcom/boehmod/blockfront/wU;
+	METHOD a hit ()Lcom/boehmod/blockfront/xn;
+	METHOD b vehicle ()Lcom/boehmod/blockfront/wU;

@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/sO com/boehmod/blockfront/common/data/DefuseStoreLoader
+	FIELD cV field_14951 Ljava/lang/String;
+	METHOD F bootstrap ()V
+	METHOD a getCodec ()Lcom/mojang/serialization/Codec;
+	METHOD a method_12250 (Lcom/boehmod/blockfront/BW;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createKey (Lcom/boehmod/blockfront/BW;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_7122 (Ljava/lang/Object;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a apply (Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
+	METHOD k getDirectory ()Ljava/lang/String;

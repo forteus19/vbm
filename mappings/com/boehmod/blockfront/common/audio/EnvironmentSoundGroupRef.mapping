@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/os com/boehmod/blockfront/common/audio/EnvironmentSoundGroupRef
+	FIELD bX GROUP_REF Ljava/lang/String;
+	FIELD c GROUP Lcom/mojang/serialization/MapCodec;
+	FIELD fr groupId Lnet/minecraft/resources/ResourceLocation;
+	METHOD O getTypeId ()Ljava/lang/String;
+	METHOD a method_7083 (Lcom/boehmod/blockfront/os;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a play (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;F)V
+	METHOD c method_7084 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

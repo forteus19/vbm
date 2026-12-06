@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/gP com/boehmod/blockfront/client/screen/intro/IntroSlide
+	FIELD RUN SLIDES Ljava/util/List;

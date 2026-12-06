@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_544 com/boehmod/blockfront/common/block/PowerLineWallBlock
+CLASS com/boehmod/blockfront/tN com/boehmod/blockfront/common/block/PowerLineWallBlock
+	FIELD e SHAPE_ROTATOR Lcom/boehmod/blockfront/uY;
+	FIELD l FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD n WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	METHOD a onShotClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;ILnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)V
+	METHOD dS showParticle ()Z

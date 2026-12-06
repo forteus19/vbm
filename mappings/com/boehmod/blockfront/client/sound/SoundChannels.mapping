@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/pi com/boehmod/blockfront/client/sound/SoundChannels
+	FIELD O CHANNEL_CACHE Ljava/util/Map;
+	FIELD bG CHANNELS Ljava/util/List;
+	FIELD c GUN_OWN Lcom/boehmod/blockfront/pj;
+	FIELD d GUN_LAYER Lcom/boehmod/blockfront/pj;
+	FIELD e EXPLOSION_LAYER Lcom/boehmod/blockfront/pj;
+	FIELD f INTERFACE Lcom/boehmod/blockfront/pj;
+	FIELD g MUSIC Lcom/boehmod/blockfront/pj;
+	FIELD h DEFAULT Lcom/boehmod/blockfront/pj;
+	METHOD a createChannel (Ljava/lang/String;Ljava/util/function/Predicate;FF)Lcom/boehmod/blockfront/pj;
+	METHOD a getChannel (Lnet/minecraft/client/resources/sounds/SoundInstance;)Lcom/boehmod/blockfront/pj;
+	METHOD a getGunfireChannel (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/pj;
+	METHOD b getBlastChannel (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/pj;
+	METHOD c lookupChannel (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/pj;

@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/client/corpse/physics/c com/boehmod/blockfront/client/corpse/physics/PartConstraint
+	FIELD a other Lcom/boehmod/blockfront/Z;
+	FIELD a rotationA Lorg/joml/Quaterniondc;
+	FIELD b rotationB Lorg/joml/Quaterniondc;
+	FIELD e pivotA Lorg/joml/Vector3dc;
+	FIELD f pivotB Lorg/joml/Vector3dc;
+	FIELD g rotationLimits Lorg/joml/Vector3dc;
+	METHOD a getOther ()Lcom/boehmod/blockfront/Z;
+	METHOD b getRotationA ()Lorg/joml/Quaterniondc;
+	METHOD c rotationB ()Lorg/joml/Quaterniondc;
+	METHOD e getPivotA ()Lorg/joml/Vector3dc;
+	METHOD f getPivotB ()Lorg/joml/Vector3dc;
+	METHOD g getRotationLimits ()Lorg/joml/Vector3dc;

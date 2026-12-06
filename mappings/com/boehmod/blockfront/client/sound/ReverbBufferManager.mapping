@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/pm com/boehmod/blockfront/client/sound/ReverbBufferManager
+	FIELD P bufferCache Ljava/util/Map;
+	FIELD W audioContext J
+	FIELD a INSTANCE Lcom/boehmod/blockfront/pm;
+	FIELD b contextGeneration Ljava/util/concurrent/atomic/AtomicInteger;
+	FIELD bH PREWARM_SOUNDS Ljava/util/List;
+	FIELD h failedSounds Ljava/util/Set;
+	FIELD i pendingSounds Ljava/util/Set;
+	FIELD j warmedFamilies Ljava/util/Set;
+	METHOD a getInstance ()Lcom/boehmod/blockfront/pm;
+	METHOD a applyReverb (Lcom/mojang/blaze3d/audio/Channel;Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD a createReverbBuffer (Lnet/minecraft/resources/ResourceLocation;)Lcom/mojang/blaze3d/audio/SoundBuffer;
+	METHOD a familyKey (Lnet/minecraft/resources/ResourceLocation;)Ljava/lang/String;
+	METHOD a method_9036 (Lnet/minecraft/resources/ResourceLocation;Ljava/lang/String;ILnet/minecraft/resources/ResourceLocation;)Z
+	METHOD c warmFamily (Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD c queueBuild (Lnet/minecraft/resources/ResourceLocation;)Z
+	METHOD d buildBuffer (Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD e method_9041 (Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD f method_9042 (Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD gE clear ()V
+	METHOD gF prewarm ()V

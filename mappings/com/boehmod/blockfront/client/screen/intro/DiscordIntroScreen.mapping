@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_161 com/boehmod/blockfront/client/screen/intro/DiscordIntroScreen
+CLASS com/boehmod/blockfront/gM com/boehmod/blockfront/client/screen/intro/DiscordIntroScreen
+	FIELD cA BACKGROUND_DISCORD_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD gL DISCORD_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gM DISCORD_MESSAGE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gN BUTTON_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gO BUTTON_TIP_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD gP JOIN_NOW_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gQ MESSAGE_SKIP_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD N getLinks ()Ljava/util/List;
+	METHOD c getOpenSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD cE openNextScreen_2 ()V
+	METHOD cF openNextScreen2 ()V
+	METHOD n getBackgroundTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD n buildUi_2 (Lcom/boehmod/blockfront/pL;)V

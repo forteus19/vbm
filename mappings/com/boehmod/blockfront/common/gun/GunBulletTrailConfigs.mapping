@@ -1,4 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1648 com/boehmod/blockfront/common/gun/GunBulletTrailConfigs
-	FIELD field_10350 NONE Lcom/boehmod/blockfront/unnamed/BF_1646;
-	FIELD field_10351 RIFLE Lcom/boehmod/blockfront/unnamed/BF_1646;
-	FIELD field_10352 ANTI_TANK Lcom/boehmod/blockfront/unnamed/BF_1646;
+CLASS com/boehmod/blockfront/lD com/boehmod/blockfront/common/gun/GunBulletTrailConfigs
+	FIELD a WALK_BOB Lcom/boehmod/blockfront/JJ;
+	FIELD b IDLE_SWAY Lcom/boehmod/blockfront/JJ;
+	FIELD c MOVEMENT_BOB Lcom/boehmod/blockfront/JJ;
+	FIELD d FIRE_FLICKER Lcom/boehmod/blockfront/JJ;

@@ -1,7 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_767 com/boehmod/blockfront/game/PlayerDominatingManager
-	FIELD field_3288 entries Lit/unimi/dsi/fastutil/objects/Object2IntMap;
-	METHOD method_3198 playerIsDominated (Ljava/util/UUID;Ljava/util/UUID;)Z
+CLASS com/boehmod/blockfront/zc com/boehmod/blockfront/game/PlayerDominatingManager
+	FIELD FG dominatingThreshold I
+	FIELD l entries Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	METHOD a recordKill (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;Ljava/util/UUID;Lcom/boehmod/blockfront/yk;)V
+	METHOD ag clear ()V
+	METHOD b notifyRevenge (Lcom/boehmod/blockfront/common/player/c;Ljava/util/UUID;Ljava/util/UUID;Lcom/boehmod/blockfront/yk;)V
+	METHOD d playerIsDominated (Ljava/util/UUID;Ljava/util/UUID;)Z
 		ARG 1 dominated
 		ARG 2 dominator
-	METHOD method_3199 clear ()V
-	CLASS BF_768 Entry
+	CLASS a PlayerPair
+		FIELD S dominatedUuid Ljava/util/UUID;
+		FIELD T dominatorUuid Ljava/util/UUID;

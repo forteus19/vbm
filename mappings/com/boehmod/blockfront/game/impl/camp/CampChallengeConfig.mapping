@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/Fr com/boehmod/blockfront/game/impl/camp/CampChallengeConfig
+	FIELD B shotWeapon Lnet/minecraft/world/item/ItemStack;
+	METHOD a handlePelletHits (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/item/ItemStack;ILjava/util/List;)V
+	METHOD a handleLivingCollision (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/EU;Lnet/minecraft/world/item/ItemStack;)V
+	METHOD a applyLivingCollisions (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;Ljava/util/List;)V
+	METHOD a createEntityCollisionProvider (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;)Lcom/boehmod/blockfront/Ju;
+	METHOD a handleBlockCollisions (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/List;)V
+	METHOD a handleLivingCollisions (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/List;Lnet/minecraft/util/RandomSource;Ljava/util/Random;)V
+	METHOD a addDebugBox (Lcom/boehmod/blockfront/vy;)V
+	METHOD a addDebugLine (Lcom/boehmod/blockfront/vz;)V
+	METHOD a applyBlockCollisions (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/List;)V
+	METHOD a sendShotTracers (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/EX;Lcom/boehmod/blockfront/FO;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec2;FFJLnet/minecraft/util/RandomSource;)V
+	METHOD a getWeaponStack (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/world/item/ItemStack;
+	METHOD a spawnTracer (Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/EX;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a beginShot (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/EX;Lcom/boehmod/blockfront/FO;JI)V
+	METHOD a computeShotDirection (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/FO;IJ)Lnet/minecraft/world/phys/Vec3;
+	METHOD ag reset ()V
+	METHOD o isFinished_2 ()Z

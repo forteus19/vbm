@@ -1,7 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1165 com/boehmod/blockfront/client/gui/component/game/StatProgressTopComponent
-	FIELD field_6623 stat Lcom/boehmod/blockfront/unnamed/BF_941;
-	FIELD field_6624 max I
-	METHOD <init> (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/unnamed/BF_941;I)V
+CLASS com/boehmod/blockfront/el com/boehmod/blockfront/client/gui/component/game/StatProgressTopComponent
+	FIELD a stat Lcom/boehmod/blockfront/DP;
+	FIELD gS max I
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD <init> (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/DP;I)V
 		ARG 1 iconTexture
 		ARG 2 stat
 		ARG 3 max

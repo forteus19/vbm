@@ -1,8 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_437 com/boehmod/blockfront/client/world/SkyTracker
-	FIELD field_2016 percentage F
-	FIELD field_2017 timer I
-	METHOD method_1526 update (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;)V
+CLASS com/boehmod/blockfront/ot com/boehmod/blockfront/client/world/SkyTracker
+	FIELD PA prevPercentage F
+	FIELD PB clearance F
+	FIELD Px field_6828 F
+	FIELD Py percentage F
+	FIELD Pz smoothedPercentage F
+	FIELD fe belowHeightmap Z
+	FIELD xk field_7953 I
+	FIELD xl timer I
+	FIELD xm lastHeightmapX I
+	FIELD xn lastHeightmapZ I
+	FIELD xo lastHeightmapY I
+	FIELD xp lastSampleX I
+	FIELD xq lastSampleY I
+	FIELD xr lastSampleZ I
+	METHOD Z getSmoothedPercentage (F)F
+	METHOD aG getPercentage ()F
+	METHOD aH getClearance ()F
+	METHOD b isBelowHeightmap (Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;)Z
+	METHOD c update (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;)V
 		ARG 1 minecraft
 		ARG 2 level
 		ARG 3 player
-	METHOD method_1527 getPercentage ()F

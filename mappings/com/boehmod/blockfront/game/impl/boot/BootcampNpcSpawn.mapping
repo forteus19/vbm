@@ -1,7 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_757 com/boehmod/blockfront/game/impl/boot/BootcampNpcSpawn
-	FIELD field_3247 loadout Lcom/boehmod/blockfront/unnamed/BF_759;
-	FIELD field_7400 CODEC Lcom/mojang/serialization/Codec;
-	METHOD <init> (DDDFFFLjava/lang/String;Lcom/boehmod/blockfront/unnamed/BF_759;)V
-		ARG 11 loadout
-	METHOD <init> (Lnet/minecraft/world/entity/player/Player;Ljava/lang/String;Lcom/boehmod/blockfront/unnamed/BF_759;)V
+CLASS com/boehmod/blockfront/yR com/boehmod/blockfront/game/impl/boot/BootcampNpcSpawn
+	FIELD ZS yawHead F
+	FIELD b loadout Lcom/boehmod/blockfront/yS;
+	FIELD cJ waypoints Ljava/util/List;
+	FIELD r CODEC Lcom/mojang/serialization/Codec;
+	METHOD a method_6432 (Lcom/boehmod/blockfront/yR$a;)Lnet/minecraft/world/phys/Vec3;
+	METHOD a method_6433 (Lcom/boehmod/blockfront/yR;)Lcom/boehmod/blockfront/yS;
+	METHOD a method_6434 (Lcom/boehmod/blockfront/yR;)Ljava/lang/Double;
+	METHOD a method_6435 (Lcom/boehmod/blockfront/yR;)Ljava/lang/Float;
+	METHOD a method_6436 (Lcom/boehmod/blockfront/yR;)Ljava/lang/String;
+	METHOD a method_6437 (Lcom/boehmod/blockfront/yR;)Ljava/util/List;
+	METHOD a method_6438 (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/String;Lcom/boehmod/blockfront/yS;Ljava/util/List;)Lcom/boehmod/blockfront/yR;
+	METHOD b method_6439 (Lcom/boehmod/blockfront/yR;)Ljava/lang/Double;
+	METHOD b method_6440 (Lcom/boehmod/blockfront/yR;)Ljava/lang/Float;
+	METHOD c method_6441 (Lcom/boehmod/blockfront/yR;)Ljava/lang/Double;
+	METHOD c method_6442 (Lcom/boehmod/blockfront/yR;)Ljava/lang/Float;
+	METHOD h method_6429 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD <init> (DDDFFFLjava/lang/String;Lcom/boehmod/blockfront/yS;)V
 		ARG 3 loadout
+		ARG 11 loadout
+	CLASS a SpawnPoint
+		FIELD q position Lnet/minecraft/world/phys/Vec3;

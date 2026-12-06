@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/km com/boehmod/blockfront/client/particle/BulletImpactLargeSmokeParticle
+	METHOD W getFadeRate ()F

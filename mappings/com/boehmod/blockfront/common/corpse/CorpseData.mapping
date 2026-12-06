@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/uS com/boehmod/blockfront/common/corpse/CorpseData
+	FIELD a DEFAULT_RACE Lcom/boehmod/blockfront/vZ;
+	FIELD b race Lcom/boehmod/blockfront/vZ;
+	FIELD bV blood Z
+	FIELD dF poseAnimation Ljava/lang/String;
+	FIELD fG DEFAULT_MODEL Lnet/minecraft/resources/ResourceLocation;
+	FIELD fH DEFAULT_ANIMATION Lnet/minecraft/resources/ResourceLocation;
+	FIELD fI DEFAULT_TEAM_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD fJ teamTexture Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getRace ()Lcom/boehmod/blockfront/vZ;
+	METHOD a parseRace (Ljava/lang/String;)Lcom/boehmod/blockfront/vZ;
+	METHOD a setCorpseData (Ljava/lang/String;Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/vZ;Z)V
+	METHOD a writeCorpseData (Lnet/minecraft/nbt/CompoundTag;)V
+	METHOD a animationPredicate (Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;
+	METHOD aj getPoseAnimation ()Ljava/lang/String;
+	METHOD b readCorpseData (Lnet/minecraft/nbt/CompoundTag;)V
+	METHOD bA getVariant ()I
+	METHOD cr getRotationDegrees ()F
+	METHOD dX hasBlood ()Z
+	METHOD z getTeamTexture ()Lnet/minecraft/resources/ResourceLocation;
+	CLASS a SectionRefresher
+		METHOD a markSectionDirty (Lnet/minecraft/core/BlockPos;)V

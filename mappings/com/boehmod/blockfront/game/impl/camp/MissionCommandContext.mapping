@@ -1,0 +1,31 @@
+CLASS com/boehmod/blockfront/vp com/boehmod/blockfront/game/impl/camp/MissionCommandContext
+	METHOD a getCommandSource ()Lnet/minecraft/commands/CommandSource;
+	METHOD a getRegionSelection (Lnet/minecraft/server/level/ServerPlayer;)Lcom/boehmod/blockfront/common/player/f;
+	METHOD b getScriptFiles ()Lcom/boehmod/blockfront/FX;
+	METHOD b sendMessage (Ljava/lang/String;[Ljava/lang/Object;)V
+	METHOD c sendWarning (Ljava/lang/String;[Ljava/lang/Object;)V
+	METHOD o sendComponent (Lnet/minecraft/network/chat/Component;)V
+	CLASS a Session
+		FIELD a hooks Lcom/boehmod/blockfront/FS;
+		FIELD a commandSource Lnet/minecraft/commands/CommandSource;
+		FIELD b scriptFiles Lcom/boehmod/blockfront/FX;
+		FIELD c player Lnet/minecraft/server/level/ServerPlayer;
+		METHOD a hooks ()Lcom/boehmod/blockfront/FS;
+		METHOD a getRegionSelection ()Lcom/boehmod/blockfront/common/player/f;
+		METHOD a getCommandSource ()Lnet/minecraft/commands/CommandSource;
+		METHOD a player ()Lnet/minecraft/server/level/ServerPlayer;
+		METHOD a create (Lcom/mojang/brigadier/context/CommandContext;Z)Lcom/boehmod/blockfront/vp$a;
+		METHOD a modifySceneData (Ljava/util/function/UnaryOperator;)V
+		METHOD c scriptFiles ()Lcom/boehmod/blockfront/FX;
+	CLASS b Campaign
+		FIELD a game Lcom/boehmod/blockfront/Bw;
+		FIELD b commandSource Lnet/minecraft/commands/CommandSource;
+		FIELD d player Lnet/minecraft/server/level/ServerPlayer;
+		METHOD a getGame ()Lcom/boehmod/blockfront/Bw;
+		METHOD a getCommandSource ()Lnet/minecraft/commands/CommandSource;
+		METHOD a getPlayer ()Lnet/minecraft/server/level/ServerPlayer;
+		METHOD a resolve (Lcom/mojang/brigadier/context/CommandContext;)Lcom/boehmod/blockfront/vp$b;
+	CLASS c Source
+		FIELD c commandSource Lnet/minecraft/commands/CommandSource;
+		METHOD a getCommandSource ()Lnet/minecraft/commands/CommandSource;
+		METHOD b getPlayer ()Lnet/minecraft/server/level/ServerPlayer;

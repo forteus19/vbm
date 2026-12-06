@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/vO com/boehmod/blockfront/common/entity/ai/HumanFollowGoal
+	FIELD AW repathCooldownTicks I
+	FIELD a human Lcom/boehmod/blockfront/vP;
+	FIELD cQ START_DISTANCE_MULTIPLIER D
+	FIELD cR SPRINT_DISTANCE_MULTIPLIER D
+	FIELD cS SPRINT_SPEED_MULTIPLIER D

@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/jl com/boehmod/blockfront/client/gui/component/CallingCardEffectLayer
+	FIELD be loadedCardId Ljava/lang/String;
+	FIELD bf sharedCardId Ljava/lang/String;
+	FIELD c LAYERS_BY_CARD_ID Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;
+	FIELD tt displayValue I
+	METHOD a setDisplayValue (I)Lcom/boehmod/blockfront/jl;
+	METHOD a setSharedCardId (Ljava/lang/String;)Lcom/boehmod/blockfront/jl;
+	METHOD am displayValueSupplier ()I
+	METHOD b loadCard (Ljava/lang/String;)Lcom/boehmod/blockfront/jl;

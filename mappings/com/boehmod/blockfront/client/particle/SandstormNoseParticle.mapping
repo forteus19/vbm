@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/kQ com/boehmod/blockfront/client/particle/SandstormNoseParticle
+	CLASS a Provider_2
+		FIELD q sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

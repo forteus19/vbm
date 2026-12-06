@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/qW com/boehmod/blockfront/client/inventory/HotbarSlotTracker
+	FIELD zl field_14947 I
+	FIELD zm field_14948 I
+	FIELD zn field_14949 I
+	FIELD zo lastSelectedSlot I
+	FIELD zp previousSelectedSlot I
+	METHOD a resolveSwitchSlot (Lnet/minecraft/client/player/LocalPlayer;I)I
+	METHOD am ensureValidSelectedSlot (Lnet/minecraft/client/Minecraft;)V
+	METHOD f isWeaponBusy (Lnet/minecraft/client/player/LocalPlayer;)Z
+	METHOD g isSwitchBlocked (Lnet/minecraft/client/player/LocalPlayer;)Z
+	METHOD y trackSelectedSlot (Lnet/minecraft/client/Minecraft;)V

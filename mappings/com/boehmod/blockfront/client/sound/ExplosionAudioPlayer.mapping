@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/ox com/boehmod/blockfront/client/sound/ExplosionAudioPlayer
+	FIELD xt BASE_DELAY_TICKS I
+	FIELD xu EXTRA_DELAY_TICKS I
+	METHOD a play (Lcom/boehmod/blockfront/ou;)V
+	METHOD a playLayer (Lcom/boehmod/blockfront/ou;Lcom/boehmod/blockfront/ov;)V
+	METHOD a applyReferenceDistance (Lnet/minecraft/client/resources/sounds/SoundInstance;Lcom/mojang/blaze3d/audio/Channel;)V

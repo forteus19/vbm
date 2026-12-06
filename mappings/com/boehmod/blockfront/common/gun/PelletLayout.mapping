@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/Fe com/boehmod/blockfront/common/gun/PelletLayout
+	FIELD Nu segmentIndex I
+	FIELD Nv segmentIndex_2 I
+	FIELD es pellets Ljava/util/List;
+	METHOD a read (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/Fe;
+	METHOD c write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cd pellets ()Ljava/util/List;
+	METHOD fO getSegmentIndex ()I
+	METHOD fP getNv ()I

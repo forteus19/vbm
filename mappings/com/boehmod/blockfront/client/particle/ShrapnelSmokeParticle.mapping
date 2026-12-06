@@ -1,2 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_333 com/boehmod/blockfront/client/particle/ShrapnelSmokeParticle
-	CLASS BF_334 Provider
+CLASS com/boehmod/blockfront/kV com/boehmod/blockfront/client/particle/ShrapnelSmokeParticle
+	FIELD c lightPos Lnet/minecraft/core/BlockPos$MutableBlockPos;
+	FIELD ux LIFETIME I
+	FIELD uy LIGHT_SEARCH_DEPTH I
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD aq getLightColor ()I

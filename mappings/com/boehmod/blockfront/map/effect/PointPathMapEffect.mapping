@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/Ar com/boehmod/blockfront/map/effect/PointPathMapEffect
+	FIELD N CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD ac positions Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD gP SURRENDER_PAPER_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a access$getPosition (I)Lnet/minecraft/world/phys/Vec3;
+	METHOD a access$setPosition (ILnet/minecraft/world/phys/Vec3;)V
+	METHOD a lambda$getPositions (Lcom/boehmod/blockfront/Ar;)Ljava/util/List;
+	METHOD a codecCreate (Ljava/util/List;)Lcom/boehmod/blockfront/Ar;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD ag access$removePosition (I)V
+	METHOD jL resetEnabledState ()V
+	METHOD jS access$addPosition ()V
+	METHOD o getPositions ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD r codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

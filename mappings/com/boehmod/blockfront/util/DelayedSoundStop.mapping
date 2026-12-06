@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/ol com/boehmod/blockfront/util/DelayedSoundStop
+	FIELD T stopAtMillis J
+	FIELD f sound Lnet/minecraft/client/resources/sounds/SoundInstance;
+	FIELD oC ticks I
+	METHOD a tick (Lnet/minecraft/client/sounds/SoundManager;)Z

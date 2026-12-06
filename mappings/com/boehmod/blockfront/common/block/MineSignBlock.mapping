@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_539 com/boehmod/blockfront/common/block/MineSignBlock
+CLASS com/boehmod/blockfront/tw com/boehmod/blockfront/common/block/MineSignBlock
+	FIELD f SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;

@@ -1,2 +1,27 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1262 com/boehmod/blockfront/common/match/ClassTypeCodec
-	FIELD field_7431 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Bg com/boehmod/blockfront/common/match/ClassTypeCodec
+	FIELD GU index I
+	FIELD Q CODEC Lcom/mojang/serialization/Codec;
+	FIELD a limit Lcom/boehmod/blockfront/Dh;
+	FIELD eG key Ljava/lang/String;
+	FIELD eH displayTitle Ljava/lang/String;
+	FIELD eI description Ljava/lang/String;
+	FIELD eJ minRankRequired Ljava/lang/String;
+	FIELD hf icon Lnet/minecraft/resources/ResourceLocation;
+	FIELD ki botFriendly Z
+	FIELD kj isDefault Z
+	FIELD kk seeMedicCallouts Z
+	FIELD kl canWarCry Z
+	FIELD km highlightInScoreboard Z
+	METHOD C getKey ()Ljava/lang/String;
+	METHOD a getLimit ()Lcom/boehmod/blockfront/Dh;
+	METHOD a method_6487 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD aG getDisplayTitle ()Ljava/lang/String;
+	METHOD aH getDescription ()Ljava/lang/String;
+	METHOD aI getMinRankRequired ()Ljava/lang/String;
+	METHOD cd isIsDefault ()Z
+	METHOD ds getIndex ()I
+	METHOD g icon ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD gs isBotFriendly ()Z
+	METHOD gt isSeeMedicCallouts ()Z
+	METHOD gu isCanWarCry ()Z
+	METHOD gv isHighlightInScoreboard ()Z

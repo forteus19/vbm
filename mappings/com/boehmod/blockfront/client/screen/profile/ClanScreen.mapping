@@ -1,1 +1,24 @@
-CLASS com/boehmod/blockfront/unnamed/BF_240 com/boehmod/blockfront/client/screen/profile/ClanScreen
+CLASS com/boehmod/blockfront/il com/boehmod/blockfront/client/screen/profile/ClanScreen
+	FIELD FA FRAME_INSET F
+	FIELD FB COLUMN_Y F
+	FIELD FC LINE_HEIGHT F
+	FIELD FD BUTTON_WIDTH F
+	FIELD FE BUTTON_HEIGHT F
+	FIELD FF BUTTON_LABEL_OFFSET_Y F
+	FIELD Fx PANEL_WIDTH F
+	FIELD Fy PANEL_HEIGHT F
+	FIELD Fz PANEL_Y F
+	FIELD ac clanPanel Lcom/boehmod/blockfront/pL;
+	FIELD ld NO_CLAN_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD le PRESTIGE_ONE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD lf NO_CLAN_SELF Lnet/minecraft/network/chat/Component;
+	FIELD lg NO_CLAN_REQUIREMENT Lnet/minecraft/network/chat/Component;
+	FIELD lh NO_CLAN_DESCRIPTION Lnet/minecraft/network/chat/Component;
+	FIELD li CREATE_CLAN Lnet/minecraft/network/chat/Component;
+	FIELD lj CREATE_CLAN_TIP Lnet/minecraft/network/chat/Component;
+	FIELD lk TITLE Lnet/minecraft/network/chat/Component;
+	FIELD x createClanButton Lcom/boehmod/blockfront/hm;
+	METHOD ap updateVisibility ()V
+	METHOD b addLabel (Lcom/boehmod/blockfront/pK;Lnet/minecraft/network/chat/Component;)V
+	METHOD d setFilter_2 (Lcom/boehmod/blockfront/pK;)V
+	METHOD dV method_11798_2_2 ()V

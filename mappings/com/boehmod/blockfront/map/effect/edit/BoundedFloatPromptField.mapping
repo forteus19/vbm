@@ -1,6 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1406 com/boehmod/blockfront/map/effect/edit/BoundedFloatPromptField
-	FIELD field_8267 minValue F
-	FIELD field_8268 maxValue F
+CLASS com/boehmod/blockfront/zH com/boehmod/blockfront/map/effect/edit/BoundedFloatPromptField
+	FIELD aac minValue F
+	FIELD aad maxValue F
 	METHOD <init> (Lnet/minecraft/network/chat/Component;Ljava/util/function/Supplier;Ljava/util/function/Consumer;FF)V
 		ARG 1 displayName
 		ARG 2 getter

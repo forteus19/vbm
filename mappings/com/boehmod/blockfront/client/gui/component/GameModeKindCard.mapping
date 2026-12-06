@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/hc com/boehmod/blockfront/client/gui/component/GameModeKindCard
+	FIELD P contentPanel Lcom/boehmod/blockfront/pL;
+	FIELD ag OVERLAY_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD cS KIND_CAMPAIGN_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD f hoverAnimation Lcom/boehmod/blockfront/pF;
+	FIELD ij KIND_CAMPAIGN_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ik CAMPAIGN_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a createCampaignCard (ILjava/lang/Runnable;)Lcom/boehmod/blockfront/hc;
+	METHOD a getKindLabel (Lcom/boehmod/bflib/cloud/common/mm/GameConfig$Kind;)Lnet/minecraft/network/chat/Component;
+	METHOD a getKindTexture (Lcom/boehmod/bflib/cloud/common/mm/GameConfig$Kind;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getKindTip (Lcom/boehmod/bflib/cloud/common/mm/GameConfig$Kind;)Lnet/minecraft/network/chat/Component;
+	METHOD b addIconTexture (Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD w getCampaignLabel ()Lnet/minecraft/network/chat/Component;

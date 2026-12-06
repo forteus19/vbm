@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/At com/boehmod/blockfront/map/effect/TimeOfDayMapEffect
+	FIELD P codec Lcom/mojang/serialization/MapCodec;
+	FIELD dH time I
+	FIELD gR TIME_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a lambda_codecGetTime (Lcom/boehmod/blockfront/At;)Ljava/lang/Integer;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD c lambda_makeCodec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD jL resetEnabledState ()V
+	METHOD r lambda_setTime (Ljava/lang/Integer;)V
+	METHOD s lambda_getTime ()Ljava/lang/Integer;

@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/Gh com/boehmod/blockfront/game/impl/camp/ScriptValueFormatter
+	FIELD Ot maxConvertDepth I
+	FIELD Ou maxEntryCount I
+	FIELD iq numberKeysKey Ljava/lang/String;
+	METHOD a jsonToLuaValue (Lcom/google/gson/JsonElement;)Lorg/squiddev/cobalt/LuaValue;
+	METHOD a jsonToLuaValueInternal (Lcom/google/gson/JsonElement;Lorg/squiddev/cobalt/LuaValue;)Lorg/squiddev/cobalt/LuaValue;
+	METHOD a luaTableToJson (Lorg/squiddev/cobalt/LuaTable;)Lcom/google/gson/JsonObject;
+	METHOD a luaTableToJsonInternal (Lorg/squiddev/cobalt/LuaTable;I[I)Lcom/google/gson/JsonElement;
+	METHOD a applyJsonToTable (Lorg/squiddev/cobalt/LuaTable;Lcom/google/gson/JsonObject;)V
+	METHOD a setJsonValueInTable (Lorg/squiddev/cobalt/LuaTable;Lorg/squiddev/cobalt/LuaValue;Lcom/google/gson/JsonElement;)V
+	METHOD a luaValueToJson (Lorg/squiddev/cobalt/LuaValue;I[I)Lcom/google/gson/JsonElement;

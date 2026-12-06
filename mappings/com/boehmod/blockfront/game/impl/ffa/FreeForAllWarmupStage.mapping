@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/Ch com/boehmod/blockfront/game/impl/ffa/FreeForAllWarmupStage
+	METHOD a createNextStage (Lcom/boehmod/blockfront/Ce;)Lcom/boehmod/blockfront/DB;
+	METHOD d onStageEnd (Lcom/boehmod/blockfront/DC;)V

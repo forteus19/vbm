@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/gw com/boehmod/blockfront/client/screen/MatchChallengeSummary
+	FIELD aC challenges Ljava/util/List;
+	FIELD aD rewards Ljava/util/List;
+	METHOD L getAz ()Ljava/util/List;
+	METHOD M getAA ()Ljava/util/List;
+	CLASS a ChallengeEntry
+		FIELD gk title Lnet/minecraft/network/chat/Component;
+		FIELD oF startValue I
+		FIELD oG endValue I
+		FIELD oH targetValue I
+		FIELD oI xpReward I
+		METHOD X getStartValue ()I
+		METHOD Y getEndValue ()I
+		METHOD Z getTargetValue ()I
+		METHOD aa getXpReward ()I
+		METHOD ax hasProgress ()Z
+		METHOD ay isCompleted ()Z
+		METHOD t getTitle ()Lnet/minecraft/network/chat/Component;
+	CLASS b ChallengeReward
+		FIELD b item Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+		FIELD gl name Lnet/minecraft/network/chat/Component;
+		FIELD gm description Lnet/minecraft/network/chat/Component;
+		METHOD a getItem ()Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+		METHOD t getDescription ()Lnet/minecraft/network/chat/Component;
+		METHOD u getName ()Lnet/minecraft/network/chat/Component;

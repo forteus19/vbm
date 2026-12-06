@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/tH com/boehmod/blockfront/common/block/AbstractConnectedPropBlock
+	FIELD b shapeCache Lcom/boehmod/blockfront/uZ;
+	FIELD i BACK Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD j LEFT Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD k RIGHT Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD k HORIZONTAL_FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	METHOD a getConnectionProperty (Lnet/minecraft/core/Direction;Lnet/minecraft/core/Direction;)Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	METHOD a connectsTo (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)Z

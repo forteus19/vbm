@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/Kj com/boehmod/blockfront/server/ServerStatsCollector
+	FIELD Ti SEND_INTERVAL_TICKS I
+	FIELD a executionTimer Lcom/boehmod/blockfront/Kk;
+	FIELD if tickCounter I
+	METHOD a getA ()Lcom/boehmod/blockfront/Kk;
+	METHOD a buildStatsPacket (Lnet/minecraft/server/MinecraftServer;)Lcom/boehmod/bflib/cloud/packet/common/server/PacketServerStats;
+	METHOD a tick (Lnet/minecraft/server/MinecraftServer;Lcom/boehmod/blockfront/rF;)V

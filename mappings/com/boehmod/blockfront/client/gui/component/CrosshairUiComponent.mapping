@@ -1,1 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1896 com/boehmod/blockfront/client/gui/component/CrosshairUiComponent
+CLASS com/boehmod/blockfront/jp com/boehmod/blockfront/client/gui/component/CrosshairUiComponent
+	FIELD a alphaSupplier Ljava/util/function/DoubleSupplier;
+	FIELD b spreadSupplier Ljava/util/function/DoubleSupplier;
+	FIELD c renderDotSupplier Ljava/util/function/BooleanSupplier;
+	FIELD d renderLinesSupplier Ljava/util/function/BooleanSupplier;
+	FIELD k crosshairSupplier Ljava/util/function/Supplier;
+	METHOD I defaultSpread ()D
+	METHOD J defaultAlpha ()D
+	METHOD a renderDot (Ljava/util/function/BooleanSupplier;)Lcom/boehmod/blockfront/jp;
+	METHOD a alpha (Ljava/util/function/DoubleSupplier;)Lcom/boehmod/blockfront/jp;
+	METHOD b renderLines (Ljava/util/function/BooleanSupplier;)Lcom/boehmod/blockfront/jp;
+	METHOD b spread (Ljava/util/function/DoubleSupplier;)Lcom/boehmod/blockfront/jp;
+	METHOD bd defaultRenderLines ()Z
+	METHOD be defaultRenderDot ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

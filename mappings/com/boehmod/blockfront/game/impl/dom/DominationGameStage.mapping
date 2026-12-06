@@ -1,2 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_806 com/boehmod/blockfront/game/impl/dom/DominationGameStage
-	FIELD field_3411 timer Lcom/boehmod/blockfront/unnamed/BF_687;
+CLASS com/boehmod/blockfront/Cc com/boehmod/blockfront/game/impl/dom/DominationGameStage
+	FIELD b timer Lcom/boehmod/blockfront/yt;
+	FIELD kL winningNotified Z
+	FIELD kM suspenseOneQueued Z
+	FIELD kN suspenseTwoQueued Z
+	FIELD kO suspenseThreeQueued Z
+	FIELD kP field_3416 Z
+	METHOD a getStatus ()Lcom/boehmod/blockfront/yr;
+	METHOD a createNextStage (Lcom/boehmod/blockfront/BX;)Lcom/boehmod/blockfront/DB;
+	METHOD a getTimer (Lcom/boehmod/blockfront/BX;)Lcom/boehmod/blockfront/yt;
+	METHOD a onStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD a canAdvanceStage (Lcom/boehmod/blockfront/DC;)Z
+	METHOD a onPlayerInit (Lcom/boehmod/blockfront/DC;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD a createNextStage (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/DB;
+	METHOD a method_3361 (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yG;)V
+	METHOD b onSecond (Lcom/boehmod/blockfront/DC;)V

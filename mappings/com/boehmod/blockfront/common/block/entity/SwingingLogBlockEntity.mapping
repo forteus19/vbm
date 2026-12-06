@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_580 com/boehmod/blockfront/common/block/entity/SwingingLogBlockEntity
+CLASS com/boehmod/blockfront/uP com/boehmod/blockfront/common/block/entity/SwingingLogBlockEntity
+	METHOD dU isRealtime ()Z

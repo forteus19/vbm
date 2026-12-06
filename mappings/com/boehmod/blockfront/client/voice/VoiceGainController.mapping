@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/rv com/boehmod/blockfront/client/voice/VoiceGainController
+	FIELD Vc gain F
+	FIELD Vr TARGET_GAIN_FACTOR F
+	FIELD Vs MAX_GAIN F
+	FIELD Vt MIN_GAIN F
+	FIELD Vu REFERENCE_DISTANCE F
+	FIELD Vv MIN_DISTANCE_MULTIPLIER F
+	FIELD Vw SMOOTHING F
+	METHOD a applyDistanceGain ([FIFF)F
+	METHOD ag reset ()V

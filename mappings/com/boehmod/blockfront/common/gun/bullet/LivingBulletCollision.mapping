@@ -1,5 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_990 com/boehmod/blockfront/common/gun/bullet/LivingBulletCollision
-	METHOD method_4107 readBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/unnamed/BF_990;
+CLASS com/boehmod/blockfront/EU com/boehmod/blockfront/common/gun/bullet/LivingBulletCollision
+	FIELD MY entityId I
+	FIELD aK hitVec Lnet/minecraft/world/phys/Vec3;
+	FIELD acM damageReduction F
+	FIELD e direction Lnet/minecraft/core/Direction;
+	FIELD lE headShot Z
+	FIELD lF collateral Z
+	FIELD lG noScope Z
+	FIELD lH backpack Z
+	METHOD U hitVec ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a readBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/EU;
 		ARG 0 buf
-	METHOD method_4108 writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD a withHeadShot (Z)Lcom/boehmod/blockfront/EU;
+	METHOD b direction ()Lnet/minecraft/core/Direction;
+	METHOD c writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
 		ARG 1 buf
+	METHOD es damageReduction ()F
+	METHOD fs getEntityId ()I
+	METHOD hG isHeadShot ()Z
+	METHOD hH isCollateral ()Z
+	METHOD hI isNoScope ()Z
+	METHOD hJ isBackpack ()Z

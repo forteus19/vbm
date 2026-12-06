@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/dW com/boehmod/blockfront/client/render/model/TeamSkinTextures
+	FIELD aP skin Lnet/minecraft/resources/ResourceLocation;
+	FIELD aQ backpack Lnet/minecraft/resources/ResourceLocation;
+	METHOD a create (Lcom/boehmod/blockfront/Do;Lcom/boehmod/blockfront/Di;)Lcom/boehmod/blockfront/dW;
+	METHOD k getAP ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD l getAQ ()Lnet/minecraft/resources/ResourceLocation;

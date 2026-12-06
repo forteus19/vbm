@@ -1,8 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_733 com/boehmod/blockfront/map/effect/MistMapEffect
-	FIELD field_3105 yPos I
-	FIELD field_3106 radius I
-	FIELD field_7389 CODEC Lcom/mojang/serialization/MapCodec;
-	METHOD method_3096 (ILnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;DD)V
+CLASS com/boehmod/blockfront/cI com/boehmod/blockfront/map/effect/MistMapEffect
+	FIELD W FLOORMIST_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eM field_8156 I
+	FIELD eb field_8152 F
+	FIELD ec field_8153 F
+	FIELD ed field_8154 F
+	FIELD ee field_8155 F
+	METHOD T requiresFancyGraphics ()Z
+	METHOD a getRenderStage ()Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent$Stage;
+	METHOD a renderMistTile (ILnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;DD)V
 		ARG 1 fogColor
 		ARG 2 player
 		ARG 3 level
@@ -10,3 +15,5 @@ CLASS com/boehmod/blockfront/unnamed/BF_733 com/boehmod/blockfront/map/effect/Mi
 		ARG 5 poseStack
 		ARG 6 x
 		ARG 8 z
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Ljava/util/Random;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;FF)V

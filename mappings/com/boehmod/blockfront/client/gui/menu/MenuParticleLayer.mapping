@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/jz com/boehmod/blockfront/client/gui/menu/MenuParticleLayer
+	FIELD a layer Lcom/boehmod/blockfront/dO$a;
+	FIELD bk particles Ljava/util/List;
+	FIELD q particlesSupplier Ljava/util/function/Supplier;
+	METHOD ao spawnMenuParticles ()Ljava/util/List;

@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/rt com/boehmod/blockfront/client/voice/OpusVoiceCodec
+	FIELD zP COMPLEXITY I
+	FIELD zQ PACKET_LOSS_PERCENT I
+	METHOD a createDecoder ()Lcom/boehmod/blockfront/ru$a;
+	METHOD a createEncoder ()Lcom/boehmod/blockfront/ru$b;
+	CLASS a Decoder
+		FIELD a decoder Lio/github/jaredmdobson/concentus/OpusDecoder;
+		METHOD a decode ([BI[S)I
+		METHOD ag reset ()V
+	CLASS b Encoder
+		FIELD a encoder Lio/github/jaredmdobson/concentus/OpusEncoder;
+		METHOD a encode ([S[B)I
+		METHOD ag reset ()V

@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_787 com/boehmod/blockfront/game/event/PositionedGameEvent
+CLASS com/boehmod/blockfront/Br com/boehmod/blockfront/game/event/PositionedGameEvent
+	FIELD aw position Lnet/minecraft/world/phys/Vec3;

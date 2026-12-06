@@ -1,25 +1,58 @@
-CLASS com/boehmod/blockfront/unnamed/BF_951 com/boehmod/blockfront/common/gun/GunDamageConfig
-	FIELD field_3853 entries Lit/unimi/dsi/fastutil/floats/Float2ObjectMap;
-	FIELD field_8503 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_8504 INSTANCES Ljava/util/Map;
-	FIELD field_8505 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_951;
-	METHOD <init> (FF)V
-		ARG 1 body
-		ARG 2 head
-	METHOD method_3949 add (FFF)Lcom/boehmod/blockfront/unnamed/BF_951;
+CLASS com/boehmod/blockfront/Fw com/boehmod/blockfront/common/gun/GunDamageConfig
+	FIELD aI CODEC Lcom/mojang/serialization/Codec;
+	FIELD adk vestDamageScale F
+	FIELD adl helmetDamageScale F
+	FIELD ae sortedDistances [F
+	FIELD b entries Lit/unimi/dsi/fastutil/floats/Float2ObjectMap;
+	FIELD br INSTANCES Ljava/util/Map;
+	FIELD c entries_2 Lit/unimi/dsi/fastutil/floats/Float2ObjectMap;
+	FIELD d DEFAULT Lcom/boehmod/blockfront/Fw;
+	METHOD a toArmorScaling ()Lcom/boehmod/blockfront/Fw$b;
+	METHOD a scale (F)Lcom/boehmod/blockfront/Fw;
+		ARG 1 scalar
+	METHOD a withArmorScaling (FF)Lcom/boehmod/blockfront/Fw;
+	METHOD a add (FFF)Lcom/boehmod/blockfront/Fw;
 		ARG 1 distance
 		ARG 2 body
 		ARG 3 head
-	METHOD method_3950 getEntry (F)Lit/unimi/dsi/fastutil/floats/FloatFloatPair;
-		ARG 1 distance
-	METHOD method_3951 getEntries ()Ljava/util/Map;
-	METHOD method_8011 scale (F)Lcom/boehmod/blockfront/unnamed/BF_951;
-		ARG 1 scalar
-	METHOD method_8014 getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_951;
+	METHOD a addScaled (FFFFF)Lcom/boehmod/blockfront/Fw;
+	METHOD a lambda_armorScalingToConfig (Lcom/boehmod/blockfront/Fw$b;)Lcom/boehmod/blockfront/Fw;
+	METHOD a lambda_toArmorScalingEither (Lcom/boehmod/blockfront/Fw;)Lcom/mojang/datafixers/util/Either;
+	METHOD a lambda_fromCodecEither (Lcom/mojang/datafixers/util/Either;)Lcom/boehmod/blockfront/Fw;
+	METHOD a lambda_damageRangesToConfig (Ljava/util/List;)Lcom/boehmod/blockfront/Fw;
+	METHOD a fromDamageRanges (Ljava/util/List;FF)Lcom/boehmod/blockfront/Fw;
+	METHOD a getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Fw;
 		ARG 0 rl
-	METHOD method_8015 register (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/unnamed/BF_951;)V
+	METHOD a register (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/Fw;)V
 		ARG 0 rl
 		ARG 1 config
-	METHOD method_8016 clearInstances ()V
-	CLASS BF_1453 EntryCodec
-		FIELD field_8506 CODEC Lcom/mojang/serialization/Codec;
+	METHOD av floorDistanceKey (F)F
+	METHOD c getEntry (F)Lit/unimi/dsi/fastutil/floats/FloatFloatPair;
+		ARG 1 distance
+	METHOD d getEntry_2 (F)Lit/unimi/dsi/fastutil/floats/FloatFloatPair;
+	METHOD gz clearInstances ()V
+	METHOD x getEntries ()Ljava/util/Map;
+	METHOD <init> (FF)V
+		ARG 1 body
+		ARG 2 head
+	CLASS a DamageRange
+		FIELD aJ DISTANCE Lcom/mojang/serialization/Codec;
+		FIELD adm distance F
+		FIELD adn damage F
+		FIELD ado damageHeadshot F
+		FIELD w vestDamageScale Ljava/util/Optional;
+		FIELD x helmetDamageScale Ljava/util/Optional;
+		METHOD a method_8017 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD aO getDistance ()F
+		METHOD eC getDamage ()F
+		METHOD eD getDamageHeadshot ()F
+		METHOD r vestDamageScale ()Ljava/util/Optional;
+		METHOD s helmetDamageScale ()Ljava/util/Optional;
+	CLASS b ArmorScaling
+		FIELD aK CODEC Lcom/mojang/serialization/Codec;
+		FIELD adp vestDamageScale F
+		FIELD adq helmetDamageScale F
+		FIELD eE damageRanges Ljava/util/List;
+		METHOD cm getDamageRanges ()Ljava/util/List;
+		METHOD eE getVestDamageScale ()F
+		METHOD eF getHelmetDamageScale ()F

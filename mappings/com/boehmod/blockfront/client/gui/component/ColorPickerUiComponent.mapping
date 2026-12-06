@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/pJ com/boehmod/blockfront/client/gui/component/ColorPickerUiComponent
+	FIELD A alpha F
+	FIELD N HUE_COLORS [I
+	FIELD Rw hue F
+	FIELD Rx saturation F
+	FIELD Ry value F
+	FIELD a dragZone Lcom/boehmod/blockfront/pJ$a;
+	FIELD a onColorChanged Ljava/util/function/IntConsumer;
+	METHOD a pickDragZone (DD)Lcom/boehmod/blockfront/pJ$a;
+	METHOD a alphaRange (FF)Lcom/boehmod/blockfront/pJ;
+	METHOD a hsvToRgb (FFF)I
+	METHOD a color (I)Lcom/boehmod/blockfront/pJ;
+	METHOD a onColorChanged (Ljava/util/function/IntConsumer;)Lcom/boehmod/blockfront/pJ;
+	METHOD b withAlpha (IF)I
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD be getArgb ()I
+	METHOD by squareWidth ()F
+	METHOD bz squareHeight ()F
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V
+	METHOD o handleDrag (Lcom/boehmod/blockfront/qB;)V
+	CLASS a DragZone

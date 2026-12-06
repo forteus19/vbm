@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/eX com/boehmod/blockfront/client/gui/hud/GamePopupList
+	FIELD iM field_11567 F
+	FIELD iN field_11568 F
+	FIELD kb field_11569 I
+	FIELD o rowsByPopup Ljava/util/Map;
+	METHOD c syncChildren (Ljava/util/List;)V
+	METHOD d updateRows (F)V
+	CLASS a a
+		FIELD L label Lcom/boehmod/blockfront/qb;
+		FIELD a popup Lcom/boehmod/blockfront/De;
+		FIELD c timeBar Lcom/boehmod/blockfront/pG;
+		FIELD ke lastVersion I
+		METHOD d update (F)V

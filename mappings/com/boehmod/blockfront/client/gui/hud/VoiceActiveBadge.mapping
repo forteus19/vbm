@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/eS com/boehmod/blockfront/client/gui/hud/VoiceActiveBadge
+	FIELD iH PULSE_PERIOD F
+	FIELD jQ WIDTH I
+	FIELD jR HEIGHT I
+	METHOD c lambda$onFramePulse (Lcom/boehmod/blockfront/pT;Lcom/boehmod/blockfront/py;)V
+	METHOD i updateVisibility (Lcom/boehmod/blockfront/k;)V

@@ -1,3 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1073 com/boehmod/blockfront/server/ac/BFScreenshotRequester
-	METHOD method_4593 doRequest (Lnet/minecraft/server/level/ServerPlayer;)V
+CLASS com/boehmod/blockfront/Kp com/boehmod/blockfront/server/ac/BFScreenshotRequester
+	FIELD Tq field_4352 I
+	FIELD a state Lcom/boehmod/blockfront/Kp$a;
+	FIELD cp timeoutTicks J
+	FIELD l player Lnet/minecraft/server/level/ServerPlayer;
+	FIELD m requester Lnet/minecraft/server/level/ServerPlayer;
+	METHOD M doRequest (Lnet/minecraft/server/level/ServerPlayer;)V
 		ARG 1 player
+	METHOD a getState ()Lcom/boehmod/blockfront/Kp$a;
+	METHOD b receiveScreenshot ([B)V
+	CLASS a State

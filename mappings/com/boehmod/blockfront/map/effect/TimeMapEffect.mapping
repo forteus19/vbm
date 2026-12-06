@@ -1,2 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1414 com/boehmod/blockfront/map/effect/TimeMapEffect
-	FIELD field_8284 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/dg com/boehmod/blockfront/map/effect/TimeMapEffect
+	METHOD a onInitEnvironment (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Dm;)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V

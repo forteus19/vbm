@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_914 com/boehmod/blockfront/common/item/LandmineItem
+CLASS com/boehmod/blockfront/EH com/boehmod/blockfront/common/item/LandmineItem
+	METHOD B getThrowSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD a getGrenadeType ()Lcom/boehmod/blockfront/ER$a;
+	METHOD a createProjectileEntity (Lnet/minecraft/world/level/Level;)Lcom/boehmod/blockfront/vM;
+	METHOD hB requiresCooking ()Z
+	METHOD hC isCookingPose ()Z

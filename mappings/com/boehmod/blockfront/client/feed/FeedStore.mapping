@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/bV com/boehmod/blockfront/client/feed/FeedStore
+	FIELD a seenReactions Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+	FIELD as received Z
+	FIELD dk revision I
+	FIELD dl seenRevision I
+	FIELD t lastRequestTime J
+	FIELD w entries Ljava/util/List;
+	METHOD D isEnabled ()Z
+	METHOD E getAF ()Z
+	METHOD F hasUnread ()Z
+	METHOD a parseSeenReactions ()Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+	METHOD a getEntryById (J)Lcom/boehmod/bflib/cloud/common/feed/FeedEntry;
+	METHOD a updateEntries (Lcom/boehmod/bflib/cloud/packet/common/feed/PacketFeedEntries;)V
+	METHOD a updateReactions (Lcom/boehmod/bflib/cloud/packet/common/feed/PacketFeedReactions;)V
+	METHOD a computeUnseenReactions (Lcom/boehmod/blockfront/k;)Ljava/util/List;
+	METHOD a sendReaction (Lcom/boehmod/blockfront/k;JLcom/boehmod/bflib/cloud/common/feed/FeedReaction;)V
+	METHOD a serializeSeenReactions (Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;)Ljava/lang/String;
+	METHOD b requestFeed (Lcom/boehmod/blockfront/k;Z)V
+	METHOD d getLastReadEntryId ()J
+	METHOD f pollUnseenReactions (Lcom/boehmod/blockfront/k;)V
+	METHOD g getT ()Ljava/util/List;
+	METHOD g markAllRead (Lcom/boehmod/blockfront/k;)V

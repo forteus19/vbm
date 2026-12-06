@@ -1,0 +1,26 @@
+CLASS com/boehmod/blockfront/lh com/boehmod/blockfront/client/render/particle/ParticleRenderMode
+	FIELD a OPAQUE Lcom/boehmod/blockfront/lh;
+	FIELD b TRANSLUCENT Lcom/boehmod/blockfront/lh;
+	FIELD c ADDITIVE Lcom/boehmod/blockfront/lh;
+	FIELD d ROTATING_OPAQUE Lcom/boehmod/blockfront/lh;
+	FIELD e ROTATING_TRANSLUCENT Lcom/boehmod/blockfront/lh;
+	FIELD f SOFT Lcom/boehmod/blockfront/lh;
+	METHOD I beginRender (Lnet/minecraft/client/Minecraft;)V
+	METHOD J endRender (Lnet/minecraft/client/Minecraft;)V
+	METHOD bE writesDepth ()Z
+	CLASS 1 1
+		METHOD I beginRender (Lnet/minecraft/client/Minecraft;)V
+		METHOD J endRender (Lnet/minecraft/client/Minecraft;)V
+		METHOD bE writesDepth ()Z
+	CLASS 2 2
+		METHOD I beginRender (Lnet/minecraft/client/Minecraft;)V
+		METHOD J endRender (Lnet/minecraft/client/Minecraft;)V
+	CLASS 3 3
+		METHOD I beginRender (Lnet/minecraft/client/Minecraft;)V
+		METHOD J endRender (Lnet/minecraft/client/Minecraft;)V
+	CLASS 5 4
+		METHOD I beginRender (Lnet/minecraft/client/Minecraft;)V
+		METHOD J endRender (Lnet/minecraft/client/Minecraft;)V
+	CLASS 6 5
+		METHOD I beginRender (Lnet/minecraft/client/Minecraft;)V
+		METHOD J endRender (Lnet/minecraft/client/Minecraft;)V

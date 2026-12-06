@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_231 com/boehmod/blockfront/client/geo/model/BFWeaponItemGeoModel
+CLASS com/boehmod/blockfront/jV com/boehmod/blockfront/client/geo/model/BFWeaponItemGeoModel
+	METHOD a getModelResource (Lcom/boehmod/blockfront/Ew;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getTextureResource (Lcom/boehmod/blockfront/Ew;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD c getAnimationResource (Lcom/boehmod/blockfront/Ew;)Lnet/minecraft/resources/ResourceLocation;

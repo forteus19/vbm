@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/pZ com/boehmod/blockfront/client/gui/ScrollbarStyle
+	FIELD Sc thickness F
+	FIELD Sd thicknessHover F
+	FIELD Se thumbInset F
+	FIELD Sf padding F
+	FIELD Sg maxThumbLength F
+	FIELD Sh minThumbLength F
+	FIELD Si trackWidth F
+	FIELD Sj trackOffset F
+	FIELD Sk trackInset F
+	FIELD Sl hitWidth F
+	FIELD bU thumbColor Lcom/boehmod/blockfront/qM;
+	FIELD bV thumbColorHover Lcom/boehmod/blockfront/qM;
+	FIELD bW thumbColorActive Lcom/boehmod/blockfront/qM;
+	FIELD bX thumbColorDragging Lcom/boehmod/blockfront/qM;
+	FIELD bY trackColor Lcom/boehmod/blockfront/qM;
+	METHOD a create ()Lcom/boehmod/blockfront/pZ;
+	METHOD a maxThumbLength (F)Lcom/boehmod/blockfront/pZ;
+	METHOD a metrics (FFFF)Lcom/boehmod/blockfront/pZ;
+	METHOD a track (Lcom/boehmod/blockfront/qM;FFF)Lcom/boehmod/blockfront/pZ;
+	METHOD a colors (Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/pZ;
+	METHOD b dark ()Lcom/boehmod/blockfront/pZ;
+	METHOD b minThumbLength (F)Lcom/boehmod/blockfront/pZ;
+	METHOD c thin ()Lcom/boehmod/blockfront/pZ;
+	METHOD c hitWidth (F)Lcom/boehmod/blockfront/pZ;

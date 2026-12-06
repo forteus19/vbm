@@ -1,1 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_902 com/boehmod/blockfront/common/item/MeleeItem
+CLASS com/boehmod/blockfront/Ep com/boehmod/blockfront/common/item/MeleeItem
+	FIELD MK swingCooldownTicks I
+	FIELD ML trickCount I
+	FIELD MM trickTimerTicks I
+	FIELD a attributeModifiers Lnet/minecraft/world/item/component/ItemAttributeModifiers;
+	FIELD aF HAND_ROTATION Lnet/minecraft/world/phys/Vec3;
+	FIELD aU swingSound Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD acg ATTACK_DAMAGE F
+	FIELD ach ATTACK_SPEED_MODIFIER F
+	FIELD aci TRICK_CHANCE F
+	FIELD d shakeData Lcom/boehmod/blockfront/Jr;
+	FIELD eo TRICK_SOUNDS Ljava/util/List;
+	FIELD gU MELEE_CONTROLLER Ljava/lang/String;
+	METHOD T getHandRotation ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a setTrickCount (I)Lcom/boehmod/blockfront/Ep;
+	METHOD a setShakeData (Lcom/boehmod/blockfront/Jr;)Lcom/boehmod/blockfront/Ep;
+	METHOD a tryPlayTrick (Lnet/minecraft/client/Minecraft;Ljava/util/Random;)V
+	METHOD a setSwingSound (Lnet/neoforged/neoforge/registries/DeferredHolder;)Lcom/boehmod/blockfront/Ep;
+	METHOD at tryPlaySwing (Lnet/minecraft/client/Minecraft;)V
+	METHOD au playAttackEffects (Lnet/minecraft/client/Minecraft;)V
+	METHOD c isMeleeDamage (Lnet/minecraft/world/damagesource/DamageSource;)Z
+	METHOD fo getRandomTrickIndex ()I

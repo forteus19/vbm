@@ -1,13 +1,25 @@
-CLASS com/boehmod/blockfront/unnamed/BF_727 com/boehmod/blockfront/map/effect/FlyByEntitiesMapEffect
-	FIELD field_3073 soundDistanceMin D
-	FIELD field_3076 blocks Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_3077 speed F
-	FIELD field_3078 soundEvent Ljava/util/function/Supplier;
-	FIELD field_3080 spawnInterval I
-	FIELD field_3082 min0 Lnet/minecraft/world/phys/Vec3;
-	FIELD field_3083 min1 Lnet/minecraft/world/phys/Vec3;
-	FIELD field_3084 max0 Lnet/minecraft/world/phys/Vec3;
-	FIELD field_3085 max1 Lnet/minecraft/world/phys/Vec3;
-	FIELD field_7378 CODEC Lcom/mojang/serialization/MapCodec;
-	CLASS BF_1258 Codec
-		FIELD field_7381 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/cF com/boehmod/blockfront/map/effect/FlyByEntitiesMapEffect
+	FIELD eK spawnInterval I
+	FIELD t planes Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a getRenderStage ()Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent$Stage;
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Ljava/util/Random;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;FF)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	METHOD a renderDebug (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;Z)V
+	METHOD a spawnPlane (Lnet/minecraft/util/RandomSource;)V
+	CLASS a Plane
+		FIELD a block Lnet/minecraft/world/level/block/Block;
+		FIELD aH soundPlayed Z
+		FIELD d soundEvent Ljava/util/function/Supplier;
+		FIELD eL soundDistance I
+		FIELD ea speed F
+		FIELD q position Lnet/minecraft/world/phys/Vec3;
+		FIELD r prevPosition Lnet/minecraft/world/phys/Vec3;
+		FIELD s target Lnet/minecraft/world/phys/Vec3;
+		FIELD t start Lnet/minecraft/world/phys/Vec3;
+		METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;F)V
+		METHOD a update (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/util/RandomSource;)Z
+		METHOD c playSound (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	CLASS b FlyByPlaneSoundInstance
+		FIELD a plane Lcom/boehmod/blockfront/cF$a;

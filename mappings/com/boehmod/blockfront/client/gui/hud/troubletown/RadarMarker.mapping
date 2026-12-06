@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/eZ com/boehmod/blockfront/client/gui/hud/troubletown/RadarMarker
+	FIELD A baseOpacity F
+	FIELD aa contacts Ljava/util/List;
+	FIELD ab blips Ljava/util/List;
+	FIELD b radarRenderer Lcom/boehmod/blockfront/cn;
+	FIELD bx RADAR_MARKER_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD iQ field_11603 F
+	FIELD iR field_11604 F
+	FIELD iS field_11605 F
+	FIELD iT field_11606 F
+	FIELD iU field_11607 F
+	FIELD iV field_11608 F
+	FIELD ky field_11609 I
+	FIELD kz field_11610 I
+	CLASS a Blip
+		FIELD O distanceLabel Lcom/boehmod/blockfront/qb;
+		FIELD a contact Lcom/boehmod/blockfront/cn$a;
+		FIELD a field_11614 Lcom/boehmod/blockfront/eZ;
+		FIELD hW lastDistance I
+		METHOD J method_11791 ()D
+		METHOD d updateOpacity (Lcom/boehmod/blockfront/py;)V

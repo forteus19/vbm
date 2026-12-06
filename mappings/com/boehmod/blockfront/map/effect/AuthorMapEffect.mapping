@@ -1,2 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1381 com/boehmod/blockfront/map/effect/AuthorMapEffect
-	FIELD field_8142 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/cB com/boehmod/blockfront/map/effect/AuthorMapEffect
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V

@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1037 com/boehmod/blockfront/common/net/packet/BFPopupMessagePacket
+CLASS com/boehmod/blockfront/GY com/boehmod/blockfront/common/net/packet/BFPopupMessagePacket
+	FIELD L TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD O STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD b gamePopups Lcom/boehmod/blockfront/De;
+	METHOD a gamePopups ()Lcom/boehmod/blockfront/De;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/ao com/boehmod/blockfront/client/gui/cinematic/BootcampIntroOverlay
+	FIELD K titleOpacity F
+	FIELD L prevTitleOpacity F
+	FIELD M fadeOpacity F
+	FIELD N prevFadeOpacity F
+	FIELD a TITLE Lnet/minecraft/network/chat/MutableComponent;
+	FIELD aW fadeDelayTicks I
+	FIELD b game Lcom/boehmod/blockfront/yk;
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD e getAlpha (F)F
+	METHOD f getTitleAlpha (F)F
+	METHOD g getFadeAlpha (F)F

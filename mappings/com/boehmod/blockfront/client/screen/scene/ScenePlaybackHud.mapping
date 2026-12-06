@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/eh com/boehmod/blockfront/client/screen/scene/ScenePlaybackHud
+	FIELD bc RECORDING_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bd PLAYBACK_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD gP COLOR_RECORDING I
+	FIELD gQ COLOR_PLAYBACK I
+	FIELD gR COLOR_PAUSED I
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V

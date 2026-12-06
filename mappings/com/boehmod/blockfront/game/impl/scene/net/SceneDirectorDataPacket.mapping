@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/Jd com/boehmod/blockfront/game/impl/scene/net/SceneDirectorDataPacket
+	FIELD aeW deathUpImpulse F
+	FIELD aeX impulseRange F
+	FIELD az actorUuidSupplier Ljava/util/function/Supplier;
+	FIELD c actorHandle Lcom/boehmod/blockfront/Jo;
+	FIELD e eventIdSupplier Ljava/util/function/IntSupplier;
+	METHOD B isActorEntity (Lnet/minecraft/world/entity/Entity;)Z
+	METHOD a applyDeathEvent (Lcom/boehmod/blockfront/Jg;Lcom/boehmod/blockfront/ws;Lcom/boehmod/blockfront/Jl$d;)V
+	METHOD a applyHurtEvent (Lcom/boehmod/blockfront/Jg;Lcom/boehmod/blockfront/ws;Lcom/boehmod/blockfront/Jl$i;F)V
+	METHOD a onDamaged (Lcom/boehmod/blockfront/ws;Lnet/minecraft/world/damagesource/DamageSource;F)V
+	METHOD a onBulletHit (Lcom/boehmod/blockfront/ws;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/EU;F)V

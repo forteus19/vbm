@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_365 com/boehmod/blockfront/client/render/entity/AmmoCrateEntityRenderer
+CLASS com/boehmod/blockfront/mm com/boehmod/blockfront/client/render/entity/AmmoCrateEntityRenderer
+	METHOD ad getScale ()F

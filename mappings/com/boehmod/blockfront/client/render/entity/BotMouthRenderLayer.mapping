@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/nk com/boehmod/blockfront/client/render/entity/BotMouthRenderLayer
+	FIELD b parentModel Lnet/minecraft/client/model/HumanoidModel;
+	FIELD fi MOUTH0_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD fj MOUTH1_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;ILcom/boehmod/blockfront/vP;FFFFFF)V

@@ -1,5 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1558 com/boehmod/blockfront/common/gun/bullet/PelletEntry
-	METHOD method_8957 read (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/unnamed/BF_1558;
+CLASS com/boehmod/blockfront/Fa com/boehmod/blockfront/common/gun/bullet/PelletEntry
+	FIELD Nf pelletIndex I
+	FIELD eq entityHits Ljava/util/List;
+	FIELD er blockHits Ljava/util/List;
+	METHOD a read (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/Fa;
 		ARG 0 buf
-	METHOD method_8958 write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD c write (Lnet/minecraft/network/FriendlyByteBuf;)V
 		ARG 1 buf
+	METHOD cb getEntityHits ()Ljava/util/List;
+	METHOD cc getBlockHits ()Ljava/util/List;
+	METHOD fz getPelletIndex ()I

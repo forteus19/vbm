@@ -1,50 +1,95 @@
-CLASS com/boehmod/blockfront/unnamed/BF_679 com/boehmod/blockfront/game/AbstractGameClient
-	FIELD field_2855 minimapWaypoints Ljava/util/List;
-	FIELD field_2856 radioPoints Ljava/util/List;
-	FIELD field_2858 scoreboard Lcom/boehmod/blockfront/unnamed/BF_679$BF_680;
-	FIELD field_2859 stageTimer Lcom/boehmod/blockfront/unnamed/BF_687;
-	FIELD field_2861 summaryManager Lcom/boehmod/blockfront/unnamed/BF_890;
-	FIELD field_2862 killMessage Lcom/boehmod/blockfront/unnamed/BF_922;
-	FIELD field_2863 scoreboardHeader Lcom/boehmod/blockfront/unnamed/BF_933;
-	FIELD field_2864 tips Ljava/util/List;
-	FIELD field_2865 killFeedEntries Ljava/util/List;
-	FIELD field_2866 topComponents Ljava/util/List;
-	FIELD field_2867 popups Ljava/util/List;
-	FIELD field_2868 dataHandler Lcom/boehmod/blockfront/unnamed/BF_273;
-	FIELD field_2870 PLAYER_ICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_2871 FRIENDS_ICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_2874 game Lcom/boehmod/blockfront/unnamed/BF_677;
-	FIELD field_2877 inventorySlide F
-	FIELD field_2878 inventorySlidePrev F
-	FIELD field_2881 stamina F
-	FIELD field_2882 staminaPrev F
-	FIELD field_7133 pings Ljava/util/Map;
-	FIELD field_7215 hasRatedMap Z
-	FIELD field_8115 serverNotifications Ljava/util/List;
-	FIELD field_8116 clientNotifications Ljava/util/List;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_273;)V
-		ARG 1 manager
-		ARG 2 game
-		ARG 3 dataHandler
-	METHOD method_10236 isEventActive (Ljava/lang/String;)Z
-	METHOD method_12072 getClientNotifications ()Ljava/util/List;
-	METHOD method_12073 getScoreboardHeader ()Lcom/boehmod/blockfront/unnamed/BF_933;
-	METHOD method_12074 getServerNotifications ()Ljava/util/List;
-	METHOD method_12075 getTopComponents ()Ljava/util/List;
-	METHOD method_12076 getScoreboard ()Lcom/boehmod/blockfront/unnamed/BF_679$BF_680;
-	METHOD method_12077 getPings ()Ljava/util/Collection;
-	METHOD method_12078 addComponents (Lcom/boehmod/blockfront/unnamed/BF_1871;)V
-		ARG 1 root
-	METHOD method_2675 getStamina ()F
-	METHOD method_2676 getGame ()Lcom/boehmod/blockfront/unnamed/BF_677;
-	METHOD method_2677 createScoreboard ()Lcom/boehmod/blockfront/unnamed/BF_679$BF_680;
-	METHOD method_2678 getStageTimer ()Lcom/boehmod/blockfront/unnamed/BF_687;
-	METHOD method_2679 getSummaryManager ()Lcom/boehmod/blockfront/unnamed/BF_890;
-	METHOD method_2680 getKillMessage ()Lcom/boehmod/blockfront/unnamed/BF_922;
-	METHOD method_2683 getSummaryScreens (Lcom/boehmod/blockfront/unnamed/BF_677;Z)Ljava/util/Collection;
+CLASS com/boehmod/blockfront/bX com/boehmod/blockfront/game/AbstractGameClient
+	FIELD A serverNotifications Ljava/util/List;
+	FIELD B clientNotifications Ljava/util/List;
+	FIELD C popups Ljava/util/List;
+	FIELD D minimapWaypoints Ljava/util/List;
+	FIELD E radioPoints Ljava/util/List;
+	FIELD P MATCH_STATUS_KEY Ljava/lang/String;
+	FIELD Q MATCH_STATUS_KEY_2 Ljava/lang/String;
+	FIELD Y WAITING_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD Z HITBOX_DISABLED_MESSAGE Lnet/minecraft/network/chat/Component;
+	FIELD a killMessage Lcom/boehmod/blockfront/Df;
+	FIELD a scoreboard Lcom/boehmod/blockfront/bX$a;
+	FIELD a scoreboardHeader Lcom/boehmod/blockfront/dq;
+	FIELD a summaryManager Lcom/boehmod/blockfront/dr;
+	FIELD a clientBoundaryTracker Lcom/boehmod/blockfront/eT;
+	FIELD a playerDataHandler Lcom/boehmod/blockfront/lp;
+	FIELD a gameBoundaryTracker Lcom/boehmod/blockfront/yI;
+	FIELD a stageTimer Lcom/boehmod/blockfront/yt;
+	FIELD aa OVERLAY_DISABLED_MESSAGE Lnet/minecraft/network/chat/Component;
+	FIELD ab RIGHT_HAND_MESSAGE Lnet/minecraft/network/chat/Component;
+	FIELD ac SHADER_DISABLED_MESSAGE Lnet/minecraft/network/chat/Component;
+	FIELD at shaderNoticeShown Z
+	FIELD au hasRatedMap Z
+	FIELD av mapVoteActive Z
+	FIELD aw antiCheatViolation Z
+	FIELD ax field_6329 Z
+	FIELD c activeEvents Ljava/util/Set;
+	FIELD cN WAYPOINT_FADE_START F
+	FIELD cO WAYPOINT_FADE_END F
+	FIELD cP inventorySlide F
+	FIELD cQ inventorySlidePrev F
+	FIELD cR deathFade F
+	FIELD cS deathFadePrev F
+	FIELD cT mapRating F
+	FIELD cU stamina F
+	FIELD cV staminaPrev F
+	FIELD d game Lcom/boehmod/blockfront/yk;
+	FIELD dA classSelectionCooldown I
+	FIELD dB tipTimer I
+	FIELD dC lastSelectedSlot I
+	FIELD dD hotbarSlideTicks I
+	FIELD dE prevSelectedSlot I
+	FIELD dF minimapUpdateTicks I
+	FIELD dG notificationRefreshTicks I
+	FIELD dw MAX_POPUPS I
+	FIELD dx TIP_INTERVAL I
+	FIELD dy NOTIFICATION_TIME I
+	FIELD dz notificationLifetimeTicks I
+	FIELD g pings Ljava/util/Map;
+	FIELD w PLAYER_ICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD x tips Ljava/util/List;
+	FIELD x FRIENDS_ICON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD y killFeedEntries Ljava/util/List;
+	FIELD z topComponents Ljava/util/List;
+	METHOD G isCampaign ()Z
+	METHOD H hasObjectives ()Z
+	METHOD I canOpenInventory ()Z
+	METHOD J showTeamWaypoints ()Z
+	METHOD K isFovClampEnabled ()Z
+	METHOD L canFireWeapons ()Z
+	METHOD M canSwitchItem ()Z
+	METHOD N hasRatedMap ()Z
+	METHOD O hasAntiCheatViolation ()Z
+	METHOD U updateLocalNotifications ()V
+	METHOD V clearWaypointRadioPoints ()V
+	METHOD a getTopPlayersStat ()Lcom/boehmod/blockfront/DP;
+	METHOD a getKillMessage ()Lcom/boehmod/blockfront/Df;
+	METHOD a createScoreboard_2 ()Lcom/boehmod/blockfront/ap;
+	METHOD a createScoreboard ()Lcom/boehmod/blockfront/bX$a;
+	METHOD a getScoreboardHeader ()Lcom/boehmod/blockfront/dq;
+	METHOD a getSummaryManager ()Lcom/boehmod/blockfront/dr;
+	METHOD a getGame ()Lcom/boehmod/blockfront/yk;
+	METHOD a getStageTimer ()Lcom/boehmod/blockfront/yt;
+	METHOD a decreaseStamina (F)V
+		ARG 1 amount
+	METHOD a onSitePing (ILjava/util/UUID;)V
+	METHOD a addPopup (Lcom/boehmod/blockfront/De;)V
+		ARG 1 popup
+	METHOD a setKillMessage (Lcom/boehmod/blockfront/Df;)V
+		ARG 1 killMessage
+	METHOD a addRadioPoint (Lcom/boehmod/blockfront/cb;)V
+		ARG 1 point
+	METHOD a method_5958 (Lcom/boehmod/blockfront/cb;)Z
+	METHOD a addPing (Lcom/boehmod/blockfront/dl;)V
+		ARG 1 ping
+	METHOD a setEditorSession (Lcom/boehmod/blockfront/eH;)V
+	METHOD a showIntroOverlay (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yv;)V
+	METHOD a buildUi (Lcom/boehmod/blockfront/pL;)V
+	METHOD a getSummaryScreens (Lcom/boehmod/blockfront/yk;Z)Ljava/util/Collection;
 		ARG 1 game
 		ARG 2 onlyVote
-	METHOD method_2684 renderWorld (Lcom/boehmod/blockfront/unnamed/BF_682;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;ZFF)V
+	METHOD a renderWorld (Lcom/boehmod/blockfront/yl;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;ZFF)V
 		ARG 1 playerManager
 		ARG 2 minecraft
 		ARG 3 level
@@ -59,31 +104,56 @@ CLASS com/boehmod/blockfront/unnamed/BF_679 com/boehmod/blockfront/game/Abstract
 		ARG 12 renderGameInfo
 		ARG 13 renderTime
 		ARG 14 partialTick
-	METHOD method_2685 getTeamLoadouts (Lcom/boehmod/blockfront/unnamed/BF_686;)Ljava/util/Map;
+	METHOD a getTeamLoadouts (Lcom/boehmod/blockfront/ys;)Ljava/util/Map;
 		ARG 1 team
-	METHOD method_2687 addRadioPoint (Lcom/boehmod/blockfront/unnamed/BF_761;)V
-		ARG 1 point
-	METHOD method_2689 addPopup (Lcom/boehmod/blockfront/unnamed/BF_921;)V
-		ARG 1 popup
-	METHOD method_2690 setKillMessage (Lcom/boehmod/blockfront/unnamed/BF_922;)V
-		ARG 1 killMessage
-	METHOD method_2693 addLocalNotifications (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Ljava/util/List;)V
-		ARG 1 minecraft
-		ARG 2 player
-		ARG 3 target
-	METHOD method_2694 renderGameDebugInfo (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;)V
+	METHOD a createClassSelectScreen (Lcom/boehmod/blockfront/ys;)Lnet/minecraft/client/gui/screens/Screen;
+	METHOD a method_7263 (Lcom/boehmod/blockfront/ys;Lcom/boehmod/blockfront/ys;)Z
+	METHOD a renderGameDebugInfo (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;)V
 		ARG 1 poseStack
 		ARG 2 graphics
 		ARG 3 font
 		ARG 4 camera
-	METHOD method_2696 getUniformTexture (Ljava/util/UUID;Ljava/lang/String;Ljava/util/Set;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a read (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 buf
+	METHOD a setEventActive (Ljava/lang/String;Z)V
+	METHOD a addNotification (Ljava/util/List;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
+		ARG 1 lines
+		ARG 2 time
+		ARG 3 key
+		ARG 4 position
+		ARG 5 pointerColor
+		ARG 6 backgroundColor
+	METHOD a getNotificationByKey (Ljava/util/List;Ljava/lang/String;)Lcom/boehmod/blockfront/yM;
+		ARG 0 notifications
+		ARG 1 key
+	METHOD a addNotification (Ljava/util/List;Ljava/lang/String;Lnet/minecraft/network/chat/Component;)V
+		ARG 1 target
+		ARG 2 key
+		ARG 3 message
+	METHOD a addNotification (Ljava/util/List;Ljava/lang/String;Lnet/minecraft/network/chat/Component;Lnet/minecraft/world/phys/Vec3;II)V
+		ARG 1 target
+		ARG 2 key
+		ARG 3 message
+		ARG 4 position
+		ARG 5 compassColor
+		ARG 6 pointerColor
+	METHOD a getPing (Ljava/util/UUID;)Lcom/boehmod/blockfront/dl;
+		ARG 1 uuid
+	METHOD a method_6043 (Ljava/util/UUID;Lcom/boehmod/blockfront/dl;)Z
+	METHOD a getUniformTexture (Ljava/util/UUID;Ljava/lang/String;Ljava/util/Set;)Lnet/minecraft/resources/ResourceLocation;
 		ARG 1 uuid
 		ARG 2 classKey
 		ARG 3 players
-	METHOD method_2700 addKillFeedEntry (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_774;)V
+	METHOD a triggerPing (Ljava/util/UUID;Ljava/util/UUID;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a method_2697 (Lnet/minecraft/client/Camera;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;FLcom/boehmod/blockfront/dl;)V
+	METHOD a method_6045 (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/dl;)Z
+	METHOD a tickTips (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a getSpectateHint (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/ln;)Lnet/minecraft/network/chat/Component;
+	METHOD a addKillFeedEntry (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/zd;)V
 		ARG 1 minecraft
 		ARG 2 entry
-	METHOD method_2702 update (Lnet/minecraft/client/Minecraft;Ljava/util/Random;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_271;Ljava/util/Set;FLnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;)V
+	METHOD a shouldRemoveKillFeed (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/zd;)Z
+	METHOD a update (Lnet/minecraft/client/Minecraft;Ljava/util/Random;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/ln;Ljava/util/Set;FLnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;)V
 		ARG 1 minecraft
 		ARG 2 random
 		ARG 3 randomSource
@@ -92,88 +162,83 @@ CLASS com/boehmod/blockfront/unnamed/BF_679 com/boehmod/blockfront/game/Abstract
 		ARG 6 manager
 		ARG 7 playerData
 		ARG 8 players
-	METHOD method_2703 getMinimapWaypoints (Lnet/minecraft/client/Minecraft;Ljava/util/Set;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Ljava/util/List;
+	METHOD a getMinimapWaypoints (Lnet/minecraft/client/Minecraft;Ljava/util/Set;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Ljava/util/List;
 		ARG 1 minecraft
 		ARG 2 players
 		ARG 3 player
 		ARG 4 level
-	METHOD method_2706 updateMapEnvironment (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/unnamed/BF_606;Lnet/minecraft/util/RandomSource;F)V
-	METHOD method_2709 shouldRenderNameTag (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD a checkAntiCheat (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/ln;)Z
+	METHOD a renderLevel (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;F)V
+	METHOD a addLocalNotifications (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Ljava/util/List;)V
+		ARG 1 minecraft
+		ARG 2 player
+		ARG 3 target
+	METHOD a updateMapEnvironment (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;F)V
+	METHOD a tickMinimapWaypoints (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/Set;)V
+	METHOD a shouldRenderNameTag (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
 		ARG 1 minecraft
 		ARG 2 entity
 		ARG 3 player
 		ARG 4 level
-	METHOD method_2710 setNameTagState (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a setNameTagState (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/client/multiplayer/ClientLevel;)V
 		ARG 1 minecraft
 		ARG 2 event
 		ARG 3 player
 		ARG 4 level
-	METHOD method_2713 shouldRenderBackpack (Lnet/minecraft/client/player/AbstractClientPlayer;)Z
+	METHOD a shouldRenderBackpack (Lnet/minecraft/client/player/AbstractClientPlayer;)Z
 		ARG 1 player
-	METHOD method_2716 getSummaryScreens (Z)Ljava/util/Collection;
+	METHOD a getStaminaRegenRate (Lnet/minecraft/client/player/LocalPlayer;)F
+	METHOD a tickInventorySlide (Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a method_2715 (Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/cb;)Z
+	METHOD a getTranslationKey (Lnet/minecraft/network/chat/Component;)Ljava/lang/String;
+	METHOD a findNearestPing (Lnet/minecraft/world/phys/Vec3;Ljava/util/UUID;)Lcom/boehmod/blockfront/dl;
+	METHOD a getSummaryScreens (Z)Ljava/util/Collection;
 		ARG 1 onlyVote
-	METHOD method_2718 canOpenInventory ()Z
-	METHOD method_2719 canSwitchItem ()Z
-	METHOD method_2721 getTopPlayersStat ()Lcom/boehmod/blockfront/unnamed/BF_941;
-	METHOD method_2723 getSpecificMinimapWaypoints (Lnet/minecraft/client/Minecraft;Ljava/util/Set;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Ljava/util/List;
+	METHOD b getScoreboard ()Lcom/boehmod/blockfront/bX$a;
+	METHOD b setMapRating (F)V
+	METHOD b getPlayerClassKey (Ljava/util/UUID;)Ljava/lang/String;
+	METHOD b getSpecificMinimapWaypoints (Lnet/minecraft/client/Minecraft;Ljava/util/Set;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Ljava/util/List;
 		ARG 1 minecraft
 		ARG 2 players
 		ARG 3 player
 		ARG 4 level
-	METHOD method_2724 updateTopComponents (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)V
-	METHOD method_2727 getMinimapWaypoints ()Ljava/util/Collection;
-	METHOD method_2730 canChangePerspective (Lnet/minecraft/world/entity/player/Player;)Z
+	METHOD b tickStamina (Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD c updateTopComponents (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD c tickHotbarSlot (Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD c canChangePerspective (Lnet/minecraft/world/entity/player/Player;)Z
 		ARG 1 player
-	METHOD method_2731 decreaseStamina (F)V
-		ARG 1 amount
-	METHOD method_2735 getTips ()Ljava/util/List;
-	METHOD method_2736 createTopComponents ()Ljava/util/List;
-	METHOD method_2737 getRadioPoints ()Ljava/util/List;
-	METHOD method_2740 getKillFeedEntries ()Ljava/util/List;
-	METHOD method_2741 advanceSummary (Lnet/minecraft/client/Minecraft;)V
-		ARG 1 minecraft
-	METHOD method_2742 getPopups ()Ljava/util/List;
-	METHOD method_2743 getStamina (F)F
-		ARG 1 partialTick
-	METHOD method_6041 addPing (Lcom/boehmod/blockfront/unnamed/BF_1229;)V
-		ARG 1 ping
-	METHOD method_6042 getPing (Ljava/util/UUID;)Lcom/boehmod/blockfront/unnamed/BF_1229;
-		ARG 1 uuid
-	METHOD method_6044 triggerPing (Ljava/util/UUID;Ljava/util/UUID;Lnet/minecraft/world/phys/Vec3;)V
-	METHOD method_6046 getNearestPing (Lnet/minecraft/world/phys/Vec3;D)Lcom/boehmod/blockfront/unnamed/BF_1229;
-		ARG 1 position
-		ARG 2 maxDistance
-	METHOD method_6106 setRatedMap (Z)V
+	METHOD c setRatedMap (Z)V
 		ARG 1 hasRatedMap
-	METHOD method_6108 hasRatedMap ()Z
-	METHOD method_6737 read (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD method_7264 getNotificationByKey (Ljava/util/List;Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_1379;
-		ARG 0 notifications
-		ARG 1 key
-	METHOD method_7265 addNotification (Ljava/util/List;Ljava/lang/String;Lnet/minecraft/network/chat/Component;)V
-		ARG 1 target
-		ARG 2 key
-		ARG 3 message
-	METHOD method_7272 updateLocalNotifications ()V
-	METHOD method_7273 getUnseenTips ()Ljava/util/List;
-	METHOD method_8682 addNotification (Ljava/util/List;ILjava/lang/String;Lnet/minecraft/world/phys/Vec3;II)V
-		ARG 1 lines
-		ARG 2 time
-		ARG 3 key
-		ARG 4 position
-		ARG 5 pointerColor
-		ARG 6 backgroundColor
-	METHOD method_8683 addNotification (Ljava/util/List;Ljava/lang/String;Lnet/minecraft/network/chat/Component;Lnet/minecraft/world/phys/Vec3;II)V
-		ARG 1 target
-		ARG 2 key
-		ARG 3 message
-		ARG 4 position
-		ARG 5 compassColor
-		ARG 6 pointerColor
-	CLASS BF_680 Scoreboard
-		FIELD field_2905 entries Ljava/util/Map;
-		METHOD method_2746 column (Ljava/lang/String;Lorg/apache/commons/lang3/function/TriFunction;)Lcom/boehmod/blockfront/unnamed/BF_679$BF_680;
-			ARG 1 name
-			ARG 2 func
-		METHOD method_2747 getColumns ()Ljava/util/Set;
+	METHOD d enforceFirstPerson (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD d setMapVoteActive (Z)V
+	METHOD e getMinimapWaypoints ()Ljava/util/Collection;
+	METHOD e isEventActive (Ljava/lang/String;)Z
+	METHOD e enforceClientSettings (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD f getPings ()Ljava/util/Collection;
+	METHOD f openGameMenu (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD h getTips ()Ljava/util/List;
+	METHOD h method_5542 (Lcom/boehmod/blockfront/k;)V
+	METHOD i getUnseenTips ()Ljava/util/List;
+	METHOD j createTopComponents ()Ljava/util/List;
+	METHOD k getRadioPoints ()Ljava/util/List;
+	METHOD l getStamina ()F
+	METHOD l getKillFeedEntries ()Ljava/util/List;
+	METHOD m getStaminaDrain ()F
+	METHOD m getPopups ()Ljava/util/List;
+	METHOD n getStamina_2 ()F
+	METHOD n getClientNotifications ()Ljava/util/List;
+	METHOD o getMapRating ()F
+	METHOD o getServerNotifications ()Ljava/util/List;
+	METHOD p getTopComponents ()Ljava/util/List;
+	METHOD p tickClassSelection (Lnet/minecraft/client/Minecraft;)V
+	METHOD q getWaypointFade (F)F
+	METHOD q advanceSummary (Lnet/minecraft/client/Minecraft;)V
+		ARG 1 minecraft
+	METHOD r getStamina (F)F
+		ARG 1 partialTick
+	METHOD t getHotbarSlots ()I
+	CLASS a Scoreboard
+		FIELD h columns Ljava/util/Map;
+		METHOD a addColumn (Ljava/lang/String;Lorg/apache/commons/lang3/function/TriFunction;)Lcom/boehmod/blockfront/bX$a;
+		METHOD c getColumnNames ()Ljava/util/Set;
+		METHOD g getFormatters ()Ljava/util/Collection;

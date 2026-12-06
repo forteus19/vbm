@@ -1,2 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1183 com/boehmod/blockfront/common/gun/GunShootBackConfig
-	FIELD field_11003 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Ed com/boehmod/blockfront/common/gun/GunShootBackConfig
+	FIELD abL maxModelDistance F
+	FIELD abM maxModelPitch F
+	FIELD abN maxCameraPitch F
+	FIELD abO recoverSpeed F
+	FIELD abP idleAmount F
+	FIELD abQ walkingAmount F
+	FIELD abR sprintingAmount F
+	FIELD abS crawlingAmount F
+	FIELD abT jumpingAmount F
+	FIELD abU field_6756 F
+	FIELD abV field_6757 F
+	FIELD av CODEC Lcom/mojang/serialization/Codec;
+	METHOD a method_10332 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD ea getMaxModelDistance ()F
+	METHOD eb getMaxModelPitch ()F
+	METHOD ec getMaxCameraPitch ()F
+	METHOD ed getRecoverSpeed ()F
+	METHOD ee getIdleAmount ()F
+	METHOD ef getWalkingAmount ()F
+	METHOD eg getSprintingAmount ()F
+	METHOD eh getCrawlingAmount ()F
+	METHOD ei getJumpingAmount ()F

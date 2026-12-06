@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/oW com/boehmod/blockfront/client/sound/SceneAmbienceLoop
+	FIELD Qk VOLUME_FADE_SPEED F
+	FIELD Ql targetVolume F
+	FIELD e entity Lnet/minecraft/world/entity/Entity;
+	FIELD fz stopping Z
+	METHOD cG getFT ()Z
+	METHOD gC fadeOut ()V

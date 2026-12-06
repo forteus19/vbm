@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/AI com/boehmod/blockfront/game/IHasGameBoundary
+	METHOD a getBoundaryTracker ()Lcom/boehmod/blockfront/yI;
+	METHOD a createGameClient (Lcom/boehmod/blockfront/ys;)Lcom/boehmod/blockfront/yJ;
+	METHOD gj canAdvanceStage ()Z

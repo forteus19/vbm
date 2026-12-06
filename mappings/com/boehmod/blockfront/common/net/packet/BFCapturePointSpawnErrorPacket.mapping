@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1012 com/boehmod/blockfront/common/net/packet/BFCapturePointSpawnErrorPacket
+CLASS com/boehmod/blockfront/HM com/boehmod/blockfront/common/net/packet/BFCapturePointSpawnErrorPacket
+	FIELD aC STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD az TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD qE message Lnet/minecraft/network/chat/Component;
+	METHOD a message ()Lnet/minecraft/network/chat/Component;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

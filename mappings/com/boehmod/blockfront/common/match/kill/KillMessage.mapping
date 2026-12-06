@@ -1,6 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_922 com/boehmod/blockfront/common/match/kill/KillMessage
-	FIELD field_3662 health F
-	FIELD field_3669 itemUsing Lnet/minecraft/world/item/ItemStack;
-	FIELD field_3670 uuid Ljava/util/UUID;
-	METHOD method_3815 getHealth ()F
-	METHOD method_3816 getItemUsing ()Lnet/minecraft/world/item/ItemStack;
+CLASS com/boehmod/blockfront/Df com/boehmod/blockfront/common/match/kill/KillMessage
+	FIELD A fadeProgress F
+	FIELD B prevFadeProgress F
+	FIELD KN field_3663 I
+	FIELD KO field_3664 I
+	FIELD KP field_3665 I
+	FIELD KQ field_14537 I
+	FIELD abt field_14535 F
+	FIELD abu field_14536 F
+	FIELD abv health F
+	FIELD ae uuid Ljava/util/UUID;
+	FIELD dH fadeTicks I
+	FIELD z itemUsing Lnet/minecraft/world/item/ItemStack;
+	METHOD dR getHealth ()F
+	METHOD i getFadeProgress (F)F
+	METHOD kT refreshFade ()V
+	METHOD o getItemUsing ()Lnet/minecraft/world/item/ItemStack;

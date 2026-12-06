@@ -1,7 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_873 com/boehmod/blockfront/game/impl/gg/GunGamePlayerManager
-	FIELD field_3514 DEGRADE_MESSAGE Lnet/minecraft/network/chat/Component;
-	FIELD field_3515 UPGRADE_MESSAGE Lnet/minecraft/network/chat/Component;
-	FIELD field_3516 KNIFE_MESSAGE Lnet/minecraft/network/chat/Component;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_870;Lcom/boehmod/blockfront/common/player/c;)V
+CLASS com/boehmod/blockfront/Ck com/boehmod/blockfront/game/impl/gg/GunGamePlayerManager
+	FIELD JK NO_KILL_TICK I
+	FIELD ad winnerId Ljava/util/UUID;
+	FIELD n lastUpgradeTicks Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	FIELD o lastKillTicks Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	FIELD qe DEGRADE_MESSAGE Lnet/minecraft/network/chat/Component;
+	FIELD qf UPGRADE_MESSAGE Lnet/minecraft/network/chat/Component;
+	FIELD qg KNIFE_MESSAGE Lnet/minecraft/network/chat/Component;
+	METHOD a onPlayerRespawn (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a onPlayerJoin (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lcom/boehmod/blockfront/ys;)V
+	METHOD a canUpgradeGun (Ljava/util/UUID;Lnet/minecraft/world/item/Item;I)Z
+	METHOD a getWinningTeam (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yt;)Lcom/boehmod/blockfront/yQ;
+	METHOD a getWeaponItem (Lnet/minecraft/world/damagesource/DamageSource;)Lnet/minecraft/world/item/Item;
+	METHOD ag reset ()V
+	METHOD b onPlayerKilled (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/world/damagesource/DamageSource;Ljava/util/Set;)V
+	METHOD w applyGunStage (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD <init> (Lcom/boehmod/blockfront/Ci;Lcom/boehmod/blockfront/common/player/c;)V
 		ARG 1 game
 		ARG 2 playerData

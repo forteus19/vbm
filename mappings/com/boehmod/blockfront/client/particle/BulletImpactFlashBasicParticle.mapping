@@ -1,2 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_322 com/boehmod/blockfront/client/particle/BulletImpactFlashBasicParticle
-	CLASS BF_323 Provider
+CLASS com/boehmod/blockfront/kn com/boehmod/blockfront/client/particle/BulletImpactFlashBasicParticle
+	METHOD W getFadeRate ()F

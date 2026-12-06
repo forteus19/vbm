@@ -1,45 +1,54 @@
-CLASS com/boehmod/blockfront/unnamed/BF_520 com/boehmod/blockfront/registry/gen/CrateGenerator
-	FIELD field_2196 baseId Ljava/lang/String;
-	FIELD field_2197 INSTANCES Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_2198 base Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2199 squint Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2200 small Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2201 openEmpty Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2202 openBullets Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2203 smallOpen Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_2204 bigOpen Lnet/neoforged/neoforge/registries/DeferredHolder;
-	METHOD <init> (Ljava/lang/String;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)V
-		ARG 1 baseId
-		ARG 2 blockProperties
-	METHOD method_1834 provideBlock (Lcom/boehmod/blockfront/unnamed/BF_592;)V
+CLASS com/boehmod/blockfront/uJ com/boehmod/blockfront/registry/gen/CrateGenerator
+	FIELD Q INSTANCES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD di baseId Ljava/lang/String;
+	FIELD q base Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD r squint Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD s small Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD t openEmpty Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD u openBullets Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD v smallOpen Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD w bigOpen Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a provideBlock (Lcom/boehmod/blockfront/vu;)V
 		ARG 1 provider
-	METHOD method_1835 getConfiguredModel (Lcom/boehmod/blockfront/unnamed/BF_592;Ljava/lang/String;Ljava/lang/String;)Lnet/neoforged/neoforge/client/model/generators/ConfiguredModel;
+	METHOD a getConfiguredModel (Lcom/boehmod/blockfront/vu;Ljava/lang/String;Ljava/lang/String;)Lnet/neoforged/neoforge/client/model/generators/ConfiguredModel;
 		ARG 1 provider
 		ARG 2 name
 		ARG 3 parent
-	METHOD method_1836 getConfiguredModel (Lcom/boehmod/blockfront/unnamed/BF_592;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lnet/neoforged/neoforge/client/model/generators/ConfiguredModel;
+	METHOD a getConfiguredModel (Lcom/boehmod/blockfront/vu;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lnet/neoforged/neoforge/client/model/generators/ConfiguredModel;
 		ARG 1 provider
 		ARG 2 name
 		ARG 3 parent
 		ARG 4 suffix
-	METHOD method_1837 datagenSmall (Lcom/boehmod/blockfront/unnamed/BF_592;Lnet/neoforged/neoforge/registries/DeferredHolder;)V
+	METHOD a datagenSmall (Lcom/boehmod/blockfront/vu;Lnet/neoforged/neoforge/registries/DeferredHolder;)V
 		ARG 1 provider
 		ARG 2 block
-	METHOD method_1838 datagenSlabBase (Lcom/boehmod/blockfront/unnamed/BF_592;Lnet/neoforged/neoforge/registries/DeferredHolder;Ljava/lang/String;)V
-		ARG 1 provider
-		ARG 2 block
-		ARG 3 suffix
-	METHOD method_1839 provideItem (Lcom/boehmod/blockfront/unnamed/BF_594;)V
-		ARG 1 provider
-	METHOD method_1840 provideLanguage (Lcom/boehmod/blockfront/unnamed/BF_595;)V
-		ARG 1 provider
-	METHOD method_1843 datagenSmallOpen (Lcom/boehmod/blockfront/unnamed/BF_592;Lnet/neoforged/neoforge/registries/DeferredHolder;)V
-		ARG 1 provider
-		ARG 2 block
-	METHOD method_1844 datagenOpen (Lcom/boehmod/blockfront/unnamed/BF_592;Lnet/neoforged/neoforge/registries/DeferredHolder;Ljava/lang/String;)V
+	METHOD a datagenSlabBase (Lcom/boehmod/blockfront/vu;Lnet/neoforged/neoforge/registries/DeferredHolder;Ljava/lang/String;)V
 		ARG 1 provider
 		ARG 2 block
 		ARG 3 suffix
-	METHOD method_1850 (Ljava/lang/String;)Ljava/lang/String;
+	METHOD a provideItem (Lcom/boehmod/blockfront/vw;)V
+		ARG 1 provider
+	METHOD a provideLanguage (Lcom/boehmod/blockfront/vx;)V
+		ARG 1 provider
+	METHOD a method_1841 (Ljava/lang/String;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+	METHOD a method_1847 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+	METHOD ag createBaseDisplayName ()Ljava/lang/String;
+	METHOD b datagenSmallOpen (Lcom/boehmod/blockfront/vu;Lnet/neoforged/neoforge/registries/DeferredHolder;)V
+		ARG 1 provider
+		ARG 2 block
+	METHOD b datagenOpen (Lcom/boehmod/blockfront/vu;Lnet/neoforged/neoforge/registries/DeferredHolder;Ljava/lang/String;)V
+		ARG 1 provider
+		ARG 2 block
+		ARG 3 suffix
+	METHOD b method_1848 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+	METHOD c method_1849 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+	METHOD d method_1842 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+	METHOD e method_1845 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+	METHOD f method_1846 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+	METHOD n method_1850 (Ljava/lang/String;)Ljava/lang/String;
 		ARG 0 word
-	METHOD method_1851 createBaseDisplayName ()Ljava/lang/String;
+	METHOD <init> (Ljava/lang/String;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)V
+		ARG 1 baseId
+		ARG 2 blockProperties
+	CLASS 1 1
+		FIELD dj field_2205 Ljava/lang/String;

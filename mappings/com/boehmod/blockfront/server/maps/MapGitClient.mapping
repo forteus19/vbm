@@ -1,0 +1,50 @@
+CLASS com/boehmod/blockfront/server/maps/d com/boehmod/blockfront/server/maps/MapGitClient
+	FIELD b lfsAvailable Ljava/lang/Boolean;
+	FIELD b executor Ljava/util/concurrent/ExecutorService;
+	FIELD fT ROOT_FILES Ljava/util/List;
+	FIELD n repoDir Ljava/nio/file/Path;
+	METHOD a getStagedChanges ()Lcom/boehmod/blockfront/server/maps/d$e;
+	METHOD a fetchBranchInfo ()Lcom/boehmod/blockfront/server/maps/d$f;
+	METHOD a pull ()Ljava/util/concurrent/CompletableFuture;
+	METHOD a countCommitsBehind (Lcom/boehmod/blockfront/server/maps/d$f;)I
+	METHOD a mergeFastForward (Lcom/boehmod/blockfront/server/maps/d$f;)Lcom/boehmod/blockfront/server/maps/d$b;
+	METHOD a failure (Ljava/lang/String;)Lcom/boehmod/blockfront/server/maps/d$b;
+	METHOD a runGitTask (Ljava/lang/String;Lcom/boehmod/blockfront/server/maps/d$a;)Ljava/util/concurrent/CompletableFuture;
+	METHOD a failure (Ljava/lang/String;Lcom/boehmod/blockfront/server/maps/d$d;)Lcom/boehmod/blockfront/server/maps/d$b;
+	METHOD a commit (Ljava/lang/String;Ljava/lang/String;Lcom/boehmod/blockfront/server/maps/d$c;)Ljava/util/concurrent/CompletableFuture;
+	METHOD a commit (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/boehmod/blockfront/server/maps/d$c;)Ljava/util/concurrent/CompletableFuture;
+	METHOD a commit (Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;Lcom/boehmod/blockfront/server/maps/d$c;)Ljava/util/concurrent/CompletableFuture;
+	METHOD a runGit ([Ljava/lang/String;)Lcom/boehmod/blockfront/server/maps/d$d;
+	METHOD b status ()Ljava/util/concurrent/CompletableFuture;
+	METHOD kj isLfsAvailable ()Z
+	CLASS a GitTask
+	CLASS b GitResult
+		FIELD cU elapsedMillis J
+		FIELD lq message Ljava/lang/String;
+		FIELD oT success Z
+		METHOD I getElapsedMillis ()J
+		METHOD cE getMessage ()Ljava/lang/String;
+		METHOD hy getPulledCommits ()I
+		METHOD kh isSuccess ()Z
+		METHOD kk isNoChanges ()Z
+	CLASS c GitProgressListener
+		METHOD a onPull (Ljava/lang/String;I)V
+		METHOD a onCommit (Ljava/lang/String;IJ)V
+		METHOD b onPush (Ljava/lang/String;J)V
+	CLASS d GitCommandResult
+		FIELD lr output Ljava/lang/String;
+		METHOD cJ getTruncatedOutput ()Ljava/lang/String;
+		METHOD cK getOutput ()Ljava/lang/String;
+		METHOD hz getExitCode ()I
+		METHOD kl failed ()Z
+	CLASS e StagedChanges
+		FIELD cV totalSize J
+		METHOD H getTotalSize ()J
+		METHOD hA getCount ()I
+	CLASS f GitBranchInfo
+		FIELD ls remote Ljava/lang/String;
+		FIELD lt branch Ljava/lang/String;
+		FIELD oU hasUpstream Z
+		METHOD cL getRemote ()Ljava/lang/String;
+		METHOD cM getBranch ()Ljava/lang/String;
+		METHOD km hasUpstream ()Z

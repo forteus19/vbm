@@ -1,5 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_744 com/boehmod/blockfront/map/effect/SkyPlanesMapEffect
-	FIELD field_3193 radius I
-	FIELD field_3194 repeat I
-	FIELD field_3195 block Ljava/util/function/Supplier;
-	FIELD field_7505 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/dc com/boehmod/blockfront/map/effect/SkyPlanesMapEffect
+	FIELD fc field_8233 I
+	FIELD fd field_8234 I
+	FIELD fe field_8229 I
+	FIELD ff field_8230 I
+	FIELD fg field_8231 I
+	FIELD fh field_8232 I
+	METHOD T requiresFancyGraphics ()Z
+	METHOD a getRenderStage ()Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent$Stage;
+	METHOD a renderPlaneRow (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lnet/minecraft/world/level/block/state/BlockState;DDD)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Ljava/util/Random;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/Camera;FF)V
+	METHOD a renderPlane (Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/renderer/block/BlockRenderDispatcher;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/level/block/state/BlockState;DDD)V

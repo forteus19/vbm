@@ -1,3 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_761 com/boehmod/blockfront/game/GameRadioPoint
-	FIELD field_3269 duration I
-	FIELD field_3270 texture Lnet/minecraft/resources/ResourceLocation;
+CLASS com/boehmod/blockfront/cb com/boehmod/blockfront/game/GameRadioPoint
+	FIELD C texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD a action Lcom/boehmod/blockfront/Bq;
+	FIELD dH duration I
+	FIELD k position Lnet/minecraft/world/phys/Vec3;
+	METHOD a getAction ()Lcom/boehmod/blockfront/Bq;
+	METHOD b getPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD b shouldRemove (Lnet/minecraft/client/player/LocalPlayer;)Z

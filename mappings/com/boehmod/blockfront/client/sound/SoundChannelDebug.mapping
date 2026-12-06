@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/oo com/boehmod/blockfront/client/sound/SoundChannelDebug
+	FIELD U field_10791 J
+	FIELD V lastLogTime J
+	FIELD xi field_10789 I
+	FIELD xj sampleCount I
+	METHOD a method_10114 (Lit/unimi/dsi/fastutil/objects/Object2IntMap$Entry;Lit/unimi/dsi/fastutil/objects/Object2IntMap$Entry;)I
+	METHOD d logChannels (Ljava/util/Map;)V

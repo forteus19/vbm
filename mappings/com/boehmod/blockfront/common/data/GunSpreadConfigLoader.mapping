@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1348 com/boehmod/blockfront/common/data/GunSpreadConfigLoader
+CLASS com/boehmod/blockfront/sS com/boehmod/blockfront/common/data/GunSpreadConfigLoader
+	FIELD cY field_7970 Ljava/lang/String;
+	METHOD F bootstrap ()V
+	METHOD a getCodec ()Lcom/mojang/serialization/Codec;
+	METHOD a method_7112 (Lcom/boehmod/blockfront/Ek;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createKey (Lcom/boehmod/blockfront/Ek;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_7122 (Ljava/lang/Object;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a apply (Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
+	METHOD k getDirectory ()Ljava/lang/String;

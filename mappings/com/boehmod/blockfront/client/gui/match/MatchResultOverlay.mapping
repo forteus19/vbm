@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/fq com/boehmod/blockfront/client/gui/match/MatchResultOverlay
+	FIELD jA SUBTITLE_X_CENTER F
+	FIELD jB MIN_VISIBLE_OPACITY F
+	FIELD jx FADE_TEXTURE_OPACITY F
+	FIELD jy TITLE_SCALE F
+	FIELD jz SUBTITLE_SCALE F
+	FIELD lt FADE_TEXTURE_SIZE I
+	FIELD lu TITLE_Y_OFFSET I
+	FIELD lv SUBTITLE_Y_OFFSET I
+	FIELD s fadeRectangle Lcom/boehmod/blockfront/pH;
+	FIELD t panel Lcom/boehmod/blockfront/pL;
+	METHOD b method_10794 (Lit/unimi/dsi/fastutil/floats/FloatUnaryOperator;Lit/unimi/dsi/fastutil/floats/FloatUnaryOperator;Lcom/boehmod/blockfront/py;)V

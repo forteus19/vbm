@@ -1,10 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_668 com/boehmod/blockfront/server/gun/bullet/ServerBulletUtils
-	METHOD method_2572 handleLivingCollision (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/unnamed/BF_990;)V
-	METHOD method_5648 applyBlood (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;F)V
+CLASS com/boehmod/blockfront/ya com/boehmod/blockfront/server/gun/bullet/ServerBulletUtils
+	FIELD Ec field_6711 I
+	FIELD ZF field_6710 F
+	FIELD eG field_6709 D
+	METHOD a handleBackpackHit (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD a handleLivingCollision (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/EU;)V
+	METHOD a handleBlockCollision (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/ET;Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD a increaseNearAabb (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/AABB;Lnet/minecraft/core/component/DataComponentType;)V
+	METHOD a applyBlood (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;F)V
 		ARG 0 level
 		ARG 1 position
 		ARG 2 radius
-	METHOD method_5649 applyDirt (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;F)V
+	METHOD b applyDirt (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;F)V
 		ARG 0 level
 		ARG 1 position
 		ARG 2 radius

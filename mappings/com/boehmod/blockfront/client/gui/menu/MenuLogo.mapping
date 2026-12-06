@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/hl com/boehmod/blockfront/client/gui/menu/MenuLogo
+	FIELD al SEPARATOR_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD am GRADIENT_END_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD d LOGO_ITEM Lnet/minecraft/world/item/ItemStack;
+	FIELD xb HEADER_HEIGHT F
+	FIELD xc DEFAULT_BAR_HEIGHT F
+	FIELD xd GRADIENT_HEIGHT F
+	FIELD xe LOGO_SCALE F
+	FIELD xf LOGO_Y F
+	FIELD xg LOGO_DEPTH F

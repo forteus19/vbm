@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/rx com/boehmod/blockfront/client/voice/VoiceActivityDetector
+	FIELD Vc fadeOut F
+	FIELD gK active Z
+	FIELD xI holdTicks I
+	FIELD zR HOLD_TICKS I
+	METHOD a process ([FIF)Z
+	METHOD ag reset ()V
+	METHOD cm getSq ()F

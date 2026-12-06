@@ -1,0 +1,40 @@
+CLASS com/boehmod/blockfront/Gb com/boehmod/blockfront/game/impl/camp/CampBotBrain
+	FIELD b debug Lcom/boehmod/blockfront/Gd;
+	FIELD bO distractions Ljava/util/Map;
+	FIELD bP playerStates Ljava/util/Map;
+	METHOD a restoreBot (Lcom/boehmod/blockfront/Gb$a;)V
+	METHOD a ownsSpottedVoice (Lcom/boehmod/blockfront/Gb$a;)Z
+	METHOD a setMoveState (Lcom/boehmod/blockfront/Gb$a;Lcom/boehmod/blockfront/Gb$d;)V
+	METHOD a attachDebug (Lcom/boehmod/blockfront/Gd;)V
+	METHOD a updateDistractions (Lcom/boehmod/blockfront/Gd;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/Gb$b;)V
+	METHOD a isDistractionCandidate (Lcom/boehmod/blockfront/Gd;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/Gd$a;Ljava/lang/String;)Z
+	METHOD a startDistraction (Lcom/boehmod/blockfront/Gd;Lnet/minecraft/server/level/ServerLevel;Ljava/lang/String;Lnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/Gb$b;)V
+	METHOD a playSpottedVoices (Lcom/boehmod/blockfront/Gd;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+	METHOD a tick (Lcom/boehmod/blockfront/Gd;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/Gb$b;)V
+	METHOD a toPose (Lnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/yH;
+	METHOD aD isDistracted (Ljava/lang/String;)Z
+	METHOD aE isDistractionActive (Ljava/lang/String;)Z
+	METHOD ag reset ()V
+	METHOD b startDistractions (Lcom/boehmod/blockfront/Gd;Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/Gb$b;)V
+	METHOD d updatePlayerStates (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;)V
+	METHOD p isRunning (Lnet/minecraft/world/entity/player/Player;)Z
+	CLASS 1 1
+		METHOD aA onPolygonRemoved (Ljava/lang/String;)V
+		METHOD az onPolylineRemoved (Ljava/lang/String;)V
+	CLASS a Supporta
+		FIELD C startPos Lnet/minecraft/world/phys/Vec3;
+		FIELD Y targetPos Lnet/minecraft/world/phys/Vec3;
+		FIELD a moveState Lcom/boehmod/blockfront/Gb$d;
+		FIELD aW alertPos Lnet/minecraft/world/phys/Vec3;
+		FIELD aX startAlertPos Lnet/minecraft/world/phys/Vec3;
+		FIELD adW startYaw F
+		FIELD h bot Lcom/boehmod/blockfront/vV;
+		FIELD j startLookTarget Lnet/minecraft/world/entity/Entity;
+		FIELD mP stateTicks I
+	CLASS b Supportc
+		METHOD af onBotDismissed (Ljava/lang/String;)V
+		METHOD d onBotSuspicious (Ljava/lang/String;Lnet/minecraft/world/phys/Vec3;)V
+	CLASS c Supporta2
+		FIELD Oo suspicionTicks I
+		FIELD aY lastAlertPos Lnet/minecraft/world/phys/Vec3;
+	CLASS d MoveState

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/Fd com/boehmod/blockfront/util/UuidHash
+	METHOD a fmix64 (J)J
+	METHOD a hash (Ljava/util/UUID;J)J
+	METHOD a hashWithIndex (Ljava/util/UUID;JI)J

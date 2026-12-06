@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/Co com/boehmod/blockfront/game/impl/gungame/GunGameConstants
+	FIELD JV field_3550 I
+	FIELD JW field_3551 I
+	FIELD JX field_3552 I
+	FIELD JY field_3553 I

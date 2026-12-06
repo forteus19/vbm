@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1176 com/boehmod/blockfront/common/block/SupportBeamBlock
+CLASS com/boehmod/blockfront/uc com/boehmod/blockfront/common/block/SupportBeamBlock
+	FIELD A WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD m SHAPE Lcom/boehmod/blockfront/uY;
+	FIELD s FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;

@@ -1,1 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1451 com/boehmod/blockfront/common/net/packet/BFGameNotificationPacket
+CLASS com/boehmod/blockfront/GO com/boehmod/blockfront/common/net/packet/BFGameNotificationPacket
+	FIELD B TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD E STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD Pa time I
+	FIELD Pb pointerColor I
+	FIELD Pc backgroundColor I
+	FIELD bc position Lnet/minecraft/world/phys/Vec3;
+	FIELD eU messages Ljava/util/List;
+	FIELD iM key Ljava/lang/String;
+	METHOD C getKey ()Ljava/lang/String;
+	METHOD a method_8362 (Lnet/minecraft/network/FriendlyByteBuf;)Lnet/minecraft/network/chat/Component;
+	METHOD a method_8363 (Lnet/minecraft/network/FriendlyByteBuf;Lnet/minecraft/network/chat/Component;)V
+	METHOD cu messages ()Ljava/util/List;
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD gn getTime ()I
+	METHOD go getPointerColor ()I
+	METHOD gp getBackgroundColor ()I

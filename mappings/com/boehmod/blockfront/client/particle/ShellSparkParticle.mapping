@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/kS com/boehmod/blockfront/client/particle/ShellSparkParticle
+	FIELD Mh FRICTION F
+	FIELD Mi FADE_START_FRACTION F
+	FIELD ut MIN_LIFETIME I
+	FIELD uu LIFETIME_VARIATION I
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD aq getLightColor ()I

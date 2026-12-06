@@ -1,4 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_743 com/boehmod/blockfront/map/effect/RandomExplosionMapEffect
-	FIELD field_3191 startPos Lnet/minecraft/world/phys/Vec2;
-	FIELD field_3192 endPos Lnet/minecraft/world/phys/Vec2;
-	FIELD field_7504 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/cZ com/boehmod/blockfront/map/effect/RandomExplosionMapEffect
+	FIELD fb nextExplosionTicks I
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD a spawnExplosion (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	METHOD a renderDebug (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;Z)V

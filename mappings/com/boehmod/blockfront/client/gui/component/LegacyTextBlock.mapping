@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/hO com/boehmod/blockfront/client/gui/component/LegacyTextBlock
+	FIELD Bc field_13466 F
+	FIELD Bd field_13467 F
+	FIELD Be field_13468 F
+	FIELD a COLOR_CODE_CHAR C
+	METHOD e convertColorCodes (Ljava/lang/String;)Ljava/lang/String;

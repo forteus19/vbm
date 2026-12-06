@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1571 com/boehmod/blockfront/client/ac/AimTestHack
+CLASS com/boehmod/blockfront/t com/boehmod/blockfront/client/ac/AimTestHack
+	FIELD N engaged Z
+	FIELD a mode Lcom/boehmod/blockfront/t$a;
+	FIELD b field_9630 D
+	FIELD h field_9631 F
+	FIELD i field_9632 F
+	FIELD j field_9633 F
+	FIELD v field_9634 I
+	FIELD w ticksUntilLog I
+	METHOD a findTarget (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)Lcom/boehmod/blockfront/vV;
+	METHOD a tick (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a aimAt (Lnet/minecraft/client/player/LocalPlayer;Lcom/boehmod/blockfront/vV;)V
+	METHOD w logStats ()V
+	CLASS a AimMode

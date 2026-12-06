@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/oc com/boehmod/blockfront/client/settings/ScopedEnumSetting
+	FIELD bR scopeId Ljava/lang/String;
+	METHOD I getScopeId ()Ljava/lang/String;
+	METHOD J getScopeValue ()Ljava/lang/String;
+	METHOD j applyValue (Ljava/lang/String;)Z

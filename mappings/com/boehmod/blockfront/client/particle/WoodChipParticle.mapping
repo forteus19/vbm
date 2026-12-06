@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/la com/boehmod/blockfront/client/particle/WoodChipParticle
+	FIELD Ml field_10154 F
+	FIELD uz field_10155 I
+	CLASS a Provider
+		FIELD u sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/dE com/boehmod/blockfront/util/WarQuotes
+	FIELD a GSON Lcom/google/gson/Gson;
+	FIELD aF WAR_QUOTES_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ac loaded Z
+	FIELD y QUOTES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a getRandomQuote ()Lcom/boehmod/blockfront/dE$a;
+	METHOD aq loadQuotes ()V
+	CLASS a Entry
+		FIELD ai quote Ljava/lang/String;
+		FIELD aj author Ljava/lang/String;
+		METHOD s quote ()Ljava/lang/String;
+		METHOD t author ()Ljava/lang/String;

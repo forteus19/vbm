@@ -1,28 +1,38 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1220 com/boehmod/blockfront/registry/gen/WoodTypeGenerator
-	FIELD field_7066 INSTANCES Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_7067 planks Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7068 slab Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7069 stair Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7070 fence Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7071 fenceGate Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7072 button Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7073 pressurePlate Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7074 log Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7075 strippedLog Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7076 leaves Lnet/neoforged/neoforge/registries/DeferredHolder;
-	FIELD field_7077 baseId Ljava/lang/String;
-	FIELD field_7078 doDatagen Z
+CLASS com/boehmod/blockfront/uN com/boehmod/blockfront/registry/gen/WoodTypeGenerator
+	FIELD N planks Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD O slab Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD P stair Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD Q fence Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD R fenceGate Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD S button Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD T INSTANCES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD T pressurePlate Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD U log Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD V strippedLog Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD W leaves Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD dm baseId Ljava/lang/String;
+	FIELD hB doDatagen Z
+	METHOD a provideBlock (Lcom/boehmod/blockfront/vu;)V
+		ARG 1 provider
+	METHOD a provideItem (Lcom/boehmod/blockfront/vw;)V
+		ARG 1 provider
+	METHOD a provideLanguage (Lcom/boehmod/blockfront/vx;)V
+		ARG 1 provider
+	METHOD a method_5975 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+	METHOD a method_5976 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/ButtonBlock;
+	METHOD a method_5977 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/FenceBlock;
+	METHOD a method_5978 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/FenceGateBlock;
+	METHOD a method_5979 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/LeavesBlock;
+	METHOD a method_5980 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/PressurePlateBlock;
+	METHOD a method_5981 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/RotatedPillarBlock;
+	METHOD a method_5982 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/SlabBlock;
+	METHOD a method_5983 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/StairBlock;
+	METHOD ag createBaseDisplayName ()Ljava/lang/String;
+	METHOD b method_5984 (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/RotatedPillarBlock;
+	METHOD p method_5985 (Ljava/lang/String;)Ljava/lang/String;
+		ARG 0 word
 	METHOD <init> (Ljava/lang/String;ZLnet/minecraft/world/level/block/state/BlockBehaviour$Properties;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)V
 		ARG 1 baseId
 		ARG 2 doDatagen
 		ARG 3 blockProperties
 		ARG 4 leavesProperties
-	METHOD method_5972 provideBlock (Lcom/boehmod/blockfront/unnamed/BF_592;)V
-		ARG 1 provider
-	METHOD method_5973 provideItem (Lcom/boehmod/blockfront/unnamed/BF_594;)V
-		ARG 1 provider
-	METHOD method_5974 provideLanguage (Lcom/boehmod/blockfront/unnamed/BF_595;)V
-		ARG 1 provider
-	METHOD method_5985 (Ljava/lang/String;)Ljava/lang/String;
-		ARG 0 word
-	METHOD method_5986 createBaseDisplayName ()Ljava/lang/String;

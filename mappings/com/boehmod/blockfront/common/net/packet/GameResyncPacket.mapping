@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/HX com/boehmod/blockfront/common/net/packet/GameResyncPacket
+	FIELD aK TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aN STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/HX;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V

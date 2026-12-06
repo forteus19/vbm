@@ -1,2 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_439 com/boehmod/blockfront/game/GameMusic
-	METHOD method_1535 create ()Lcom/boehmod/blockfront/unnamed/BF_439;
+CLASS com/boehmod/blockfront/Go com/boehmod/blockfront/game/GameMusic
+	FIELD aj musicEntries Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a create ()Lcom/boehmod/blockfront/Go;
+	METHOD a addDelay (I)Lcom/boehmod/blockfront/Go;
+	METHOD a addMusic (Lcom/boehmod/blockfront/Gl;)Lcom/boehmod/blockfront/Go;
+	METHOD a read (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/Go;
+	METHOD b addMusicFadeIn (Lcom/boehmod/blockfront/Gl;)Lcom/boehmod/blockfront/Go;
+	METHOD c addMusicLooping (Lcom/boehmod/blockfront/Gl;)Lcom/boehmod/blockfront/Go;
+	METHOD ct getMusicEntries ()Ljava/util/List;
+	METHOD d addMusicLoopingFadeIn (Lcom/boehmod/blockfront/Gl;)Lcom/boehmod/blockfront/Go;
+	METHOD d write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	CLASS a MusicEntry
+		FIELD a type Lcom/boehmod/blockfront/Gl;
+		FIELD mJ looping Z
+		FIELD mK fadeIn Z
+		METHOD b getType ()Lcom/boehmod/blockfront/Gl;
+		METHOD fJ isFadeIn ()Z
+		METHOD gj getDelayTicks ()I
+		METHOD iF isLooping ()Z

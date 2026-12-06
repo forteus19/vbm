@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/qn com/boehmod/blockfront/client/gui/component/IndicatorComponent
+	FIELD ch INDICATOR_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD fx INDICATOR_TEXTURE Lnet/minecraft/resources/ResourceLocation;

@@ -1,6 +1,46 @@
-CLASS com/boehmod/blockfront/unnamed/BF_70 com/boehmod/blockfront/client/event/BFRenderHandSubscriber
-	FIELD field_356 SCOPEFLARE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	METHOD method_423 update (Lnet/minecraft/client/player/LocalPlayer;)V
-		ARG 0 player
-	METHOD method_424 onRenderHand (Lnet/neoforged/neoforge/client/event/RenderHandEvent;)V
+CLASS com/boehmod/blockfront/bh com/boehmod/blockfront/client/event/BFRenderHandSubscriber
+	FIELD a TEMP_VECTOR Lorg/joml/Vector3f;
+	FIELD bD field_357 F
+	FIELD bE field_358 F
+	FIELD bF recoilImpulseX F
+	FIELD s SCOPEFLARE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a onRenderHand (Lnet/neoforged/neoforge/client/event/RenderHandEvent;)V
 		ARG 0 event
+	CLASS a MuzzleFlashEffect
+		FIELD cP ticksRemaining I
+		FIELD cQ currentTicks I
+		METHOD A tick ()Z
+		METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;FFFF)V
+	CLASS b FirePuffEffect
+		FIELD t texture Lnet/minecraft/resources/ResourceLocation;
+		METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;FFFF)V
+	CLASS c SmokePuffEffect
+		FIELD A opacity F
+		FIELD B prevOpacity F
+		FIELD ao flip Z
+		FIELD bH field_367 F
+		FIELD bI field_368 F
+		FIELD bJ field_369 F
+		FIELD bK field_370 F
+		FIELD bL field_371 F
+		FIELD bM scale F
+		FIELD bN prevScale F
+		FIELD cR field_377 I
+		FIELD u texture Lnet/minecraft/resources/ResourceLocation;
+		METHOD A tick ()Z
+		METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;FFFF)V
+	CLASS d PoseTransform
+		FIELD W posX D
+		FIELD X posY D
+		FIELD Y posZ D
+		FIELD bO rotX F
+		FIELD bP rotY F
+		FIELD bQ rotZ F
+		FIELD bR scale F
+		METHOD g getRotX ()F
+		METHOD h getRotY ()F
+		METHOD i getRotZ ()F
+		METHOD j getScale ()F
+		METHOD p getPosX ()D
+		METHOD q getPosY ()D
+		METHOD r getPosZ ()D

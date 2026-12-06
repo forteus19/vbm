@@ -1,0 +1,28 @@
+CLASS com/boehmod/blockfront/fl com/boehmod/blockfront/client/gui/hud/VehicleHealthHud
+	FIELD U healthLabel Lcom/boehmod/blockfront/qb;
+	FIELD a speedStatBox Lcom/boehmod/blockfront/fl$a;
+	FIELD a speedFormat Ljava/text/DecimalFormat;
+	FIELD as lastSpeedText Ljava/lang/String;
+	FIELD b ammoStatBox Lcom/boehmod/blockfront/fl$a;
+	FIELD bC HEALTH_VEHICLE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD cM MPH Lnet/minecraft/network/chat/Component;
+	FIELD cN MESSAGE_AMMO_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD id healthFraction F
+	FIELD jj field_11688 F
+	FIELD jk field_11689 F
+	FIELD jl field_11690 F
+	FIELD lg field_11680 I
+	FIELD lh field_11681 I
+	FIELD li field_11682 I
+	FIELD lj field_11683 I
+	FIELD lk field_11684 I
+	FIELD ll field_11685 I
+	FIELD lm lastHealth I
+	FIELD ln lastAmmoCount I
+	METHOD F getLayoutWidth ()I
+	METHOD J method_10788 ()D
+	METHOD a updateVehicleStats (Lcom/boehmod/blockfront/wU;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD b updateHealthFraction (Lcom/boehmod/blockfront/wU;)V
+	CLASS a StatBox
+		FIELD V valueLabel Lcom/boehmod/blockfront/qb;
+		METHOD f setValue (Lnet/minecraft/network/chat/Component;)V

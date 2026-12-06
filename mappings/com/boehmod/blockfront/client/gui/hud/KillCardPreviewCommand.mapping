@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/eN com/boehmod/blockfront/client/gui/hud/KillCardPreviewCommand
+	FIELD b previewMessage Lcom/boehmod/blockfront/Df;
+	METHOD C runShowPreview ()I
+	METHOD D runHidePreview ()I
+	METHOD a lambda_runShowPreview (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD a onRegisterClientCommands (Lnet/neoforged/neoforge/client/event/RegisterClientCommandsEvent;)V
+	METHOD b lambda_runHidePreview (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD b onClientTick (Lnet/neoforged/neoforge/client/event/ClientTickEvent$Post;)V

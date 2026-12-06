@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/bd com/boehmod/blockfront/client/event/BFPlayerTurnSubscriber
+	METHOD a onCalculatePlayerTurn (Lnet/neoforged/neoforge/client/event/CalculatePlayerTurnEvent;)V

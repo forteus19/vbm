@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/nU com/boehmod/blockfront/client/sound/BFSoundEngineHelper
+	FIELD a setting Lcom/boehmod/blockfront/oa;
+	FIELD u soundsSupplier Ljava/util/function/Supplier;
+	METHOD aO hasPendingNotifications ()Z
+	METHOD dK dismissAll ()V

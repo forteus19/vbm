@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/fi com/boehmod/blockfront/client/screen/campaign/CampaignMissionBrowser
+	FIELD ac entries Ljava/util/List;
+	FIELD kO updateCounter I
+	FIELD kP maxEntries I
+	METHOD E getUpdateCounter ()I
+	METHOD S tickExpiry ()V
+	METHOD a isEntryExpired (Lcom/boehmod/blockfront/fi$a;)Z
+	METHOD a addMessage (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;I)V
+	METHOD q clearMessages ()V
+	METHOD x getMessages ()Ljava/util/List;
+	CLASS a Entry
+		FIELD ad lines Ljava/util/List;
+		FIELD cN revealTicks I
+		METHOD d getRevealProgress ()F
+		METHOD y lines ()Ljava/util/List;

@@ -1,1 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1284 com/boehmod/blockfront/client/world/weather/HeavySnowWeatherEffect
+CLASS com/boehmod/blockfront/aD com/boehmod/blockfront/client/world/weather/HeavySnowWeatherEffect
+	FIELD au field_7604 F
+	FIELD av field_7605 F
+	FIELD bA field_7600 I
+	FIELD bB field_7601 I
+	FIELD bC field_7602 I
+	FIELD by field_7598 I
+	FIELD bz field_7599 I
+	FIELD n OVERLAY_SNOWSTORM_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/gui/GuiGraphics;IIFF)V
+	METHOD a tick (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;F)V

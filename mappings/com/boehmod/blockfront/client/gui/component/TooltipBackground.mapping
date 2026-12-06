@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/qe com/boehmod/blockfront/client/gui/component/TooltipBackground
+	FIELD SA inset F
+	FIELD cb borderColor Lcom/boehmod/blockfront/qM;
+	FIELD cc borderColor2 Lcom/boehmod/blockfront/qM;
+	METHOD a setInset (F)Lcom/boehmod/blockfront/qe;
+	METHOD a setBorderColors (Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/qe;
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

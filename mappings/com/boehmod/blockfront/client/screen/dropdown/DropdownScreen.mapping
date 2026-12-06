@@ -1,1 +1,30 @@
-CLASS com/boehmod/blockfront/unnamed/BF_181 com/boehmod/blockfront/client/screen/dropdown/DropdownScreen
+CLASS com/boehmod/blockfront/fU com/boehmod/blockfront/client/screen/dropdown/DropdownScreen
+	FIELD E series Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD b parent Lnet/minecraft/client/gui/screens/Screen;
+	FIELD bR openSoundPlayed Z
+	FIELD c playerDataHandler Lcom/boehmod/blockfront/lp;
+	FIELD c separators Lit/unimi/dsi/fastutil/ints/IntSet;
+	FIELD e minecraft Lnet/minecraft/client/Minecraft;
+	FIELD ge dropdownWidth I
+	FIELD gf dropdownHeight I
+	FIELD k clientManager Lcom/boehmod/blockfront/k;
+	FIELD nj anchorX I
+	FIELD nk anchorY I
+	METHOD a addSeparator ()Lcom/boehmod/blockfront/fU;
+	METHOD a getSocialRelation ()Lcom/boehmod/blockfront/ha;
+	METHOD a addRow (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/fU;
+	METHOD a addRow (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/fU;
+	METHOD a addRow (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;ZLjava/lang/Runnable;)Lcom/boehmod/blockfront/fU;
+	METHOD a addRow (Lnet/minecraft/network/chat/Component;ZLjava/lang/Runnable;)Lcom/boehmod/blockfront/fU;
+	METHOD an returnToParent ()V
+	METHOD b getCloudData ()Lcom/boehmod/blockfront/rP;
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V
+	CLASS a Series
+		FIELD bS clickEnabled Z
+		FIELD d clickAction Ljava/lang/Runnable;
+		FIELD dw label Lnet/minecraft/network/chat/Component;
+		FIELD dx label_2 Lnet/minecraft/network/chat/Component;
+		METHOD c getD ()Ljava/lang/Runnable;
+		METHOD g label ()Lnet/minecraft/network/chat/Component;
+		METHOD h getDs ()Lnet/minecraft/network/chat/Component;
+		METHOD u getBR ()Z

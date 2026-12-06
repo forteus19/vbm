@@ -1,6 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_827 com/boehmod/blockfront/game/tag/IAllowsRespawning
-	METHOD method_3433 getSpawnProtectionTicks ()I
-	METHOD method_3434 shouldCancelSpawnProtection (Ljava/util/UUID;)Z
+CLASS com/boehmod/blockfront/AZ com/boehmod/blockfront/game/tag/IAllowsRespawning
+	METHOD A shouldCancelSpawnProtectionOnShoot (Ljava/util/UUID;)Z
 		ARG 1 uuid
-	METHOD method_3435 shouldCancelSpawnProtectionOnShoot (Ljava/util/UUID;)Z
+	METHOD z shouldCancelSpawnProtection (Ljava/util/UUID;)Z
 		ARG 1 uuid

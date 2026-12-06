@@ -1,13 +1,59 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1638 com/boehmod/blockfront/common/block/entity/GeoBlockPresets
-	FIELD field_10254 INSTANCES Ljava/util/Map;
-	METHOD method_9646 createBlockEntity (Lcom/boehmod/blockfront/unnamed/BF_1636;)Lcom/boehmod/blockfront/unnamed/BF_523;
+CLASS com/boehmod/blockfront/wX com/boehmod/blockfront/common/block/entity/GeoBlockPresets
+	FIELD A LCVP_OPEN Lcom/boehmod/blockfront/uU;
+	FIELD B _7TP_PELICAN Lcom/boehmod/blockfront/uU;
+	FIELD C _7TP_PELICAN_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD D OPEL_BLITZ Lcom/boehmod/blockfront/uU;
+	FIELD E OPEL_BLITZ_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD F JU52 Lcom/boehmod/blockfront/uU;
+	FIELD G PZL11C Lcom/boehmod/blockfront/uU;
+	FIELD H JUNKERS_JU87 Lcom/boehmod/blockfront/uU;
+	FIELD I REGGIANE_RE2005 Lcom/boehmod/blockfront/uU;
+	FIELD J SHERMAN_TANK_SNORKEL Lcom/boehmod/blockfront/uU;
+	FIELD K SHERMAN_TANK_SNORKEL_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD L T34_TANK Lcom/boehmod/blockfront/uU;
+	FIELD M T34_TANK_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD N PANZERIV_TANK_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD O CHIHA_TANK Lcom/boehmod/blockfront/uU;
+	FIELD P CHIHA_TANK_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD Q KUROGANE Lcom/boehmod/blockfront/uU;
+	FIELD R WILLYS_JEEP Lcom/boehmod/blockfront/uU;
+	FIELD S WILLYS_JEEP_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD T LANCIA_1ZM_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD U _150MM_TBTSK_C36_GUN Lcom/boehmod/blockfront/uU;
+	FIELD V _150CM_FLAKSCHEINWERFER Lcom/boehmod/blockfront/uU;
+	FIELD W _7TP_PELICAN_DESTROYED_2 Lcom/boehmod/blockfront/uU;
+	FIELD aq INSTANCES Ljava/util/Map;
+	FIELD d FLAK88_SHIELD Lcom/boehmod/blockfront/uU;
+	FIELD e FLAK88_SHIELD_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD f FLAK88_NOSHIELD Lcom/boehmod/blockfront/uU;
+	FIELD g FLAK88_NOSHIELD_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD h FLAK38 Lcom/boehmod/blockfront/uU;
+	FIELD i TYPE96_SHIELD Lcom/boehmod/blockfront/uU;
+	FIELD j TYPE96_SHIELD_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD k TYPE96_NOSHIELD Lcom/boehmod/blockfront/uU;
+	FIELD l TYPE96_NOSHIELD_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD m P51_MUSTANG Lcom/boehmod/blockfront/uU;
+	FIELD n A6M_ZERO Lcom/boehmod/blockfront/uU;
+	FIELD o A6M_ZERO_PARKED Lcom/boehmod/blockfront/uU;
+	FIELD p SHERMAN_TANK Lcom/boehmod/blockfront/uU;
+	FIELD q SHERMAN_TANK_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD r RENAULT_FT_TANK Lcom/boehmod/blockfront/uU;
+	FIELD s PANZERIV_TANK Lcom/boehmod/blockfront/uU;
+	FIELD t KUBEL Lcom/boehmod/blockfront/uU;
+	FIELD u RENAULT_AHN Lcom/boehmod/blockfront/uU;
+	FIELD v CITROEN_11CV_TRACTION_AVANT Lcom/boehmod/blockfront/uU;
+	FIELD w CITROEN_11CV_TRACTION_AVANT_DESTROYED Lcom/boehmod/blockfront/uU;
+	FIELD x LANCIA_1ZM Lcom/boehmod/blockfront/uU;
+	FIELD y TIGER_AUSF_H_TANK Lcom/boehmod/blockfront/uU;
+	FIELD z LCVP Lcom/boehmod/blockfront/uU;
+	METHOD a createBlockEntity (Lcom/boehmod/blockfront/uU;)Lcom/boehmod/blockfront/uQ;
 		ARG 0 preset
-	METHOD method_9647 createBlockEntity (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_523;
+	METHOD a createBlockEntity (Ljava/lang/String;)Lcom/boehmod/blockfront/uQ;
 		ARG 0 presetName
-	METHOD method_9648 register (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_1636;
+	METHOD a register (Ljava/lang/String;)Lcom/boehmod/blockfront/uU;
 		ARG 0 name
-	METHOD method_9649 registerIndexed (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_1636;
+	METHOD b registerIndexed (Ljava/lang/String;)Lcom/boehmod/blockfront/uU;
 		ARG 0 name
-	METHOD method_9650 getByName (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_1636;
+	METHOD c getByName (Ljava/lang/String;)Lcom/boehmod/blockfront/uU;
 		ARG 0 id
-	METHOD method_9651 getInstances ()Ljava/util/Set;
+	METHOD i getInstances ()Ljava/util/Set;

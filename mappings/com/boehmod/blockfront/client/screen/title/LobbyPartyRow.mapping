@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/hL com/boehmod/blockfront/client/screen/title/LobbyPartyRow
+	METHOD ap refreshMembers ()V

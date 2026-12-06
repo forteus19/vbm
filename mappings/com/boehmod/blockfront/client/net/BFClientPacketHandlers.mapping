@@ -1,110 +1,143 @@
-CLASS com/boehmod/blockfront/unnamed/BF_660 com/boehmod/blockfront/client/net/BFClientPacketHandlers
-	FIELD field_2796 SCREENSHOT_REQUEST_ERROR Lnet/minecraft/network/chat/Component;
-	METHOD method_2525 screenshotDisplay (Lcom/boehmod/blockfront/unnamed/BF_453;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_2526 screenshotRequest (Lcom/boehmod/blockfront/unnamed/BF_454;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_2527 calloutWaypoint (Lcom/boehmod/blockfront/unnamed/BF_964;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+CLASS com/boehmod/blockfront/l com/boehmod/blockfront/client/net/BFClientPacketHandlers
+	FIELD B REQUEST_ERROR_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD a MIN_REVERB_DISTANCE_SQR D
+	FIELD e lastResyncTime J
+	FIELD n HIT_MARKER_SOUND_COUNT I
+	FIELD o field_6708 I
+	METHOD a handleDamageIndicatorPacket (Lcom/boehmod/blockfront/GA;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2528 chatGraphic (Lcom/boehmod/blockfront/unnamed/BF_965;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleDebugBoxPacket (Lcom/boehmod/blockfront/GB;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2529 clearRagdolls (Lcom/boehmod/blockfront/unnamed/BF_966;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleDebugLinePacket (Lcom/boehmod/blockfront/GC;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2530 clientNotification (Lcom/boehmod/blockfront/unnamed/BF_967;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleEntitySoundPacket (Lcom/boehmod/blockfront/GK;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2532 damageIndicator (Lcom/boehmod/blockfront/unnamed/BF_969;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleExplosionPacket (Lcom/boehmod/blockfront/GM;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2533 debugLine (Lcom/boehmod/blockfront/unnamed/BF_970;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleFrozenPacket (Lcom/boehmod/blockfront/GN;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2534 entitySound (Lcom/boehmod/blockfront/unnamed/BF_972;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGameNotificationPacket (Lcom/boehmod/blockfront/GO;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2535 victory (Lcom/boehmod/blockfront/unnamed/BF_1003;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_2536 worldFlash (Lcom/boehmod/blockfront/unnamed/BF_1004;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleHitMarkerPacket (Lcom/boehmod/blockfront/GR;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMapEffectSyncPacket (Lcom/boehmod/blockfront/GT;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleBFMatchChatPacket (Lcom/boehmod/blockfront/GU;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMatchHoldPacket (Lcom/boehmod/blockfront/GV;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handlePlayerDataPacket (Lcom/boehmod/blockfront/GX;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2537 bulletCollisionBlockClient (Lcom/boehmod/blockfront/unnamed/BF_1006;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handlePopupMessagePacket (Lcom/boehmod/blockfront/GY;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2538 bulletCollisionLivingClient (Lcom/boehmod/blockfront/unnamed/BF_1008;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a positionedShakeNode (Lcom/boehmod/blockfront/GZ;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2539 bulletDamageEffects (Lcom/boehmod/blockfront/unnamed/BF_1009;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleCalloutWaypointPacket (Lcom/boehmod/blockfront/Gq;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2540 bulletTracerToClient (Lcom/boehmod/blockfront/unnamed/BF_1011;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleChatGraphicPacket (Lcom/boehmod/blockfront/Gr;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2541 capturePointSpawnError (Lcom/boehmod/blockfront/unnamed/BF_1012;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleCinematicEffectFlashPacket (Lcom/boehmod/blockfront/Gt;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleClearRagdollsPacket (Lcom/boehmod/blockfront/Gu;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2542 game (Lcom/boehmod/blockfront/unnamed/BF_1013;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleClearSurfaceDecalsPacket (Lcom/boehmod/blockfront/Gv;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleWatchedRotationPacket (Lcom/boehmod/blockfront/HA;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleWeatherTransitionPacket (Lcom/boehmod/blockfront/HC;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleWorldFlashPacket (Lcom/boehmod/blockfront/HD;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2543 gameKillFeed (Lcom/boehmod/blockfront/unnamed/BF_1015;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleBulletCollisionBlockClientPacket (Lcom/boehmod/blockfront/HE;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2544 gameKilledMessage (Lcom/boehmod/blockfront/unnamed/BF_1016;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleBulletCollisionLivingClientPacket (Lcom/boehmod/blockfront/HF;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2546 grenadeFlash (Lcom/boehmod/blockfront/unnamed/BF_1022;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleBulletDamageEffectsPacket (Lcom/boehmod/blockfront/HG;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2548 gunSound (Lcom/boehmod/blockfront/unnamed/BF_1026;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleBulletTracerToClientPacket (Lcom/boehmod/blockfront/HH;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2549 explosion (Lcom/boehmod/blockfront/unnamed/BF_1029;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleShotTracersPacket (Lcom/boehmod/blockfront/HK;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleCapturePointSpawnErrorPacket (Lcom/boehmod/blockfront/HM;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2550 frozen (Lcom/boehmod/blockfront/unnamed/BF_1030;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGamePacket (Lcom/boehmod/blockfront/HO;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2551 hitMarker (Lcom/boehmod/blockfront/unnamed/BF_1033;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGameKillFeedPacket (Lcom/boehmod/blockfront/HQ;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2552 playerData (Lcom/boehmod/blockfront/unnamed/BF_1036;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGameKilledMessagePacket (Lcom/boehmod/blockfront/HR;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2553 popupMessage (Lcom/boehmod/blockfront/unnamed/BF_1037;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGameMapVoteInfoPacket (Lcom/boehmod/blockfront/HS;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGameRadarScanPacket (Lcom/boehmod/blockfront/HT;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGameStoreEventPacket (Lcom/boehmod/blockfront/HY;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleQueueMusicPacket (Lcom/boehmod/blockfront/Ha;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleRadioPointPacket (Lcom/boehmod/blockfront/Hc;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2554 positionedShakeNode (Lcom/boehmod/blockfront/unnamed/BF_1038;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleRegularPingPacket (Lcom/boehmod/blockfront/He;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleRegularPingTriggerPacket (Lcom/boehmod/blockfront/Hg;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleSequencePacket (Lcom/boehmod/blockfront/Hk;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleShakeNodePacket (Lcom/boehmod/blockfront/Hn;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2555 queueMusic (Lcom/boehmod/blockfront/unnamed/BF_1039;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_2556 radioPoint (Lcom/boehmod/blockfront/unnamed/BF_1041;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleShellshockPacket (Lcom/boehmod/blockfront/Ho;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleSoundPacket (Lcom/boehmod/blockfront/Hp;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2557 sequence (Lcom/boehmod/blockfront/unnamed/BF_1043;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_2559 shakeNode (Lcom/boehmod/blockfront/unnamed/BF_1046;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleSoundPositionPacket (Lcom/boehmod/blockfront/Hq;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2560 sound (Lcom/boehmod/blockfront/unnamed/BF_1047;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleBFGameChangeClassRequestPacket (Lcom/boehmod/blockfront/Hr;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleSyncTemplatesPacket (Lcom/boehmod/blockfront/Ht;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleVehicleFireEffectPacket (Lcom/boehmod/blockfront/Hw;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2561 soundPosition (Lcom/boehmod/blockfront/unnamed/BF_1048;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleBFVehicleImpactPacket (Lcom/boehmod/blockfront/Hy;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleVictoryPacket (Lcom/boehmod/blockfront/Hz;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleScenePlaybackPacket (Lcom/boehmod/blockfront/IA;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleSceneToolStatusPacket (Lcom/boehmod/blockfront/IC;)V
+	METHOD a handleVoiceDeniedPacket (Lcom/boehmod/blockfront/IE;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleVoiceFramePacket (Lcom/boehmod/blockfront/IF;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleVoicePermissionsPacket (Lcom/boehmod/blockfront/IG;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleVoiceRosterPacket (Lcom/boehmod/blockfront/II;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleVoiceSessionPacket (Lcom/boehmod/blockfront/IJ;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handlePlayerGlowPacket (Lcom/boehmod/blockfront/Ia;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleScreenHaloPacket (Lcom/boehmod/blockfront/Ib;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGrenadeFlashPacket (Lcom/boehmod/blockfront/Id;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2562 spawnCorpse (Lcom/boehmod/blockfront/unnamed/BF_1049;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGunReloadSoundPacket (Lcom/boehmod/blockfront/Ii;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleGunSoundPacket (Lcom/boehmod/blockfront/Ij;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
 		ARG 0 packet
 		ARG 1 context
-	METHOD method_2563 vehicleFireEffect (Lcom/boehmod/blockfront/unnamed/BF_1054;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-		ARG 0 packet
-		ARG 1 context
-	METHOD method_5536 gameMapVoteInfo (Lcom/boehmod/blockfront/unnamed/BF_1138;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_5645 cinematicEffectFlash (Lcom/boehmod/blockfront/unnamed/BF_1186;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_5784 debugBox (Lcom/boehmod/blockfront/unnamed/BF_1190;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-		ARG 0 packet
-		ARG 1 context
-	METHOD method_6039 regularPing (Lcom/boehmod/blockfront/unnamed/BF_1231;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_6040 regularPingTrigger (Lcom/boehmod/blockfront/unnamed/BF_1233;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_7233 gameNotification (Lcom/boehmod/blockfront/unnamed/BF_1451;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-		ARG 0 packet
-		ARG 1 context
-	METHOD method_7234 weatherTransition (Lcom/boehmod/blockfront/unnamed/BF_1458;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_7235 mapEffectSync (Lcom/boehmod/blockfront/unnamed/BF_1460;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
-	METHOD method_7236 syncTemplates (Lcom/boehmod/blockfront/unnamed/BF_1463;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleWatchedDryFirePacket (Lcom/boehmod/blockfront/Im;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleActorSuspicionPacket (Lcom/boehmod/blockfront/In;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionDebugShapesPacket (Lcom/boehmod/blockfront/Io;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionStatusPacket (Lcom/boehmod/blockfront/Ip;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionEffectTogglePacket (Lcom/boehmod/blockfront/Ir;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionFailScreenPacket (Lcom/boehmod/blockfront/Is;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionLocatorPacket (Lcom/boehmod/blockfront/It;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionScreenFadePacket (Lcom/boehmod/blockfront/Iu;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionScriptErrorPacket (Lcom/boehmod/blockfront/Iv;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionSpatialSyncPacket (Lcom/boehmod/blockfront/Iw;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionSubtitlePacket (Lcom/boehmod/blockfront/Ix;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleMissionDofPacket (Lcom/boehmod/blockfront/Iy;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleSceneDirectorDataPacket (Lcom/boehmod/blockfront/Iz;)V
+	METHOD a createGame (Lcom/boehmod/blockfront/k;Ljava/lang/String;)Lcom/boehmod/blockfront/yk;
+	METHOD a handleScreenshotDisplayPacket (Lcom/boehmod/blockfront/sD;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a handleScreenshotRequestPacket (Lcom/boehmod/blockfront/sE;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a playSound (Lnet/minecraft/core/Holder;Lnet/minecraft/sounds/SoundSource;FF)V
+	METHOD o requestResync ()V
+	METHOD p registerPacketHandlers ()V

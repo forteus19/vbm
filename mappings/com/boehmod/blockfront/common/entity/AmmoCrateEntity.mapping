@@ -1,2 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_656 com/boehmod/blockfront/common/entity/AmmoCrateEntity
-	FIELD field_8076 WAYPOINT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+CLASS com/boehmod/blockfront/wE com/boehmod/blockfront/common/entity/AmmoCrateEntity
+	FIELD fR WAYPOINT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD oJ REFILL_MESSAGE Lnet/minecraft/network/chat/Component;
+	METHOD a applyToPlayer (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;)V
+	METHOD a getBounceSound (Lnet/minecraft/world/level/block/SoundType;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD bX getMaxBounces ()I

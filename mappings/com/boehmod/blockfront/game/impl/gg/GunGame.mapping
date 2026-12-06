@@ -1,9 +1,34 @@
-CLASS com/boehmod/blockfront/unnamed/BF_870 com/boehmod/blockfront/game/impl/gg/GunGame
-	FIELD field_3496 GUN_STAGES Ljava/util/List;
-	FIELD field_3498 command Lcom/boehmod/blockfront/unnamed/BF_462;
-	METHOD method_3590 getCurrentGun (I)Lcom/boehmod/blockfront/unnamed/BF_993;
+CLASS com/boehmod/blockfront/Ci com/boehmod/blockfront/game/impl/gg/GunGame
+	FIELD d outroSequence Lcom/boehmod/blockfront/vB;
+	FIELD dH GUN_STAGES Ljava/util/List;
+	FIELD h command Lcom/boehmod/blockfront/sX;
+	FIELD kQ $assertionsDisabled Z
+	METHOD a getVictoryAchievement ()Lcom/boehmod/bflib/cloud/common/player/achievement/CloudAchievement;
+	METHOD a getCodecData ()Lcom/boehmod/blockfront/Bi;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/Ck;
+	METHOD a createFirstStage ()Lcom/boehmod/blockfront/DB;
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/yl;
+	METHOD a getCurrentGun (I)Lcom/boehmod/blockfront/EX;
 		ARG 1 stage
-	METHOD method_3593 getNextGun (I)Lcom/boehmod/blockfront/unnamed/BF_993;
+	METHOD a readCodecData (Lcom/boehmod/blockfront/Bi;)V
+	METHOD a identity (Lcom/boehmod/blockfront/EX;)Lcom/boehmod/blockfront/EX;
+	METHOD a getSwitchTeamMessage (Lnet/minecraft/server/level/ServerPlayer;)Lnet/minecraft/network/chat/Component;
+	METHOD b getNextGun (I)Lcom/boehmod/blockfront/EX;
 		ARG 1 stage
-	METHOD method_3595 getPrevGun (I)Lcom/boehmod/blockfront/unnamed/BF_993;
+	METHOD b playerSwitchTeam (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD b setOutroSequence (Lcom/boehmod/blockfront/vB;)V
+	METHOD b getMaximumPlayerSounds (Lnet/minecraft/server/level/ServerPlayer;)I
+	METHOD c getPrimaryStat_2 ()Lcom/boehmod/blockfront/DP;
+	METHOD c getPrevGun (I)Lcom/boehmod/blockfront/EX;
 		ARG 1 stage
+	METHOD c method_8680_3 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)Ljava/util/Collection;
+	METHOD d getOutroSequence ()Lcom/boehmod/blockfront/vB;
+	METHOD d specificReset (Lnet/minecraft/world/level/Level;)V
+	METHOD dp getSoundboardCooldown ()I
+	METHOD e writeCoreState (Lio/netty/buffer/ByteBuf;)V
+	METHOD f lambda$createFirstStage ()Lcom/boehmod/blockfront/DB;
+	METHOD f lambda$clearSpawnsCommand (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD i lambda$addSpawnCommand (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD j readCoreState (Lio/netty/buffer/ByteBuf;)V
+	METHOD l method_8680_2 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)Ljava/util/Collection;

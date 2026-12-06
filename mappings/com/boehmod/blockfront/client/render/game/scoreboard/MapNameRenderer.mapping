@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_930 com/boehmod/blockfront/client/render/game/scoreboard/MapNameRenderer
+CLASS com/boehmod/blockfront/dn com/boehmod/blockfront/client/render/game/scoreboard/MapNameRenderer
+	METHOD a createHeaderComponent (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/fu;

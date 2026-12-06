@@ -1,23 +1,32 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1257 com/boehmod/blockfront/common/data/TeamTypeLoader
-	FIELD field_7368 DIRECTORY Ljava/lang/String;
-	FIELD field_7369 data Ljava/util/Map;
-	FIELD field_8760 TEMPLATES_DIRECTORY Ljava/lang/String;
+CLASS com/boehmod/blockfront/sW com/boehmod/blockfront/common/data/TeamTypeLoader
+	FIELD al data Ljava/util/Map;
+	FIELD db DIRECTORY Ljava/lang/String;
+	FIELD dc TEMPLATES_DIRECTORY Ljava/lang/String;
+	METHOD F bootstrap ()V
+	METHOD a getCodec ()Lcom/mojang/serialization/Codec;
+	METHOD a method_7138 (Lcom/boehmod/blockfront/Bl;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createKey (Lcom/boehmod/blockfront/Bl;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_8158 (Lcom/boehmod/blockfront/yL;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createKey (Lcom/boehmod/blockfront/yL;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a applyTemplates (Lcom/boehmod/blockfront/yS;Ljava/util/Map;Lcom/boehmod/blockfront/Dn;)Lcom/boehmod/blockfront/yS;
+		ARG 0 loadout
+		ARG 1 templateData
+		ARG 2 nationType
+	METHOD a method_7122 (Ljava/lang/Object;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_8233 (Ljava/lang/String;Lcom/boehmod/blockfront/yX;)Z
+	METHOD a applyTemplates (Ljava/util/Map;Ljava/util/Map;Lcom/boehmod/blockfront/Dn;)Ljava/util/Map;
+		ARG 0 data
+		ARG 1 templateData
+		ARG 2 nationType
+	METHOD a apply (Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
+	METHOD b apply (Ljava/util/Map;Ljava/util/Map;)V
+		ARG 0 data
+		ARG 1 templateData
+	METHOD i checkTemplates (Ljava/util/Map;)V
+		ARG 0 templateData
+	METHOD k getDirectory ()Ljava/lang/String;
+	METHOD l getData ()Ljava/util/Map;
 	METHOD apply (Ljava/lang/Object;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
 		ARG 1 data
 		ARG 2 resourceManager
 		ARG 3 profiler
-	METHOD method_6269 bootstrap ()V
-	METHOD method_6272 apply (Ljava/util/Map;Ljava/util/Map;)V
-		ARG 0 data
-		ARG 1 templateData
-	METHOD method_6273 getData ()Ljava/util/Map;
-	METHOD method_8159 applyTemplates (Lcom/boehmod/blockfront/unnamed/BF_759;Ljava/util/Map;Lcom/boehmod/blockfront/unnamed/BF_928;)Lcom/boehmod/blockfront/unnamed/BF_759;
-		ARG 0 loadout
-		ARG 1 templateData
-		ARG 2 nationType
-	METHOD method_8161 applyTemplates (Ljava/util/Map;Ljava/util/Map;Lcom/boehmod/blockfront/unnamed/BF_928;)Ljava/util/Map;
-		ARG 0 data
-		ARG 1 templateData
-		ARG 2 nationType
-	METHOD method_8234 checkTemplates (Ljava/util/Map;)V
-		ARG 0 templateData

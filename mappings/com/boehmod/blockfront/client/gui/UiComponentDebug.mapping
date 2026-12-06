@@ -1,8 +1,26 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1958 com/boehmod/blockfront/client/gui/UiComponentDebug
-	FIELD field_14419 isEnabled Z
-	METHOD method_12024 onKeyPressed (II)Z
-	METHOD method_12027 isEnabled ()Z
-	METHOD method_12028 render (Lcom/boehmod/blockfront/unnamed/BF_1858;Lcom/boehmod/blockfront/unnamed/BF_1856;)V
+CLASS com/boehmod/blockfront/qo com/boehmod/blockfront/client/gui/UiComponentDebug
+	FIELD ST field_14415 F
+	FIELD SU field_14416 F
+	FIELD SV field_14417 F
+	FIELD SW field_14418 F
+	FIELD W isEnabled Z
+	FIELD gn toggleHeld Z
+	FIELD yM field_14421 I
+	FIELD yN field_14422 I
+	FIELD yO field_14423 I
+	FIELD yP field_14424 I
+	FIELD yQ field_14425 I
+	METHOD D isEnabled ()Z
+	METHOD M onKeyReleased (I)V
+	METHOD a buildHierarchyPath (Lcom/boehmod/blockfront/px;)Ljava/lang/String;
+	METHOD a isMouseNear (Lcom/boehmod/blockfront/py;FFFF)Z
+	METHOD a renderDashedBorder (Lcom/boehmod/blockfront/py;FFFFI)V
+	METHOD a renderHorizontalGuide (Lcom/boehmod/blockfront/py;FFFI)V
+	METHOD a renderLayoutGuide (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/qk;)V
+	METHOD b onKeyPressed (II)Z
+	METHOD b renderVerticalGuide (Lcom/boehmod/blockfront/py;FFFI)V
+	METHOD c render (Lcom/boehmod/blockfront/py;Lcom/boehmod/blockfront/px;)V
 		ARG 0 graphics
 		ARG 1 component
-	METHOD method_12030 onKeyReleased (I)V
+	METHOD d isCursorPassthrough (Lcom/boehmod/blockfront/px;)Z
+	METHOD hg resetToggle ()V

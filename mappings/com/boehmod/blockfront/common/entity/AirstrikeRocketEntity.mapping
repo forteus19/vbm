@@ -1,2 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_649 com/boehmod/blockfront/common/entity/AirstrikeRocketEntity
-	METHOD method_2498 getFallingSpeed ()I
+CLASS com/boehmod/blockfront/ww com/boehmod/blockfront/common/entity/AirstrikeRocketEntity
+	METHOD a getExplosionType ()Lcom/boehmod/blockfront/yj;
+	METHOD bU getFallingSpeed ()I
+	METHOD bV getMaxAgeTicks ()I
+	METHOD cG getExplosionPower ()F
+	METHOD eR canWobble ()Z
+	METHOD eS emitsSmoke ()Z
+	METHOD ik explode ()V

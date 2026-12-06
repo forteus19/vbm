@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/iv com/boehmod/blockfront/client/gui/profile/PunishmentEntry
+	FIELD Hm ROW_HEIGHT F
+	FIELD Hn ROW_Y_OFFSET F
+	FIELD Ho HOVER_OPACITY F
+	FIELD Hp HOVER_ANIM_DURATION F
+	FIELD Hq TYPE_BAR_WIDTH F
+	FIELD Hr LABEL_X F
+	FIELD Hs TITLE_Y F
+	FIELD Ht REASON_Y F
+	FIELD Hu STATUS_Y F
+	FIELD Hv DATE_Y F
+	FIELD Hw REASON_RIGHT_INSET F
+	FIELD bo MUTED_TEXT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD n hoverAnimation Lcom/boehmod/blockfront/pF;
+	METHOD a lambda_reasonWidthLayout (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/qk;)F
+	METHOD aY lambda_onHover ()V
+	METHOD c lambda_tooltipLines (Lcom/boehmod/bflib/cloud/common/player/Punishment;)Ljava/util/List;
+	METHOD ci lambda_onUnhover ()V
+	METHOD e lambda_updateHoverOpacity (Lcom/boehmod/blockfront/pH;Lcom/boehmod/blockfront/py;)V

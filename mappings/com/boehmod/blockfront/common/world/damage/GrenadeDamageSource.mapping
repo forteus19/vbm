@@ -1,4 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_590 com/boehmod/blockfront/common/world/damage/GrenadeDamageSource
-	FIELD field_2479 sourcePosition Lnet/minecraft/world/phys/Vec3;
+CLASS com/boehmod/blockfront/vs com/boehmod/blockfront/common/world/damage/GrenadeDamageSource
+	FIELD P sourcePosition Lnet/minecraft/world/phys/Vec3;
+	FIELD hO overcooked Z
+	METHOD ed isOvercooked ()Z
 	METHOD getLocalizedDeathMessage (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/network/chat/Component;
 		ARG 1 entity

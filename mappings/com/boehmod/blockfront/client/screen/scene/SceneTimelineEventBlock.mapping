@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/iS com/boehmod/blockfront/client/screen/scene/SceneTimelineEventBlock
+	FIELD IM NODE_X_OFFSET F
+	FIELD IO VISIBILITY_MARGIN F
+	FIELD X selectionBox Lcom/boehmod/blockfront/pH;
+	FIELD a event Lcom/boehmod/blockfront/Iz$d;
+	FIELD a directorScreen Lcom/boehmod/blockfront/iQ;
+	FIELD bE HIGHLIGHT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD bN hovered Z
+	FIELD bw dragTimeLabel Lcom/boehmod/blockfront/qb;
+	FIELD dq isSubEvent Z
+	FIELD ti subEventIndex I
+	METHOD a lambda_onMouseReleased (Lcom/boehmod/blockfront/iQ;Lcom/boehmod/blockfront/qB;)V
+	METHOD a lambda_tooltipSupplier (Lcom/boehmod/blockfront/iQ;Ljava/util/List;)Ljava/util/List;
+	METHOD a lambda_onMouseClicked (Lcom/boehmod/blockfront/iQ;ZILcom/boehmod/blockfront/Iz$d;Lcom/boehmod/blockfront/qB;)V
+	METHOD a lambda_tickXLayout (Lcom/boehmod/blockfront/iT;Lcom/boehmod/blockfront/px;Lcom/boehmod/blockfront/qk;)F
+	METHOD aY lambda_onHover ()V
+	METHOD ah getDisplayTick ()I
+	METHOD ap updateHighlight ()V
+	METHOD b lambda_onMouseDragged (Lcom/boehmod/blockfront/iQ;Lcom/boehmod/blockfront/qB;)V
+	METHOD bc isSelected ()Z
+	METHOD ci lambda_onUnhover ()V

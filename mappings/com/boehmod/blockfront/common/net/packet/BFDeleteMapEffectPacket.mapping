@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1446 com/boehmod/blockfront/common/net/packet/BFDeleteMapEffectPacket
+CLASS com/boehmod/blockfront/GD com/boehmod/blockfront/common/net/packet/BFDeleteMapEffectPacket
+	FIELD ap mapEffectID Ljava/util/UUID;
+	FIELD r TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD u STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD A mapEffectID ()Ljava/util/UUID;
+	METHOD a handle (Lcom/boehmod/blockfront/GD;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V

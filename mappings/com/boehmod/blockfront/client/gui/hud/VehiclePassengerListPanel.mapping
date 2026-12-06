@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/fk com/boehmod/blockfront/client/gui/hud/VehiclePassengerListPanel
+	FIELD B entries Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD cL MESSAGE_NONE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD lb ENTRY_WIDTH I
+	FIELD lc ENTRY_HEIGHT I
+	FIELD ld ENTRY_SPACING I
+	FIELD le LABEL_CENTER_X I
+	FIELD lf LABEL_Y I
+	METHOD a updateFromVehicle (Lcom/boehmod/blockfront/wU;)V
+	CLASS a Entry
+		FIELD T label Lcom/boehmod/blockfront/qb;
+		FIELD ar passengerName Ljava/lang/String;
+		FIELD bD nameSet Z
+		METHOD d setPassengerName (Ljava/lang/String;)V

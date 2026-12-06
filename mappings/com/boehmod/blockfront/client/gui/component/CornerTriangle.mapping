@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/qf com/boehmod/blockfront/client/gui/component/CornerTriangle
+	FIELD a corner Lcom/boehmod/blockfront/qf$a;
+	METHOD a corner (Lcom/boehmod/blockfront/qf$a;)Lcom/boehmod/blockfront/qf;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V
+	CLASS a RoundedCorner

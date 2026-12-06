@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/server/maps/f com/boehmod/blockfront/server/maps/MapJobQueue
+	FIELD Qi waitCounter I
+	FIELD UX chunkBudgetMargin I
+	FIELD UY maxWaitChecks I
+	FIELD UZ startChunkCount I
+	FIELD Va chunkBudget I
+	FIELD fU jobs Ljava/util/List;
+	FIELD h lastJobLevel Lnet/minecraft/server/level/ServerLevel;
+	METHOD C onLevelRemoved (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD a addJob (Lcom/boehmod/blockfront/server/maps/e;)V
+	METHOD b addPriorityJob (Lcom/boehmod/blockfront/server/maps/e;)V
+	METHOD mu cancelAll ()V

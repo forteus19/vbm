@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/zx com/boehmod/blockfront/map/effect/IPathedMapEffect
+	METHOD d getPathPos (F)Lnet/minecraft/world/phys/Vec3;
+	METHOD e getPathDirection (F)Lnet/minecraft/world/phys/Vec3;

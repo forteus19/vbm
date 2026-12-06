@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/ac com/boehmod/blockfront/client/SpectateCameraState
+	FIELD b cameraEntity Lcom/boehmod/blockfront/wu;
+	METHOD a setCameraEntity (Lcom/boehmod/blockfront/wu;)V
+	METHOD a canSpectatePlayer (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Ljava/util/UUID;)Z
+	METHOD b clearCameraEntity (Lcom/boehmod/blockfront/wu;)V
+	METHOD b isSpectatingPlayer (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Ljava/util/UUID;)Z

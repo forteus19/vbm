@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1606 com/boehmod/blockfront/common/block/TeamBannerBlock
+CLASS com/boehmod/blockfront/ui com/boehmod/blockfront/common/block/TeamBannerBlock
+	FIELD Aq field_9935 I
+	FIELD c PART Lnet/minecraft/world/level/block/state/properties/EnumProperty;
+	FIELD d TEAM Lnet/minecraft/world/level/block/state/properties/EnumProperty;
+	FIELD n SHAPE Lcom/boehmod/blockfront/uY;
+	FIELD u HORIZONTAL_FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	METHOD a resolveTeam (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)Lcom/boehmod/blockfront/ui$a;
+	METHOD a resolveLayout (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)Lcom/boehmod/blockfront/ui$b;
+	METHOD a isBannerAt (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)Z
+	METHOD a countConnected (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;Lnet/minecraft/core/Direction;)I
+	METHOD a setTeam (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lcom/boehmod/blockfront/ui$a;)V
+	CLASS a FactionSide
+	CLASS b SpawnLayout

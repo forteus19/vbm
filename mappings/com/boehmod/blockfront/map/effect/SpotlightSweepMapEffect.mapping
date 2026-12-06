@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/Av com/boehmod/blockfront/map/effect/SpotlightSweepMapEffect
+	FIELD R MAP_CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD aaF heightOffset F
+	FIELD aaG imageScale F
+	FIELD aaH maxRotation F
+	FIELD gT WATCHLIGHT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD F lambda_getMaxRotation ()Ljava/lang/Float;
+	METHOD F lambda_setMaxRotation (Ljava/lang/Float;)V
+	METHOD G lambda_getImageScale ()Ljava/lang/Float;
+	METHOD G lambda_setImageScale (Ljava/lang/Float;)V
+	METHOD H lambda_getHeightOffset ()Ljava/lang/Float;
+	METHOD H lambda_setHeightOffset (Ljava/lang/Float;)V
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a lambda_codecGetDefaultOn (Lcom/boehmod/blockfront/Av;)Ljava/lang/Boolean;
+	METHOD a lambda_codecGetMaxRotation (Lcom/boehmod/blockfront/Av;)Ljava/lang/Float;
+	METHOD a lambda_codecCreate (Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Boolean;)Lcom/boehmod/blockfront/Av;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD b lambda_codecGetImageScale (Lcom/boehmod/blockfront/Av;)Ljava/lang/Float;
+	METHOD c lambda_codecGetHeightOffset (Lcom/boehmod/blockfront/Av;)Ljava/lang/Float;
+	METHOD dA getVU ()F
+	METHOD dB getVV ()F
+	METHOD dz getVT ()F
+	METHOD g lambda_makeCodec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD jL resetEnabledState ()V

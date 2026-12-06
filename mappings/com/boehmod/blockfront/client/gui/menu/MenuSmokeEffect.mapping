@@ -1,0 +1,27 @@
+CLASS com/boehmod/blockfront/hJ com/boehmod/blockfront/client/gui/menu/MenuSmokeEffect
+	FIELD An field_12911 F
+	FIELD Ao field_12912 F
+	FIELD Ap field_12913 F
+	FIELD Aq field_12914 F
+	FIELD Ar field_12915 F
+	FIELD As smokeScrollX F
+	FIELD At smokePrevScrollX F
+	FIELD Au smoke2ScrollX F
+	FIELD Av smoke2PrevScrollX F
+	FIELD Aw smokeRenderX F
+	FIELD Ax smokeRenderY F
+	FIELD Ay smoke2RenderX F
+	FIELD Az smoke2RenderY F
+	FIELD dq SMOKE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD dr SMOKE2_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD E method_11202 ()D
+	METHOD F method_11207 ()D
+	METHOD G method_11208 ()D
+	METHOD H method_11209 ()D
+	METHOD I method_11210 ()D
+	METHOD J method_11211 ()D
+	METHOD a addSmokeLayer (Lnet/minecraft/resources/ResourceLocation;Ljava/util/function/DoubleSupplier;Ljava/util/function/DoubleSupplier;)V
+	METHOD ak method_11203 ()D
+	METHOD al method_11201 ()D
+	METHOD dv updateScroll ()V
+	METHOD o method_11206 (Lcom/boehmod/blockfront/py;)V

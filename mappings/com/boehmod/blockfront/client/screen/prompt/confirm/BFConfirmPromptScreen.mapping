@@ -1,6 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_260 com/boehmod/blockfront/client/screen/prompt/confirm/BFConfirmPromptScreen
-	FIELD field_1576 callback Lcom/boehmod/blockfront/unnamed/BF_245;
-	FIELD field_1577 MESSAGE_NO Lnet/minecraft/network/chat/Component;
-	FIELD field_1578 MESSAGE_YES Lnet/minecraft/network/chat/Component;
-	METHOD <init> (Lnet/minecraft/client/gui/screens/Screen;Lnet/minecraft/network/chat/Component;Lcom/boehmod/blockfront/unnamed/BF_245;)V
+CLASS com/boehmod/blockfront/iN com/boehmod/blockfront/client/screen/prompt/confirm/BFConfirmPromptScreen
+	FIELD In buttonAnimDuration F
+	FIELD a callback Lcom/boehmod/blockfront/iA;
+	FIELD nl MESSAGE_NO Lnet/minecraft/network/chat/Component;
+	FIELD nm MESSAGE_YES Lnet/minecraft/network/chat/Component;
+	METHOD J onResult (Z)V
+	METHOD K submitResult (Z)V
+	METHOD V getExtraHeight ()I
+	METHOD a closeToGame ()Lcom/boehmod/blockfront/iE;
+	METHOD a closeToGame ()Lcom/boehmod/blockfront/iN;
+	METHOD a setButtonAnimDuration (F)Lcom/boehmod/blockfront/iN;
+	METHOD a addContent (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+	METHOD b withDefaultButtonAnim ()Lcom/boehmod/blockfront/iN;
+	METHOD ev close_2 ()V
+	METHOD ew close3 ()V
+	METHOD f applyButtonAnim (Lcom/boehmod/blockfront/hm;)V
+	METHOD <init> (Lnet/minecraft/client/gui/screens/Screen;Lnet/minecraft/network/chat/Component;Lcom/boehmod/blockfront/iA;)V
 		ARG 3 callback

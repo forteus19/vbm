@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/mu com/boehmod/blockfront/client/render/entity/SceneActorBotRenderer
+	METHOD a getTextureLocation (Lcom/boehmod/blockfront/vV;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getSkinTextureLocation (Lcom/boehmod/blockfront/vV;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD c resolveSkinTexture (Lcom/boehmod/blockfront/vV;)Lnet/minecraft/resources/ResourceLocation;

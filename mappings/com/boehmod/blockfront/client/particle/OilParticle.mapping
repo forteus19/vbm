@@ -1,2 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1167 com/boehmod/blockfront/client/particle/OilParticle
-	CLASS BF_1168 Provider
+CLASS com/boehmod/blockfront/kN com/boehmod/blockfront/client/particle/OilParticle
+	FIELD Me GRAVITY F
+	FIELD Mf HITBOX_SIZE F
+	FIELD Mg QUAD_SIZE F
+	FIELD ur LIFETIME I
+	FIELD us groundHeight I
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;

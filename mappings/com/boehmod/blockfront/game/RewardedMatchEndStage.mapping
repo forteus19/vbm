@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/DH com/boehmod/blockfront/game/RewardedMatchEndStage
+	FIELD f stageTimer Lcom/boehmod/blockfront/yt;
+	FIELD lo holdCompleted Z
+	METHOD a getStatus ()Lcom/boehmod/blockfront/yr;
+	METHOD a getStatus_2 ()Lcom/boehmod/blockfront/yw;
+	METHOD a canAdvanceStage (Lcom/boehmod/blockfront/DC;)Z
+	METHOD a createNextStage (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/DB;
+	METHOD a getStageTimer (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/yt;
+	METHOD b onSecond (Lcom/boehmod/blockfront/DC;)V
+	METHOD fo isGameStage ()Z

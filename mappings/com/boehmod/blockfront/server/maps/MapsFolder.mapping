@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/server/maps/g com/boehmod/blockfront/server/maps/MapsFolder
+	FIELD ck directoryCache Ljava/util/Map;
+	FIELD h NAME_PATTERN Ljava/util/regex/Pattern;
+	FIELD o rootPath Ljava/nio/file/Path;
+	METHOD a getDirectory (Ljava/lang/String;)Lcom/boehmod/blockfront/server/maps/c;
+	METHOD a open (Ljava/lang/String;)Lcom/boehmod/blockfront/server/maps/g;
+	METHOD a lambda_collectDirectory (Ljava/util/List;Ljava/nio/file/Path;)V
+	METHOD aJ isValidMapName (Ljava/lang/String;)Z
+	METHOD ap clearCache ()V
+	METHOD b loadDirectory (Ljava/lang/String;)Lcom/boehmod/blockfront/server/maps/c;
+	METHOD c createDirectory (Ljava/lang/String;)Lcom/boehmod/blockfront/server/maps/c;
+	METHOD cN getGitHead ()Ljava/lang/String;
+	METHOD cV listDirectories ()Ljava/util/List;
+	METHOD cW getContentFolders ()Ljava/util/List;
+	METHOD g getO ()Ljava/nio/file/Path;
+	METHOD g lambda_fileNameKey (Ljava/nio/file/Path;)Ljava/lang/String;
+	METHOD ko isGitRepo ()Z
+	METHOD m listContentFolders (Ljava/lang/String;)Ljava/util/List;
+	METHOD v lambda_hasMapJson (Ljava/nio/file/Path;)Z

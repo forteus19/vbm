@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_48 com/boehmod/blockfront/client/gui/widget/PopupButton
+CLASS com/boehmod/blockfront/dz com/boehmod/blockfront/client/gui/widget/PopupButton
+	FIELD a onPress Lnet/minecraft/client/gui/components/Button$OnPress;
+	FIELD as text Lnet/minecraft/network/chat/Component;
+	FIELD at toolTip Lnet/minecraft/network/chat/Component;
+	METHOD a getOnPress ()Lnet/minecraft/client/gui/components/Button$OnPress;
+	METHOD b getText ()Lnet/minecraft/network/chat/Component;
+	METHOD c getToolTip ()Lnet/minecraft/network/chat/Component;

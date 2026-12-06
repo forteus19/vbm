@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/pt com/boehmod/blockfront/client/screen/profile/ProfileLookupHandler
+	FIELD ce pendingQuery Ljava/lang/String;
+	FIELD g pendingCallback Ljava/util/function/Consumer;
+	METHOD a onLookupResult (Lcom/boehmod/bflib/cloud/packet/common/report/PacketPlayerLookupResult;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+	METHOD a lookupPlayer (Lcom/boehmod/blockfront/k;Ljava/lang/String;Ljava/util/function/Consumer;)V

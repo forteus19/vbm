@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/Cb com/boehmod/blockfront/game/impl/dom/DominationPostGameStage
+	METHOD a getStatus_2 ()Lcom/boehmod/blockfront/Gl;
+	METHOD a onStageStart (Lcom/boehmod/blockfront/DC;)V

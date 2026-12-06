@@ -1,1 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1026 com/boehmod/blockfront/common/net/packet/BFGunSoundPacket
+CLASS com/boehmod/blockfront/Ij com/boehmod/blockfront/common/net/packet/BFGunSoundPacket
+	FIELD PY entityID I
+	FIELD aW TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aZ STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD aeE MAX_HEAR_DISTANCE F
+	FIELD bq position Lnet/minecraft/world/phys/Vec3;
+	FIELD e item Lnet/minecraft/world/item/Item;
+	FIELD iU barrelType Ljava/lang/String;
+	FIELD nm lastRound Z
+	FIELD nn force Z
+	FIELD no decoy Z
+	METHOD F getHO ()Ljava/lang/String;
+	METHOD c getD ()Lnet/minecraft/world/item/Item;
+	METHOD cu isDecoy ()Z
+	METHOD cv isLastRound ()Z
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD gx getEntityID ()I
+	METHOD ji isForce ()Z

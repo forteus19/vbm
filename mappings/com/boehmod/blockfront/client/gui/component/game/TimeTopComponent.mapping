@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_107 com/boehmod/blockfront/client/gui/component/game/TimeTopComponent
+CLASS com/boehmod/blockfront/eo com/boehmod/blockfront/client/gui/component/game/TimeTopComponent
+	FIELD bg STOPWATCH_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ck currentText Lnet/minecraft/network/chat/Component;
+	FIELD hc field_11754 I
+	FIELD hd field_11755 I
+	FIELD m label Lcom/boehmod/blockfront/qb;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V

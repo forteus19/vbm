@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_642 com/boehmod/blockfront/common/entity/CameraEntity
+CLASS com/boehmod/blockfront/wu com/boehmod/blockfront/common/entity/CameraEntity
+	FIELD a deathAnimation Lcom/boehmod/blockfront/wv;
+	FIELD b rotation Lorg/joml/Quaterniond;
+	METHOD a getDeathAnimation ()Lcom/boehmod/blockfront/wv;
+	METHOD a setDeathAnimation (Lcom/boehmod/blockfront/wv;)V

@@ -1,15 +1,39 @@
-CLASS com/boehmod/blockfront/unnamed/BF_426 com/boehmod/blockfront/client/world/ShakeApplier
-	FIELD field_1885 amplitude F
-	FIELD field_1886 data Lcom/boehmod/blockfront/unnamed/BF_427;
-	FIELD field_1887 pitchSine F
-	FIELD field_1888 yawSine F
-	FIELD field_1889 rollSine F
-	FIELD field_1890 currentLerp F
-	FIELD field_1891 idleTimer F
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_427;)V
-		ARG 1 data
-	METHOD method_1489 readBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/unnamed/BF_426;
+CLASS com/boehmod/blockfront/nC com/boehmod/blockfront/client/world/ShakeApplier
+	FIELD OA field_9429 F
+	FIELD OB field_9430 F
+	FIELD OC pitchSine F
+	FIELD OD yawPhase F
+	FIELD OE yawSine F
+	FIELD OF rollSine F
+	FIELD OG yawDirection F
+	FIELD OH rollDirection F
+	FIELD OI currentLerp F
+	FIELD OJ prevLerp F
+	FIELD OK idleTimer F
+	FIELD OL elapsedTicks F
+	FIELD OM growth F
+	FIELD ON growthRate F
+	FIELD OO amplitude F
+	FIELD Ox field_9426 F
+	FIELD Oy field_9427 F
+	FIELD Oz field_9428 F
+	FIELD a data Lcom/boehmod/blockfront/Jr;
+	FIELD b random Ljava/util/Random;
+	FIELD bM intensity F
+	METHOD V tick ()Z
+	METHOD V randomPhase (F)F
+	METHOD a getData ()Lcom/boehmod/blockfront/Jr;
+	METHOD a setIntensity (F)Lcom/boehmod/blockfront/nC;
+	METHOD a setGrowth (FF)Lcom/boehmod/blockfront/nC;
+	METHOD a setDirection (FFF)Lcom/boehmod/blockfront/nC;
+	METHOD a readBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/nC;
 		ARG 0 buf
-	METHOD method_1490 updateLerps ()V
-	METHOD method_1493 writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD a writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
 		ARG 1 buf
+	METHOD a apply (Lorg/joml/Vector3f;F)V
+	METHOD ad getIntensity ()F
+	METHOD b merge (Lcom/boehmod/blockfront/nC;)V
+	METHOD gr updatePhases ()V
+	METHOD gs updateLerps ()V
+	METHOD <init> (Lcom/boehmod/blockfront/Jr;)V
+		ARG 1 data

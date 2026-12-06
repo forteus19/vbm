@@ -1,7 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_223 com/boehmod/blockfront/client/render/model/BackpackModel
-	FIELD field_1371 backpackTop Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1372 backpackTopStraps Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1374 backpack Lnet/minecraft/client/model/geom/ModelPart;
-	FIELD field_1376 backpackStraps Lnet/minecraft/client/model/geom/ModelPart;
-	METHOD method_1007 createMesh (Lnet/minecraft/client/model/geom/builders/CubeDeformation;)Lnet/minecraft/client/model/geom/builders/MeshDefinition;
+CLASS com/boehmod/blockfront/jN com/boehmod/blockfront/client/render/model/BackpackModel
+	FIELD KV swimAmount F
+	FIELD KW field_9070 F
+	FIELD KX field_9071 F
+	FIELD KY field_9072 F
+	FIELD a backpackTop Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD b backpackTopStraps Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD c backpack Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD d backpackStraps Lnet/minecraft/client/model/geom/ModelPart;
+	FIELD dX crouching Z
+	METHOD a offsetPose (Lnet/minecraft/client/model/geom/PartPose;Z)Lnet/minecraft/client/model/geom/PartPose;
+	METHOD a createMesh (Lnet/minecraft/client/model/geom/builders/CubeDeformation;)Lnet/minecraft/client/model/geom/builders/MeshDefinition;
 		ARG 0 deformation
+	METHOD a getSwingingArm (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/world/entity/HumanoidArm;
+	METHOD a applyAttackSwing (Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD a prepareMobModel (Lnet/minecraft/world/entity/LivingEntity;FFF)V

@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/eb com/boehmod/blockfront/client/gui/hud/defuse/BombStatus
+	FIELD aV STOPWATCH_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD aW SATCHEL_PLANTED_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD aX SATCHEL_PLANTED_BLINK_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD aY SATCHEL_DEFUSED_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bi bombPlanted Z
+	FIELD bj blinkOn Z
+	FIELD ck lastTimerText Lnet/minecraft/network/chat/Component;
+	FIELD f timerLabel Lcom/boehmod/blockfront/qb;
+	FIELD g stopwatchIcon Lcom/boehmod/blockfront/pT;
+	FIELD gA LABEL_X I
+	FIELD gB SATCHEL_WIDTH I
+	FIELD gC bombTimerSeconds I
+	FIELD gD blinkCountdown I
+	FIELD gz COMPONENT_WIDTH I
+	FIELD h satchelIcon Lcom/boehmod/blockfront/pT;
+	FIELD i satchelBlinkIcon Lcom/boehmod/blockfront/pT;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/BK;Lcom/boehmod/blockfront/BN;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a updateBlink (ZLcom/boehmod/blockfront/BK;)V

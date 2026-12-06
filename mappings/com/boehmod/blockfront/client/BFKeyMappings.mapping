@@ -1,25 +1,80 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1093 com/boehmod/blockfront/client/BFKeyMappings
-	FIELD field_10615 CINEMATIC_MODE Lnet/minecraft/client/KeyMapping;
-	FIELD field_10618 NOTIFICATION_ACCEPT Lnet/minecraft/client/KeyMapping;
-	FIELD field_10619 NOTIFICATION_DECLINE Lnet/minecraft/client/KeyMapping;
-	FIELD field_10620 NOTIFICATION_CURSOR Lnet/minecraft/client/KeyMapping;
-	FIELD field_10814 NOTIFICATION_GG Lnet/minecraft/client/KeyMapping;
-	FIELD field_4900 GUN_RELOAD Lnet/minecraft/client/KeyMapping;
-	FIELD field_4901 INSTANCES Ljava/util/List;
-	FIELD field_4902 GUN_FIREMODE Lnet/minecraft/client/KeyMapping;
-	FIELD field_4903 GUN_INSPECT Lnet/minecraft/client/KeyMapping;
-	FIELD field_4904 MATCH_WARCRY Lnet/minecraft/client/KeyMapping;
-	FIELD field_4905 MATCH_TEAMCHAT Lnet/minecraft/client/KeyMapping;
-	FIELD field_4906 CALLOUT Lnet/minecraft/client/KeyMapping;
-	FIELD field_4907 VEHICLE_HORN Lnet/minecraft/client/KeyMapping;
-	FIELD field_4908 MATCH_CLASS_SELECTION Lnet/minecraft/client/KeyMapping;
-	FIELD field_7178 MATCH_PING Lnet/minecraft/client/KeyMapping;
-	FIELD field_9012 SPECTATE_NEXT Lnet/minecraft/client/KeyMapping;
-	FIELD field_9013 SPECTATE_PREVIOUS Lnet/minecraft/client/KeyMapping;
-	METHOD method_5115 register (Lcom/boehmod/blockfront/unnamed/BF_1093$BF_1095;)Lcom/boehmod/blockfront/unnamed/BF_1093$BF_1095;
-	METHOD method_5116 register (Lnet/neoforged/neoforge/client/event/RegisterKeyMappingsEvent;)V
+CLASS com/boehmod/blockfront/lr com/boehmod/blockfront/client/BFKeyMappings
+	FIELD A notificationCursorKey Lnet/minecraft/client/KeyMapping;
+	FIELD B voiceTalkKey Lnet/minecraft/client/KeyMapping;
+	FIELD C calloutKeys Ljava/util/Map;
+	FIELD C voiceTeamKey Lnet/minecraft/client/KeyMapping;
+	FIELD a CINEMATIC_MODE Lnet/minecraft/client/KeyMapping;
+	FIELD b GUN_RELOAD Lnet/minecraft/client/KeyMapping;
+	FIELD bm INSTANCES Ljava/util/List;
+	FIELD c GUN_FIREMODE Lnet/minecraft/client/KeyMapping;
+	FIELD d GUN_INSPECT Lnet/minecraft/client/KeyMapping;
+	FIELD e weaponLastKey Lnet/minecraft/client/KeyMapping;
+	FIELD f MATCH_WARCRY Lnet/minecraft/client/KeyMapping;
+	FIELD g SPECTATE_NEXT Lnet/minecraft/client/KeyMapping;
+	FIELD h SPECTATE_PREVIOUS Lnet/minecraft/client/KeyMapping;
+	FIELD i MATCH_TEAMCHAT Lnet/minecraft/client/KeyMapping;
+	FIELD j CALLOUT Lnet/minecraft/client/KeyMapping;
+	FIELD k MATCH_CLASS_SELECTION Lnet/minecraft/client/KeyMapping;
+	FIELD l MATCH_PING Lnet/minecraft/client/KeyMapping;
+	FIELD m VEHICLE_HORN Lnet/minecraft/client/KeyMapping;
+	FIELD n NOTIFICATION_ACCEPT Lnet/minecraft/client/KeyMapping;
+	FIELD o NOTIFICATION_DECLINE Lnet/minecraft/client/KeyMapping;
+	FIELD od MODE_ENABLED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD oe MODE_DISABLED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD p NOTIFICATION_GG Lnet/minecraft/client/KeyMapping;
+	FIELD q NOTIFICATION_CURSOR Lnet/minecraft/client/KeyMapping;
+	FIELD r machinimaStepForwardKey Lnet/minecraft/client/KeyMapping;
+	FIELD s machinimaInterfaceKey Lnet/minecraft/client/KeyMapping;
+	FIELD t machinimaSlowWalkKey Lnet/minecraft/client/KeyMapping;
+	FIELD u machinimaScenePathsKey Lnet/minecraft/client/KeyMapping;
+	FIELD v missionEditorKey Lnet/minecraft/client/KeyMapping;
+	FIELD w missionEditorPlaceKey Lnet/minecraft/client/KeyMapping;
+	FIELD x notificationAcceptKey Lnet/minecraft/client/KeyMapping;
+	FIELD y notificationDeclineKey Lnet/minecraft/client/KeyMapping;
+	FIELD z notificationQuickActionKey Lnet/minecraft/client/KeyMapping;
+	METHOD K toggleVanillaAmmo (Lnet/minecraft/client/Minecraft;)V
+	METHOD L method_6090 (Lnet/minecraft/client/Minecraft;)V
+	METHOD M sendWarCry (Lnet/minecraft/client/Minecraft;)V
+	METHOD N spectateNext (Lnet/minecraft/client/Minecraft;)V
+	METHOD O spectatePrevious (Lnet/minecraft/client/Minecraft;)V
+	METHOD P openTeamChat (Lnet/minecraft/client/Minecraft;)V
+	METHOD Q openCalloutMenu (Lnet/minecraft/client/Minecraft;)V
+	METHOD R openClassSelection (Lnet/minecraft/client/Minecraft;)V
+	METHOD S sendPing (Lnet/minecraft/client/Minecraft;)V
+	METHOD T sendHorn (Lnet/minecraft/client/Minecraft;)V
+	METHOD U machinimaRecord (Lnet/minecraft/client/Minecraft;)V
+	METHOD V machinimaPlay (Lnet/minecraft/client/Minecraft;)V
+	METHOD W machinimaPause (Lnet/minecraft/client/Minecraft;)V
+	METHOD X machinimaStepBack (Lnet/minecraft/client/Minecraft;)V
+	METHOD Y machinimaStepForward (Lnet/minecraft/client/Minecraft;)V
+	METHOD Z openSceneDirector (Lnet/minecraft/client/Minecraft;)V
+	METHOD a register (Lcom/boehmod/blockfront/lr$b;)Lcom/boehmod/blockfront/lr$b;
+	METHOD a performCallout (Lcom/boehmod/blockfront/yK;Lnet/minecraft/client/Minecraft;)V
+	METHOD aa machinimaSlowWalk (Lnet/minecraft/client/Minecraft;)V
+	METHOD ab toggleScenePaths (Lnet/minecraft/client/Minecraft;)V
+	METHOD ac toggleMissionEditor (Lnet/minecraft/client/Minecraft;)V
+	METHOD ad cycleMissionEditorTool (Lnet/minecraft/client/Minecraft;)V
+	METHOD b register (Lnet/neoforged/neoforge/client/event/RegisterKeyMappingsEvent;)V
 		ARG 0 event
-	METHOD method_5117 update (Lnet/minecraft/client/Minecraft;)V
-	CLASS BF_1094 WithConsumer
-	CLASS BF_1095 Basic
-	CLASS BF_1096 Updatable
+	METHOD f isMovGameActive (Lnet/minecraft/client/Minecraft;)Z
+	METHOD g canSpectate (Lnet/minecraft/client/Minecraft;)Z
+	METHOD y update (Lnet/minecraft/client/Minecraft;)V
+	CLASS a ActionKeyMapping
+		FIELD e action Ljava/util/function/Consumer;
+		METHOD ae onPress (Lnet/minecraft/client/Minecraft;)V
+	CLASS b BaseKeyMapping
+		FIELD eo released Z
+		METHOD ae onPress (Lnet/minecraft/client/Minecraft;)V
+		METHOD af onRelease (Lnet/minecraft/client/Minecraft;)V
+		METHOD bI canTrigger ()Z
+		METHOD bJ consumeRelease ()Z
+		METHOD ga drainClicks ()V
+	CLASS c SinglePressKeyMapping
+		FIELD ep ready Z
+		METHOD ae onPress (Lnet/minecraft/client/Minecraft;)V
+		METHOD bI canTrigger ()Z
+	CLASS d CooldownKeyMapping
+		FIELD uR cooldownTicks I
+		FIELD uS ticksRemaining I
+		METHOD ae onPress (Lnet/minecraft/client/Minecraft;)V
+		METHOD bI canTrigger ()Z

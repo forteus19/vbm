@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/jE com/boehmod/blockfront/client/happenings/Happenings
+	FIELD w entries Ljava/util/List;
+	METHOD bf hasActive ()Z
+	METHOD g getT ()Ljava/util/List;
+	METHOD g parseComponent (Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD l updateHappenings (Ljava/util/List;)V
+	CLASS a Entry
+		FIELD C startsAt J
+		FIELD D endsAt J
+		FIELD bh id Ljava/lang/String;
+		FIELD dB upcoming Z
+		FIELD ob title Lnet/minecraft/network/chat/Component;
+		FIELD oc description Lnet/minecraft/network/chat/Component;
+		METHOD C getKey ()Ljava/lang/String;
+		METHOD D getId ()Ljava/lang/String;
+		METHOD bg isUpcoming ()Z
+		METHOD e getStartsAt ()J
+		METHOD f getEndsAt ()J
+		METHOD t getDescription ()Lnet/minecraft/network/chat/Component;
+		METHOD v getTitle ()Lnet/minecraft/network/chat/Component;

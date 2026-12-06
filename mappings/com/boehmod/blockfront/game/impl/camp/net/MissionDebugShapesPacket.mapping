@@ -1,0 +1,27 @@
+CLASS com/boehmod/blockfront/Io com/boehmod/blockfront/game/impl/camp/net/MissionDebugShapesPacket
+	FIELD bb TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD be STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD fc shapes Ljava/util/List;
+	METHOD b readShapes (Lnet/minecraft/network/RegistryFriendlyByteBuf;)Ljava/util/List;
+	METHOD cA getEH ()Ljava/util/List;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	CLASS a Shape
+		FIELD Qb color I
+		FIELD gk minX D
+		FIELD gl minY D
+		FIELD gm minZ D
+		FIELD gn maxX D
+		FIELD go maxY D
+		FIELD gp maxZ D
+		FIELD iV id Ljava/lang/String;
+		FIELD nr outline Z
+		METHOD T getId ()Ljava/lang/String;
+		METHOD d getMinX ()D
+		METHOD e getMinY ()D
+		METHOD f getMinZ ()D
+		METHOD g getMaxX ()D
+		METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+		METHOD h getMaxY ()D
+		METHOD i getMaxZ ()D
+		METHOD s getColor ()I
+		METHOD z isOutline ()Z

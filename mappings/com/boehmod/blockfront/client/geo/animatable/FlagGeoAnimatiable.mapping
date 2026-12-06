@@ -1,1 +1,25 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1598 com/boehmod/blockfront/client/geo/animatable/FlagGeoAnimatiable
+CLASS com/boehmod/blockfront/mK com/boehmod/blockfront/client/geo/animatable/FlagGeoAnimatiable
+	FIELD NA flagHeight F
+	FIELD Nv field_9877 F
+	FIELD Nw field_9878 F
+	FIELD Nx field_9879 F
+	FIELD Ny field_9880 F
+	FIELD Nz field_9881 F
+	FIELD a hoistSound Lcom/boehmod/blockfront/oK;
+	FIELD a cache Lsoftware/bernie/geckolib/animatable/instance/AnimatableInstanceCache;
+	FIELD a IDLE Lsoftware/bernie/geckolib/animation/RawAnimation;
+	FIELD bB lastUpdateTick D
+	FIELD bC lastMoveTick D
+	FIELD c capturePoint Lcom/boehmod/blockfront/yF;
+	FIELD eR FLAG_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eS FLAG_ALLIES_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eT FLAG_AXIS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD l texture Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getTeamFlagTexture (Lcom/boehmod/blockfront/ys;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD ar getX ()D
+	METHOD as getY ()D
+	METHOD at getZ ()D
+	METHOD b method_9301 (Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;
+	METHOD bR isRecentlyMoving ()Z
+	METHOD c updateFlagHeight (FF)F
+	METHOD gm playHoistSound ()V

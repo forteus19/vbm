@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/DU com/boehmod/blockfront/common/match/WeightedPlayer
+	FIELD MA weight I
+	FIELD ah uuid Ljava/util/UUID;
+	METHOD fl getJk ()I
+	METHOD x getW ()Ljava/util/UUID;

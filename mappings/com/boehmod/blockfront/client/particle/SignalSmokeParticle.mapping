@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/kU com/boehmod/blockfront/client/particle/SignalSmokeParticle
+	FIELD Mj MAX_QUAD_SIZE F
+	FIELD Mk initialQuadSize F
+	FIELD uv LIFETIME I
+	FIELD uw LIFETIME_VARIATION I
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD aq getLightColor ()I

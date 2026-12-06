@@ -1,5 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_904 com/boehmod/blockfront/common/item/BFCommonItem
+CLASS com/boehmod/blockfront/Er com/boehmod/blockfront/common/item/BFCommonItem
+	METHOD a getTool ()Lnet/minecraft/world/item/component/Tool;
+	METHOD a properties (IZ)Lnet/minecraft/world/item/Item$Properties;
 	METHOD <init> (Ljava/lang/String;Lnet/minecraft/world/item/Item$Properties;)V
 		ARG 1 id
 		ARG 2 properties
-	METHOD method_3751 getTool ()Lnet/minecraft/world/item/component/Tool;

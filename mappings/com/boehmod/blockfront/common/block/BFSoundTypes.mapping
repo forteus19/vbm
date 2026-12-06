@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/Jb com/boehmod/blockfront/common/block/BFSoundTypes
+	FIELD a CLOTH Lnet/minecraft/world/level/block/SoundType;

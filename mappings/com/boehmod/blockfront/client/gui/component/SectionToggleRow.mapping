@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/hF com/boehmod/blockfront/client/gui/component/SectionToggleRow
+	FIELD zN HOVER_BAR_HEIGHT F
+	FIELD zO HOVER_BAR_Y F
+	FIELD zP TRIANGLE_SIZE F
+	FIELD zQ TRIANGLE_X F
+	FIELD zR LABEL_X F
+	FIELD zS LABEL_Y F
+	FIELD zT DESCRIPTION_X F
+	FIELD zU HOVER_BAR_OPACITY F
+	METHOD a withDescription (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/hF;
+	METHOD d lambda_onHover (Lcom/boehmod/blockfront/pH;)V
+	METHOD d lambda_onClick (Ljava/lang/Runnable;Lcom/boehmod/blockfront/qB;)V
+	METHOD e lambda_onUnhover (Lcom/boehmod/blockfront/pH;)V

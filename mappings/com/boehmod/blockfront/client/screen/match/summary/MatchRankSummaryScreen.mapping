@@ -1,1 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_154 com/boehmod/blockfront/client/screen/match/summary/MatchRankSummaryScreen
+CLASS com/boehmod/blockfront/gB com/boehmod/blockfront/client/screen/match/summary/MatchRankSummaryScreen
+	FIELD a expProgress Lcom/boehmod/blockfront/gC;
+	FIELD a rankProgress Lcom/boehmod/blockfront/gD;
+	FIELD ck skipped Z
+	FIELD d matchRank Lcom/boehmod/bflib/cloud/common/player/SkillRank;
+	FIELD gs PROGRESS_SUBTITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gt PROGRESS_SUBTITLE_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD gu SUBTITLE_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD oX DURATION_TICKS I
+	FIELD oY expBeforeMatch I
+	FIELD oZ expAfterMatch I
+	FIELD ro CONTENT_SPACING F
+	METHOD W getDuration ()I
+	METHOD aA isFinished ()Z
+	METHOD aw isFinished_2 ()Z
+	METHOD b lambda$rankSupplier ()Lcom/boehmod/bflib/cloud/common/player/SkillRank;
+	METHOD b getIntroSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD cy skip ()V
+	METHOD l buildSummaryContent (Lcom/boehmod/blockfront/pL;)V
+	METHOD q getSummaryTitle ()Lnet/minecraft/network/chat/Component;
+	METHOD r getSubtitle ()Lnet/minecraft/network/chat/Component;
+	METHOD s getSubtitleTooltip ()Lnet/minecraft/network/chat/Component;

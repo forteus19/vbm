@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/ok com/boehmod/blockfront/common/gun/IDamageMultiplier
+	METHOD aF getAudibleDistance ()F

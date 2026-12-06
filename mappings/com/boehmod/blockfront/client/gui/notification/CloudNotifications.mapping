@@ -1,35 +1,37 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1658 com/boehmod/blockfront/client/gui/notification/CloudNotifications
-	FIELD field_10497 TITLE_CLOUD Lnet/minecraft/network/chat/Component;
-	FIELD field_10498 TITLE_FRIEND_REQUEST Lnet/minecraft/network/chat/Component;
-	FIELD field_10499 TITLE_PARTY_INVITE Lnet/minecraft/network/chat/Component;
-	FIELD field_10500 TITLE_CLAN_INVITE Lnet/minecraft/network/chat/Component;
-	FIELD field_10501 TITLE_MATCH_INVITE Lnet/minecraft/network/chat/Component;
-	FIELD field_10502 TITLE_ACHIEVEMENT Lnet/minecraft/network/chat/Component;
-	FIELD field_10503 TITLE_RANK_UP Lnet/minecraft/network/chat/Component;
-	FIELD field_10504 TITLE_DAILY_CHALLENGE Lnet/minecraft/network/chat/Component;
-	FIELD field_10505 TITLE_FRIEND_RANK_UP Lnet/minecraft/network/chat/Component;
-	FIELD field_10506 TITLE_FRIEND_PRESTIGE Lnet/minecraft/network/chat/Component;
-	FIELD field_10507 TITLE_CONNECTION_ESTABLISHED Lnet/minecraft/network/chat/Component;
-	FIELD field_10508 TITLE_CONNECTION_LOST Lnet/minecraft/network/chat/Component;
-	FIELD field_10509 ACTION_ACCEPT Lnet/minecraft/network/chat/Component;
-	FIELD field_10510 ACTION_DECLINE Lnet/minecraft/network/chat/Component;
-	FIELD field_10511 ACTION_JOIN Lnet/minecraft/network/chat/Component;
-	FIELD field_10641 ACTION_CANCEL Lnet/minecraft/network/chat/Component;
-	FIELD field_10642 ACTION_GG Lnet/minecraft/network/chat/Component;
-	FIELD field_10643 ACTION_INVITE_PARTY Lnet/minecraft/network/chat/Component;
-	FIELD field_10644 ACTION_INVITE_MATCH Lnet/minecraft/network/chat/Component;
-	METHOD method_10019 handleInvite (Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;Ljava/util/UUID;)V
-		ARG 0 manager
-		ARG 1 builder
-		ARG 2 subject
-	METHOD method_9834 handleConnectionEstablished ()V
-	METHOD method_9837 convertTone (Lcom/boehmod/bflib/cloud/common/NotificationTone;)Lcom/boehmod/blockfront/unnamed/BF_1663;
+CLASS com/boehmod/blockfront/fL com/boehmod/blockfront/client/gui/notification/CloudNotifications
+	FIELD ax CONNECTION_NOTIFICATION_ID Ljava/lang/String;
+	FIELD cU TITLE_CLOUD Lnet/minecraft/network/chat/Component;
+	FIELD cV TITLE_FRIEND_REQUEST Lnet/minecraft/network/chat/Component;
+	FIELD cW TITLE_PARTY_INVITE Lnet/minecraft/network/chat/Component;
+	FIELD cX TITLE_CLAN_INVITE Lnet/minecraft/network/chat/Component;
+	FIELD cY TITLE_MATCH_INVITE Lnet/minecraft/network/chat/Component;
+	FIELD cZ TITLE_ACHIEVEMENT Lnet/minecraft/network/chat/Component;
+	FIELD da TITLE_RANK_UP Lnet/minecraft/network/chat/Component;
+	FIELD db TITLE_DAILY_CHALLENGE Lnet/minecraft/network/chat/Component;
+	FIELD dc TITLE_FRIEND_RANK_UP Lnet/minecraft/network/chat/Component;
+	FIELD dd TITLE_FRIEND_PRESTIGE Lnet/minecraft/network/chat/Component;
+	FIELD de TITLE_CONNECTION_ESTABLISHED Lnet/minecraft/network/chat/Component;
+	FIELD df TITLE_CONNECTION_LOST Lnet/minecraft/network/chat/Component;
+	FIELD dg ACTION_ACCEPT Lnet/minecraft/network/chat/Component;
+	FIELD dh ACTION_DECLINE Lnet/minecraft/network/chat/Component;
+	FIELD di ACTION_JOIN Lnet/minecraft/network/chat/Component;
+	FIELD dj ACTION_CANCEL Lnet/minecraft/network/chat/Component;
+	FIELD dk ACTION_GG Lnet/minecraft/network/chat/Component;
+	FIELD dl ACTION_INVITE_PARTY Lnet/minecraft/network/chat/Component;
+	FIELD dm ACTION_INVITE_MATCH Lnet/minecraft/network/chat/Component;
+	FIELD dn ACTION_GG_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD do INVITE_PARTY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD dp INVITE_MATCH_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mX DEFAULT_DURATION_TICKS I
+	FIELD mY SHORT_DURATION_TICKS I
+	METHOD a convertTone (Lcom/boehmod/bflib/cloud/common/NotificationTone;)Lcom/boehmod/blockfront/fQ;
 		ARG 0 tone
-	METHOD method_9838 getToneFromType (Lcom/boehmod/bflib/cloud/common/NotificationType;)Lcom/boehmod/blockfront/unnamed/BF_1663;
+	METHOD a getToneFromType (Lcom/boehmod/bflib/cloud/common/NotificationType;)Lcom/boehmod/blockfront/fQ;
 		ARG 0 type
-	METHOD method_9839 getTitleFromType (Lcom/boehmod/bflib/cloud/common/NotificationType;)Lnet/minecraft/network/chat/Component;
+	METHOD a getTitleFromType (Lcom/boehmod/bflib/cloud/common/NotificationType;)Lnet/minecraft/network/chat/Component;
 		ARG 0 type
-	METHOD method_9841 handle (Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/bflib/cloud/common/NotificationType;Lnet/minecraft/network/chat/Component;Ljava/util/UUID;Ljava/util/UUID;IZLcom/boehmod/bflib/cloud/common/NotificationTone;Lcom/boehmod/bflib/cloud/common/NotificationPrompt;)V
+	METHOD a method_9840 (Lcom/boehmod/blockfront/f;Ljava/util/UUID;Lcom/boehmod/bflib/cloud/common/NotificationResponse;Z)V
+	METHOD a handle (Lcom/boehmod/blockfront/k;Lcom/boehmod/bflib/cloud/common/NotificationType;Lnet/minecraft/network/chat/Component;Ljava/util/UUID;Ljava/util/UUID;IZLcom/boehmod/bflib/cloud/common/NotificationTone;Lcom/boehmod/bflib/cloud/common/NotificationPrompt;)V
 		ARG 0 manager
 		ARG 1 type
 		ARG 2 message
@@ -39,5 +41,25 @@ CLASS com/boehmod/blockfront/unnamed/BF_1658 com/boehmod/blockfront/client/gui/n
 		ARG 6 tracking
 		ARG 7 tone
 		ARG 8 prompt
-	METHOD method_9845 handleConnectionError (Ljava/lang/String;)V
+	METHOD a handleInvite (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/fK$b;Ljava/util/UUID;)V
+		ARG 0 manager
+		ARG 1 builder
+		ARG 2 subject
+	METHOD a getFriendStatusComponents (Lcom/boehmod/blockfront/k;Ljava/util/UUID;)Ljava/util/List;
+	METHOD a method_10020 (Lcom/boehmod/blockfront/k;Lnet/minecraft/client/Minecraft;Ljava/util/UUID;)V
+	METHOD a method_9843 (Ljava/util/UUID;)V
+	METHOD a setNotificationMessage (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;)V
+	METHOD a showCloudMessage (Ljava/util/UUID;Lnet/minecraft/network/chat/Component;Lcom/boehmod/bflib/cloud/common/NotificationTone;I)V
+	METHOD a method_10021 (Ljava/util/UUID;Lnet/minecraft/network/chat/MutableComponent;)V
+	METHOD b method_9842 (Ljava/lang/Object;)Z
+	METHOD ba handleConnectionEstablished ()V
+	METHOD bb handleConnectionEstablished_2 ()V
+	METHOD bc method_9835 ()V
+	METHOD bd method_10018 ()V
+	METHOD be method_9836 ()V
+	METHOD e handleConnectionError (Ljava/lang/String;)V
 		ARG 0 error
+	METHOD f method_9846 (Ljava/lang/String;)V
+	CLASS 1 1
+		FIELD t field_10513 [I
+		FIELD u field_10514 [I

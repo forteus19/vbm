@@ -1,21 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_688 com/boehmod/blockfront/game/GameMatchStreakTracker
-	FIELD field_2946 playerStreaks Lit/unimi/dsi/fastutil/objects/Object2IntMap;
-	FIELD field_2947 DEFAULT_STREAK I
-	FIELD field_2948 streak I
-	FIELD field_2949 streakLeader Ljava/util/UUID;
-	METHOD method_2853 merge (Lcom/boehmod/blockfront/unnamed/BF_688;)V
-		ARG 1 otherTracker
-	METHOD method_2854 getPlayerStreak (Ljava/util/UUID;)I
-		ARG 1 uuid
-	METHOD method_2855 (Ljava/util/UUID;Ljava/lang/Integer;)Ljava/lang/Integer;
-		ARG 0 uuid
-		ARG 1 streak
-	METHOD method_2856 getStreak ()I
-	METHOD method_2857 reset ()V
-	METHOD method_2858 incrementStreak ()V
-	METHOD method_2859 updateStreakLeader ()V
-	METHOD method_2860 removePlayerStreak (Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_2861 addPlayerStreak (Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_2862 getStreakLeader ()Ljava/util/UUID;
+CLASS com/boehmod/blockfront/rm com/boehmod/blockfront/game/GameMatchStreakTracker
+	FIELD a sampleBuffer Ljava/nio/ShortBuffer;
+	FIELD as deviceHandle J
+	FIELD cl OPENAL_SOFT_PREFIX Ljava/lang/String;
+	FIELD gz capturing Z
+	FIELD zB DEFAULT_STREAK I
+	METHOD U getDefaultCaptureDevice ()Ljava/lang/String;
+	METHOD a readSamples ([F)Z
+	METHOD az getCaptureDevices ()Ljava/util/List;
+	METHOD bt getStreak ()I
+	METHOD dn hasEnoughSamples ()Z
+	METHOD do hasError ()Z
+	METHOD hp incrementStreak ()V
+	METHOD j stripDevicePrefix (Ljava/lang/String;)Ljava/lang/String;

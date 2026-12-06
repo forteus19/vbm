@@ -1,2 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_309 com/boehmod/blockfront/client/particle/CloudParticle
-	CLASS BF_310 Provider
+CLASS com/boehmod/blockfront/ks com/boehmod/blockfront/client/particle/CloudParticle
+	FIELD e sprites Lnet/minecraft/client/particle/SpriteSet;
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;

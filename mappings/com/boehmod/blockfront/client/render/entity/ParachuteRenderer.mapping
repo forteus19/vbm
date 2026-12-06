@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/lX com/boehmod/blockfront/client/render/entity/ParachuteRenderer
+	FIELD Nl SCALE F
+	FIELD ex PARACHUTE_GEO_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ey PARACHUTE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a renderType ()Lnet/minecraft/client/renderer/RenderType;
+	METHOD a render (Lnet/minecraft/world/entity/LivingEntity;FLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V

@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/wK com/boehmod/blockfront/common/entity/AbstractBurningGrenadeEntity
+	FIELD Dq maxBurnTicks I
+	FIELD Yf growth F
+	FIELD iK extinguished Z
+	FIELD iL stoppedMoving Z
+	METHOD bZ getLingerTicks ()I
+	METHOD cE getVehicleDamage ()F
+	METHOD cP getMaxRadius ()F
+	METHOD cQ getGrowthRate ()F
+	METHOD d affectNearbyEntity (Lnet/minecraft/world/entity/Entity;)V
+	METHOD eV isBurning ()Z
+	METHOD f getAffectBox ()Lnet/minecraft/world/phys/AABB;
+	METHOD g getIgniteSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD iY onStoppedMoving ()V
+	METHOD ik explode ()V
+	METHOD jd spawnSmokeParticles ()V
+	METHOD je onBurnEnd ()V
+	METHOD jf spawnDetonationEffects ()V
+	METHOD jg ignite ()V
+	METHOD jh playActivateSound ()V
+	METHOD ji extinguish ()V

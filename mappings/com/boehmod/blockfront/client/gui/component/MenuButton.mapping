@@ -1,0 +1,40 @@
+CLASS com/boehmod/blockfront/hm com/boehmod/blockfront/client/gui/component/MenuButton
+	FIELD W clickEnabled Z
+	FIELD a verticalAlign Lcom/boehmod/blockfront/hm$a;
+	FIELD aN label Lcom/boehmod/blockfront/qb;
+	FIELD aO overlayLabel Lcom/boehmod/blockfront/qb;
+	FIELD an DEFAULT_HOVER_BACKGROUND Lcom/boehmod/blockfront/qM;
+	FIELD ao DEFAULT_HOVER_TEXT Lcom/boehmod/blockfront/qM;
+	FIELD ap DISABLED_TEXT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD aq FLASH_BACKGROUND_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD ar FLASH_TEXT_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD as PROGRESS_OVERLAY_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD at backgroundColor Lcom/boehmod/blockfront/qM;
+	FIELD au hoverBackgroundColor Lcom/boehmod/blockfront/qM;
+	FIELD av textColor Lcom/boehmod/blockfront/qM;
+	FIELD aw hoverTextColor Lcom/boehmod/blockfront/qM;
+	FIELD b background Lcom/boehmod/blockfront/px;
+	FIELD cy flashing Z
+	FIELD f icon Lcom/boehmod/blockfront/pT;
+	FIELD r backgroundTexture Lcom/boehmod/blockfront/pT;
+	FIELD xl height F
+	FIELD xm labelScale F
+	FIELD xn labelOffsetX F
+	FIELD xo labelOffsetY F
+	METHOD D getW ()Z
+	METHOD a positionLabel ()Lcom/boehmod/blockfront/hm;
+	METHOD a setTextScale (F)Lcom/boehmod/blockfront/hm;
+	METHOD a setVerticalAlign (Lcom/boehmod/blockfront/hm$a;)Lcom/boehmod/blockfront/hm;
+	METHOD a backgroundColors (Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/hm;
+	METHOD a setText (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/hm;
+	METHOD a setOverlayLabel (Lnet/minecraft/network/chat/Component;FFF)Lcom/boehmod/blockfront/hm;
+	METHOD a setBackgroundTexture (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/hm;
+	METHOD a setIcon (Lnet/minecraft/resources/ResourceLocation;FFF)Lcom/boehmod/blockfront/hm;
+	METHOD a setTextShadow (Z)Lcom/boehmod/blockfront/hm;
+	METHOD aS refreshColors ()V
+	METHOD b playFlashAnimation (F)Lcom/boehmod/blockfront/hm;
+	METHOD b setLabelOffset (FF)Lcom/boehmod/blockfront/hm;
+	METHOD b textColors (Lcom/boehmod/blockfront/qM;Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/hm;
+	METHOD b setClickEnabled (Z)Lcom/boehmod/blockfront/hm;
+	CLASS a VerticalAlign
+	CLASS b TextStyle

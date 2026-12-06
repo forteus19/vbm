@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/eQ com/boehmod/blockfront/client/gui/hud/MapEffectDebugList
+	FIELD X debugEntries Ljava/util/List;
+	FIELD iw field_11526 F
+	FIELD ix field_11527 F
+	FIELD iy field_11528 F
+	FIELD iz field_11529 F
+	FIELD jM field_11523 I
+	FIELD jN field_11524 I
+	FIELD jO field_11525 I
+	METHOD c syncChildren (Ljava/util/List;)V
+	CLASS a Entry

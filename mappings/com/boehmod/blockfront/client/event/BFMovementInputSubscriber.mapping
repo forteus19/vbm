@@ -1,3 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1602 com/boehmod/blockfront/client/event/BFMovementInputSubscriber
-	METHOD method_9319 onMovementInputUpdate (Lnet/neoforged/neoforge/client/event/MovementInputUpdateEvent;)V
+CLASS com/boehmod/blockfront/aZ com/boehmod/blockfront/client/event/BFMovementInputSubscriber
+	FIELD bq AIM_MOVE_SLOW_FACTOR F
+	METHOD a isKeyDown (JLnet/minecraft/client/KeyMapping;)Z
+	METHOD a overrideMovementInput (Lnet/minecraft/client/Minecraft;Lnet/neoforged/neoforge/client/event/MovementInputUpdateEvent;)V
+	METHOD a onMovementInputUpdate (Lnet/neoforged/neoforge/client/event/MovementInputUpdateEvent;)V
 		ARG 0 event

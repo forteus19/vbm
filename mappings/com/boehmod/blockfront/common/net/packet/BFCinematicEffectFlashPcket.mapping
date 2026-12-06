@@ -1,1 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1186 com/boehmod/blockfront/common/net/packet/BFCinematicEffectFlashPcket
+CLASS com/boehmod/blockfront/Gt com/boehmod/blockfront/common/net/packet/BFCinematicEffectFlashPcket
+	FIELD OR color I
+	FIELD aec speed F
+	FIELD aed speedFlipped F
+	FIELD aee targetAlpha F
+	FIELD h TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD k STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD eB getSpeed ()F
+	METHOD fb getSpeedFlipped ()F
+	METHOD fc getTargetAlpha ()F
+	METHOD s getColor ()I

@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/ew com/boehmod/blockfront/client/gui/hud/camp/CampObjectiveHud
+	FIELD b DIRECTIONS [Ljava/lang/String;
+	FIELD bi OBJECTIVE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD hE cameraYaw F
+	FIELD i cameraPosition Lnet/minecraft/world/phys/Vec3;
+	METHOD a buildObjectiveMarker (Lcom/boehmod/blockfront/ew$a;)Lcom/boehmod/blockfront/px;
+	METHOD a attachCompassMark (Lcom/boehmod/blockfront/px;FFF)V
+	METHOD x computeFade (F)F
+	CLASS a Objective
+		FIELD a entity Lnet/minecraft/world/entity/Entity;
+		FIELD w staticPosition Lnet/minecraft/world/phys/Vec3;
+		METHOD a getEntity ()Lnet/minecraft/world/entity/Entity;
+		METHOD a getPosition (F)Lnet/minecraft/world/phys/Vec3;
+		METHOD a of (Lnet/minecraft/world/entity/Entity;)Lcom/boehmod/blockfront/ew$a;
+		METHOD a of (Lnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/ew$a;
+		METHOD d getStaticPosition ()Lnet/minecraft/world/phys/Vec3;

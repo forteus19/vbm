@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_429 com/boehmod/blockfront/client/settings/BFClientSettingResource
+CLASS com/boehmod/blockfront/nQ com/boehmod/blockfront/client/settings/BFClientSettingResource
+	METHOD a createWidget ()Lcom/boehmod/blockfront/jb;

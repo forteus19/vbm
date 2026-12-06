@@ -1,3 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_944 com/boehmod/blockfront/client/ac/BFClientScreenshot
-	FIELD field_3834 status Lcom/boehmod/blockfront/unnamed/BF_944$BF_945;
-	CLASS BF_945 Status
+CLASS com/boehmod/blockfront/w com/boehmod/blockfront/client/ac/BFClientScreenshot
+	FIELD K field_3835 I
+	FIELD L field_3836 I
+	FIELD a status Lcom/boehmod/blockfront/w$a;
+	METHOD A receiveRequest ()V
+	METHOD B captureAndSend ()V
+	METHOD C method_3934 ()V
+	METHOD a captureJpeg (F)[B
+	METHOD a captureScreenshot (I)Ljava/awt/image/BufferedImage;
+	METHOD b onUpdate (Lcom/boehmod/blockfront/sw;)V
+	METHOD d onUpdate (Lcom/boehmod/blockfront/k;)V
+	CLASS a State

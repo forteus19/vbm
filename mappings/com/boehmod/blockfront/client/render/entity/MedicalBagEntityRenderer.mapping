@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_278 com/boehmod/blockfront/client/render/entity/MedicalBagEntityRenderer
+CLASS com/boehmod/blockfront/lW com/boehmod/blockfront/client/render/entity/MedicalBagEntityRenderer
+	FIELD Nj field_1650 F
+	FIELD Nk field_1651 F
+	FIELD a itemRenderer Lnet/minecraft/client/renderer/entity/ItemRenderer;
+	FIELD i stack Lnet/minecraft/world/item/ItemStack;
+	METHOD ad getScale ()F
+	METHOD m getRenderOffset ()Lnet/minecraft/world/phys/Vec3;

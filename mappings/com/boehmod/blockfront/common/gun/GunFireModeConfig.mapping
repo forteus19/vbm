@@ -1,10 +1,21 @@
-CLASS com/boehmod/blockfront/unnamed/BF_957 com/boehmod/blockfront/common/gun/GunFireModeConfig
-	FIELD field_11035 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_3912 mode Lcom/boehmod/blockfront/unnamed/BF_958;
-	FIELD field_3914 fireRate I
-	FIELD field_3915 shotCount I
-	METHOD method_4022 getBehavior ()Lcom/boehmod/blockfront/unnamed/BF_958;
-	METHOD method_4023 getSpawnType ()Lcom/boehmod/blockfront/unnamed/BF_959;
-	METHOD method_4024 getEntity ()Ljava/util/function/Supplier;
-	METHOD method_4025 getFireRate ()I
-	METHOD method_4026 getShotCount ()I
+CLASS com/boehmod/blockfront/FO com/boehmod/blockfront/common/gun/GunFireModeConfig
+	FIELD NY fireRate I
+	FIELD NZ shotCount I
+	FIELD Oa shotCount_2 I
+	FIELD a behaviour Lcom/boehmod/blockfront/FP;
+	FIELD bH entity Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD bh CODEC Lcom/mojang/serialization/Codec;
+	FIELD iu spreadPatternId Lnet/minecraft/resources/ResourceLocation;
+	METHOD Y entity ()Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a getBehavior ()Lcom/boehmod/blockfront/FP;
+	METHOD a getSpawnType ()Lcom/boehmod/blockfront/FQ;
+	METHOD a getSpreadPattern ()Lcom/boehmod/blockfront/FR;
+	METHOD a method_10361 (Lcom/boehmod/blockfront/FO;)Ljava/util/Optional;
+	METHOD a method_10362 (Lcom/boehmod/blockfront/FP;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/Optional;Ljava/util/Optional;)Lcom/boehmod/blockfront/FO;
+	METHOD ak spreadPatternId ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD b method_10364 (Lcom/boehmod/blockfront/FO;)Ljava/util/Optional;
+	METHOD c method_10365 ()Lnet/minecraft/world/entity/EntityType;
+	METHOD d method_10366 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD gb getFireRate ()I
+	METHOD gc getShotCount ()I
+	METHOD m getEntity ()Ljava/util/function/Supplier;

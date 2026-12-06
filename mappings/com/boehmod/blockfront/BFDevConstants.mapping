@@ -1,5 +1,22 @@
-CLASS com/boehmod/blockfront/unnamed/BF_88 com/boehmod/blockfront/BFDevConstants
-	COMMENT A bunch of unknown constants that are probably used for debugging.
-	COMMENT
-	COMMENT It's impossible to know for sure what each field changes because of compiler inlining.
-	FIELD field_414 CLOUD_ADDRESS Ljava/lang/String;
+CLASS com/boehmod/blockfront/b com/boehmod/blockfront/BFDevConstants
+	FIELD a field_408 Z
+	FIELD b field_409 I
+	FIELD b field_410 Z
+	FIELD c field_411 Z
+	FIELD d field_412 Z
+	FIELD e field_413 Z
+	FIELD f field_415 Z
+	FIELD g CLOUD_ADDRESS Ljava/lang/String;
+	FIELD g field_416 Z
+	FIELD h field_417 Z
+	FIELD i field_418 Z
+	FIELD j field_419 Z
+	FIELD m field_420 Z
+	FIELD n field_9313 Z
+	FIELD o field_6917 Z
+	FIELD p field_422 Z
+	FIELD q field_9614 Z
+	FIELD r field_421 Z
+	FIELD s field_9314 Z
+	FIELD t field_10084 Z
+	FIELD u field_423 Z

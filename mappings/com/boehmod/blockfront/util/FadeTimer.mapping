@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/qT com/boehmod/blockfront/util/FadeTimer
+	FIELD an FADE_DURATION_NANOS J
+	FIELD ao fadeStartNanos J
+	METHOD bu getGameTimeSeconds ()F
+	METHOD cd getFadeProgress ()F
+	METHOD hk reset ()V

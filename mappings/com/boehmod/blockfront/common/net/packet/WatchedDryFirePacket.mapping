@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/Im com/boehmod/blockfront/common/net/packet/WatchedDryFirePacket
+	FIELD PZ playerId I
+	FIELD aZ TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bc STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD fs getNX ()I

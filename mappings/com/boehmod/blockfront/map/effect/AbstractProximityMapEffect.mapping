@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/zm com/boehmod/blockfront/map/effect/AbstractProximityMapEffect
+	FIELD aab activationDistance F
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD de getVs ()F

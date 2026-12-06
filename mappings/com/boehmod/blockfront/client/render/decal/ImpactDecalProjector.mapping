@@ -1,0 +1,32 @@
+CLASS com/boehmod/blockfront/lT com/boehmod/blockfront/client/render/decal/ImpactDecalProjector
+	FIELD bs BLOCK_EPSILON D
+	FIELD bt SURFACE_OFFSET D
+	FIELD bu MIN_AREA_EPSILON D
+	METHOD a buildQuads (Lcom/boehmod/blockfront/lT$b;Ljava/util/List;[D[D)Ljava/util/List;
+	METHOD a clipOccluded (Lit/unimi/dsi/fastutil/objects/ObjectArrayList;Ljava/util/List;Lcom/boehmod/blockfront/lT$a;IDII)V
+	METHOD a addIntersection (Ljava/util/List;DDDDDDDD)V
+	METHOD a project (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/Direction;DDDFFFFFFZI)Ljava/util/List;
+	METHOD a collectBlockIntersections (Lnet/minecraft/world/level/BlockGetter;[D[D)Ljava/util/List;
+	CLASS a BlockIntersection
+		FIELD b minCorner [D
+		FIELD c maxCorner [D
+		FIELD g pos Lnet/minecraft/core/BlockPos;
+	CLASS b ProjectionContext
+		FIELD Nh uScale F
+		FIELD Ni vScale F
+		FIELD d center [D
+		FIELD vT axisIndex I
+		FIELD vU uAxis I
+		FIELD vV vAxis I
+		FIELD vW axisStep I
+		METHOD a computeBounds (FFFF[D[D)V
+		METHOD a worldToTexture (ID)F
+		METHOD a createFaceQuad ([DDLnet/minecraft/core/BlockPos;)Lcom/boehmod/blockfront/lS;
+		METHOD a createSideQuad ([DIIIIDLnet/minecraft/core/BlockPos;)Lcom/boehmod/blockfront/lS;
+		METHOD f uToWorld (F)D
+		METHOD g vToWorld (F)D
+	CLASS c SurfaceQuad
+		FIELD bv minU D
+		FIELD bw maxU D
+		FIELD bx minV D
+		FIELD by maxV D

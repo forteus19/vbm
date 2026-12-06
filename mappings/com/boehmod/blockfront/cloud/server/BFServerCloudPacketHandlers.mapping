@@ -1,15 +1,32 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1066 com/boehmod/blockfront/cloud/server/BFServerCloudPacketHandlers
-	METHOD method_4557 mmSchedulePlayer (Lcom/boehmod/blockfront/unnamed/BF_1067;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSchedulePlayer;)V
-	METHOD method_4558 requestedClanData (Lcom/boehmod/blockfront/unnamed/BF_1067;Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedClanData;)V
-	METHOD method_4559 (Lcom/boehmod/blockfront/unnamed/BF_1067;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSchedulePlayer;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+CLASS com/boehmod/blockfront/Ke com/boehmod/blockfront/cloud/server/BFServerCloudPacketHandlers
+	METHOD a lambda$applyMatchRoster (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMMatchRoster;Lcom/boehmod/blockfront/Kg;)V
+	METHOD a discordVcPlayers (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/discord/PacketDiscordVCPlayers;)V
+	METHOD a lambda$handleDiscordVcPlayers (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/discord/PacketDiscordVCPlayers;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
 		ARG 1 packet
 		ARG 2 connection
-	METHOD method_4560 (Lcom/boehmod/blockfront/unnamed/BF_1067;Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedClanData;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a featuredMaps (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMFeaturedMaps;)V
+	METHOD a lambda$handleFeaturedMaps (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMFeaturedMaps;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a lobbyTransferResult (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMLobbyTransferResult;)V
+	METHOD a lambda$handleLobbyTransferResult (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMLobbyTransferResult;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a matchRoster (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMMatchRoster;)V
+	METHOD a lambda$handleMatchRoster (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMMatchRoster;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a playerAbandon (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMPlayerAbandon;)V
+	METHOD a lambda$handlePlayerAbandon (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMPlayerAbandon;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a regionMaps (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMRegionMaps;)V
+	METHOD a lambda$handleRegionMaps (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMRegionMaps;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a mmSchedulePlayer (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSchedulePlayer;)V
+	METHOD a lambda$handleSchedulePlayer (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSchedulePlayer;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
 		ARG 1 packet
 		ARG 2 connection
-	METHOD method_4561 register (Lcom/boehmod/blockfront/unnamed/BF_1067;)V
+	METHOD a lambda$schedulePlayer (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSchedulePlayer;Ljava/util/UUID;Lcom/boehmod/blockfront/Kc;)V
+	METHOD a lambda$handleUnschedulePlayer (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMUnschedulePlayer;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+	METHOD a requestedClanData (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedClanData;)V
+	METHOD a lambda$handleRequestedClanData (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/requests/PacketRequestedClanData;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
+		ARG 1 packet
+		ARG 2 connection
+	METHOD b lambda$applyFeaturedMaps (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMFeaturedMaps;)V
+	METHOD b lambda$applyLobbyTransfer (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMLobbyTransferResult;)V
+	METHOD b lambda$removeAbandonedPlayer (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMPlayerAbandon;)V
+	METHOD b lambda$applyRegionMaps (Lcom/boehmod/blockfront/Kg;Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMRegionMaps;)V
+	METHOD c register (Lcom/boehmod/blockfront/Kg;)V
 		ARG 0 manager
-	METHOD method_6194 discordVcPlayers (Lcom/boehmod/blockfront/unnamed/BF_1067;Lcom/boehmod/bflib/cloud/packet/common/discord/PacketDiscordVCPlayers;)V
-	METHOD method_6195 (Lcom/boehmod/blockfront/unnamed/BF_1067;Lcom/boehmod/bflib/cloud/packet/common/discord/PacketDiscordVCPlayers;Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
-		ARG 1 packet
-		ARG 2 connection

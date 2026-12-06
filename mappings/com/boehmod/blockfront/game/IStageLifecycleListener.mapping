@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/DD com/boehmod/blockfront/game/IStageLifecycleListener
+	METHOD a onStageEnded (Lcom/boehmod/blockfront/DB;)V

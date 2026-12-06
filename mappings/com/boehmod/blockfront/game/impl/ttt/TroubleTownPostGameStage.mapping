@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/BG com/boehmod/blockfront/game/impl/ttt/TroubleTownPostGameStage
+	METHOD a canAdvanceStage (Lcom/boehmod/blockfront/DC;)Z
+	METHOD b canAdvanceStage_2 (Lcom/boehmod/blockfront/DC;)Z
+	METHOD c finishMatch (Lcom/boehmod/blockfront/DC;)V
+	METHOD c isMissionHostOnline (Lcom/boehmod/blockfront/DC;)Z

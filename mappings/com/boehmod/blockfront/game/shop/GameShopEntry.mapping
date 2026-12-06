@@ -1,5 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_755 com/boehmod/blockfront/game/shop/GameShopEntry
-	FIELD field_3241 price I
-	FIELD field_3243 buttonPos Lnet/minecraft/world/phys/Vec2;
-	METHOD method_3149 getPrice ()I
-	METHOD method_3150 getButtonPos ()Lnet/minecraft/world/phys/Vec2;
+CLASS com/boehmod/blockfront/yN com/boehmod/blockfront/game/shop/GameShopEntry
+	FIELD FA price I
+	FIELD g buttonPos Lnet/minecraft/world/phys/Vec2;
+	METHOD a purchase (Lcom/boehmod/blockfront/AP;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD a canPurchase (Lcom/boehmod/blockfront/AP;Lnet/minecraft/server/level/ServerPlayer;)Z
+	METHOD cG getPrice ()I
+	METHOD d getButtonPos ()Lnet/minecraft/world/phys/Vec2;

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/HL com/boehmod/blockfront/game/impl/camp/net/CampaignClientReadyPacket
+	FIELD aB STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD ay TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	METHOD a handle (Lcom/boehmod/blockfront/HL;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V

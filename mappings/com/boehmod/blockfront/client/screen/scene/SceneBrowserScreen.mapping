@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/fh com/boehmod/blockfront/client/screen/scene/SceneBrowserScreen
+	FIELD h entriesColumn Lcom/boehmod/blockfront/pK;
+	FIELD jg HIGHLIGHT_OPACITY F
+	FIELD jh MIN_OPACITY F
+	FIELD kN LINE_HEIGHT I
+	FIELD kO lastVersion I
+	FIELD p entries Ljava/util/Map;
+	METHOD a createEntryComponent (Lcom/boehmod/blockfront/fi$a;)Lcom/boehmod/blockfront/px;
+	METHOD ap updateEntries ()V

@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/uH com/boehmod/blockfront/common/block/WoodPlanks
+	FIELD O INSTANCES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD dg name Ljava/lang/String;
+	FIELD fz texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD l block Lnet/neoforged/neoforge/registries/DeferredHolder;
+	METHOD a method_7214 (Lnet/minecraft/world/level/material/MapColor;)Lnet/minecraft/world/level/block/Block;

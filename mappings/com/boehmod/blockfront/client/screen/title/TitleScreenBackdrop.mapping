@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/hf com/boehmod/blockfront/client/screen/title/TitleScreenBackdrop
+	FIELD wi field_12606 F
+	METHOD a method_11094 (Lnet/minecraft/client/gui/screens/Screen;Lcom/boehmod/blockfront/py;)V

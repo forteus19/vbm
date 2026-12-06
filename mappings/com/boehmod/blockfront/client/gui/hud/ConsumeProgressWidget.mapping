@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/eY com/boehmod/blockfront/client/gui/hud/ConsumeProgressWidget
+	FIELD M actionLabel Lcom/boehmod/blockfront/qb;
+	FIELD N timeLabel Lcom/boehmod/blockfront/qb;
+	FIELD a consumeInfo Lcom/boehmod/blockfront/Ej;
+	FIELD ap lastTranslation Ljava/lang/String;
+	FIELD b targetPlayer Lnet/minecraft/world/entity/player/Player;
+	FIELD f progressBar Lcom/boehmod/blockfront/pO;
+	FIELD iP progressFraction F
+	FIELD kt ellipsisLength I
+	FIELD ku lastSeconds I
+	FIELD kv lastColor I
+	FIELD kw ticksUntilAction I
+	FIELD kx totalTicks I
+	FIELD n itemIcon Lcom/boehmod/blockfront/pT;
+	METHOD a updateFromSpectated (Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a updateTarget (Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;)Z
+	METHOD aT updateLabel ()V

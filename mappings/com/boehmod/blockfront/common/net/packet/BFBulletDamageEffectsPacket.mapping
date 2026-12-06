@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1009 com/boehmod/blockfront/common/net/packet/BFBulletDamageEffectsPacket
+CLASS com/boehmod/blockfront/HG com/boehmod/blockfront/common/net/packet/BFBulletDamageEffectsPacket
+	FIELD at TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aw STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD ne isBot Z
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD jc isBot ()Z

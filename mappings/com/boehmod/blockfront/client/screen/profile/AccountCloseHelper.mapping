@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/iy com/boehmod/blockfront/client/screen/profile/AccountCloseHelper
+	FIELD mp CLOSE_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mq CLOSE_PAR1_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mr SIGNED_OUT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ms CLOSE_PAR2_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a openAccountClosePrompt (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/gui/screens/Screen;)V

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/hx com/boehmod/blockfront/client/gui/menu/NotificationsButton
+	FIELD a notificationsPanel Lcom/boehmod/blockfront/ib;
+	FIELD dg BELL_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD jp NOTIFICATIONS_TITLE_LABEL Lnet/minecraft/network/chat/Component;

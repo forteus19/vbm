@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_37 com/boehmod/blockfront/client/event/tick/VideoSettingsTickListener
+CLASS com/boehmod/blockfront/bM com/boehmod/blockfront/client/event/tick/VideoSettingsTickListener
+	FIELD W FABULOUS_GRAPHICS_MESSAGE Lnet/minecraft/network/chat/Component;

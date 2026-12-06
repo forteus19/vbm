@@ -1,2 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_293 com/boehmod/blockfront/client/particle/AcidSplatParticle
-	CLASS BF_294 Provider
+CLASS com/boehmod/blockfront/kf com/boehmod/blockfront/client/particle/AcidSplatParticle
+	METHOD a getImpactEffect ()Lcom/boehmod/blockfront/lR;
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD aq getLightColor ()I

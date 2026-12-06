@@ -1,3 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_932 com/boehmod/blockfront/client/render/game/scoreboard/ScoreboardHeaderRenderer
-	METHOD method_3900 reset ()V
-	METHOD method_3901 shouldSwitch ()Z
+CLASS com/boehmod/blockfront/dp com/boehmod/blockfront/client/render/game/scoreboard/ScoreboardHeaderRenderer
+	FIELD A fade F
+	FIELD B prevFade F
+	FIELD eC field_14552 F
+	FIELD fy field_3768 I
+	FIELD fz ticks I
+	METHOD V shouldSwitch ()Z
+	METHOD a createHeaderComponent (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/fu;
+	METHOD ag reset ()V
+	METHOD w getInterpolatedFade (F)F

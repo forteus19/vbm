@@ -1,2 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1283 com/boehmod/blockfront/client/event/BFVeilSubscriber
-	METHOD method_6782 onVeilRendererAvailable (Lfoundry/veil/forge/event/ForgeVeilRendererAvailableEvent;)V
+CLASS com/boehmod/blockfront/bB com/boehmod/blockfront/client/event/BFVeilSubscriber
+	METHOD a onForgeVeilRendererAvailable (Lfoundry/veil/forge/event/ForgeVeilRendererAvailableEvent;)V

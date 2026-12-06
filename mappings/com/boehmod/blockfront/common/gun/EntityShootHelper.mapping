@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/vR com/boehmod/blockfront/common/gun/EntityShootHelper
+	FIELD By maxFlightSteps I
+	FIELD Bz angleSearchIterations I
+	FIELD df gravityPerStep D
+	FIELD dg dragFactor D
+	FIELD dh maxLaunchAngle D
+	METHOD a simulateHeightAtDistance (DDD)D
+	METHOD a startReload (Lcom/boehmod/blockfront/vP;I)I
+	METHOD a shootAt (Lcom/boehmod/blockfront/vP;Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD a spawnProjectiles (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/vP;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/FO;FF)Z
+	METHOD a solveLaunchDirection (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;D)Lnet/minecraft/world/phys/Vec3;
+	METHOD b fireInDirection (Lcom/boehmod/blockfront/vP;Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD e refillAmmo (Lnet/minecraft/world/item/ItemStack;)V

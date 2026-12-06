@@ -1,3 +1,0 @@
-CLASS com/boehmod/blockfront/cloud/connection/ModConnectionInboundHandler com/boehmod/blockfront/cloud/connection/BFConnectionInboundHandler
-	METHOD <init> (Lcom/boehmod/blockfront/cloud/connection/ModConnection;)V
-		ARG 1 modConnection

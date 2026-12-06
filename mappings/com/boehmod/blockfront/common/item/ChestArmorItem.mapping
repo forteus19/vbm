@@ -1,5 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_995 com/boehmod/blockfront/common/item/ChestArmorItem
-	FIELD field_4081 explodeOnShot Z
+CLASS com/boehmod/blockfront/EZ com/boehmod/blockfront/common/item/ChestArmorItem
+	FIELD aT chestSound Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD f cache Lsoftware/bernie/geckolib/animatable/instance/AnimatableInstanceCache;
+	FIELD hd name Ljava/lang/String;
+	FIELD lJ explodeOnShot Z
+	FIELD lK loop Z
+	METHOD a setChestSound (Lnet/neoforged/neoforge/registries/DeferredHolder;Z)Lcom/boehmod/blockfront/EZ;
+	METHOD hT isLoop ()Z
+	METHOD hU isExplodeOnShot ()Z
+	METHOD m getChestSound ()Lnet/neoforged/neoforge/registries/DeferredHolder;
 	METHOD <init> (Ljava/lang/String;Lnet/minecraft/core/Holder;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;Z)V
 		ARG 5 explodeOnShot
-	METHOD method_4239 isExplodeOnShot ()Z
+	CLASS 1 1
+		FIELD a renderer Lsoftware/bernie/geckolib/renderer/GeoArmorRenderer;

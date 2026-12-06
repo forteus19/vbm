@@ -1,3 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1905 com/boehmod/blockfront/client/screen/UiComponentScreen
-	FIELD field_14203 uiManager Lcom/boehmod/blockfront/unnamed/BF_1864;
-	METHOD method_11796 getUiManager ()Lcom/boehmod/blockfront/unnamed/BF_1864;
+CLASS com/boehmod/blockfront/qE com/boehmod/blockfront/client/screen/UiComponentScreen
+	FIELD am transitionEndTime J
+	FIELD b transition Lcom/boehmod/blockfront/qF;
+	FIELD k uiManager Lcom/boehmod/blockfront/pD;
+	FIELD l previousUiManager Lcom/boehmod/blockfront/pD;
+	METHOD a getUiManager ()Lcom/boehmod/blockfront/pD;
+	METHOD a switchTo (Lnet/minecraft/client/gui/screens/Screen;Lcom/boehmod/blockfront/qF;)V
+	METHOD aq blocksMovementInput ()Z
+	METHOD cT resetMenuFade ()V
+	METHOD dj isTransitioning ()Z
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V

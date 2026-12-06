@@ -1,2 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_559 com/boehmod/blockfront/common/entity/MatchEntity
-	FIELD field_2334 game Lcom/boehmod/blockfront/unnamed/BF_677;
+CLASS com/boehmod/blockfront/vK com/boehmod/blockfront/common/entity/MatchEntity
+	FIELD a game Lcom/boehmod/blockfront/yk;
+	METHOD a getGame ()Lcom/boehmod/blockfront/yk;
+	METHOD f setGame (Lcom/boehmod/blockfront/yk;)V
+	METHOD ih checkGameLoaded ()V

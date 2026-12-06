@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/ge com/boehmod/blockfront/client/screen/TabListScreen
+	FIELD a stopwatchHud Lcom/boehmod/blockfront/fw;
+	FIELD bW keyWasReleased Z
+	FIELD fq TAB_LIST_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD n clientManager Lcom/boehmod/blockfront/k;
+	FIELD nv field_12121 I
+	FIELD nw field_12122 I
+	FIELD nx field_12123 I
+	METHOD a openFriendActions (Ljava/util/UUID;Lcom/boehmod/blockfront/qB;)V
+	METHOD ap updateStopwatch ()Z
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V

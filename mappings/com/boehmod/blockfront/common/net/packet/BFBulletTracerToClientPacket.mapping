@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1011 com/boehmod/blockfront/common/net/packet/BFBulletTracerToClientPacket
+CLASS com/boehmod/blockfront/HH com/boehmod/blockfront/common/net/packet/BFBulletTracerToClientPacket
+	FIELD Pv entityId I
+	FIELD au TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ax STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD b bulletTracer Lcom/boehmod/blockfront/Fo;
+	FIELD bm rayOrigin Lnet/minecraft/world/phys/Vec3;
+	METHOD af rayOrigin ()Lnet/minecraft/world/phys/Vec3;
+	METHOD b bulletTracer ()Lcom/boehmod/blockfront/Fo;
+	METHOD fs getEntityId ()I
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

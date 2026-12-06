@@ -1,10 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_988 com/boehmod/blockfront/common/gun/GunBarrelType
-	FIELD field_3982 soundConfig Lcom/boehmod/blockfront/unnamed/BF_956;
-	FIELD field_3983 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_988;
-	FIELD field_3984 DEFAULT_ID Ljava/lang/String;
-	FIELD field_3986 displayName Lnet/minecraft/network/chat/Component;
+CLASS com/boehmod/blockfront/ES com/boehmod/blockfront/common/gun/GunBarrelType
+	FIELD a DEFAULT Lcom/boehmod/blockfront/ES;
+	FIELD ax NAME Lcom/mojang/serialization/Codec;
+	FIELD b soundConfig Lcom/boehmod/blockfront/FH;
+	FIELD ha DEFAULT_ID Ljava/lang/String;
+	FIELD lD showMuzzleFlash Z
+	FIELD qs name Lnet/minecraft/network/chat/Component;
+	METHOD a method_10334 (Lcom/boehmod/blockfront/ES;)Ljava/util/Optional;
+	METHOD a setSoundConfig (Lcom/boehmod/blockfront/FH;)Lcom/boehmod/blockfront/ES;
+		ARG 1 config
+	METHOD a method_10335 (Lnet/minecraft/network/chat/Component;Ljava/lang/Boolean;Ljava/util/Optional;)Lcom/boehmod/blockfront/ES;
+	METHOD a setShowMuzzleFlash (Z)Lcom/boehmod/blockfront/ES;
+	METHOD b getSoundConfig ()Lcom/boehmod/blockfront/FH;
+	METHOD hF showsMuzzleFlash ()Z
+	METHOD r method_10336 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
 	METHOD <init> (Lnet/minecraft/network/chat/Component;)V
 		ARG 1 displayName
-	METHOD method_4097 getSoundConfig ()Lcom/boehmod/blockfront/unnamed/BF_956;
-	METHOD method_4098 setSoundConfig (Lcom/boehmod/blockfront/unnamed/BF_956;)Lcom/boehmod/blockfront/unnamed/BF_988;
-		ARG 1 config

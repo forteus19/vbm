@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/server/maps/e com/boehmod/blockfront/server/maps/MapJob
+	METHOD b getLevel ()Lnet/minecraft/server/level/ServerLevel;
+	METHOD bV isDone ()Z
+	METHOD ft onCancel ()V
+	METHOD kn requiresCooldown ()Z
+	METHOD mq onStart ()V

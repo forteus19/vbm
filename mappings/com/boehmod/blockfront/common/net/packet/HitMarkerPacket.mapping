@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/GR com/boehmod/blockfront/common/net/packet/HitMarkerPacket
+	FIELD E TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD H STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD Pd playerId I
+	FIELD mQ isKill Z
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD fs getNd ()I
+	METHOD iO getMx ()Z

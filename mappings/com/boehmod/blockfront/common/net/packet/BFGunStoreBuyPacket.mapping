@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1027 com/boehmod/blockfront/common/net/packet/BFGunStoreBuyPacket
+CLASS com/boehmod/blockfront/Ik com/boehmod/blockfront/common/net/packet/BFGunStoreBuyPacket
+	FIELD aX TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD ba STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD f item Lnet/minecraft/world/item/Item;
+	METHOD a handle (Lcom/boehmod/blockfront/Ik;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD c getItem ()Lnet/minecraft/world/item/Item;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

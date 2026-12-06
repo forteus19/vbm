@@ -1,0 +1,27 @@
+CLASS com/boehmod/blockfront/eG com/boehmod/blockfront/client/gui/hud/HotbarHud
+	FIELD a team Lcom/boehmod/blockfront/ys;
+	FIELD a slots [Lcom/boehmod/blockfront/eG$a;
+	FIELD b SLOT_ICON_SCALES [F
+	FIELD c team_2 Lcom/boehmod/blockfront/pX;
+	FIELD ik translateX F
+	FIELD ja HOTBAR_WIDTH I
+	FIELD jb hotbarSlots I
+	METHOD a updateSlots (Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;F)Z
+	METHOD aS applyTeamStyle ()V
+	METHOD b setTeam (Lcom/boehmod/blockfront/ys;)V
+	METHOD c setHotbarSlots (I)V
+	CLASS a Slot
+		FIELD D numberLabel Lcom/boehmod/blockfront/qb;
+		FIELD by showCount Z
+		FIELD c itemStack Lnet/minecraft/world/item/ItemStack;
+		FIELD d itemIcon Lcom/boehmod/blockfront/jq;
+		FIELD i countLabel Lcom/boehmod/blockfront/qb;
+		FIELD il iconScale F
+		FIELD im entityIconScale F
+		FIELD in lastIconScale F
+		FIELD j highlight Lcom/boehmod/blockfront/pH;
+		FIELD jc slotIndex I
+		FIELD jd cachedCount I
+		METHOD a applyStyle (Lnet/minecraft/network/chat/Style;I)V
+		METHOD a updateInventory (Lnet/minecraft/world/entity/player/Inventory;)V
+		METHOD i setIconScale (F)V

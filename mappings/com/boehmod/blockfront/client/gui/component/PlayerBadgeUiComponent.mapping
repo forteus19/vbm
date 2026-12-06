@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/jw com/boehmod/blockfront/client/gui/component/PlayerBadgeUiComponent
+	FIELD Kn headSize F
+	FIELD Ko centerYOffset F
+	FIELD ac leftBar Lcom/boehmod/blockfront/pH;
+	FIELD ad rightBar Lcom/boehmod/blockfront/pH;
+	FIELD ae headBackdrop Lcom/boehmod/blockfront/pH;
+	FIELD d playerHead Lcom/boehmod/blockfront/ju;
+	FIELD f callingCard Lcom/boehmod/blockfront/jx;
+	METHOD P getBottom ()F
+	METHOD Q getCenterY ()F
+	METHOD a getPlayerHead ()Lcom/boehmod/blockfront/ju;
+	METHOD a getCallingCard ()Lcom/boehmod/blockfront/jx;
+	METHOD a applyThemeColor (Lcom/boehmod/bflib/cloud/common/player/ProfileTheme;)V
+	METHOD fo updateTeamColors ()V

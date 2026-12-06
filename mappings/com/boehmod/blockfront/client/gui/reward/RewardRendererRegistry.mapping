@@ -1,8 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1246 com/boehmod/blockfront/client/gui/reward/RewardRendererRegistry
-	FIELD field_7245 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_1245;
-	FIELD field_7246 REGISTERED Ljava/util/Map;
-	METHOD method_6134 get (Lcom/boehmod/bflib/cloud/common/reward/RewardType;)Lcom/boehmod/blockfront/unnamed/BF_1245;
+CLASS com/boehmod/blockfront/sp com/boehmod/blockfront/client/gui/reward/RewardRendererRegistry
+	FIELD W REGISTERED Ljava/util/Map;
+	FIELD a DEFAULT Lcom/boehmod/blockfront/so;
+	METHOD a get (Lcom/boehmod/bflib/cloud/common/reward/RewardType;)Lcom/boehmod/blockfront/so;
 		ARG 0 reward
-	METHOD method_6135 register (Ljava/lang/Class;Lcom/boehmod/blockfront/unnamed/BF_1245;)V
+	METHOD a register (Ljava/lang/Class;Lcom/boehmod/blockfront/so;)V
 		ARG 0 clazz
 		ARG 1 renderer

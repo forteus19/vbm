@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/BW com/boehmod/blockfront/game/loadout/LoadoutPresets
+	FIELD a DEFAULT Lcom/boehmod/blockfront/BW;
+	FIELD aP PRESETS Ljava/util/Map;
+	FIELD ag PISTOLS Lcom/mojang/serialization/Codec;
+	FIELD dA pistols Ljava/util/List;
+	FIELD dB midTier Ljava/util/List;
+	FIELD dC rifles Ljava/util/List;
+	METHOD a method_12530 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD a get (Ljava/lang/String;)Lcom/boehmod/blockfront/BW;
+	METHOD a register (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/BW;)V
+	METHOD a findPresetItem (Lnet/minecraft/world/item/Item;Z)Lcom/boehmod/blockfront/BW$a;
+	METHOD bJ getPistols ()Ljava/util/List;
+	METHOD bK getMidTier ()Ljava/util/List;
+	METHOD bL getRifles ()Ljava/util/List;
+	METHOD gz clear ()V
+	CLASS a PresetItem
+		FIELD JA price I
+		FIELD JB killReward I
+		FIELD ah ITEM Lcom/mojang/serialization/Codec;
+		FIELD y item Lnet/minecraft/world/item/ItemStack;
+		METHOD a method_12538 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD en getPrice ()I
+		METHOD eo getKillReward ()I
+		METHOD n item ()Lnet/minecraft/world/item/ItemStack;

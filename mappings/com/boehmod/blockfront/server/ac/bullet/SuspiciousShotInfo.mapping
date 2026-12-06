@@ -1,9 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1563 com/boehmod/blockfront/server/ac/bullet/SuspiciousShotInfo
+CLASS com/boehmod/blockfront/Kw com/boehmod/blockfront/server/ac/bullet/SuspiciousShotInfo
+	FIELD a reason Lcom/boehmod/bflib/cloud/common/ac/SuspiciousShotReason;
+	FIELD kV detail Ljava/lang/String;
+	METHOD a getReason ()Lcom/boehmod/bflib/cloud/common/ac/SuspiciousShotReason;
+	METHOD a create (Lcom/boehmod/bflib/cloud/common/ac/SuspiciousShotReason;Ljava/lang/String;)Lcom/boehmod/blockfront/Kw;
+		ARG 0 reason
+		ARG 1 detail
+	METHOD a create (Ljava/lang/String;)Lcom/boehmod/blockfront/Kw;
+		ARG 0 detail
+	METHOD cF getDetail ()Ljava/lang/String;
 	METHOD <init> (Lcom/boehmod/bflib/cloud/common/ac/SuspiciousShotReason;Ljava/lang/String;)V
 		ARG 1 reason
 		ARG 2 detail
-	METHOD method_8998 create (Lcom/boehmod/bflib/cloud/common/ac/SuspiciousShotReason;Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_1563;
-		ARG 0 reason
-		ARG 1 detail
-	METHOD method_8999 create (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_1563;
-		ARG 0 detail

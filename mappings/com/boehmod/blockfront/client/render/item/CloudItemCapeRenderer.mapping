@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_484 com/boehmod/blockfront/client/render/item/CloudItemCapeRenderer
+CLASS com/boehmod/blockfront/rW com/boehmod/blockfront/client/render/item/CloudItemCapeRenderer
+	METHOD a drawFixedSize (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemCape;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIF)V
+	METHOD a drawBuffered (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemCape;Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IIIIIIFFF)V

@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/wQ com/boehmod/blockfront/common/entity/MolotovGrenadeEntity
+	METHOD g getIgniteSound ()Lnet/minecraft/sounds/SoundEvent;

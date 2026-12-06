@@ -1,6 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_991 com/boehmod/blockfront/client/gun/GunFeedRenderers
-	FIELD field_3998 FLAMETHROWER Lcom/boehmod/blockfront/unnamed/BF_991$BF_992;
-	FIELD field_3999 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_991$BF_992;
-	METHOD method_10337 getRenderer (Lcom/boehmod/blockfront/unnamed/BF_1715;)Lcom/boehmod/blockfront/unnamed/BF_991$BF_992;
+CLASS com/boehmod/blockfront/EV com/boehmod/blockfront/client/gun/GunFeedRenderers
+	FIELD b FLAMETHROWER Lcom/boehmod/blockfront/EV$a;
+	FIELD c DEFAULT Lcom/boehmod/blockfront/EV$a;
+	METHOD a getRenderer (Lcom/boehmod/blockfront/EW;)Lcom/boehmod/blockfront/EV$a;
 		ARG 0 feed
-	CLASS BF_992 Renderer
+	CLASS 1 2
+		METHOD a createGunFeed ()Lcom/boehmod/blockfront/et;
+	CLASS 2 1
+		METHOD a createGunFeed ()Lcom/boehmod/blockfront/et;
+	CLASS 3 1_2
+		FIELD am field_9332 [I
+	CLASS a RendererFactory
+		METHOD a createGunFeed ()Lcom/boehmod/blockfront/et;

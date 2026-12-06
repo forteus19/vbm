@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/IA com/boehmod/blockfront/game/impl/scene/net/ScenePlaybackPacket
+	FIELD Qw sceneLengthTicks I
+	FIELD T EVENT_CAMERA_START B
+	FIELD U EVENT_CAMERA_END B
+	FIELD V EVENT_DOF B
+	FIELD bn TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD br STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD fq tracks Ljava/util/List;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cH getEV ()Ljava/util/List;
+	METHOD e readTracks (Lnet/minecraft/network/FriendlyByteBuf;)Ljava/util/List;
+	METHOD gR getMN ()I

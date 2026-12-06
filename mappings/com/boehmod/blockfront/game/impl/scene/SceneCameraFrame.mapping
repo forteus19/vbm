@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/zr com/boehmod/blockfront/game/impl/scene/SceneCameraFrame
+	FIELD F localPosition Lnet/minecraft/world/phys/Vec3;
+	FIELD Pw pitch F
+	FIELD X playerId Ljava/util/UUID;
+	FIELD af upVector Lnet/minecraft/world/phys/Vec3;
+	FIELD eh yaw F
+	FIELD jG syncEnabled Z
+	FIELD jH isPositionUnconverted Z
+	METHOD a applyToEffect (Lcom/boehmod/blockfront/zo;Lcom/boehmod/blockfront/zx;F)V
+	METHOD a toLocalPosition (Lnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/zr$a;)Lnet/minecraft/world/phys/Vec3;
+	METHOD a toLocalPosition_2 (Lnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/zx;)Lnet/minecraft/world/phys/Vec3;
+	METHOD a lookAt (Lnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/zx;)V
+	METHOD a normalizeOrFallback (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+	METHOD b rotateAroundAxis (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;D)Lnet/minecraft/world/phys/Vec3;
+	CLASS a Basis
+		FIELD ag origin Lnet/minecraft/world/phys/Vec3;
+		FIELD ah forward Lnet/minecraft/world/phys/Vec3;
+		FIELD ai right Lnet/minecraft/world/phys/Vec3;
+		FIELD aj up Lnet/minecraft/world/phys/Vec3;
+		METHOD A getRight ()Lnet/minecraft/world/phys/Vec3;
+		METHOD B getUp ()Lnet/minecraft/world/phys/Vec3;
+		METHOD a fromPath (Lcom/boehmod/blockfront/zx;F)Lcom/boehmod/blockfront/zr$a;
+		METHOD y getOrigin ()Lnet/minecraft/world/phys/Vec3;
+		METHOD z getForward ()Lnet/minecraft/world/phys/Vec3;

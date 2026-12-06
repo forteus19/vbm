@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/oJ com/boehmod/blockfront/client/sound/instance/ExplosionSoundInstance
+	FIELD PW audibleDistance F
+	FIELD PX damageMultiplier F
+	FIELD a channel Lcom/boehmod/blockfront/pj;
+	METHOD a getChannel ()Lcom/boehmod/blockfront/pj;
+	METHOD aE getDamageMultiplier ()F
+	METHOD aF getAudibleDistance ()F

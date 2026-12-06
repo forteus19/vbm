@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_570 com/boehmod/blockfront/common/entity/goal/GrenadeBotGoal
+CLASS com/boehmod/blockfront/wc com/boehmod/blockfront/common/entity/goal/GrenadeBotGoal
+	METHOD a getEntityClass ()Ljava/lang/Class;
+	METHOD a isThreat (Lcom/boehmod/blockfront/wO;)Z
+	METHOD b shouldFlee (Lcom/boehmod/blockfront/wO;)Z
+	METHOD k method_2038 (Lnet/minecraft/world/entity/Entity;)Z
+	METHOD l method_2039 (Lnet/minecraft/world/entity/Entity;)Z

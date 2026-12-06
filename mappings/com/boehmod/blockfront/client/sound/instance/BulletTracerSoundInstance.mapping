@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/oH com/boehmod/blockfront/client/sound/instance/BulletTracerSoundInstance
+	FIELD a tracer Lcom/boehmod/blockfront/lK;
+	FIELD fu finished Z
+	FIELD xy field_7288 I

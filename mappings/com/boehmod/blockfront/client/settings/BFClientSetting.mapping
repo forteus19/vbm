@@ -1,23 +1,50 @@
-CLASS com/boehmod/blockfront/unnamed/BF_431 com/boehmod/blockfront/client/settings/BFClientSetting
-	FIELD field_1937 name Ljava/lang/String;
-	FIELD field_1938 description Ljava/lang/String;
-	FIELD field_1939 key Ljava/lang/String;
-	FIELD field_1940 listener Ljava/util/function/Consumer;
-	FIELD field_1942 isEnabled Z
-	METHOD <init> (Ljava/lang/String;Ljava/lang/String;Lcom/boehmod/blockfront/unnamed/BF_434;Z)V
+CLASS com/boehmod/blockfront/nV com/boehmod/blockfront/client/settings/BFClientSetting
+	FIELD bM name Ljava/lang/String;
+	FIELD bN description Ljava/lang/String;
+	FIELD bO key Ljava/lang/String;
+	FIELD d forcedTargets Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+	FIELD e overrides Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+	FIELD e defaultSupplier Ljava/util/function/BooleanSupplier;
+	FIELD eS defaultValue Z
+	FIELD eT isEnabled Z
+	FIELD eU requiresConfirm Z
+	FIELD f listener Ljava/util/function/Consumer;
+	FIELD fY flash F
+	FIELD fZ prevFlash F
+	METHOD L getDescription ()Ljava/lang/String;
+	METHOD R setEnabled_2 (Z)V
+	METHOD S setEnabled (Z)V
+		ARG 1 enabled
+	METHOD X nextOpacity (F)F
+	METHOD Y getFlash (F)F
+	METHOD a createWidget ()Lcom/boehmod/blockfront/jb;
+	METHOD a getActiveOverride ()Lcom/boehmod/blockfront/nV$a;
+	METHOD a requiresConfirm ()Lcom/boehmod/blockfront/nV;
+	METHOD a forceSetting (Lcom/boehmod/blockfront/nV;Z)Lcom/boehmod/blockfront/nV;
+		ARG 1 target
+		ARG 2 value
+	METHOD a read (Lcom/google/gson/JsonObject;)V
+		ARG 1 root
+	METHOD a defaultSupplier (Ljava/util/function/BooleanSupplier;)Lcom/boehmod/blockfront/nV;
+	METHOD a listener (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/nV;
+		ARG 1 listener
+	METHOD a onClick (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/screens/Screen;I)V
+	METHOD ag resetToDefault ()V
+	METHOD as getForcedTargets ()Ljava/util/List;
+	METHOD b write (Lcom/google/gson/JsonObject;)V
+		ARG 1 root
+	METHOD cd isAtDefault ()Z
+	METHOD cf getDefaultEnabled ()Z
+	METHOD cg hasForcedTargets ()Z
+	METHOD ch hasActiveOverride ()Z
+	METHOD ci isEffectivelyEnabled ()Z
+	METHOD cj isEnabled ()Z
+	METHOD <init> (Ljava/lang/String;Ljava/lang/String;Lcom/boehmod/blockfront/nY;Z)V
 		ARG 1 name
 		ARG 2 key
 		ARG 3 category
-	METHOD method_1506 isEnabled ()Z
-	METHOD method_1508 listener (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/unnamed/BF_431;
-		ARG 1 listener
-	METHOD method_1513 setEnabled (Z)V
-		ARG 1 enabled
-	METHOD method_6216 getDescription ()Ljava/lang/String;
-	METHOD method_6719 read (Lcom/google/gson/JsonObject;)V
-		ARG 1 root
-	METHOD method_6720 write (Lcom/google/gson/JsonObject;)V
-		ARG 1 root
-	METHOD method_9977 forceSetting (Lcom/boehmod/blockfront/unnamed/BF_431;Z)Lcom/boehmod/blockfront/unnamed/BF_431;
-		ARG 1 target
-		ARG 2 value
+	CLASS a Override
+		FIELD c source Lcom/boehmod/blockfront/nV;
+		FIELD eV value Z
+		METHOD b source ()Lcom/boehmod/blockfront/nV;
+		METHOD ck value ()Z

@@ -1,0 +1,47 @@
+CLASS com/boehmod/blockfront/oE com/boehmod/blockfront/client/sound/GunSoundLayer
+	FIELD PT volumeSpreadMin F
+	FIELD PU volumeSpreadMax F
+	FIELD a volumeProvider Lcom/boehmod/blockfront/oE$a;
+	FIELD a loudnessModifier Lcom/boehmod/blockfront/oE$b;
+	FIELD a playbackMode Lcom/boehmod/blockfront/oE$c;
+	FIELD a cutoffMode Lcom/boehmod/blockfront/oE$d;
+	FIELD a source Lnet/minecraft/sounds/SoundSource;
+	FIELD c contextFilter Ljava/util/function/Predicate;
+	FIELD ca name Ljava/lang/String;
+	FIELD d distanceBand Lcom/boehmod/blockfront/oy;
+	FIELD fq useContextVolume Z
+	FIELD fr positional Z
+	FIELD fs shared Z
+	FIELD j soundSupplier Ljava/util/function/Function;
+	FIELD xs delayTicks I
+	METHOD a getPlaybackMode ()Lcom/boehmod/blockfront/oE$c;
+	METHOD a getA ()Lcom/boehmod/blockfront/oE$d;
+	METHOD a useContextVolume ()Lcom/boehmod/blockfront/oE;
+	METHOD a getD ()Lcom/boehmod/blockfront/oy;
+	METHOD a getSource ()Lnet/minecraft/sounds/SoundSource;
+	METHOD a volume (F)Lcom/boehmod/blockfront/oE;
+	METHOD a volumeSpread (FF)Lcom/boehmod/blockfront/oE;
+	METHOD a delayTicks (I)Lcom/boehmod/blockfront/oE;
+	METHOD a volumeProvider (Lcom/boehmod/blockfront/oE$a;)Lcom/boehmod/blockfront/oE;
+	METHOD a loudnessSpread (Lcom/boehmod/blockfront/oE$b;F)Lcom/boehmod/blockfront/oE;
+	METHOD a cutoffMode (Lcom/boehmod/blockfront/oE$d;)Lcom/boehmod/blockfront/oE;
+	METHOD a distanceBand (Lcom/boehmod/blockfront/oy;)Lcom/boehmod/blockfront/oE;
+	METHOD a positioned (Ljava/lang/String;Ljava/util/function/Function;)Lcom/boehmod/blockfront/oE;
+	METHOD a contextFilter (Ljava/util/function/Predicate;)Lcom/boehmod/blockfront/oE;
+	METHOD a source (Lnet/minecraft/sounds/SoundSource;)Lcom/boehmod/blockfront/oE;
+	METHOD aY getWI ()I
+	METHOD b nonPositional ()Lcom/boehmod/blockfront/oE;
+	METHOD b bed (Ljava/lang/String;Ljava/util/function/Function;)Lcom/boehmod/blockfront/oE;
+	METHOD c setFl ()Lcom/boehmod/blockfront/oE;
+	METHOD cB getFk ()Z
+	METHOD cC getFl ()Z
+	METHOD d getVolume (Lcom/boehmod/blockfront/oD;)F
+	METHOD e getPitch (Lcom/boehmod/blockfront/oD;)F
+	METHOD k matches (Lcom/boehmod/blockfront/oD;)Z
+	METHOD w getSound (Lcom/boehmod/blockfront/oD;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+	CLASS a VolumeProvider
+		METHOD of getVolume (Lcom/boehmod/blockfront/oD;)F
+	CLASS b LoudnessModifier
+		METHOD of getLoudness (Lcom/boehmod/blockfront/oD;)F
+	CLASS c PlaybackMode
+	CLASS d CutoffMode

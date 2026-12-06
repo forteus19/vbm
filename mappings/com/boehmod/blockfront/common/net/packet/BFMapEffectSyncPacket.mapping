@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1460 com/boehmod/blockfront/common/net/packet/BFMapEffectSyncPacket
+CLASS com/boehmod/blockfront/GT com/boehmod/blockfront/common/net/packet/BFMapEffectSyncPacket
+	FIELD G TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD J STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD as mapEffectId Ljava/util/UUID;
+	FIELD s data [B
+	METHOD C mapEffectId ()Ljava/util/UUID;
+	METHOD a create (Ljava/util/UUID;Lcom/boehmod/blockfront/zA;)Lcom/boehmod/blockfront/GT;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD h data ()[B

@@ -1,2 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_350 com/boehmod/blockfront/client/render/geo/gun/MuzzleFlashGunGeoPart
-	FIELD field_1733 TEXTURES Ljava/util/List;
+CLASS com/boehmod/blockfront/ne com/boehmod/blockfront/client/render/geo/gun/MuzzleFlashGunGeoPart
+	FIELD bt TEXTURES Ljava/util/List;
+	FIELD bu muzzleFlashEffects Ljava/util/List;
+	FIELD eK flashing Z
+	FIELD fb WHITEFLASH_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a shouldSkipRendering (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;ZIIIFFF)Z
+	METHOD a renderBoneOverride (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/Ew;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)Z
+	METHOD a renderCustomParts (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/item/ItemStack;Lorg/apache/commons/lang3/mutable/MutableInt;Lcom/boehmod/blockfront/Fv;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/ln;)Z
+	METHOD a renderBoneEffect (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;FFFF)V

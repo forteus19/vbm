@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/yV com/boehmod/blockfront/game/shop/GameShopSession
+	FIELD Q playerId Ljava/util/UUID;
+	FIELD er id Ljava/lang/String;
+	FIELD t game Lcom/boehmod/blockfront/yk;
+	METHOD d tick (Lnet/minecraft/server/level/ServerPlayer;)Z
+	METHOD fQ isPlayerInGame ()Z
+	METHOD j onOpen (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD k onClose (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD r getPlayerId ()Ljava/util/UUID;

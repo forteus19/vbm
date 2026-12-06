@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/EB com/boehmod/blockfront/common/gun/AnimatedWeaponItem
+	FIELD d instanceCache Lsoftware/bernie/geckolib/animatable/instance/AnimatableInstanceCache;
+	FIELD ep queuedAnimations Ljava/util/List;
+	FIELD gX controllerName Ljava/lang/String;
+	METHOD a handleAnimationState (Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;
+	METHOD a handleCustomInstructionKeyframeEvent (Lsoftware/bernie/geckolib/animation/keyframe/event/CustomInstructionKeyframeEvent;)V
+	METHOD a handleSoundKeyframeEvent (Lsoftware/bernie/geckolib/animation/keyframe/event/SoundKeyframeEvent;)V
+	METHOD t triggerAnimation (Ljava/lang/String;)V

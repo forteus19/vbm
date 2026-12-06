@@ -1,20 +1,28 @@
-CLASS com/boehmod/blockfront/unnamed/BF_751 com/boehmod/blockfront/game/GameBoundary
-	FIELD field_3212 lines Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_3213 points Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_7399 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_3127 getLines ()Lit/unimi/dsi/fastutil/objects/ObjectList;
-	METHOD method_3129 addPoint (Lnet/minecraft/world/phys/Vec2;)V
+CLASS com/boehmod/blockfront/yJ com/boehmod/blockfront/game/GameBoundary
+	FIELD W lines Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD X points Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD p CODEC Lcom/mojang/serialization/Codec;
+	METHOD a getCenter ()Lnet/minecraft/world/phys/Vec2;
+	METHOD a method_6430 (Lcom/boehmod/blockfront/yJ;)Ljava/util/List;
+	METHOD a method_6431 (Ljava/util/List;)Lcom/boehmod/blockfront/yJ;
+	METHOD a addPoint (Lnet/minecraft/world/phys/Vec2;)V
 		ARG 1 point
-	METHOD method_3130 numPoints ()I
-	METHOD method_3131 numLines ()I
-	METHOD method_3132 isEmpty ()Z
-	METHOD method_3133 updateLines ()V
-	METHOD method_6753 read (Lio/netty/buffer/ByteBuf;)V
+	METHOD b contains (FF)Z
+	METHOD c read (Lio/netty/buffer/ByteBuf;)V
 		ARG 1 buf
-	METHOD method_6754 write (Lio/netty/buffer/ByteBuf;)V
+	METHOD cA numLines ()I
+	METHOD cz numPoints ()I
+	METHOD jK updateLines ()V
+	METHOD k getLines ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD l getLines_2 ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD n isEmpty ()Z
+	METHOD write (Lio/netty/buffer/ByteBuf;)V
 		ARG 1 buf
-	CLASS BF_752 Line
-		FIELD field_3216 from Lnet/minecraft/world/phys/Vec2;
-		FIELD field_3217 to Lnet/minecraft/world/phys/Vec2;
-		METHOD method_3134 getFrom ()Lnet/minecraft/world/phys/Vec2;
-		METHOD method_3135 getTo ()Lnet/minecraft/world/phys/Vec2;
+	CLASS a Edge
+		FIELD ZN deltaX F
+		FIELD ZO deltaY F
+		FIELD e start Lnet/minecraft/world/phys/Vec2;
+		FIELD f end Lnet/minecraft/world/phys/Vec2;
+		METHOD b getStart ()Lnet/minecraft/world/phys/Vec2;
+		METHOD c getEnd ()Lnet/minecraft/world/phys/Vec2;
+		METHOD c crossesRightOf (FF)Z

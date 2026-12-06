@@ -1,1 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_102 com/boehmod/blockfront/client/gui/component/game/InfectedRemainingTopComponent
+CLASS com/boehmod/blockfront/ef com/boehmod/blockfront/client/gui/component/game/InfectedRemainingTopComponent
+	FIELD bb INFECTED_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD gL field_11737 I
+	FIELD gM field_11738 I
+	FIELD gN field_11739 I
+	FIELD gO lastShownCount I
+	FIELD i label Lcom/boehmod/blockfront/qb;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Cm;Lcom/boehmod/blockfront/Cn;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V

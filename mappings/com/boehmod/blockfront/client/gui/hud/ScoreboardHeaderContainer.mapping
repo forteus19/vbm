@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/fr com/boehmod/blockfront/client/gui/hud/ScoreboardHeaderContainer
+	FIELD b header Lcom/boehmod/blockfront/dq;
+	FIELD jC field_12352 F
+	FIELD r hudsByRenderer Ljava/util/Map;
+	METHOD a setHeader (Lcom/boehmod/blockfront/dq;Lcom/boehmod/blockfront/yk;)V
+	METHOD d render (F)V

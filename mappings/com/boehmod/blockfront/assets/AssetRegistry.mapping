@@ -1,47 +1,57 @@
-CLASS com/boehmod/blockfront/unnamed/BF_458 com/boehmod/blockfront/assets/AssetRegistry
-	FIELD field_2073 factory Lcom/boehmod/blockfront/unnamed/BF_465;
-	FIELD field_2074 type Ljava/lang/String;
-	FIELD field_2075 basePath Ljava/lang/String;
-	FIELD field_2076 assetsToRemove Ljava/util/List;
-	FIELD field_2079 entries Ljava/util/Map;
-	FIELD field_7359 GSON Lcom/google/gson/Gson;
-	FIELD field_7360 codec Lcom/mojang/serialization/Codec;
-	METHOD method_1607 getFactory ()Lcom/boehmod/blockfront/unnamed/BF_465;
-	METHOD method_1608 getByName (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_460;
+CLASS com/boehmod/blockfront/sI com/boehmod/blockfront/assets/AssetRegistry
+	FIELD Ao MAX_NAME_LENGTH I
+	FIELD a factory Lcom/boehmod/blockfront/ta;
+	FIELD ac entries Ljava/util/Map;
+	FIELD ad entries_2 Ljava/util/Map;
+	FIELD b factory_2 Lcom/boehmod/blockfront/sK;
+	FIELD c GSON Lcom/google/gson/Gson;
+	FIELD cK type Ljava/lang/String;
+	FIELD cL basePath Ljava/lang/String;
+	FIELD cg assetsToRemove Ljava/util/List;
+	FIELD g codec Lcom/mojang/serialization/Codec;
+	METHOD C saveAsset (Ljava/lang/String;)V
+	METHOD D deleteAssetFile (Ljava/lang/String;)V
+		ARG 1 filename
+	METHOD E removeAsset (Ljava/lang/String;)V
 		ARG 1 name
-	METHOD method_1609 putAsset (Ljava/lang/String;Lcom/boehmod/blockfront/unnamed/BF_460;)V
+	METHOD a getFactory ()Lcom/boehmod/blockfront/ta;
+	METHOD a getByName (Ljava/lang/String;)Lcom/boehmod/blockfront/sR;
+		ARG 1 name
+	METHOD a resolveAssetPath (Ljava/lang/String;)Ljava/nio/file/Path;
+	METHOD a putAsset (Ljava/lang/String;Lcom/boehmod/blockfront/sR;)V
 		ARG 1 name
 		ARG 2 asset
-	METHOD method_1610 baseFilename (Ljava/nio/file/Path;)Ljava/lang/String;
+	METHOD a method_6217 (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/RuntimeException;
+		ARG 1 error
+	METHOD a moveAsset (Ljava/lang/String;Ljava/nio/file/Path;)V
+	METHOD a parseFromJson (Ljava/nio/file/Path;)Lcom/boehmod/blockfront/sR;
 		ARG 1 path
-	METHOD method_1612 testAll (Lnet/minecraft/commands/CommandSource;)V
+	METHOD a method_6219 (Ljava/nio/file/Path;Ljava/lang/String;)Ljava/lang/RuntimeException;
+		ARG 1 error
+	METHOD a testAll (Lnet/minecraft/commands/CommandSource;)V
 		ARG 1 source
-	METHOD method_1613 (Lnet/minecraft/commands/CommandSource;Lcom/boehmod/blockfront/unnamed/BF_460;)V
+	METHOD a method_1613 (Lnet/minecraft/commands/CommandSource;Lcom/boehmod/blockfront/sR;)V
 		ARG 1 entry
-	METHOD method_1614 loadFromDisk ()V
-	METHOD method_1615 createDir ()V
-	METHOD method_1616 deleteAll ()V
-	METHOD method_1618 readAsset (Ljava/nio/file/Path;)V
-		ARG 1 path
-	METHOD method_1619 (Ljava/nio/file/Path;)Z
-		ARG 0 path
-	METHOD method_1620 saveAll (Lnet/minecraft/commands/CommandSource;)V
-		ARG 1 source
-	METHOD method_1621 getEntries ()Ljava/util/Map;
-	METHOD method_1622 (Ljava/nio/file/Path;)Z
-		ARG 0 path
-	METHOD method_1623 deleteAssetFile (Ljava/lang/String;)V
-		ARG 1 filename
-	METHOD method_1624 removeAsset (Ljava/lang/String;)V
-		ARG 1 name
-	METHOD method_1625 getBasePath ()Ljava/lang/String;
-	METHOD method_1626 getType ()Ljava/lang/String;
-	METHOD method_6217 (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/RuntimeException;
-		ARG 1 error
-	METHOD method_6219 (Ljava/nio/file/Path;Ljava/lang/String;)Ljava/lang/RuntimeException;
-		ARG 1 error
-	METHOD method_6222 parseFromJson (Ljava/nio/file/Path;)Lcom/boehmod/blockfront/unnamed/BF_460;
-		ARG 1 path
-	METHOD method_6223 encodeToJson (Ljava/lang/String;Lcom/boehmod/blockfront/unnamed/BF_460;)V
+	METHOD ab getBasePath ()Ljava/lang/String;
+	METHOD ac getType ()Ljava/lang/String;
+	METHOD ak isValidAssetName (Ljava/lang/String;)Z
+	METHOD b getAssetPath (Ljava/lang/String;)Ljava/nio/file/Path;
+	METHOD b encodeToJson (Ljava/lang/String;Lcom/boehmod/blockfront/sR;)V
 		ARG 1 filename
 		ARG 2 data
+	METHOD b baseFilename (Ljava/nio/file/Path;)Ljava/lang/String;
+		ARG 1 path
+	METHOD b readAsset_2 (Ljava/nio/file/Path;)V
+	METHOD b saveAll (Lnet/minecraft/commands/CommandSource;)V
+		ARG 1 source
+	METHOD c createAndSaveAsset (Ljava/lang/String;Lcom/boehmod/blockfront/sR;)V
+	METHOD c readAsset (Ljava/nio/file/Path;)V
+		ARG 1 path
+	METHOD c method_1619 (Ljava/nio/file/Path;)Z
+		ARG 0 path
+	METHOD d method_1622 (Ljava/nio/file/Path;)Z
+		ARG 0 path
+	METHOD e getEntries ()Ljava/util/Map;
+	METHOD hW loadFromDisk ()V
+	METHOD hX createDir ()V
+	METHOD hY deleteAll ()V

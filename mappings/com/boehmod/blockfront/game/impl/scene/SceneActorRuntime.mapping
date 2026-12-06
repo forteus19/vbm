@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/Jn com/boehmod/blockfront/game/impl/scene/SceneActorRuntime
+	FIELD a posX Lit/unimi/dsi/fastutil/longs/LongArrayList;
+	FIELD b posY Lit/unimi/dsi/fastutil/longs/LongArrayList;
+	FIELD bA LONG_LIST_CODEC Lcom/mojang/serialization/Codec;
+	FIELD bB INT_LIST_CODEC Lcom/mojang/serialization/Codec;
+	FIELD bC CODEC Lcom/mojang/serialization/Codec;
+	FIELD c posX_2 Lit/unimi/dsi/fastutil/longs/LongArrayList;
+	FIELD f posZ Lit/unimi/dsi/fastutil/ints/IntArrayList;
+	FIELD g pitch Lit/unimi/dsi/fastutil/ints/IntArrayList;
+	FIELD h headYaw Lit/unimi/dsi/fastutil/ints/IntArrayList;
+	FIELD i flags Lit/unimi/dsi/fastutil/ints/IntArrayList;
+	METHOD a recordFrame (DDDFFFI)V
+	METHOD av truncate (I)V
+	METHOD b getX (I)D
+	METHOD b getYaw (I)F
+	METHOD c getY (I)D
+	METHOD c getPitch (I)F
+	METHOD d getZ (I)D
+	METHOD d getHeadYaw (I)F
+	METHOD d hasFlag (II)Z
+	METHOD n isEmpty ()Z
+	METHOD r getFlags (I)I

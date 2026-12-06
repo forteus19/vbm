@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/dy com/boehmod/blockfront/client/gui/BackshadowTextures
+	FIELD aA BACKSHADOW_WHITE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD aB CORNERSHADOW_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD aC CORNERSHADOW_TEXTURE_2 Lnet/minecraft/resources/ResourceLocation;
+	FIELD aq RETURN_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ar BLOCKFRONT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD as BACKSHADOW_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD at FADE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD au FADE_YELLOW_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD av STARBURST_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD aw SHADOWEFFECT_STRONG_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ax BG_US_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ay TROPHY_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD az FLARE_WHITE_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getRankTexture (Lcom/boehmod/bflib/cloud/common/player/SkillRank;)Lnet/minecraft/resources/ResourceLocation;

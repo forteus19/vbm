@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/bD com/boehmod/blockfront/client/event/ClientTickContext
+	FIELD a playerData Lcom/boehmod/blockfront/ln;
+	FIELD a cloudData Lcom/boehmod/blockfront/rP;
+	FIELD a random Ljava/util/Random;
+	FIELD a player Lnet/minecraft/client/player/LocalPlayer;
+	FIELD b minecraft Lnet/minecraft/client/Minecraft;
+	FIELD b cameraBlockPosition Lnet/minecraft/core/BlockPos;
+	FIELD c game Lcom/boehmod/blockfront/yk;
+	FIELD c level Lnet/minecraft/client/multiplayer/ClientLevel;
+	FIELD ce gameTimeSeconds F
+	FIELD g clientManager Lcom/boehmod/blockfront/k;
+	FIELD i cameraPosition Lnet/minecraft/world/phys/Vec3;
+	METHOD C isInGame ()Z
+	METHOD a getPlayerData ()Lcom/boehmod/blockfront/ln;
+	METHOD a getCloudData ()Lcom/boehmod/blockfront/rP;
+	METHOD a getRandom ()Ljava/util/Random;
+	METHOD a getLevel ()Lnet/minecraft/client/multiplayer/ClientLevel;
+	METHOD a getPlayer ()Lnet/minecraft/client/player/LocalPlayer;
+	METHOD a getI ()Lnet/minecraft/world/phys/Vec3;
+	METHOD b getC ()Lcom/boehmod/blockfront/yk;
+	METHOD b getMinecraft ()Lnet/minecraft/client/Minecraft;
+	METHOD b getCameraBlockPosition ()Lnet/minecraft/core/BlockPos;
+	METHOD d getG ()Lcom/boehmod/blockfront/k;
+	METHOD k getCe ()F

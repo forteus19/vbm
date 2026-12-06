@@ -1,1 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1578 com/boehmod/blockfront/client/ac/check/IntegrityCheck
+CLASS com/boehmod/blockfront/y com/boehmod/blockfront/client/ac/check/IntegrityCheck
+	FIELD Y field_9683 I
+	FIELD Z field_9684 I
+	FIELD a validHashes Lit/unimi/dsi/fastutil/ints/IntSet;
+	FIELD a monitoredClasses [Ljava/lang/Class;
+	FIELD aa field_9687 I
+	FIELD ab cooldownTicks I
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a getDiscreteness ()Lcom/boehmod/blockfront/u$b;
+	METHOD a hashInt (II)I
+	METHOD a hashString (ILjava/lang/String;)I
+	METHOD a computeHash (Lcom/boehmod/blockfront/u;)I
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD i getId ()I

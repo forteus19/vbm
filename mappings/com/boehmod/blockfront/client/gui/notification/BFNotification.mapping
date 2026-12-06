@@ -1,126 +1,188 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1653 com/boehmod/blockfront/client/gui/notification/BFNotification
-	FIELD field_10392 CHECK_ICON Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_10393 CROSS_ICON Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_10394 icon Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_10395 LOADING_ICON Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1654;
-	FIELD field_10397 state Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1657;
-	FIELD field_10398 acceptAction Lcom/boehmod/blockfront/unnamed/BF_1659;
-	FIELD field_10399 onResponse Lcom/boehmod/blockfront/unnamed/BF_1662;
-	FIELD field_10400 tone Lcom/boehmod/blockfront/unnamed/BF_1663;
-	FIELD field_10401 clickAction Ljava/lang/Runnable;
-	FIELD field_10402 visibleWhile Ljava/util/function/BooleanSupplier;
-	FIELD field_10405 animatedIcon Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1654;
-	FIELD field_10407 denyAction Lcom/boehmod/blockfront/unnamed/BF_1659;
-	FIELD field_10408 subject Lcom/mojang/authlib/GameProfile;
-	FIELD field_10409 onRemoved Ljava/lang/Runnable;
-	FIELD field_10410 shouldNarrate Z
-	FIELD field_10412 clickLabel Lnet/minecraft/network/chat/Component;
-	FIELD field_10413 sticky Z
-	FIELD field_10421 key Ljava/lang/Object;
-	FIELD field_10422 height I
-	FIELD field_10454 duration I
-	FIELD field_10457 iconTint I
-	FIELD field_10462 stateTimer I
-	FIELD field_10469 title Lnet/minecraft/network/chat/Component;
-	FIELD field_10470 message Lnet/minecraft/network/chat/Component;
-	FIELD field_10638 ggAction Lcom/boehmod/blockfront/unnamed/BF_1659;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;)V
-		ARG 1 builder
-	METHOD method_10015 hasAcceptAction ()Z
-	METHOD method_10016 getGgAction ()Lcom/boehmod/blockfront/unnamed/BF_1659;
-	METHOD method_9760 isPersistent ()Z
-	METHOD method_9762 hasIcon ()Z
-	METHOD method_9763 isSticky ()Z
-	METHOD method_9764 hasClickAction ()Z
-	METHOD method_9765 shouldNarrate ()Z
-	METHOD method_9766 exit ()V
-	METHOD method_9768 getAnimatedIcon ()Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1654;
-	METHOD method_9769 builder ()Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-	METHOD method_9770 getState ()Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1657;
-	METHOD method_9771 getAcceptAction ()Lcom/boehmod/blockfront/unnamed/BF_1659;
-	METHOD method_9772 getTone ()Lcom/boehmod/blockfront/unnamed/BF_1663;
-	METHOD method_9773 getSubject ()Lcom/mojang/authlib/GameProfile;
-	METHOD method_9774 getKey ()Ljava/lang/Object;
-	METHOD method_9775 getClickAction ()Ljava/lang/Runnable;
-	METHOD method_9779 setState (Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1657;)V
+CLASS com/boehmod/blockfront/fK com/boehmod/blockfront/client/gui/notification/BFNotification
+	FIELD C icon Lnet/minecraft/resources/ResourceLocation;
+	FIELD X message Lnet/minecraft/network/chat/Component;
+	FIELD a LOADING_ICON Lcom/boehmod/blockfront/fK$a;
+	FIELD a state Lcom/boehmod/blockfront/fK$c;
+	FIELD a acceptAction Lcom/boehmod/blockfront/fM;
+	FIELD a onResponse Lcom/boehmod/blockfront/fO;
+	FIELD a tone Lcom/boehmod/blockfront/fQ;
+	FIELD a clickAction Ljava/lang/Runnable;
+	FIELD a visibleWhile Ljava/util/function/BooleanSupplier;
+	FIELD ak titleLines Ljava/util/List;
+	FIELD al messageLines Ljava/util/List;
+	FIELD au title Lnet/minecraft/network/chat/Component;
+	FIELD b animatedIcon Lcom/boehmod/blockfront/fK$a;
+	FIELD b denyAction Lcom/boehmod/blockfront/fM;
+	FIELD b subject Lcom/mojang/authlib/GameProfile;
+	FIELD b onRemoved Ljava/lang/Runnable;
+	FIELD bG dimensionsCached Z
+	FIELD bJ shouldNarrate Z
+	FIELD bK responseHandled Z
+	FIELD bL sticky Z
+	FIELD bM truncated Z
+	FIELD bN hovered Z
+	FIELD bO exitSoundPlayed Z
+	FIELD bX CHECK_ICON Lnet/minecraft/resources/ResourceLocation;
+	FIELD bY CROSS_ICON Lnet/minecraft/resources/ResourceLocation;
+	FIELD c ggAction Lcom/boehmod/blockfront/fM;
+	FIELD cT clickLabel Lnet/minecraft/network/chat/Component;
+	FIELD d hoveredAction Lcom/boehmod/blockfront/fM;
+	FIELD d key Ljava/lang/Object;
+	FIELD e focusedAction Lcom/boehmod/blockfront/fM;
+	FIELD f chosenAction Lcom/boehmod/blockfront/fM;
+	FIELD f infoSupplier Ljava/util/function/Supplier;
+	FIELD f hoveredStyle Lnet/minecraft/network/chat/Style;
+	FIELD gf height I
+	FIELD lc hoverProgress F
+	FIELD ld previousHoverProgress F
+	FIELD le highlightProgress F
+	FIELD lf previousHighlightProgress F
+	FIELD mA DEFAULT_DURATION_TICKS I
+	FIELD mB ENTER_DURATION_TICKS I
+	FIELD mC EXIT_DURATION_TICKS I
+	FIELD mD COLLAPSE_DURATION_TICKS I
+	FIELD mE FLASH_DURATION_TICKS I
+	FIELD mF PRIMARY_TEXT_MIN_HEIGHT I
+	FIELD mG duration I
+	FIELD mH flashColor I
+	FIELD mI titleColor I
+	FIELD mJ iconTint I
+	FIELD mK messageIndent I
+	FIELD mL messageGap I
+	FIELD mM actionButtonRight I
+	FIELD mN previousHeight I
+	FIELD mO layoutVersion I
+	FIELD mP stateTimer I
+	FIELD mQ visibleTicks I
+	FIELD mR previousVisibleTicks I
+	FIELD mS ageTicks I
+	FIELD mT flashTicks I
+	FIELD mm WIDTH I
+	FIELD mn VERTICAL_PADDING I
+	FIELD mo ICON_FRAME_SIZE I
+	FIELD mp ACTION_AREA_HEIGHT I
+	FIELD mq field_10438 I
+	FIELD mr MAX_TITLE_LINES I
+	FIELD ms TEXT_LINE_HEIGHT I
+	FIELD mt LINE_HEIGHT_INSET I
+	FIELD mu MAX_MESSAGE_LINES I
+	FIELD mv ACTION_BUTTON_GAP I
+	FIELD mw field_10444 I
+	FIELD mx CLICK_LABEL_RESERVE_WIDTH I
+	FIELD my ICON_TEXT_GAP I
+	FIELD mz MESSAGE_GAP I
+	METHOD A getDurationProgress (F)F
+	METHOD B getHoverFactor (F)F
+	METHOD C getHighlightProgress (F)F
+	METHOD D getPrimaryLines ()Ljava/util/List;
+	METHOD D getFlashProgress (F)F
+	METHOD E getBodyLines ()Ljava/util/List;
+	METHOD E easeOutExpo (F)F
+	METHOD F getTitleLines ()Ljava/util/List;
+	METHOD F easeInCubic (F)F
+	METHOD G getMessageLines ()Ljava/util/List;
+	METHOD G easeOutCubic (F)F
+	METHOD L getPrimaryTextHeight ()I
+	METHOD M getAge ()I
+	METHOD M remove ()V
+	METHOD N getHeight ()I
+	METHOD a getAnimatedIcon ()Lcom/boehmod/blockfront/fK$a;
+	METHOD a builder ()Lcom/boehmod/blockfront/fK$b;
+	METHOD a getState ()Lcom/boehmod/blockfront/fK$c;
+	METHOD a getAcceptAction ()Lcom/boehmod/blockfront/fM;
+	METHOD a getTone ()Lcom/boehmod/blockfront/fQ;
+	METHOD a getSubject ()Lcom/mojang/authlib/GameProfile;
+	METHOD a getKey ()Ljava/lang/Object;
+	METHOD a getClickAction ()Ljava/lang/Runnable;
+	METHOD a getInfoSupplier ()Ljava/util/function/Supplier;
+	METHOD a respondAndDismiss (Lcom/boehmod/bflib/cloud/common/NotificationResponse;)V
+	METHOD a respond (Lcom/boehmod/bflib/cloud/common/NotificationResponse;Z)V
+	METHOD a setState (Lcom/boehmod/blockfront/fK$c;)V
 		ARG 1 state
-	METHOD method_9780 refreshDimensions (Lnet/minecraft/client/gui/Font;)V
-		ARG 1 font
-	METHOD method_9783 update (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;Lcom/boehmod/blockfront/unnamed/BF_1663;Lnet/minecraft/resources/ResourceLocation;IZ)V
+	METHOD a splitLines (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;II)Ljava/util/List;
+	METHOD a updateContent (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;Lcom/boehmod/blockfront/fQ;Lnet/minecraft/resources/ResourceLocation;I)V
+	METHOD a update (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;Lcom/boehmod/blockfront/fQ;Lnet/minecraft/resources/ResourceLocation;IZ)V
 		ARG 1 title
 		ARG 2 message
 		ARG 3 tone
 		ARG 4 icon
 		ARG 5 duration
 		ARG 6 toneBorder
-	METHOD method_9784 getDenyAction ()Lcom/boehmod/blockfront/unnamed/BF_1659;
-	METHOD method_9785 getOnRemoved ()Ljava/lang/Runnable;
-	METHOD method_9789 getClickLabel ()Lnet/minecraft/network/chat/Component;
-	METHOD method_9806 hasAction ()Z
-	CLASS BF_1654 AnimatedIcon
-	CLASS BF_1656 Builder
-		FIELD field_10479 icon Lnet/minecraft/resources/ResourceLocation;
-		FIELD field_10480 acceptAction Lcom/boehmod/blockfront/unnamed/BF_1659;
-		FIELD field_10481 onResponse Lcom/boehmod/blockfront/unnamed/BF_1662;
-		FIELD field_10482 tone Lcom/boehmod/blockfront/unnamed/BF_1663;
-		FIELD field_10483 clickAction Ljava/lang/Runnable;
-		FIELD field_10484 visibleWhile Ljava/util/function/BooleanSupplier;
-		FIELD field_10485 animatedIcon Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1654;
-		FIELD field_10486 denyAction Lcom/boehmod/blockfront/unnamed/BF_1659;
-		FIELD field_10487 subject Lcom/mojang/authlib/GameProfile;
-		FIELD field_10488 onRemoved Ljava/lang/Runnable;
-		FIELD field_10489 shouldNarrate Z
-		FIELD field_10490 clickLabel Lnet/minecraft/network/chat/Component;
-		FIELD field_10491 sticky Z
-		FIELD field_10492 key Ljava/lang/Object;
-		FIELD field_10493 duration I
-		FIELD field_10494 title Lnet/minecraft/network/chat/Component;
-		FIELD field_10495 message Lnet/minecraft/network/chat/Component;
-		FIELD field_10640 ggAction Lcom/boehmod/blockfront/unnamed/BF_1659;
-		METHOD method_10017 ggAction (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 label
-			ARG 2 action
-		METHOD method_9814 build ()Lcom/boehmod/blockfront/unnamed/BF_1653;
-		METHOD method_9815 durationSeconds (F)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 seconds
-		METHOD method_9816 durationTicks (I)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 ticks
-		METHOD method_9817 animatedIcon (Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1654;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 animatedIcon
-		METHOD method_9818 onResponse (Lcom/boehmod/blockfront/unnamed/BF_1662;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 onResponse
-		METHOD method_9819 tone (Lcom/boehmod/blockfront/unnamed/BF_1663;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 tone
-		METHOD method_9820 subject (Lcom/mojang/authlib/GameProfile;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 subject
-		METHOD method_9821 key (Ljava/lang/Object;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 key
-		METHOD method_9822 onRemoved (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 onRemoved
-		METHOD method_9823 visibleWhile (Ljava/util/function/BooleanSupplier;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 visibleWhile
-		METHOD method_9824 title (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 title
-		METHOD method_9825 clickAction (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 label
-			ARG 2 action
-		METHOD method_9826 icon (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 icon
-		METHOD method_9827 animatedIcon (Lnet/minecraft/resources/ResourceLocation;III)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 texture
-			ARG 2 frameSize
-			ARG 3 frames
-			ARG 4 ticksPerFrame
-		METHOD method_9828 shouldNarrate (Z)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 shouldNarrate
-		METHOD method_9829 sticky ()Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-		METHOD method_9830 message (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 message
-		METHOD method_9831 acceptAction (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 label
-			ARG 2 action
-		METHOD method_9832 persistent ()Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-		METHOD method_9833 denyAction (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/unnamed/BF_1653$BF_1656;
-			ARG 1 label
-			ARG 2 action
-	CLASS BF_1657 State
+	METHOD aZ exit ()V
+	METHOD ac isTruncated ()Z
+	METHOD ad isFlashing ()Z
+	METHOD ae isActive ()Z
+	METHOD af isInteractive ()Z
+	METHOD ag hasAction ()Z
+	METHOD ah hasAcceptAction ()Z
+	METHOD ai isPersistent ()Z
+	METHOD aj hasIcon ()Z
+	METHOD ak isSticky ()Z
+	METHOD al hasClickAction ()Z
+	METHOD am shouldNarrate ()Z
+	METHOD b getDenyAction ()Lcom/boehmod/blockfront/fM;
+	METHOD b getOnRemoved ()Ljava/lang/Runnable;
+	METHOD b getSlideOffset (FF)F
+	METHOD b refreshDimensions (Lnet/minecraft/client/gui/Font;)V
+		ARG 1 font
+	METHOD c getGgAction ()Lcom/boehmod/blockfront/fM;
+	METHOD e getTextBlockHeight (I)I
+	METHOD e startFlash (I)V
+	METHOD f getClickLabel ()Lnet/minecraft/network/chat/Component;
+	METHOD g setMessage (Lnet/minecraft/network/chat/Component;)V
+	METHOD l tick (Z)V
+	METHOD z getCollapseProgress (F)F
+	METHOD <init> (Lcom/boehmod/blockfront/fK$b;)V
+		ARG 1 builder
+	CLASS a AnimatedIcon
+		FIELD bZ texture Lnet/minecraft/resources/ResourceLocation;
+		FIELD mU frameSize I
+		FIELD mV frames I
+		FIELD mW ticksPerFrame I
+		METHOD O frameSize ()I
+		METHOD P frames ()I
+		METHOD Q ticksPerFrame ()I
+		METHOD f texture ()Lnet/minecraft/resources/ResourceLocation;
+	CLASS b Builder
+		FIELD C icon Lnet/minecraft/resources/ResourceLocation;
+		FIELD X message Lnet/minecraft/network/chat/Component;
+		FIELD a acceptAction Lcom/boehmod/blockfront/fM;
+		FIELD a onResponse Lcom/boehmod/blockfront/fO;
+		FIELD a tone Lcom/boehmod/blockfront/fQ;
+		FIELD a clickAction Ljava/lang/Runnable;
+		FIELD a visibleWhile Ljava/util/function/BooleanSupplier;
+		FIELD au title Lnet/minecraft/network/chat/Component;
+		FIELD b animatedIcon Lcom/boehmod/blockfront/fK$a;
+		FIELD b denyAction Lcom/boehmod/blockfront/fM;
+		FIELD b subject Lcom/mojang/authlib/GameProfile;
+		FIELD b onRemoved Ljava/lang/Runnable;
+		FIELD bJ shouldNarrate Z
+		FIELD bL sticky Z
+		FIELD c ggAction Lcom/boehmod/blockfront/fM;
+		FIELD cT clickLabel Lnet/minecraft/network/chat/Component;
+		FIELD d key Ljava/lang/Object;
+		FIELD f infoSupplier Ljava/util/function/Supplier;
+		FIELD mG duration I
+		METHOD a build ()Lcom/boehmod/blockfront/fK;
+		METHOD a setDurationSeconds (F)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setDuration (I)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setAnimatedIcon (Lcom/boehmod/blockfront/fK$a;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setOnResponse (Lcom/boehmod/blockfront/fO;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setTone (Lcom/boehmod/blockfront/fQ;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setSubject (Lcom/mojang/authlib/GameProfile;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setKey (Ljava/lang/Object;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setOnRemoved (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setVisibleWhile (Ljava/util/function/BooleanSupplier;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setInfoSupplier (Ljava/util/function/Supplier;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setTitle (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setClickAction (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setIcon (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setAnimatedIconFrames (Lnet/minecraft/resources/ResourceLocation;III)Lcom/boehmod/blockfront/fK$b;
+		METHOD a setShouldNarrate (Z)Lcom/boehmod/blockfront/fK$b;
+		METHOD b setSticky ()Lcom/boehmod/blockfront/fK$b;
+		METHOD b setMessage (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/fK$b;
+		METHOD b setAcceptAction (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/fK$b;
+		METHOD c setPersistent ()Lcom/boehmod/blockfront/fK$b;
+		METHOD c setDenyAction (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/fK$b;
+		METHOD d setGgAction (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/fK$b;
+	CLASS c AnimationState

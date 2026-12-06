@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/ye com/boehmod/blockfront/common/item/GrenadeEvents
+	CLASS a Throw
+		FIELD Ee fuseTimer I
+		FIELD b item Lcom/boehmod/blockfront/ER;
+		FIELD g player Lnet/minecraft/server/level/ServerPlayer;
+		FIELD n stack Lnet/minecraft/world/item/ItemStack;
+		METHOD a getItem ()Lcom/boehmod/blockfront/ER;
+		METHOD an getFuseTimer ()I
+		METHOD b getStack ()Lnet/minecraft/world/item/ItemStack;
+		METHOD d getPlayer ()Lnet/minecraft/server/level/ServerPlayer;
+		METHOD db getThrowPower ()F

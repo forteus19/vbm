@@ -1,0 +1,33 @@
+CLASS com/boehmod/blockfront/yu com/boehmod/blockfront/server/GameJoinHandler
+	FIELD cE pendingRequests Ljava/util/List;
+	FIELD o game Lcom/boehmod/blockfront/yk;
+	FIELD pa MATCH_CONCLUDED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD w JOIN_ICON Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a finalizeTeamJoin (Lcom/boehmod/blockfront/yB;Lcom/boehmod/blockfront/yu$c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/ys;)V
+	METHOD a switchTeam (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/ys;)Z
+	METHOD a removePlayer (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yu$a;)V
+	METHOD a joinPlayer (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;ZLcom/boehmod/blockfront/yu$c;)Z
+	METHOD a holdPlayer (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/bflib/cloud/common/mm/MatchJoinIntent;Lcom/boehmod/blockfront/yu$c;Z)V
+	METHOD a addToTeam (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/ys;)Z
+	METHOD b removePlayerInternal (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yu$a;)V
+	METHOD b joinSpectator (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;ZLcom/boehmod/blockfront/yu$c;)Z
+	METHOD c removeSpectator (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yu$a;)V
+	METHOD c joinPlayerInternal (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;ZLcom/boehmod/blockfront/yu$c;)Z
+	METHOD d joinSpectatorInternal (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;ZLcom/boehmod/blockfront/yu$c;)Z
+	METHOD fH hasPendingRequests ()Z
+	METHOD fI hasPendingJoins ()Z
+	METHOD jC retryPendingRequests ()V
+	METHOD jD kickPendingRequests ()V
+	METHOD p disconnectSpectators (Lnet/minecraft/network/chat/Component;)V
+	METHOD t removePendingRequest (Ljava/util/UUID;)V
+	CLASS a Result
+	CLASS b Request
+		FIELD P playerId Ljava/util/UUID;
+		FIELD a joinIntent Lcom/boehmod/bflib/cloud/common/mm/MatchJoinIntent;
+		FIELD a joinKind Lcom/boehmod/blockfront/yu$c;
+		FIELD jv snooping Z
+		METHOD a getJoinIntent ()Lcom/boehmod/bflib/cloud/common/mm/MatchJoinIntent;
+		METHOD a getJoinKind ()Lcom/boehmod/blockfront/yu$c;
+		METHOD fJ isSnooping ()Z
+		METHOD l getPlayerId ()Ljava/util/UUID;
+	CLASS c JoinKind

@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/qL com/boehmod/blockfront/client/gui/UiParticleEmitter
+	FIELD R instanceBySpec Ljava/util/Map;
+	FIELD TZ maxDeltaTime F
+	FIELD Ua referenceHeight F
+	FIELD c random Ljava/util/Random;
+	FIELD ce instances Ljava/util/List;
+	METHOD a clear ()Lcom/boehmod/blockfront/qL;
+	METHOD a referenceHeight (F)Lcom/boehmod/blockfront/qL;
+	METHOD a getOrCreateInstance (Lcom/boehmod/blockfront/qK;)Lcom/boehmod/blockfront/qI;
+	METHOD a addSpec (Lcom/boehmod/blockfront/qK;)Lcom/boehmod/blockfront/qL;
+	METHOD a burst (Lcom/boehmod/blockfront/qK;IFF)Lcom/boehmod/blockfront/qL;
+	METHOD b reset ()Lcom/boehmod/blockfront/qL;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

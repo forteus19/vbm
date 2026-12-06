@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_106 com/boehmod/blockfront/client/gui/component/game/TeamScoreTopComponent
+CLASS com/boehmod/blockfront/en com/boehmod/blockfront/client/gui/component/game/TeamScoreTopComponent
+	FIELD gZ UPDATE_INTERVAL_TICKS I
+	FIELD ha DIVIDER_ALPHA F
+	FIELD ha lastAlliesScore I
+	FIELD hb ALLIES_LABEL_X F
+	FIELD hb lastAxisScore I
+	FIELD hc AXIS_LABEL_X F
+	FIELD k alliesLabel Lcom/boehmod/blockfront/qb;
+	FIELD l axisLabel Lcom/boehmod/blockfront/qb;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V

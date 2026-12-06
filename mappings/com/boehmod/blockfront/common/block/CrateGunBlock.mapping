@@ -1,4 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_524 com/boehmod/blockfront/common/block/CrateGunBlock
+CLASS com/boehmod/blockfront/tv com/boehmod/blockfront/common/block/CrateGunBlock
+	FIELD b WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD df baseId Ljava/lang/String;
+	FIELD e SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;
+	FIELD f HORIZONTAL_FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD h CODEC Lcom/mojang/serialization/MapCodec;
 	METHOD getTicker (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntityType;)Lnet/minecraft/world/level/block/entity/BlockEntityTicker;
 		ARG 1 level
 		ARG 2 state

@@ -1,9 +1,42 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1230 com/boehmod/blockfront/client/match/ping/RegularPing
-	FIELD field_7142 REGULAR_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_7143 REGULAR_WARNING_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_7144 REGULAR_WARNING_FLIPPED_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_7146 isWarning Z
-	FIELD field_7147 isNonFlipped Z
-	FIELD field_7151 flipTimer I
-	METHOD method_6067 setWarning (Z)V
+CLASS com/boehmod/blockfront/dm com/boehmod/blockfront/client/match/ping/RegularPing
+	FIELD a defuseSite Lcom/boehmod/blockfront/BJ;
+	FIELD a REGULAR_SKIN Lcom/boehmod/blockfront/dm$a;
+	FIELD aP initialized Z
+	FIELD aQ isWarning Z
+	FIELD aR isNonFlipped Z
+	FIELD aS warningInitialized Z
+	FIELD aT listenerRegistered Z
+	FIELD b GUN_SKIN Lcom/boehmod/blockfront/dm$a;
+	FIELD c BOMB_SKIN Lcom/boehmod/blockfront/dm$a;
+	FIELD d SITE_A_SKIN Lcom/boehmod/blockfront/dm$a;
+	FIELD e SITE_B_SKIN Lcom/boehmod/blockfront/dm$a;
+	FIELD f skin Lcom/boehmod/blockfront/dm$a;
+	FIELD fr field_7149 I
+	FIELD fs DEFAULT_COLOR I
+	FIELD fu flipTimer I
+	FIELD fv trackedEntityId I
+	FIELD j cageSettings Lcom/boehmod/blockfront/dx$d;
+	METHOD a resolveSkin (Lcom/boehmod/blockfront/Bd;Lcom/boehmod/blockfront/BJ;)Lcom/boehmod/blockfront/dm$a;
+	METHOD a render (Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/Camera;Lnet/minecraft/client/gui/GuiGraphics;Lcom/mojang/blaze3d/vertex/PoseStack;F)V
+	METHOD a initialize (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/bX;)V
+	METHOD a shouldRender (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/bX;)Z
+	METHOD a updateTrackedPosition (Lnet/minecraft/world/level/Level;)Z
+	METHOD ad onRemove ()V
+	METHOD af onTrigger ()V
+	METHOD b shouldStayVisible (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;)Z
+	METHOD b initializeWarning (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/bX;)V
+	METHOD b isNear (Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD e setWarning (Z)V
 		ARG 1 isWarning
+	METHOD v getMaxAgeTicks ()I
+	METHOD w getTextureScale ()I
+	METHOD x getColor ()I
+	CLASS a Skin
+		FIELD ac texture Lnet/minecraft/resources/ResourceLocation;
+		FIELD ad warningTexture Lnet/minecraft/resources/ResourceLocation;
+		FIELD ae warningFlippedTexture Lnet/minecraft/resources/ResourceLocation;
+		FIELD fw size I
+		METHOD a of (Ljava/lang/String;)Lcom/boehmod/blockfront/dm$a;
+		METHOD h getTexture ()Lnet/minecraft/resources/ResourceLocation;
+		METHOD i getWarningTexture ()Lnet/minecraft/resources/ResourceLocation;
+		METHOD j getWarningFlippedTexture ()Lnet/minecraft/resources/ResourceLocation;

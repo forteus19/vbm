@@ -1,4 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1122 com/boehmod/blockfront/client/ac/check/SpriteTransparencyCheck
-	FIELD field_6280 checkedTextures Lit/unimi/dsi/fastutil/objects/ObjectList;
-	METHOD method_5469 textureHasTransparency (Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;)Z
+CLASS com/boehmod/blockfront/E com/boehmod/blockfront/client/ac/check/SpriteTransparencyCheck
+	FIELD n checkedTextures Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a check (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD a textureHasTransparency (Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;)Z
 		ARG 0 atlas
+	METHOD i getId ()I

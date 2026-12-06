@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/lN com/boehmod/blockfront/client/render/cloud/MapCloudRenderer
+	FIELD D CLOUD_MESHES Ljava/util/Map;
+	FIELD MP field_7875 F
+	FIELD vr field_7877 I
+	FIELD vs field_7878 I
+	METHOD a getOrCreateMeshes (Lcom/boehmod/blockfront/Az;I)[Lcom/boehmod/blockfront/lN$a;
+	METHOD a render (Lcom/boehmod/blockfront/Az;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;ILcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;FDDDF)V
+	METHOD a buildMesh (Lcom/mojang/blaze3d/vertex/Tesselator;DDDLnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/Ay;)Lcom/mojang/blaze3d/vertex/MeshData;
+	METHOD a renderLayer (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;ILcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;FDDDFLcom/boehmod/blockfront/Ay;Lcom/boehmod/blockfront/lN$a;)V
+	METHOD a adjustProjection (Lorg/joml/Matrix4f;)Lorg/joml/Matrix4f;
+	METHOD gi freeMeshes ()V
+	METHOD gj method_7037 ()V
+	CLASS a CloudMesh
+		FIELD E cloudColor Lnet/minecraft/world/phys/Vec3;
+		FIELD b vertexBuffer Lcom/mojang/blaze3d/vertex/VertexBuffer;
+		FIELD ej dirty Z
+		FIELD vt cellX I
+		FIELD vu cellY I
+		FIELD vv cellZ I

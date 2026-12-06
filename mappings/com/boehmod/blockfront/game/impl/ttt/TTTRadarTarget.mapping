@@ -1,8 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1708 com/boehmod/blockfront/game/impl/ttt/TTTRadarTarget
-	METHOD <init> (Lnet/minecraft/network/FriendlyByteBuf;)V
+CLASS com/boehmod/blockfront/CT com/boehmod/blockfront/game/impl/ttt/TTTRadarTarget
+	FIELD a role Lcom/boehmod/blockfront/Da;
+	FIELD aA position Lnet/minecraft/world/phys/Vec3;
+	METHOD a getRole ()Lcom/boehmod/blockfront/Da;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
 		ARG 1 buf
-	METHOD <init> (Lnet/minecraft/world/phys/Vec3;Lcom/boehmod/blockfront/unnamed/BF_859;)V
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD <init> (Lnet/minecraft/network/FriendlyByteBuf;)V
 		ARG 1 position
 		ARG 2 role
-	METHOD method_10266 write (Lnet/minecraft/network/FriendlyByteBuf;)V
-		ARG 1 buf

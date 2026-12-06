@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/Au com/boehmod/blockfront/map/effect/ConditionMapEffect
+	FIELD Q CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD a condition Lcom/boehmod/blockfront/Au$a;
+	FIELD eB targetEffectId Ljava/lang/String;
+	FIELD gS CONDITION_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD X access$setTargetEffectId (Ljava/lang/String;)V
+	METHOD a access$getCondition ()Lcom/boehmod/blockfront/Au$a;
+	METHOD a access$setCondition (Lcom/boehmod/blockfront/Au$a;)V
+	METHOD a lambda$getCondition (Lcom/boehmod/blockfront/Au;)Lcom/boehmod/blockfront/Au$a;
+	METHOD a lambda$getTargetEffectId (Lcom/boehmod/blockfront/Au;)Ljava/lang/String;
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD aC access$getTargetEffectId ()Ljava/lang/String;
+	METHOD r codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	CLASS a TriggerCondition

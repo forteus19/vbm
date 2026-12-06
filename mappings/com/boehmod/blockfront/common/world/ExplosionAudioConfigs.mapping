@@ -1,3 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_675 com/boehmod/blockfront/common/world/ExplosionAudioConfigs
-	FIELD field_2820 GENERIC Lcom/boehmod/blockfront/unnamed/BF_674;
-	FIELD field_2821 ARTILLERY Lcom/boehmod/blockfront/unnamed/BF_674;
+CLASS com/boehmod/blockfront/FD com/boehmod/blockfront/common/world/ExplosionAudioConfigs
+	FIELD a DEFAULT Lcom/boehmod/blockfront/FC;
+	FIELD b RATE_LIMITED Lcom/boehmod/blockfront/FC;

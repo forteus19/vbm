@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_415 com/boehmod/blockfront/client/render/top/CinematicsRenderer
+CLASS com/boehmod/blockfront/ns com/boehmod/blockfront/client/render/top/CinematicsRenderer
+	METHOD a render (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/boehmod/blockfront/lp;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/culling/Frustum;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/Camera;Ljava/lang/Iterable;Ljava/util/Random;F)V

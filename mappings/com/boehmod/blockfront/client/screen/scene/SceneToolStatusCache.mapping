@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/nL com/boehmod/blockfront/client/screen/scene/SceneToolStatusCache
+	FIELD a latestPacket Lcom/boehmod/blockfront/IC;
+	METHOD a getLatestPacket ()Lcom/boehmod/blockfront/IC;
+	METHOD b setLatestPacket (Lcom/boehmod/blockfront/IC;)V
+	METHOD q clear ()V

@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/vn com/boehmod/blockfront/game/impl/camp/MissionSceneCommands
+	METHOD a zoneFromSelection (Lcom/boehmod/blockfront/common/player/f;)Lcom/boehmod/blockfront/FW$e;
+	METHOD a removeEntry (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/UnaryOperator;)V
+	METHOD a setMarker (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Z)V
+	METHOD b renameTrigger (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD c renameZone (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD d renameMarker (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD e addMarkerSet (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;Ljava/lang/String;)V
+	METHOD f buildTriggerCommand ()Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD f addTrigger (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;)V
+	METHOD g buildZoneCommand ()Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD g removeTrigger (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;)V
+	METHOD h buildMarkerCommand ()Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD h addZone (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;)V
+	METHOD i buildMarkerSetCommand ()Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD i removeZone (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;)V
+	METHOD j removeMarker (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;)V
+	METHOD k removeMarkerSet (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;)V

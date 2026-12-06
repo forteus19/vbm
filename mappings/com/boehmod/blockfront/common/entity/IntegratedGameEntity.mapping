@@ -1,2 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_560 com/boehmod/blockfront/common/entity/IntegratedGameEntity
-	FIELD field_2336 game Lcom/boehmod/blockfront/unnamed/BF_677;
+CLASS com/boehmod/blockfront/vL com/boehmod/blockfront/common/entity/IntegratedGameEntity
+	FIELD AP hitFlipCounter I
+	FIELD a game Lcom/boehmod/blockfront/yk;
+	FIELD a SLEEPING_DIMENSIONS Lnet/minecraft/world/entity/EntityDimensions;
+	FIELD hX doNotSave Z
+	FIELD hY hitFlip Z
+	METHOD O updateHitFlip (I)V
+	METHOD a getGame ()Lcom/boehmod/blockfront/yk;
+	METHOD a playGameSoundDelayed (Lnet/minecraft/core/Holder;Lnet/minecraft/sounds/SoundSource;FFI)V
+	METHOD a playMemeHurtSound (Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/sounds/SoundSource;FFF)Z
+	METHOD b playGameSound (Lnet/minecraft/core/Holder;Lnet/minecraft/sounds/SoundSource;FF)V
+	METHOD b checkGameLoaded (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD ek getIJ ()Z
+	METHOD f setGame (Lcom/boehmod/blockfront/yk;)V
+	METHOD ii setDoNotSave ()V

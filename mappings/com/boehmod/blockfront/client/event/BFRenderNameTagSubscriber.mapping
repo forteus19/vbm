@@ -1,3 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_78 com/boehmod/blockfront/client/event/BFRenderNameTagSubscriber
-	METHOD method_432 onRenderNameTag (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;)V
+CLASS com/boehmod/blockfront/bl com/boehmod/blockfront/client/event/BFRenderNameTagSubscriber
+	METHOD a onRenderNameTag (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;)V
 		ARG 0 event
+	METHOD a canRenderNameTag (Lnet/neoforged/neoforge/client/event/RenderNameTagEvent;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/bX;)Z

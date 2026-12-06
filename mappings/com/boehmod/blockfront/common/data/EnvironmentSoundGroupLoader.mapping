@@ -1,1 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1346 com/boehmod/blockfront/common/data/EnvironmentSoundGroupLoader
+CLASS com/boehmod/blockfront/K com/boehmod/blockfront/common/data/EnvironmentSoundGroupLoader
+	FIELD y ENVIRONMENT_SOUND_GROUPS Ljava/lang/String;
+	FIELD z field_7968 Ljava/lang/String;
+	METHOD F bootstrap ()V
+	METHOD a getCodec ()Lcom/mojang/serialization/Codec;
+	METHOD a method_7122 (Ljava/lang/Object;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_7102 (Ljava/util/List;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getId (Ljava/util/List;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a registerGroups (Ljava/util/Map;)V
+	METHOD a apply (Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
+	METHOD a toGroupId (Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD k getDirectory ()Ljava/lang/String;

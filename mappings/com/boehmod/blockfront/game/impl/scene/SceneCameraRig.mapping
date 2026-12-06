@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/nK com/boehmod/blockfront/game/impl/scene/SceneCameraRig
+	FIELD a currentPacket Lcom/boehmod/blockfront/Iz;
+	FIELD wW revision I
+	METHOD a getCurrentPacket ()Lcom/boehmod/blockfront/Iz;
+	METHOD aU getRevision ()I
+	METHOD o setPacket (Lcom/boehmod/blockfront/Iz;)V
+	METHOD q clearPacket ()V

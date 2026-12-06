@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/jD com/boehmod/blockfront/client/gui/component/CallingCardConfettiEffect
+	FIELD KC MIN_FLASH_DURATION F
+	FIELD KD MAX_FLASH_DURATION F
+	FIELD KE FLASH_ALPHA_SCALE F
+	FIELD KF flashDurationSeconds F
+	FIELD KG flashTimeOffset F
+	METHOD O flashAlphaCurve (F)F
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

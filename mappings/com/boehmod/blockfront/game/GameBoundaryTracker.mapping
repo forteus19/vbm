@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/yI com/boehmod/blockfront/game/GameBoundaryTracker
+	FIELD Fu DEFAULT_OUT_OF_BOUNDS_TICKS I
+	FIELD a boundary Lcom/boehmod/blockfront/AI;
+	FIELD k outOfBoundsTicks Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	FIELD s game Lcom/boehmod/blockfront/yk;
+	METHOD b isOutOfBounds (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/common/player/b;)Z
+	METHOD d tickOutOfBounds (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/common/player/b;)V
+	METHOD q reset ()V

@@ -1,41 +1,70 @@
-CLASS com/boehmod/blockfront/unnamed/BF_927 com/boehmod/blockfront/assets/impl/MapAsset
-	FIELD field_3702 DEFAULT_NAME Ljava/lang/String;
-	FIELD field_3703 DEFAULT_AUTHOR Ljava/lang/String;
-	FIELD field_3704 DEFAULT_MUSIC_SET Ljava/lang/String;
-	FIELD field_3705 author Ljava/lang/String;
-	FIELD field_3706 musicSet Ljava/lang/String;
-	FIELD field_3707 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_927;
-	FIELD field_3710 alliesTeam Lcom/boehmod/blockfront/unnamed/BF_929;
-	FIELD field_3711 axisTeam Lcom/boehmod/blockfront/unnamed/BF_929;
-	FIELD field_3718 isMatchMaking Z
-	FIELD field_3722 command Lcom/boehmod/blockfront/unnamed/BF_462;
-	FIELD field_3730 name Ljava/lang/String;
-	FIELD field_6723 environments Ljava/util/Map;
-	FIELD field_7533 CODEC Lcom/mojang/serialization/Codec;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_445;)V
-		ARG 1 manager
-	METHOD <init> (Ljava/lang/String;Ljava/lang/String;)V
+CLASS com/boehmod/blockfront/Dl com/boehmod/blockfront/assets/impl/MapAsset
+	FIELD aV environments Ljava/util/Map;
+	FIELD aj author Ljava/lang/String;
+	FIELD at CODEC Lcom/mojang/serialization/Codec;
+	FIELD b DEFAULT Lcom/boehmod/blockfront/Dl;
+	FIELD c alliesTeam Lcom/boehmod/blockfront/Do;
+	FIELD d axisTeam Lcom/boehmod/blockfront/Do;
+	FIELD eb mapEffects Ljava/util/List;
+	FIELD ey musicSet Ljava/lang/String;
+	FIELD gd DEFAULT_NAME Ljava/lang/String;
+	FIELD ge DEFAULT_AUTHOR Ljava/lang/String;
+	FIELD gf DEFAULT_MUSIC_SET Ljava/lang/String;
+	FIELD gg US_AIRBORNE Ljava/lang/String;
+	FIELD gh GER_WEHRMACHT Ljava/lang/String;
+	FIELD li isMatchMaking Z
+	FIELD m command Lcom/boehmod/blockfront/sX;
+	FIELD x name Ljava/lang/String;
+	METHOD A method_5753 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD a getMusicSet ()Lcom/boehmod/blockfront/Gm;
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD a method_6664 (Lcom/boehmod/blockfront/Dl;)Ljava/lang/Boolean;
+		ARG 0 map
+	METHOD a method_6666 (Lcom/boehmod/blockfront/Dl;)Ljava/util/Map;
+		ARG 0 map
+	METHOD a method_5749 (Lcom/boehmod/blockfront/Dm;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a setMatchMaking (Z)Lcom/boehmod/blockfront/Dl;
+		ARG 1 isMatchMaking
+	METHOD a createFromCodec (ZLjava/util/Map;Ljava/util/List;)Lcom/boehmod/blockfront/Dl;
+	METHOD a method_8751 ([Ljava/lang/String;Lcom/boehmod/blockfront/Do;)Z
+	METHOD aq setName (Ljava/lang/String;)V
+	METHOD ar setAuthor (Ljava/lang/String;)V
+	METHOD as setMusicSet (Ljava/lang/String;)V
+		ARG 1 musicSet
+	METHOD b instantiateMapEffects (Lcom/boehmod/blockfront/sK;)V
+	METHOD bV getMapEffects ()Ljava/util/List;
+	METHOD bt getAuthor ()Ljava/lang/String;
+	METHOD c sendErrorMessages (Lnet/minecraft/commands/CommandSource;)V
+	METHOD d setAlliesTeam (Lcom/boehmod/blockfront/Do;)V
+	METHOD d method_3877 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD e getAlliesTeam ()Lcom/boehmod/blockfront/Do;
+	METHOD e setAxisTeam (Lcom/boehmod/blockfront/Do;)V
+	METHOD f getAxisTeam ()Lcom/boehmod/blockfront/Do;
+	METHOD f method_8753 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)Ljava/util/Collection;
+	METHOD h method_3874 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD ic resetState ()V
+	METHOD j method_8755 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)Ljava/util/Collection;
+	METHOD jL reset ()V
+	METHOD k method_8752 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)Ljava/util/Collection;
+	METHOD kU onRemove ()V
+	METHOD kV onRemove2 ()V
+	METHOD kW onRemove3 ()V
+	METHOD kX onRemove4 ()V
+	METHOD kY onRemove5 ()V
+	METHOD o method_5751 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD p method_8754 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)Ljava/util/Collection;
+	METHOD p method_5752 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD p writeBuf (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 buf
+	METHOD q getEnvironments ()Ljava/util/Map;
+	METHOD q readBuf (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 buf
+	METHOD r method_5493 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD r method_6669 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		ARG 0 instance
+	METHOD w method_5750 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD <init> (Lcom/boehmod/blockfront/sw;)V
 		ARG 1 name
 		ARG 2 author
 	METHOD equals (Ljava/lang/Object;)Z
 		ARG 1 other
-	METHOD method_3840 getAuthor ()Ljava/lang/String;
-	METHOD method_3842 getMusicSet ()Lcom/boehmod/blockfront/unnamed/BF_961;
-	METHOD method_3858 setMatchMaking (Z)Lcom/boehmod/blockfront/unnamed/BF_927;
-		ARG 1 isMatchMaking
-	METHOD method_3862 getAlliesTeam ()Lcom/boehmod/blockfront/unnamed/BF_929;
-	METHOD method_3863 getAxisTeam ()Lcom/boehmod/blockfront/unnamed/BF_929;
-	METHOD method_3870 writeBuf (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD method_3872 readBuf (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD method_3878 setMusicSet (Ljava/lang/String;)V
-		ARG 1 musicSet
-	METHOD method_5657 getEnvironments ()Ljava/util/Map;
-	METHOD method_5872 reset ()V
-	METHOD method_6664 (Lcom/boehmod/blockfront/unnamed/BF_927;)Ljava/lang/Boolean;
-		ARG 0 map
-	METHOD method_6666 (Lcom/boehmod/blockfront/unnamed/BF_927;)Ljava/util/Map;
-		ARG 0 map
-	METHOD method_6669 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
-		ARG 0 instance

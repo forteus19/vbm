@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/nM com/boehmod/blockfront/client/settings/BFClientSettingAction
+	FIELD i action Ljava/lang/Runnable;
+	FIELD j stopHandler Ljava/lang/Runnable;
+	FIELD r labelSupplier Ljava/util/function/Supplier;
+	FIELD s progressSupplier Ljava/util/function/Supplier;
+	METHOD a createWidget ()Lcom/boehmod/blockfront/jb;
+	METHOD a read (Lcom/google/gson/JsonObject;)V
+	METHOD a setJ (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/nM;
+	METHOD a onClick (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/screens/Screen;I)V
+	METHOD aB getProgress ()F
+	METHOD ag resetToDefault ()V
+	METHOD b write (Lcom/google/gson/JsonObject;)V
+	METHOD cd isAtDefault ()Z
+	METHOD z getLabel ()Lnet/minecraft/network/chat/Component;

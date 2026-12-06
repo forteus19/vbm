@@ -1,13 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1431 com/boehmod/blockfront/common/block/attribute/BlockTraversableCodec
-	FIELD field_8418 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_8419 INSTANCES Ljava/util/Map;
-	METHOD <init> (F)V
-		ARG 1 reduction
-	METHOD method_7907 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+CLASS com/boehmod/blockfront/Fk com/boehmod/blockfront/common/block/attribute/BlockTraversableCodec
+	FIELD aG CODEC Lcom/mojang/serialization/Codec;
+	FIELD acX reduction F
+	FIELD bp INSTANCES Ljava/util/Map;
+	METHOD a method_7907 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
 		ARG 0 instance
-	METHOD method_7908 getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_1431;
+	METHOD a getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Fk;
 		ARG 0 location
-	METHOD method_7909 putInstance (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/unnamed/BF_1431;)V
+	METHOD a putInstance (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/Fk;)V
 		ARG 0 location
 		ARG 1 data
-	METHOD method_7910 clearInstances ()V
+	METHOD ez reduction ()F
+	METHOD gz clearInstances ()V
+	METHOD <init> (F)V
+		ARG 1 reduction

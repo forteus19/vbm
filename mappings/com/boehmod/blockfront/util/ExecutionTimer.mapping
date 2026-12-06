@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/Kk com/boehmod/blockfront/util/ExecutionTimer
+	FIELD ck windowStartNanos J
+	FIELD cl idleNanos J
+	FIELD cm tickStartNanos J
+	FIELD cn maxTickDurationNanos J
+	FIELD co maxStartDelayNanos J
+	METHOD ag reset ()V
+	METHOD fN getBusyRatio ()F
+	METHOD fO getMaxTickTimeMs ()F
+	METHOD fP getMaxStartDelayMs ()F
+	METHOD mf onTickEnd ()V
+	METHOD r onTickStart (J)V
+	METHOD s addIdleNanos (J)V

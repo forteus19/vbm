@@ -1,4 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_581 com/boehmod/blockfront/common/block/entity/AbstractCrateGunBlockEntity
-	FIELD field_2463 itemStack Lnet/minecraft/world/item/ItemStack;
-	METHOD method_2081 getHeldItem ()Lnet/minecraft/world/item/ItemStack;
-	METHOD method_8210 setStack (Lnet/minecraft/world/item/ItemStack;)V
+CLASS com/boehmod/blockfront/uV com/boehmod/blockfront/common/block/entity/AbstractCrateGunBlockEntity
+	FIELD a itemStack Lnet/minecraft/world/item/ItemStack;
+	FIELD dI NBT_ITEM_STACK Ljava/lang/String;
+	METHOD b getHeldItem ()Lnet/minecraft/world/item/ItemStack;
+	METHOD c setStack (Lnet/minecraft/world/item/ItemStack;)V

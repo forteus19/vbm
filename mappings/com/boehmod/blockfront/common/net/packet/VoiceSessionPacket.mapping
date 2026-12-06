@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/IJ com/boehmod/blockfront/common/net/packet/VoiceSessionPacket
+	FIELD D secret [B
+	FIELD QC udpPort I
+	FIELD QD minVoiceExp I
+	FIELD QE minVoicePrestige I
+	FIELD bA STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD bw TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD g sessionId S
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD f getG ()S
+	METHOD gS getOA ()I
+	METHOD gT getOB ()I
+	METHOD gU getOC ()I
+	METHOD j getC ()[B

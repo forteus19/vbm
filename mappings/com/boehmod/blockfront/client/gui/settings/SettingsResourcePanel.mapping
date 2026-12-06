@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/iW com/boehmod/blockfront/client/gui/settings/SettingsResourcePanel
+	FIELD IR PULSE_PERIOD F
+	METHOD L getPulseProgress ()F
+	METHOD M getCrosshairAlpha ()F
+	METHOD a lambda$assetSupplier (Lcom/boehmod/blockfront/J$a;Lcom/boehmod/blockfront/nQ;)Lcom/boehmod/blockfront/J;

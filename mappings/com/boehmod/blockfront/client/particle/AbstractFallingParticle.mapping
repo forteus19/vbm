@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/kp com/boehmod/blockfront/client/particle/AbstractFallingParticle
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD aq getLightColor ()I

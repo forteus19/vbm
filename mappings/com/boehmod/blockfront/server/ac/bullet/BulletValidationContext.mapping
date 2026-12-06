@@ -1,2 +1,34 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1564 com/boehmod/blockfront/server/ac/bullet/BulletValidationContext
-	METHOD method_9001 getPotentialCollision ()Lcom/boehmod/blockfront/unnamed/BF_1193;
+CLASS com/boehmod/blockfront/Kz com/boehmod/blockfront/server/ac/bullet/BulletValidationContext
+	FIELD G weaponStack Lnet/minecraft/world/item/ItemStack;
+	FIELD a playerData Lcom/boehmod/blockfront/KO;
+	FIELD agg reportedItemSpread F
+	FIELD bM position Lnet/minecraft/world/phys/Vec3;
+	FIELD c serverLevel Lnet/minecraft/server/level/ServerLevel;
+	FIELD cN shootTick J
+	FIELD cO currentTick J
+	FIELD f entityTracker Lcom/boehmod/blockfront/Jx;
+	FIELD f manager Lcom/boehmod/blockfront/Kg;
+	FIELD fM pellets Ljava/util/List;
+	FIELD l gunItem Lcom/boehmod/blockfront/EX;
+	FIELD o serverPlayer Lnet/minecraft/server/level/ServerPlayer;
+	FIELD oA loggingEnabled Z
+	FIELD oy skipSpread Z
+	FIELD oz isFutureHit Z
+	METHOD G getCurrentTick ()J
+	METHOD a gunItem ()Lcom/boehmod/blockfront/EX;
+	METHOD a getPlayerData ()Lcom/boehmod/blockfront/KO;
+	METHOD an getEyePosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD b getPotentialCollision ()Lcom/boehmod/blockfront/Jt;
+	METHOD b entityTracker ()Lcom/boehmod/blockfront/Jx;
+	METHOD c getManager ()Lcom/boehmod/blockfront/Kg;
+	METHOD cd pellets ()Ljava/util/List;
+	METHOD d getServerLevel ()Lnet/minecraft/server/level/ServerLevel;
+	METHOD d getPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD e serverPlayer ()Lnet/minecraft/server/level/ServerPlayer;
+	METHOD fQ reportedItemSpread ()F
+	METHOD jU isSkipSpread ()Z
+	METHOD ka isSkipSpread_2 ()Z
+	METHOD kb isIsFutureHit ()Z
+	METHOD kc isLoggingEnabled ()Z
+	METHOD p weaponStack ()Lnet/minecraft/world/item/ItemStack;
+	METHOD y getShootTick ()J

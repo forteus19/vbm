@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/dJ com/boehmod/blockfront/client/gui/game/GameActions
+	FIELD bM TEXT_PROFILE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bN GAME_JOIN_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bO JOIN_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD bP PARTY_KICK_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD d targetPlayerData Lcom/boehmod/blockfront/rP;
+	METHOD aF kickFromParty ()V
+	METHOD at openProfile ()V
+	METHOD ax joinFriendGame ()V

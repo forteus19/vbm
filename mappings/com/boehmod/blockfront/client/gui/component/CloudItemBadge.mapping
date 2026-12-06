@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/jm com/boehmod/blockfront/client/gui/component/CloudItemBadge
+	FIELD JM field_14111 F
+	FIELD b itemStack Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;
+	FIELD du small Z
+	METHOD a small ()Lcom/boehmod/blockfront/jm;
+	METHOD a setItemStack (Lcom/boehmod/bflib/cloud/common/item/CloudItemStack;)Lcom/boehmod/blockfront/jm;
+	METHOD a method_11747 (Lcom/boehmod/blockfront/py;)V
+	METHOD aV rebuild ()V

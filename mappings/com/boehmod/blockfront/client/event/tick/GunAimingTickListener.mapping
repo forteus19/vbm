@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_38 com/boehmod/blockfront/client/event/tick/GunAimingTickListener
+CLASS com/boehmod/blockfront/bN com/boehmod/blockfront/client/event/tick/GunAimingTickListener
+	FIELD cF FULL_AIM_WEIGHT F
+	FIELD cG NO_AIM_WEIGHT F
+	FIELD r delayedSoundStops Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD T decayAnimationStates ()V
+	METHOD a updateScopeZoom (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;)V
+	METHOD a addDelayedSoundStop (Lcom/boehmod/blockfront/ol;)V
+	METHOD a tickGunState (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/lp;Lnet/minecraft/client/player/AbstractClientPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/Random;)V
+	METHOD a playEquipEffects (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/Item;Ljava/util/Random;)V
+	METHOD a updateAiming (Lnet/minecraft/client/Minecraft;Z)V
+	METHOD a lambda_tickDelayedSoundStop (Lnet/minecraft/client/sounds/SoundManager;Lcom/boehmod/blockfront/ol;)Z
+	METHOD a updateLookSway (Lnet/minecraft/world/entity/player/Player;Z)V
+	METHOD b tickReloadBob (Z)V

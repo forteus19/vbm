@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/wZ com/boehmod/blockfront/common/entity/vehicle/VehicleSuspension
+	FIELD DN sampleCounter I
+	FIELD YD MAX_TILT_DEGREES F
+	FIELD YE MAX_BODY_DROP F
+	FIELD YF pitch F
+	FIELD YG roll F
+	FIELD YH prevPitch F
+	FIELD YI prevRoll F
+	FIELD YJ targetPitch F
+	FIELD YK targetRoll F
+	FIELD YL smoothedPitch F
+	FIELD YM smoothedRoll F
+	METHOD a getTiltDelta ()Lit/unimi/dsi/fastutil/floats/FloatFloatPair;
+	METHOD a measureSlopeGradient (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;FFIZ)D
+	METHOD a measureGroundHeight (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;F)D
+	METHOD a lambda_slopeSample (ZFLnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;FI)D
+	METHOD ap getPitchDegrees (F)F
+	METHOD aq getBodyDrop (F)F
+	METHOD b getInterpolatedTilt (F)Lit/unimi/dsi/fastutil/floats/FloatFloatPair;
+	METHOD b applyRenderTransform (Lcom/mojang/blaze3d/vertex/PoseStack;F)V
+	METHOD d getRollDegrees (F)F
+	METHOD f tick (Lcom/boehmod/blockfront/wU;)V
+	METHOD g updateSmoothed (Lcom/boehmod/blockfront/wU;)V
+	METHOD h sampleTerrainTilt (Lcom/boehmod/blockfront/wU;)V

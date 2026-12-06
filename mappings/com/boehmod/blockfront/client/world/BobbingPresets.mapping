@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_275 com/boehmod/blockfront/client/world/BobbingPresets
+CLASS com/boehmod/blockfront/FJ com/boehmod/blockfront/client/world/BobbingPresets
+	FIELD b NONE Lcom/boehmod/blockfront/FI;
+	FIELD c SCOPED_RIFLE Lcom/boehmod/blockfront/FI;
+	FIELD d ANTI_TANK_RIFLE Lcom/boehmod/blockfront/FI;

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/rE com/boehmod/blockfront/client/voice/VoiceTransport
+	METHOD a sendFrame (ILcom/boehmod/blockfront/JO;[BI)V
+	METHOD dx isDirect ()Z
+	METHOD l tickKeepalive (J)V

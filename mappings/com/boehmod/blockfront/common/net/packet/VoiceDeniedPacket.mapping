@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/IE com/boehmod/blockfront/common/net/packet/VoiceDeniedPacket
+	FIELD ay channelId B
+	FIELD br TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bv STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD c muteReason Lcom/boehmod/blockfront/JS;
+	METHOD a getC ()Lcom/boehmod/blockfront/JS;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD e getAx ()B

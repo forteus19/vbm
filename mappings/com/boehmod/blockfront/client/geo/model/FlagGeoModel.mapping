@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1599 com/boehmod/blockfront/client/geo/model/FlagGeoModel
+CLASS com/boehmod/blockfront/mL com/boehmod/blockfront/client/geo/model/FlagGeoModel
+	FIELD eU FLAG_POLE_FLAG_GEO_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eV FLAG_POLE_FLAG_ANIMATION_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getModelResource (Lcom/boehmod/blockfront/mK;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getAnimationResource (Lcom/boehmod/blockfront/mK;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD c getTextureResource (Lcom/boehmod/blockfront/mK;)Lnet/minecraft/resources/ResourceLocation;

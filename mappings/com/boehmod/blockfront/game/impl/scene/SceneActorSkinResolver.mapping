@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/Jq com/boehmod/blockfront/game/impl/scene/SceneActorSkinResolver
+	FIELD cf appearancesByUuid Ljava/util/Map;
+	METHOD Q removeAppearance (Ljava/util/UUID;)V
+	METHOD a onBulletBlockCollision (Lcom/boehmod/blockfront/yc$a;)V
+	METHOD a onTracerSpawn (Lcom/boehmod/blockfront/yc$b;)V
+	METHOD a onItemUse (Lcom/boehmod/blockfront/yd$a;)V
+	METHOD a onItemConsume (Lcom/boehmod/blockfront/yd$b;)V
+	METHOD a onGrenadeThrow (Lcom/boehmod/blockfront/ye$a;)V
+	METHOD a onEntityTrigger (Lcom/boehmod/blockfront/yf$b;)V
+	METHOD a onActorTask (Lcom/boehmod/blockfront/yf$e;)V
+	METHOD a onProjectileSnapshot (Lcom/boehmod/blockfront/yg$a;)V
+	METHOD a onProjectileTask (Lcom/boehmod/blockfront/yg$b;)V
+	METHOD a setAppearance (Ljava/util/UUID;Lcom/boehmod/blockfront/Jp;)V
+	METHOD a getAppearance (Lnet/minecraft/world/entity/LivingEntity;)Lcom/boehmod/blockfront/Jp;
+	METHOD b onSnapshot (Lcom/boehmod/blockfront/yf$c;)V

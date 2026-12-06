@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/oG com/boehmod/blockfront/client/sound/instance/FadingEntitySoundInstance
+	FIELD PV targetVolume F
+	FIELD d entity Lnet/minecraft/world/entity/Entity;
+	FIELD ft onlyWhenMoving Z

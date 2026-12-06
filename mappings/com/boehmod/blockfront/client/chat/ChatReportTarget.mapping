@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/JA com/boehmod/blockfront/client/chat/ChatReportTarget
+	FIELD aQ messageId Ljava/util/UUID;
+	FIELD aR senderId Ljava/util/UUID;
+	FIELD c SEPARATOR C
+	FIELD ce CACHE_EXPIRY_MILLIS J
+	FIELD kD REPORT_PREFIX Ljava/lang/String;
+	METHOD a createClickEvent ()Lnet/minecraft/network/chat/ClickEvent;
+	METHOD a fromStyle (Lnet/minecraft/network/chat/Style;)Lcom/boehmod/blockfront/JA;
+	METHOD d getAQ ()Ljava/util/UUID;
+	METHOD e getAR ()Ljava/util/UUID;

@@ -1,5 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_147 com/boehmod/blockfront/client/render/menu/MenuParticle
-	METHOD method_612 getType ()Lcom/boehmod/blockfront/unnamed/BF_147$BF_148;
-	METHOD method_613 shouldRemove (F)Z
+CLASS com/boehmod/blockfront/dO com/boehmod/blockfront/client/render/menu/MenuParticle
+	METHOD a getType ()Lcom/boehmod/blockfront/dO$a;
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a shouldRemove (F)Z
 		ARG 1 renderTime
-	CLASS BF_148 Type
+	CLASS a UiLayer

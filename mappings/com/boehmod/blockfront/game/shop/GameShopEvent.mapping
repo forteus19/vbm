@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1701 com/boehmod/blockfront/game/shop/GameShopEvent
+CLASS com/boehmod/blockfront/yO com/boehmod/blockfront/game/shop/GameShopEvent
+	FIELD b gameClass Ljava/lang/Class;
+	FIELD c sessionFactory Ljava/util/function/BiFunction;
+	FIELD ep id Ljava/lang/String;
+	FIELD gd icon Lnet/minecraft/resources/ResourceLocation;
+	FIELD pm name Lnet/minecraft/network/chat/Component;
+	METHOD a purchase (Lcom/boehmod/blockfront/AP;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD a canPurchase (Lcom/boehmod/blockfront/AP;Lnet/minecraft/server/level/ServerPlayer;)Z

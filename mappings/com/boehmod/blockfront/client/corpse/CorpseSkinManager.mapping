@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/mb com/boehmod/blockfront/client/corpse/CorpseSkinManager
+	FIELD Nm bloodBlendFactor F
+	FIELD a instance Lcom/boehmod/blockfront/mb;
+	FIELD a spriteSourceType Lnet/minecraft/client/renderer/texture/atlas/SpriteSourceType;
+	FIELD by nationsSkinDir Ljava/lang/String;
+	FIELD bz riflemanSuffix Ljava/lang/String;
+	FIELD eA bloodTexture Lnet/minecraft/resources/ResourceLocation;
+	FIELD ez atlasId Lnet/minecraft/resources/ResourceLocation;
+	METHOD a corpseSkinId (Lcom/boehmod/blockfront/vZ;IZ)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a uniformSkinId (Ljava/lang/String;Ljava/lang/String;Z)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a registerRaceSkins (Lnet/minecraft/client/renderer/texture/atlas/SpriteSource$Output;Lnet/minecraft/server/packs/resources/Resource;Lcom/boehmod/blockfront/vZ;ILnet/minecraft/server/packs/resources/Resource;)V
+	METHOD a registerNationSkin (Lnet/minecraft/client/renderer/texture/atlas/SpriteSource$Output;Lnet/minecraft/server/packs/resources/Resource;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/server/packs/resources/Resource;)V
+	METHOD a registerCorpseSprite (Lnet/minecraft/client/renderer/texture/atlas/SpriteSource$Output;Lnet/minecraft/server/packs/resources/Resource;Lnet/minecraft/server/packs/resources/Resource;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD b isRiflemanSkin (Lnet/minecraft/resources/ResourceLocation;)Z
+	CLASS a CorpseSpriteKey
+		FIELD a skinResource Lnet/minecraft/server/packs/resources/Resource;
+		FIELD b overlayResource Lnet/minecraft/server/packs/resources/Resource;
+		FIELD eB spriteId Lnet/minecraft/resources/ResourceLocation;
+		METHOD a skinResource ()Lnet/minecraft/server/packs/resources/Resource;
+		METHOD a blendOverlay (Lcom/mojang/blaze3d/platform/NativeImage;Lcom/mojang/blaze3d/platform/NativeImage;)V
+		METHOD a supply (Lnet/minecraft/client/renderer/texture/atlas/SpriteResourceLoader;)Lnet/minecraft/client/renderer/texture/SpriteContents;
+		METHOD b overlayResource ()Lnet/minecraft/server/packs/resources/Resource;
+		METHOD b lerpChannel (IIF)I
+		METHOD s spriteId ()Lnet/minecraft/resources/ResourceLocation;

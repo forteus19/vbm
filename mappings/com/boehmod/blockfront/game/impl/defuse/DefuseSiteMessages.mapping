@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/BJ com/boehmod/blockfront/game/impl/defuse/DefuseSiteMessages
+	FIELD a bounds Lnet/minecraft/world/phys/AABB;
+	FIELD fA name Ljava/lang/String;
+	METHOD Q getCenter ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a setBounds (Lnet/minecraft/world/phys/AABB;)V
+	METHOD j getBounds ()Lnet/minecraft/world/phys/AABB;
+	METHOD s contains (Lnet/minecraft/world/entity/Entity;)Z

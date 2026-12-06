@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/Cg com/boehmod/blockfront/game/impl/tdm/TeamDeathmatchScoreConfig
+	FIELD JJ scoreLimit I
+	FIELD aj CODEC Lcom/mojang/serialization/Codec;
+	METHOD et getScoreLimit ()I

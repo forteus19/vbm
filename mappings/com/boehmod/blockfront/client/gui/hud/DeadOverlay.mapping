@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/ec com/boehmod/blockfront/client/gui/hud/DeadOverlay
+	FIELD S teammateIcons Ljava/util/List;
+	FIELD T teammateIds Ljava/util/List;
+	FIELD aZ DEAD_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bk isAttackingTeam Z
+	FIELD gE field_14641 I
+	FIELD gF ICON_SPACING I
+	FIELD gG ICON_CENTERING_OFFSET I
+	FIELD gH field_14644 I
+	METHOD a updateTeammateIcons (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/BK;Lcom/boehmod/blockfront/BN;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a renderTeammateIcons (Lnet/minecraft/client/Minecraft;Ljava/util/List;I)V
+	METHOD c getIconX (I)I
+	CLASS a TeammateIcon
+		FIELD a playerHead Lcom/boehmod/blockfront/ju;
+		FIELD ba headTexture Lnet/minecraft/resources/ResourceLocation;
+		FIELD bl wasAlive Z
+		FIELD f bombCarrierHighlight Lcom/boehmod/blockfront/pH;
+		FIELD j deadIcon Lcom/boehmod/blockfront/pT;
+		FIELD j playerId Ljava/util/UUID;
+		METHOD a update (Lcom/boehmod/blockfront/BK;Ljava/util/UUID;Lnet/minecraft/resources/ResourceLocation;)V
+		METHOD m method_12163 ()Lnet/minecraft/resources/ResourceLocation;

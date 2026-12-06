@@ -1,4 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_935 com/boehmod/blockfront/game/IdleGameStage
-	FIELD field_8349 nextStageSupplier Ljava/util/function/Supplier;
+CLASS com/boehmod/blockfront/Dz com/boehmod/blockfront/game/IdleGameStage
+	FIELD Q nextStageSupplier Ljava/util/function/Supplier;
+	METHOD a getStatus ()Lcom/boehmod/blockfront/yr;
+	METHOD a canAdvanceStage (Lcom/boehmod/blockfront/DC;)Z
+	METHOD a createNextStage (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/DB;
+	METHOD b onSecond (Lcom/boehmod/blockfront/DC;)V
 	METHOD <init> (Ljava/util/function/Supplier;)V
 		ARG 1 nextStageSupplier

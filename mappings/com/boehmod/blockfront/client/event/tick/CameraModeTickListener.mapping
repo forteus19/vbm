@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/bG com/boehmod/blockfront/client/event/tick/CameraModeTickListener
+	FIELD cu FADE_IN_SPEED F
+	FIELD cv FADE_OUT_SPEED F
+	METHOD a updateCameraMode (Lcom/boehmod/blockfront/k;Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a updateInGameFade (Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a updatePlayerMotionState (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/entity/player/Player;)V
+	CLASS a CameraMode

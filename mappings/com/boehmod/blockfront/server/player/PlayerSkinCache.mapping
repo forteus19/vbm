@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/Ka com/boehmod/blockfront/server/player/PlayerSkinCache
+	FIELD SX MAX_USES_PER_ADDRESS I
+	FIELD b ticketCache Lcom/google/common/cache/Cache;
+	FIELD c failedAttemptCounts Lcom/google/common/cache/Cache;
+	FIELD kQ TEXTURES_PROPERTY Ljava/lang/String;
+	FIELD qR MM_CLOUD_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qS MM_TICKET_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qT MM_LIMITED_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD O hasTicketEntry (Ljava/util/UUID;)Z
+	METHOD a lambda_newCounter (Ljava/net/InetAddress;)Ljava/util/concurrent/atomic/AtomicInteger;
+	METHOD a getAddress (Ljava/net/SocketAddress;)Ljava/net/InetAddress;
+	METHOD a isRateLimited (Ljava/net/SocketAddress;)Z
+	METHOD a addTicketEntry (Ljava/util/UUID;Ljava/lang/String;[BLcom/boehmod/bflib/cloud/common/player/ProfileTextures;)V
+	METHOD a redeemTicket (Ljava/util/UUID;[B[BLjava/net/SocketAddress;)Lcom/mojang/authlib/GameProfile;
+	CLASS a Entry
+		FIELD E skinBytes [B
+		FIELD d profile Lcom/mojang/authlib/GameProfile;
+		METHOD d profile ()Lcom/mojang/authlib/GameProfile;
+		METHOD m skinBytes ()[B

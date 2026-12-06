@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/gO com/boehmod/blockfront/client/screen/LinksScreen
+	FIELD at tooltip Lnet/minecraft/network/chat/Component;
+	FIELD b buttonCustomizer Ljava/util/function/Consumer;
+	FIELD ct bold Z
+	FIELD e action Ljava/lang/Runnable;
+	FIELD gV label Lnet/minecraft/network/chat/Component;
+	FIELD gd backgroundColor I
+	FIELD pL backgroundColorHovered I
+	FIELD pM textColor I
+	METHOD a bold ()Lcom/boehmod/blockfront/gO;
+	METHOD a createButton (FF)Lcom/boehmod/blockfront/hm;
+	METHOD a textColor (I)Lcom/boehmod/blockfront/gO;
+	METHOD a colors (II)Lcom/boehmod/blockfront/gO;
+	METHOD a customize (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/gO;
+	METHOD a tooltip (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/gO;
+	METHOD aE getCV ()Z

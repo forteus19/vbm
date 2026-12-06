@@ -1,4 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_289 com/boehmod/blockfront/client/geo/model/EventDecorationModel
-	FIELD field_1660 NUM_DECORATIONS I
-	METHOD method_1199 randomFromBlockPos (Lnet/minecraft/core/BlockPos;)I
+CLASS com/boehmod/blockfront/jY com/boehmod/blockfront/client/geo/model/EventDecorationModel
+	FIELD tY NUM_DECORATIONS I
+	METHOD a randomFromBlockPos (Lnet/minecraft/core/BlockPos;)I
 		ARG 0 pos
+	METHOD a getTextureId (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getTextureResource (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD c getSkinTextureId (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD d getSkinTexture (Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/resources/ResourceLocation;

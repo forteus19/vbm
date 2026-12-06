@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/yT com/boehmod/blockfront/common/match/CalloutEntry
+	FIELD pn title Lnet/minecraft/network/chat/Component;
+	FIELD po overlayLabel Lnet/minecraft/network/chat/Component;
+	FIELD pp siteLabel Lnet/minecraft/network/chat/Component;
+	METHOD I getOd ()Lnet/minecraft/network/chat/Component;
+	METHOD a getOe ()Lnet/minecraft/network/chat/Component;
+	METHOD v getOr ()Lnet/minecraft/network/chat/Component;

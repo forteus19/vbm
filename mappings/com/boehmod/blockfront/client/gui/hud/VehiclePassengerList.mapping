@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/dB com/boehmod/blockfront/client/gui/hud/VehiclePassengerList
+	FIELD a descriptionColumn Lcom/boehmod/blockfront/pK;
+	FIELD a buttonRow Lcom/boehmod/blockfront/pX;
+	FIELD b iconTexture Lcom/boehmod/blockfront/pT;
+	FIELD b titleLabel Lcom/boehmod/blockfront/qb;
+	FIELD d overlayRect Lcom/boehmod/blockfront/pH;
+	METHOD a getD ()Lcom/boehmod/blockfront/pH;
+	METHOD a setIconColor (I)Lcom/boehmod/blockfront/dB;
+	METHOD a setDescription (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/dB;
+	METHOD a setTitle (Lnet/minecraft/network/chat/Component;I)Lcom/boehmod/blockfront/dB;
+	METHOD a addButton (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/hm;

@@ -1,114 +1,155 @@
-CLASS com/boehmod/blockfront/unnamed/BF_993 com/boehmod/blockfront/common/item/GunItem
-	FIELD field_11009 config Lcom/boehmod/blockfront/unnamed/BF_1719;
-	FIELD field_4014 INSTANCES Ljava/util/List;
-	FIELD field_4017 geoCache Lsoftware/bernie/geckolib/animatable/instance/AnimatableInstanceCache;
+CLASS com/boehmod/blockfront/EX com/boehmod/blockfront/common/item/GunItem
+	FIELD MZ field_4054 I
+	FIELD Nb field_9441 I
+	FIELD aL DEFAULT_HAND_ROTATION Lnet/minecraft/world/phys/Vec3;
+	FIELD acO HEAT_DECAY_PER_TICK F
+	FIELD acP HEAT_DECAY_RAIN_PER_TICK F
+	FIELD acQ HEAT_DECAY_WATER_PER_TICK F
+	FIELD acR HEAT_PER_SHOT F
+	FIELD acS field_10870 F
+	FIELD acT crouchProgress F
+	FIELD b config Lcom/boehmod/blockfront/FK;
+	FIELD e animatableCache Lsoftware/bernie/geckolib/animatable/instance/AnimatableInstanceCache;
+	FIELD hb CONTROLLER_KEY Ljava/lang/String;
+	FIELD qt TEXT_SCOPED Lnet/minecraft/network/chat/Component;
+	FIELD qu TEXT_RELOADING Lnet/minecraft/network/chat/Component;
+	METHOD T getHandRotation ()Lnet/minecraft/world/phys/Vec3;
+	METHOD V getTracerOffset ()Lnet/minecraft/world/phys/Vec3;
+	METHOD W getTracerOffsetAiming ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a getGunType ()Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;
+	METHOD a getFeedRenderer ()Lcom/boehmod/blockfront/EV$a;
+	METHOD a getCameraConfig ()Lcom/boehmod/blockfront/Ed;
+	METHOD a getSpreadConfig ()Lcom/boehmod/blockfront/Ek;
+	METHOD a getHeatSmokeConfig ()Lcom/boehmod/blockfront/FA;
+	METHOD a getMuzzleLightConfig ()Lcom/boehmod/blockfront/FC;
+	METHOD a getBulletTrailConfig ()Lcom/boehmod/blockfront/FI;
+	METHOD a getConfig ()Lcom/boehmod/blockfront/FK;
+	METHOD a getBipod ()Lcom/boehmod/blockfront/Ff;
+	METHOD a getDamageConfig ()Lcom/boehmod/blockfront/Fw;
+	METHOD a getBulletParticles ()Lcom/boehmod/blockfront/Fy;
+	METHOD a getChestArmor ()Lnet/neoforged/neoforge/registries/DeferredItem;
+	METHOD a getFireModeByIndex (I)Lcom/boehmod/blockfront/FO;
+	METHOD a getSoundConfig (Lcom/boehmod/blockfront/ES;)Lcom/boehmod/blockfront/FH;
+	METHOD a getPreFireDelay (Lcom/boehmod/blockfront/FO;Lcom/boehmod/blockfront/FH;)I
+	METHOD a spawnProjectiles (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/ItemStack;)V
+	METHOD a getBarrelType (Ljava/lang/String;)Lcom/boehmod/blockfront/ES;
+	METHOD a onMouseButtonPressed (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD a modifyPlayerModel (Lnet/minecraft/client/Minecraft;ZLnet/minecraft/client/model/PlayerModel;Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/player/AbstractClientPlayer;FF)V
+	METHOD a stopReloadSound (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/item/ItemStack;)V
+	METHOD a sendReloadSound (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/item/ItemStack;I)V
+	METHOD a setReloadTick (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/item/ItemStack;I)Z
+	METHOD a startReload (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/item/ItemStack;J)Z
+	METHOD a getWeight (Lnet/minecraft/world/item/ItemStack;)F
+	METHOD a getBarrelTypeOrDefault (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/ES;
+		ARG 1 itemStack
+	METHOD a getMagType (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/EY;
+		ARG 1 itemStack
+	METHOD a getSoundConfig (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/FH;
+	METHOD a getFireMode (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/FO;
+	METHOD a getScopeConfig_2 (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/Fc;
+	METHOD a getScopeConfig (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/Fv;
+		ARG 1 itemStack
+	METHOD a getReloadSound (Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/sounds/SoundEvent;
+	METHOD a getDryFireSound (Lnet/minecraft/world/item/ItemStack;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+		ARG 1 stack
+	METHOD a getReloadSound (Lnet/minecraft/world/item/ItemStack;I)Lnet/minecraft/sounds/SoundEvent;
+	METHOD a calculateReloadDuration (Lnet/minecraft/world/item/ItemStack;II)I
+	METHOD a createReloadPlan (Lnet/minecraft/world/item/ItemStack;II)Lcom/boehmod/blockfront/Fb;
+	METHOD a createReloadPlan (Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/Fc;)Lcom/boehmod/blockfront/Fb;
+	METHOD a completeReload (Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/Fc;Lcom/boehmod/blockfront/Fb;)V
+	METHOD a setMagType (Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lnet/minecraft/world/item/ItemStack;
+		ARG 0 itemStack
+		ARG 1 type
+	METHOD a loadComponents (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/Entity;)V
+	METHOD a getRemainingHeat (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;)F
+	METHOD a getRemainingHeatSmokeTicks (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;)I
+	METHOD a getRemainingReloadTicks (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;)J
+	METHOD a addHeatSmoke (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;)V
+	METHOD a setHeat (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;F)V
+	METHOD a tickReload (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/Fc;)V
+	METHOD a stopReload (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/Fc;)V
+	METHOD a onShotFired (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;)V
+	METHOD a tryFire (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;)Z
+	METHOD a setScope (Lnet/minecraft/world/item/ItemStack;Z)Lnet/minecraft/world/item/ItemStack;
+		ARG 0 itemStack
+		ARG 1 value
+	METHOD a spawnProjectiles (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;FFLnet/minecraft/world/item/ItemStack;)V
+	METHOD a handleAnimationState (Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;
+	METHOD a handleCustomInstructionKeyframeEvent (Lsoftware/bernie/geckolib/animation/keyframe/event/CustomInstructionKeyframeEvent;)V
+	METHOD a handleSoundKeyframeEvent (Lsoftware/bernie/geckolib/animation/keyframe/event/SoundKeyframeEvent;)V
+	METHOD ad getDamageConfigId ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD b getDefaultFireMode ()Lcom/boehmod/blockfront/FO;
+	METHOD b getDynamicBulletsOffset ()Lorg/joml/Vector3f;
+	METHOD b onMouseButtonReleased (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD b hasWeight (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD b getMagType (Lnet/minecraft/world/item/ItemStack;)Ljava/lang/String;
+		ARG 0 itemStack
+	METHOD b setAmmoLoaded (Lnet/minecraft/world/item/ItemStack;I)V
+		ARG 0 itemStack
+		ARG 1 value
+	METHOD b setBarrelType (Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lnet/minecraft/world/item/ItemStack;
+		ARG 0 itemStack
+		ARG 1 value
+	METHOD b resumeReload (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lcom/boehmod/blockfront/Fc;)V
+	METHOD bJ getPuffType ()Ljava/lang/String;
+	METHOD bw isRightHanded ()Z
+	METHOD c onMouseButtonPressed_2 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD c getBarrelType (Lnet/minecraft/world/item/ItemStack;)Ljava/lang/String;
+		ARG 0 itemStack
+	METHOD c setAmmo (Lnet/minecraft/world/item/ItemStack;I)V
+		ARG 0 itemStack
+		ARG 1 value
+	METHOD ca getFireModes ()Ljava/util/List;
+	METHOD d onMouseButtonReleased_2 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD d setMaxAmmo (Lnet/minecraft/world/item/ItemStack;I)V
+		ARG 0 itemStack
+		ARG 1 value
+	METHOD e getAmmoLoaded (Lnet/minecraft/world/item/ItemStack;)I
+		ARG 0 itemStack
+	METHOD e setFireModeIndex (Lnet/minecraft/world/item/ItemStack;I)V
+		ARG 0 itemStack
+		ARG 1 index
+	METHOD eq getWobbleIntensity ()F
+	METHOD er getWallTiltSpeed ()F
+	METHOD et getSprintRecoveryTicks ()F
+	METHOD eu getMuzzleFlashSize ()F
+	METHOD ev getBulletVelocity ()F
+	METHOD ew getTracerStreakLength ()F
+	METHOD ex getTracerChance ()F
+	METHOD ey getStaminaDecrease ()F
+	METHOD f getAmmo (Lnet/minecraft/world/item/ItemStack;)I
+		ARG 0 itemStack
+	METHOD f setAmmoLoaded_2 (Lnet/minecraft/world/item/ItemStack;I)V
+	METHOD ft getMinFireRate ()I
+	METHOD fu getAmmoConsumedPerShot ()I
+	METHOD fv getMaxHitDist ()I
+	METHOD fw getTracerColor ()I
+	METHOD g getMaxAmmo (Lnet/minecraft/world/item/ItemStack;)I
+		ARG 0 itemStack
+	METHOD h getFireModeIndex (Lnet/minecraft/world/item/ItemStack;)I
+		ARG 0 itemStack
+	METHOD h restockAmmo (Lnet/minecraft/world/item/ItemStack;)V
+		ARG 0 itemStack
+	METHOD h getScope (Lnet/minecraft/world/item/ItemStack;)Z
+		ARG 0 itemStack
+	METHOD hK hasEmptyReloadDuration ()Z
+	METHOD hL hasEmptyReloadDuration_2 ()Z
+	METHOD hM canRefillAmmo ()Z
+	METHOD hN isSecondary ()Z
+	METHOD hO hasBipod ()Z
+	METHOD hP hasDynamicBullets ()Z
+	METHOD hQ isDynamicBulletsReversed ()Z
+	METHOD hR isSmokeTrailEnabled ()Z
+	METHOD hS shouldPlaySharedSounds ()Z
+	METHOD i getReloadDuration (Lnet/minecraft/world/item/ItemStack;)I
+	METHOD i resetReloadTick (Lnet/minecraft/world/item/ItemStack;)V
+		ARG 0 itemStack
+	METHOD i hasAmmo (Lnet/minecraft/world/item/ItemStack;)Z
+		ARG 0 itemStack
+	METHOD j isReloading (Lnet/minecraft/world/item/ItemStack;)Z
+		ARG 0 itemStack
 	METHOD appendHoverText (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/Item$TooltipContext;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V
 		ARG 1 itemStack
 		ARG 2 context
 		ARG 3 entries
 		ARG 4 flag
-	METHOD method_10338 getClientData ()Lcom/boehmod/blockfront/unnamed/BF_1716;
-	METHOD method_10656 getFallbackSprintRecoveryTicks (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)F
-		ARG 0 gunType
-	METHOD method_10657 getSprintRecoveryTicks ()F
-	METHOD method_4119 getDefaultFireConfig ()Lcom/boehmod/blockfront/unnamed/BF_957;
-	METHOD method_4120 getFeedRenderer ()Lcom/boehmod/blockfront/unnamed/BF_991$BF_992;
-	METHOD method_4121 getBipod ()Lcom/boehmod/blockfront/unnamed/BF_996;
-	METHOD method_4122 getChestArmor ()Lnet/neoforged/neoforge/registries/DeferredItem;
-	METHOD method_4140 clientTick (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_273;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/item/ItemStack;Lcom/boehmod/blockfront/unnamed/BF_271;)V
-		ARG 1 minecraft
-		ARG 2 manager
-		ARG 3 dataHandler
-		ARG 4 player
-		ARG 5 level
-		ARG 6 stack
-		ARG 7 playerData
-	METHOD method_4141 fireClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_273;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
-	METHOD method_4146 getAmmoLoaded (Lnet/minecraft/world/item/ItemStack;)I
-		ARG 0 itemStack
-	METHOD method_4147 getScopeConfig (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/unnamed/BF_949;
-		ARG 1 itemStack
-	METHOD method_4148 getSoundConfig (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/unnamed/BF_956;
-		ARG 1 itemStack
-	METHOD method_4149 getBarrelTypeOrDefault (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/unnamed/BF_988;
-		ARG 1 itemStack
-	METHOD method_4150 getMagTypeOrDefault (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/unnamed/BF_994;
-		ARG 1 itemStack
-	METHOD method_4153 setAmmoLoaded (Lnet/minecraft/world/item/ItemStack;I)V
-		ARG 0 itemStack
-		ARG 1 value
-	METHOD method_4154 setMagType (Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lnet/minecraft/world/item/ItemStack;
-		ARG 0 itemStack
-		ARG 1 type
-	METHOD method_4158 setScope (Lnet/minecraft/world/item/ItemStack;Z)Lnet/minecraft/world/item/ItemStack;
-		ARG 0 itemStack
-		ARG 1 value
-	METHOD method_4167 getMuzzleFlashSize ()F
-	METHOD method_4174 getAmmo (Lnet/minecraft/world/item/ItemStack;)I
-		ARG 0 itemStack
-	METHOD method_4176 setAmmo (Lnet/minecraft/world/item/ItemStack;I)V
-		ARG 0 itemStack
-		ARG 1 value
-	METHOD method_4177 setBarrelType (Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lnet/minecraft/world/item/ItemStack;
-		ARG 0 itemStack
-		ARG 1 value
-	METHOD method_4182 getMaxHitDist ()I
-	METHOD method_4184 isRightHanded ()Z
-	METHOD method_4185 canRefillAmmo ()Z
-	METHOD method_4186 isSecondary ()Z
-	METHOD method_4187 hasBipod ()Z
-	METHOD method_4191 isSmokeTrailEnabled ()Z
-	METHOD method_4199 getMaxAmmo (Lnet/minecraft/world/item/ItemStack;)I
-		ARG 0 itemStack
-	METHOD method_4200 getMagType (Lnet/minecraft/world/item/ItemStack;)Ljava/lang/String;
-		ARG 0 itemStack
-	METHOD method_4201 getScope (Lnet/minecraft/world/item/ItemStack;)Z
-		ARG 0 itemStack
-	METHOD method_4202 setMaxAmmo (Lnet/minecraft/world/item/ItemStack;I)V
-		ARG 0 itemStack
-		ARG 1 value
-	METHOD method_4208 getFireModeIndex (Lnet/minecraft/world/item/ItemStack;)I
-		ARG 0 itemStack
-	METHOD method_4209 getBarrelType (Lnet/minecraft/world/item/ItemStack;)Ljava/lang/String;
-		ARG 0 itemStack
-	METHOD method_4210 restockAmmo (Lnet/minecraft/world/item/ItemStack;)V
-		ARG 0 itemStack
-	METHOD method_4211 hasAmmo (Lnet/minecraft/world/item/ItemStack;)Z
-		ARG 0 itemStack
-	METHOD method_4218 resetReloadTick (Lnet/minecraft/world/item/ItemStack;)V
-		ARG 0 itemStack
-	METHOD method_4219 isReloading (Lnet/minecraft/world/item/ItemStack;)Z
-		ARG 0 itemStack
-	METHOD method_4220 setMuzzleFlash (Lnet/minecraft/world/item/ItemStack;I)V
-		ARG 0 itemStack
-		ARG 1 value
-	METHOD method_4224 decrementMuzzleFlash (Lnet/minecraft/world/item/ItemStack;)V
-		ARG 0 itemStack
-	METHOD method_4225 hasMuzzleFlash (Lnet/minecraft/world/item/ItemStack;)Z
-		ARG 0 itemStack
-	METHOD method_4227 finishReload (Lnet/minecraft/world/item/ItemStack;)V
-	METHOD method_5531 getBulletParticles ()Lcom/boehmod/blockfront/unnamed/BF_1136;
-	METHOD method_5712 getCameraConfig ()Lcom/boehmod/blockfront/unnamed/BF_1183;
-	METHOD method_6159 getGunType ()Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;
-	METHOD method_6179 getTracerOffset ()Lnet/minecraft/world/phys/Vec3;
-	METHOD method_6180 getTracerOffsetAiming ()Lnet/minecraft/world/phys/Vec3;
-	METHOD method_8884 getConfig ()Lcom/boehmod/blockfront/unnamed/BF_1719;
-	METHOD method_8885 getFallbackShake (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)Lcom/boehmod/blockfront/unnamed/BF_427;
-		ARG 0 gunType
-	METHOD method_8886 getFallbackDryFireSound (Lcom/boehmod/bflib/cloud/common/player/challenge/GunType;)Lnet/neoforged/neoforge/registries/DeferredHolder;
-		ARG 0 gunType
-	METHOD method_8887 getDryFireSound (Lnet/minecraft/world/item/ItemStack;)Lnet/neoforged/neoforge/registries/DeferredHolder;
-		ARG 1 stack
-	METHOD method_9272 getFireModeConfig (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/unnamed/BF_957;
-	METHOD method_9274 setReloadTick (Lnet/minecraft/world/item/ItemStack;J)V
-		ARG 0 itemStack
-		ARG 1 value
-	METHOD method_9277 getReloadTick (Lnet/minecraft/world/item/ItemStack;)J
-		ARG 0 itemStack
-	METHOD method_9279 setFireModeIndex (Lnet/minecraft/world/item/ItemStack;I)V
-		ARG 0 itemStack
-		ARG 1 index
-	METHOD method_9431 updateMuzzleFlash (Lnet/minecraft/world/item/ItemStack;)V
-		ARG 0 stack
-	METHOD method_9704 getHeatSmokeConfig ()Lcom/boehmod/blockfront/unnamed/BF_1644;
-	METHOD method_9705 getBulletTrailConfig ()Lcom/boehmod/blockfront/unnamed/BF_1646;

@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/iP com/boehmod/blockfront/client/screen/prompt/WarningPromptScreen
+	FIELD II BUTTON_MARGIN F
+	FIELD nB WARNING_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nC WARNING_MESSAGE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nD WARNING_FOOTER_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD nE WARNING_BUTTON_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD V getExtraHeight ()I
+	METHOD a lambda$close (Lcom/boehmod/blockfront/iP;)V
+	METHOD a addContent (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V

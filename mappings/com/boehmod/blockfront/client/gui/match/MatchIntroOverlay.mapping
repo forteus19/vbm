@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/fp com/boehmod/blockfront/client/gui/match/MatchIntroOverlay
+	FIELD X dateLabel Lcom/boehmod/blockfront/qb;
+	FIELD at DATE_TEXT Ljava/lang/String;
+	FIELD b lastTeam Lcom/boehmod/blockfront/ys;
+	FIELD cP TITLE Lnet/minecraft/network/chat/Component;
+	FIELD e game Lcom/boehmod/blockfront/yk;
+	FIELD js TITLE_SCALE F
+	FIELD jt PANEL_SLIDE_DISTANCE F
+	FIELD ju MIN_OPACITY F
+	FIELD jv PANEL_OPACITY_BIAS F
+	FIELD jw panelOffset F
+	FIELD lr TITLE_Y I
+	FIELD ls DATE_Y I
+	FIELD q dimOverlay Lcom/boehmod/blockfront/pH;
+	FIELD r fadeOverlay Lcom/boehmod/blockfront/pH;
+	FIELD s contentPanel Lcom/boehmod/blockfront/pL;
+	METHOD I method_10792 ()D
+	METHOD J method_10793 ()D
+	METHOD a updateOpacityFade (FF)V
+	METHOD a method_10791 (Lit/unimi/dsi/fastutil/floats/FloatUnaryOperator;Lit/unimi/dsi/fastutil/floats/FloatUnaryOperator;Lcom/boehmod/blockfront/py;)V

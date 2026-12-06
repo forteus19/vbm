@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/server/level/a com/boehmod/blockfront/server/level/ChunkLoadingUtil
+	FIELD UA DEFAULT_POLL_LIMIT I
+	METHOD I pollChunkTasksDefault (Lnet/minecraft/server/level/ServerLevel;)V
+	METHOD a createTicketRequests (Lcom/boehmod/blockfront/server/maps/ChunkRegion;)Ljava/util/List;
+	METHOD a createSurroundingTicketRequests (Lcom/boehmod/blockfront/server/maps/ChunkRegion;Lcom/boehmod/blockfront/server/maps/ChunkRegion;)Ljava/util/List;
+	METHOD a pollChunkTasksForTime (Lnet/minecraft/server/level/ServerLevel;J)V
+	METHOD a areChunksLoaded (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/server/maps/ChunkRegion;)Z
+	METHOD b pollChunkTasks (Lnet/minecraft/server/level/ServerLevel;I)V
+	CLASS a TicketBatch
+		FIELD a ticketType Lnet/minecraft/server/level/TicketType;
+		FIELD fP pendingRequests Ljava/util/List;
+		FIELD fQ activeRequests Ljava/util/List;
+		METHOD J release (Lnet/minecraft/server/level/ServerLevel;)V
+		METHOD a sortByDistance (Lnet/minecraft/world/level/ChunkPos;)V
+		METHOD b grantTickets (Lnet/minecraft/server/level/ServerLevel;)Z
+		METHOD kd isDone ()Z
+		METHOD u addRequests (Ljava/util/List;)V
+	CLASS b TicketRequest
+		FIELD a chunkPos Lnet/minecraft/world/level/ChunkPos;
+		METHOD hr getRadius ()I

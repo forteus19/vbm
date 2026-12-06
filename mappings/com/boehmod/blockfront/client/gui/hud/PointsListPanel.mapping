@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/eJ com/boehmod/blockfront/client/gui/hud/PointsListPanel
+	FIELD io labelCenterOffset F
+	FIELD ip labelY F
+	FIELD jh entryWidth I
+	FIELD ji entryHeight I
+	FIELD jj headInset I
+	FIELD jk backdropInset I
+	FIELD jl spacing I
+	FIELD jm backdropSize I
+	FIELD jn headSize I
+	FIELD m entriesByUuid Ljava/util/Map;
+	METHOD a updateEntries (Ljava/util/Collection;Ljava/util/function/Function;Ljava/util/function/ToIntFunction;)V
+	METHOD a createEntry (Ljava/util/function/Function;Ljava/util/UUID;)Lcom/boehmod/blockfront/eJ$a;
+	METHOD a headTextureSupplier (Ljava/util/function/Function;Ljava/util/UUID;)Lnet/minecraft/resources/ResourceLocation;
+	CLASS a Entry
+		FIELD E label Lcom/boehmod/blockfront/qb;
+		FIELD jo lastPoints I
+		METHOD d setPoints (I)V

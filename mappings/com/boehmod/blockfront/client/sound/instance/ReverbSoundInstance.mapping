@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/oX com/boehmod/blockfront/client/sound/instance/ReverbSoundInstance
+	METHOD cH usesReverb ()Z

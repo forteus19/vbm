@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_533 com/boehmod/blockfront/common/block/BFButtonBlock
+CLASS com/boehmod/blockfront/tO com/boehmod/blockfront/common/block/BFButtonBlock
+	FIELD d powerOnSound Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD e powerOffSound Lnet/neoforged/neoforge/registries/DeferredHolder;
+	FIELD m FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	FIELD o POWERED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD p WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	METHOD a updateNeighbours (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V

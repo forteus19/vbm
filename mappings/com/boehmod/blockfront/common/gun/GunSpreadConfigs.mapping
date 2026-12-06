@@ -1,1 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1433 com/boehmod/blockfront/common/gun/GunSpreadConfigs
+CLASS com/boehmod/blockfront/El com/boehmod/blockfront/common/gun/GunSpreadConfigs
+	FIELD hD DEFAULT Lnet/minecraft/resources/ResourceLocation;
+	FIELD hE PISTOL Lnet/minecraft/resources/ResourceLocation;
+	FIELD hF REVOLVER Lnet/minecraft/resources/ResourceLocation;
+	FIELD hG RIFLE Lnet/minecraft/resources/ResourceLocation;
+	FIELD hH CARBINE Lnet/minecraft/resources/ResourceLocation;
+	FIELD hI SMG Lnet/minecraft/resources/ResourceLocation;
+	FIELD hJ SMG_RAPID Lnet/minecraft/resources/ResourceLocation;
+	FIELD hK LMG Lnet/minecraft/resources/ResourceLocation;
+	FIELD hL MG Lnet/minecraft/resources/ResourceLocation;
+	FIELD hM MG_RAPID Lnet/minecraft/resources/ResourceLocation;
+	FIELD hN ROCKET Lnet/minecraft/resources/ResourceLocation;
+	FIELD hO AT Lnet/minecraft/resources/ResourceLocation;
+	FIELD hP SHOTGUN Lnet/minecraft/resources/ResourceLocation;
+	FIELD hQ FLAMETHROWER Lnet/minecraft/resources/ResourceLocation;
+	FIELD hR MELEE Lnet/minecraft/resources/ResourceLocation;

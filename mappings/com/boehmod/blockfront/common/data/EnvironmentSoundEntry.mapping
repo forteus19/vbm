@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/op com/boehmod/blockfront/common/data/EnvironmentSoundEntry
+	FIELD M CODEC_BY_TYPE Ljava/util/Map;
+	FIELD a MAP_CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD d CODEC Lcom/mojang/serialization/Codec;
+	METHOD O getTypeId ()Ljava/lang/String;
+	METHOD a method_7063 (Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+	METHOD a play (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;F)V

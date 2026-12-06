@@ -1,2 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_821 com/boehmod/blockfront/game/tag/IHasInfectedEntities
-	METHOD method_3422 onInfectedDeath (Lcom/boehmod/blockfront/unnamed/BF_445;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_578;Lnet/minecraft/world/damagesource/DamageSource;)V
+CLASS com/boehmod/blockfront/AS com/boehmod/blockfront/game/tag/IHasInfectedEntities
+	METHOD a onInfectedIncomingDamage (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/wn;Lnet/minecraft/world/damagesource/DamageSource;F)Z
+	METHOD a onInfectedDeath (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/wn;Lnet/minecraft/world/damagesource/DamageSource;)V
+	METHOD a onPlayerKilledByInfected (Lcom/boehmod/blockfront/wn;Lnet/minecraft/world/entity/player/Player;)V
+	METHOD a onInfectedSpawn (Lcom/boehmod/blockfront/wn;Lnet/minecraft/world/level/Level;)V
+	METHOD a updateInfectedTarget (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/wn;)V
+	METHOD dn getDifficulty ()I

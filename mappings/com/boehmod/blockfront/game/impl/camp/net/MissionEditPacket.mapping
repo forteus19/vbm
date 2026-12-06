@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/Iq com/boehmod/blockfront/game/impl/camp/net/MissionEditPacket
+	FIELD bd TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bg STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD i bounds Lnet/minecraft/world/phys/AABB;
+	FIELD jd missionId Ljava/lang/String;
+	FIELD je name Ljava/lang/String;
+	FIELD r action B
+	FIELD r pose Lcom/boehmod/blockfront/yH;
+	METHOD a applyEdit (Lcom/boehmod/blockfront/FX;Lcom/boehmod/blockfront/FS;Ljava/util/function/UnaryOperator;)V
+	METHOD a validatePose (Lcom/boehmod/blockfront/Iq;)Lcom/boehmod/blockfront/yH;
+	METHOD a validateBounds (Lcom/boehmod/blockfront/Iq;)Lnet/minecraft/world/phys/AABB;
+	METHOD a handle (Lcom/boehmod/blockfront/Iq;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a readAabb (Lnet/minecraft/network/FriendlyByteBuf;)Lnet/minecraft/world/phys/AABB;
+	METHOD aI isValidName (Ljava/lang/String;)Z
+	METHOD aM getHX ()Ljava/lang/String;
+	METHOD b getQ ()B
+	METHOD b getL ()Lnet/minecraft/world/phys/AABB;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD d isValidCoordinate (D)Z
+	METHOD m getR ()Lcom/boehmod/blockfront/yH;

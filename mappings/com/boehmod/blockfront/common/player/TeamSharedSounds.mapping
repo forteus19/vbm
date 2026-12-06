@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/common/player/e com/boehmod/blockfront/common/player/TeamSharedSounds
+	FIELD aeU field_9027 F
+	FIELD aeV field_9028 F
+	METHOD a playLolSound (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yk;)V
+	METHOD a sendSound (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yk;Lnet/minecraft/core/Holder;FI)V
+	METHOD a playDeathMeme (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/damagesource/DamageSource;)V

@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/fm com/boehmod/blockfront/client/gui/hud/camp/CampDetectionHud
+	FIELD a state Lcom/boehmod/blockfront/aK$a;
+	FIELD aH MAX_MARKER_DISTANCE D
+	FIELD aI HEIGHT_OFFSET D
+	FIELD b progressClip Lcom/boehmod/blockfront/pW;
+	FIELD bD DETECTION_BACKGROUND_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bE DETECTION_BAR_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bF DETECTION_ALERT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bG DETECTION_SUSPICIOUS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD jm progress F
+	FIELD lo ICON_SIZE I
+	FIELD lp MARKER_SIZE I
+	FIELD lq RENDER_DISTANCE I
+	FIELD r background Lcom/boehmod/blockfront/pT;
+	FIELD s suspiciousIcon Lcom/boehmod/blockfront/pT;
+	FIELD t barTexture Lcom/boehmod/blockfront/pT;
+	FIELD u alertIcon Lcom/boehmod/blockfront/pT;
+	METHOD I lambda_getProgress ()D
+	METHOD a getTrackedEntity ()Lnet/minecraft/world/entity/Entity;
+	METHOD aT updateOpacities ()V
+	METHOD e getAnchorPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD f lambda_zeroVec3 ()Lnet/minecraft/world/phys/Vec3;
+	METHOD f lambda_onFrameTick (Lcom/boehmod/blockfront/py;)V

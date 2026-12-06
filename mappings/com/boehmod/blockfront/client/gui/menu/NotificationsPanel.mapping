@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/ib com/boehmod/blockfront/client/gui/menu/NotificationsPanel
+	FIELD aZ PUNISHMENT_ROW_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD bg emptyLabel Lcom/boehmod/blockfront/qb;
+	FIELD d scrollbar Lcom/boehmod/blockfront/pY;
+	FIELD dw PROFILE_PUNISHMENTS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD kq NOTIFICATIONS_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD kr NOTIFICATIONS_EMPTY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ks REQUESTS_FRIEND_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD kt PUNISHMENTS_VIEW_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD s rowsColumn Lcom/boehmod/blockfront/pK;
+	FIELD x lastSeenFeedId J
+	METHOD N rebuildRows (F)F
+	METHOD a scrollByWheel (D)Z
+	METHOD a addInviteRow (Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;Lcom/boehmod/blockfront/ha;)Lcom/boehmod/blockfront/ji;
+	METHOD a addPunishmentRow (Lcom/boehmod/bflib/cloud/common/player/Punishment;F)V
+	METHOD ap refresh ()V
+	METHOD b setLastSeenFeedId (J)V

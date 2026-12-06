@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/fT com/boehmod/blockfront/client/gui/component/ProfileDropdownRow
+	FIELD A SEPARATOR_INNER_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD B background Lcom/boehmod/blockfront/pH;
+	FIELD aD rowCounter I
+	FIELD lr SEPARATOR_HEIGHT F
+	FIELD lw rowHeight F
+	FIELD n contentColumn Lcom/boehmod/blockfront/pK;
+	FIELD y ROW_STRIPE_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD z SEPARATOR_OUTER_COLOR Lcom/boehmod/blockfront/qM;
+	METHOD a addSeparator ()Lcom/boehmod/blockfront/fT;
+	METHOD a addSocialHeader (Lcom/boehmod/blockfront/rP;Lcom/boehmod/blockfront/ha;)Lcom/boehmod/blockfront/fT;
+	METHOD a addMenuRow (Lnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;ZLjava/lang/Runnable;)Lcom/boehmod/blockfront/fT;
+	CLASS a FitWidthLayout
+		FIELD lx wanted F
+		FIELD ly step F
+		FIELD ni field_11952 I
+		METHOD y getWanted ()F
+		METHOD z getStep ()F

@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/at com/boehmod/blockfront/client/gui/match/MatchResultText
+	FIELD R GAMEMODE_VICTORY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD S GAMEMODE_DEFEAT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD T GAMEMODE_DRAW_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD U resultText Lnet/minecraft/network/chat/Component;
+	FIELD V subtitleText Lnet/minecraft/network/chat/Component;
+	FIELD aZ textDelayTicks I
+	FIELD ad textAlpha F
+	FIELD ae prevTextAlpha F
+	FIELD af field_2311 F
+	FIELD ag field_2303 F
+	FIELD ah BACKGROUND_FADE_SPEED F
+	FIELD ai field_2305 F
+	FIELD aj field_2306 F
+	FIELD ak backgroundAlpha F
+	FIELD al prevBackgroundAlpha F
+	FIELD ba textDurationTicks I
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)Z
+	METHOD e getAlpha (F)F
+	METHOD j getTextAlpha (F)F
+	CLASS 1 1
+		FIELD f field_14954 [I

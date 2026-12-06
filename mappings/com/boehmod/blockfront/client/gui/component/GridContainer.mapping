@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/pS com/boehmod/blockfront/client/gui/component/GridContainer
+	FIELD RE cellWidth F
+	FIELD RF cellHeight F
+	FIELD RG columnGap F
+	FIELD RH rowGap F
+	FIELD e cellLayout Lcom/boehmod/blockfront/qi;
+	FIELD yd columns I
+	METHOD a gaps (FF)Lcom/boehmod/blockfront/pS;
+	METHOD a getVisibleChildIndex (Lcom/boehmod/blockfront/px;)I
+	METHOD s onChildAdded (Lcom/boehmod/blockfront/px;)V
+	CLASS a 2
+	CLASS b FullLineLayout
+	CLASS c FitLinesLayout

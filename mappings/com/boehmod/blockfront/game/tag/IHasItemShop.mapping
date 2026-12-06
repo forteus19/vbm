@@ -1,4 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_818 com/boehmod/blockfront/game/tag/IHasItemShop
-	METHOD method_3412 getShopItems (Ljava/util/UUID;)Ljava/util/List;
+CLASS com/boehmod/blockfront/AP com/boehmod/blockfront/game/tag/IHasItemShop
+	METHOD a getShopManager ()Lcom/boehmod/blockfront/yW;
+	METHOD c getShopItems (Ljava/util/UUID;)Ljava/util/List;
 		ARG 1 player
-	METHOD method_3413 getPointsStat ()Lcom/boehmod/blockfront/unnamed/BF_941;
+	METHOD d getPointsStat ()Lcom/boehmod/blockfront/DP;
+	METHOD e getStoreTip ()Lnet/minecraft/network/chat/MutableComponent;

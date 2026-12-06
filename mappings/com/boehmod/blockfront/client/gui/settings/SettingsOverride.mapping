@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/gq com/boehmod/blockfront/client/gui/settings/SettingsOverride
+	FIELD Q DEFAULT_OUTLINE_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD a shopItem Lcom/boehmod/blockfront/yP;
+	FIELD ax outlines Ljava/util/List;
+	FIELD f tags [Ljava/lang/String;
+	FIELD oX ROW_WIDTH F
+	FIELD oY ROW_HEIGHT F
+	FIELD oZ LABEL_X F
+	FIELD on NAME_MAX_LENGTH I
+	FIELD pa LABEL_Y F
+	FIELD pb BORDER_THICKNESS F
+	FIELD pc PULSE_PERIOD F
+	METHOD a getItem ()Lnet/minecraft/world/item/Item;
+	METHOD a lambda_onClick (Lcom/boehmod/blockfront/gr;)V
+	METHOD a lambda_onHover (Lcom/boehmod/blockfront/gr;Lcom/boehmod/blockfront/qB;)V
+	METHOD ar lambda_onUnhover ()V
+	METHOD b getF ()[Ljava/lang/String;
+	METHOD f lambda_pulseOutline (Lcom/boehmod/blockfront/py;)V
+	METHOD p updateOutline (Z)V

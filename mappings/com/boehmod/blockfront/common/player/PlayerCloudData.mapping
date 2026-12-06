@@ -1,44 +1,54 @@
-CLASS com/boehmod/blockfront/unnamed/BF_476 com/boehmod/blockfront/common/player/PlayerCloudData
-	FIELD field_2115 playerDataType Lcom/boehmod/bflib/cloud/common/player/PlayerDataType;
-	FIELD field_2116 playerGroup Lcom/boehmod/bflib/cloud/common/player/PlayerGroup;
-	FIELD field_2117 pastPunishments Ljava/util/EnumMap;
-	FIELD field_2118 activePunishments Ljava/util/EnumMap;
-	FIELD field_2119 isPopulated Z
-	FIELD field_2121 requestTimer I
-	FIELD field_2122 punishmentCheckTimer I
-	FIELD field_2123 maxFriends I
-	FIELD field_2124 statusComponent Lnet/minecraft/network/chat/Component;
-	FIELD field_6324 STATUS_MATCH_COMPONENT Lnet/minecraft/network/chat/Component;
-	FIELD field_6325 STATUS_PARTY_HOST_COMPONENT Lnet/minecraft/network/chat/Component;
-	FIELD field_6326 STATUS_PARTY_COMPONENT Lnet/minecraft/network/chat/Component;
-	FIELD field_6679 isDiscordLinked Z
-	FIELD field_6973 isPatreonLinked Z
-	FIELD field_9161 STATUS_SPECTATING Lnet/minecraft/network/chat/Component;
+CLASS com/boehmod/blockfront/rP com/boehmod/blockfront/common/player/PlayerCloudData
+	FIELD Ab requestTimer I
+	FIELD M recentMatches Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD a playerDataType Lcom/boehmod/bflib/cloud/common/player/PlayerDataType;
+	FIELD a playerGroup Lcom/boehmod/bflib/cloud/common/player/PlayerGroup;
+	FIELD aP lastSeenMs J
+	FIELD b pastPunishments Ljava/util/EnumMap;
+	FIELD c activePunishments Ljava/util/EnumMap;
+	FIELD hd isDiscordLinked Z
+	FIELD he isPatreonLinked Z
+	FIELD hf field_6974 Z
+	FIELD hg isPopulated Z
+	FIELD hh statusReceived Z
+	FIELD or STATUS_MATCH_COMPONENT Lnet/minecraft/network/chat/Component;
+	FIELD os STATUS_SPECTATING Lnet/minecraft/network/chat/Component;
+	FIELD ot STATUS_PARTY_HOST_COMPONENT Lnet/minecraft/network/chat/Component;
+	FIELD ou STATUS_PARTY_COMPONENT Lnet/minecraft/network/chat/Component;
+	FIELD ov statusComponent Lnet/minecraft/network/chat/Component;
+	FIELD ow STATUS_MATCH_COMPONENT_2 Lnet/minecraft/network/chat/Component;
+	METHOD F getStatusComponent ()Lnet/minecraft/network/chat/Component;
+	METHOD a getPlayerDataType ()Lcom/boehmod/bflib/cloud/common/player/PlayerDataType;
+	METHOD a createStatus ()Lcom/boehmod/bflib/cloud/common/player/status/PublicPlayerStatus;
+	METHOD a createInventory ()Lcom/boehmod/blockfront/rJ;
+	METHOD a getDisplayTitle ()Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a setPlayerDataType (Lcom/boehmod/bflib/cloud/common/player/PlayerDataType;)V
+		ARG 1 playerDataType
+	METHOD a receiveStatus (Lcom/boehmod/bflib/cloud/common/player/status/PublicPlayerStatus;)V
+	METHOD aF isPopulated ()Z
+	METHOD aj hasPermission (Ljava/lang/String;)Z
+		ARG 1 id
+	METHOD b setStatus (Lcom/boehmod/bflib/cloud/common/player/status/PublicPlayerStatus;)V
+	METHOD b readPunishments (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 buf
+	METHOD b setRecentMatches (Lit/unimi/dsi/fastutil/objects/ObjectList;)V
+	METHOD b setUsernameFromPlayer (Lnet/minecraft/world/entity/player/Player;)V
+		ARG 1 player
+	METHOD c getGameProfile ()Lcom/mojang/authlib/GameProfile;
+	METHOD dB hasStatus ()Z
+	METHOD dC isDiscordLinked ()Z
+	METHOD dD isPatreonLinked ()Z
+	METHOD dE method_5910 ()Z
+	METHOD h getDetailedStatusComponent ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD hH cachePunishmentCounts ()V
+	METHOD hI clearRecentMatches ()V
+	METHOD i getRecentMatches ()Lit/unimi/dsi/fastutil/objects/ObjectList;
 	METHOD <init> (Ljava/util/UUID;)V
 		ARG 1 uuid
 	METHOD getPunishmentCount (Lcom/boehmod/bflib/cloud/common/player/PunishmentType;)I
 		ARG 1 type
 	METHOD hasActivePunishment (Lcom/boehmod/bflib/cloud/common/player/PunishmentType;)Z
 		ARG 1 type
-	METHOD method_1708 getMaxFriends ()I
-	METHOD method_1709 getPlayerDataType ()Lcom/boehmod/bflib/cloud/common/player/PlayerDataType;
-	METHOD method_1711 getGameProfile ()Lcom/mojang/authlib/GameProfile;
-	METHOD method_1712 setPlayerDataType (Lcom/boehmod/bflib/cloud/common/player/PlayerDataType;)V
-		ARG 1 playerDataType
-	METHOD method_1713 update (Lcom/boehmod/blockfront/unnamed/BF_1067;)V
-		ARG 1 manager
-	METHOD method_1714 readPunishments (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD method_1715 getDisplayTitle ()Lnet/minecraft/network/chat/MutableComponent;
-	METHOD method_1716 setUsernameFromPlayer (Lnet/minecraft/world/entity/player/Player;)V
-		ARG 1 player
-	METHOD method_1717 hasPermission (Ljava/lang/String;)Z
-		ARG 1 id
-	METHOD method_1718 getStatusComponent ()Lnet/minecraft/network/chat/Component;
-	METHOD method_1719 getDetailedStatusComponent ()Lit/unimi/dsi/fastutil/objects/ObjectList;
-	METHOD method_1720 isPopulated ()Z
-	METHOD method_5636 isDiscordLinked ()Z
-	METHOD method_5909 isPatreonLinked ()Z
 	METHOD read (Lcom/boehmod/bflib/cloud/common/player/PlayerDataContext;Lio/netty/buffer/ByteBuf;)V
 		ARG 1 context
 		ARG 2 buf

@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/eM com/boehmod/blockfront/client/gui/hud/defuse/ArmorHudComponent
+	FIELD A killIcons Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD jw ICONS_PER_ROW I
+	FIELD jx ICON_STEP_X I
+	FIELD jy ICON_STEP_Y I
+	FIELD k lastPlayerUuid Ljava/util/UUID;
+	METHOD a updateStreakIcons (Lcom/boehmod/blockfront/yk;Lnet/minecraft/world/entity/player/Player;)V
+	METHOD aT applyIconFade ()V
+	METHOD aU layoutIcons ()V

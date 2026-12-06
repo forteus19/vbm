@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1360 com/boehmod/blockfront/common/block/SandbagBlock
+CLASS com/boehmod/blockfront/tU com/boehmod/blockfront/common/block/SandbagBlock
+	FIELD b SLAB_TYPE Lnet/minecraft/world/level/block/state/properties/EnumProperty;
+	FIELD i BOTTOM_SHAPE Lcom/boehmod/blockfront/uY;
+	FIELD j TOP_SHAPE Lcom/boehmod/blockfront/uY;
+	FIELD k DOUBLE_SHAPE Lcom/boehmod/blockfront/uY;
+	FIELD q HORIZONTAL_FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;
+	CLASS 1 1
+		FIELD Z field_8011 [I

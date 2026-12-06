@@ -1,0 +1,20 @@
+CLASS com/boehmod/blockfront/ex com/boehmod/blockfront/client/gui/hud/defuse/BombPlantedWaypoint
+	FIELD bj SATCHELPLANTED_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD hF field_14667 F
+	FIELD hG field_14668 F
+	FIELD hH field_14669 F
+	FIELD hI field_14670 F
+	FIELD hJ field_14671 F
+	FIELD hK field_14672 F
+	FIELD hL opacityScale F
+	FIELD hS field_14674 I
+	FIELD hT field_14675 I
+	FIELD hU field_14676 I
+	FIELD hV field_14677 I
+	FIELD hW lastShownTimer I
+	FIELD t label Lcom/boehmod/blockfront/qb;
+	METHOD a method_12165 (Lcom/boehmod/blockfront/ex;Lcom/boehmod/blockfront/py;)V
+	METHOD a create (Ljava/util/function/Supplier;)Lcom/boehmod/blockfront/ex;
+	METHOD a createWithText (Ljava/util/function/Supplier;Ljava/lang/String;)Lcom/boehmod/blockfront/ex;
+	METHOD b method_12168 (Lcom/boehmod/blockfront/ex;Lcom/boehmod/blockfront/py;)V
+	METHOD g setOpacityScale (F)V

@@ -1,2 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1384 com/boehmod/blockfront/map/effect/PositionedAreaLightSourceMapEffect
-	FIELD field_8177 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/cL com/boehmod/blockfront/map/effect/PositionedAreaLightSourceMapEffect
+	FIELD a lightHandle Lfoundry/veil/api/client/render/light/renderer/LightRenderHandle;
+	FIELD ef brightness F
+	METHOD a onChunkLoaded (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	METHOD a applyOrientation (Lorg/joml/Quaternionf;)V
+	METHOD ac reset_2 ()V
+	METHOD b onChunkUnloaded (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD b updateClient_2 (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V

@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/ka com/boehmod/blockfront/client/particle/AbstractSplatParticle
+	METHOD U getGrowthPerTick ()F
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD aq getLightColor ()I
+	METHOD c getPackedColor (F)I
+	METHOD d getStartAlpha ()F

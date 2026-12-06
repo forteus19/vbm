@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/oF com/boehmod/blockfront/client/sound/OpenALDeviceClock
+	FIELD a sourceStartTimes Lit/unimi/dsi/fastutil/ints/Int2LongMap;
+	FIELD ab tickCount J
+	FIELD ac deviceHandle J
+	FIELD ad clockLatency J
+	FIELD ae anchorDeviceTime J
+	FIELD af startTime J
+	FIELD ag defaultStartTime J
+	FIELD bW anchorTick D
+	FIELD fh supported Z
+	FIELD g startingSound Lnet/minecraft/client/resources/sounds/SoundInstance;
+	METHOD S tick ()V
+	METHOD a getStartTime (Lnet/minecraft/client/resources/sounds/SoundInstance;)J
+	METHOD a scheduleSourceStart (Lnet/minecraft/client/resources/sounds/SoundInstance;Lnet/minecraft/client/sounds/ChannelAccess$ChannelHandle;)V
+	METHOD a play (Lnet/minecraft/client/sounds/SoundManager;Lnet/minecraft/client/resources/sounds/SoundInstance;F)V
+	METHOD b isTimeReached (J)Z
+	METHOD c startSource (I)Z
+	METHOD cD refreshDevice ()Z
+	METHOD e setDefaultStartTime (J)V
+	METHOD gA clearStartTime ()V
+	METHOD h getStartTime ()J
+	METHOD i getDelayUnit ()J
+	METHOD q computeStartTime (F)V

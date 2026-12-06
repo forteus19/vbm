@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/yc com/boehmod/blockfront/common/gun/bullet/BulletEvents
+	CLASS a BlockCollision
+		FIELD cz collisions Ljava/util/List;
+		FIELD g shooter Lnet/minecraft/world/entity/LivingEntity;
+		METHOD aJ getCollisions ()Ljava/util/List;
+		METHOD f getShooter ()Lnet/minecraft/world/entity/LivingEntity;
+	CLASS b TracerSpawn
+		FIELD a tracer Lcom/boehmod/blockfront/Fo;
+		FIELD h shooter Lnet/minecraft/world/entity/LivingEntity;
+		METHOD a getTracer ()Lcom/boehmod/blockfront/Fo;
+		METHOD f getShooter ()Lnet/minecraft/world/entity/LivingEntity;

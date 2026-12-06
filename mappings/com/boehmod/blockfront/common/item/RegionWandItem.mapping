@@ -1,1 +1,42 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1533 com/boehmod/blockfront/common/item/RegionWandItem
+CLASS com/boehmod/blockfront/Eu com/boehmod/blockfront/common/item/RegionWandItem
+	FIELD fs REACH_DISTANCE D
+	FIELD ft SEARCH_INFLATE D
+	CLASS a RegionSelector
+		FIELD a activeHandle Lcom/boehmod/blockfront/Eu$a$b;
+		FIELD fu field_9293 D
+		METHOD a getActiveHandle ()Lcom/boehmod/blockfront/Eu$a$b;
+		METHOD a sendSelection (Lcom/boehmod/blockfront/common/player/f;)V
+		METHOD a playSound (Lnet/minecraft/core/Holder;F)V
+		METHOD a getSelection (Lnet/minecraft/world/entity/player/Player;)Lcom/boehmod/blockfront/common/player/f;
+		METHOD a resolvePosition (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/Eu$a$b;)Lnet/minecraft/world/phys/Vec3;
+		METHOD a pickHandle (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/common/player/f;)Lcom/boehmod/blockfront/Eu$a$b;
+		METHOD a clearSelection (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/common/player/f;)V
+		METHOD a projectOntoFace (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/Direction;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+		METHOD a faceAt (Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/core/Direction;
+		METHOD a findExitFace (Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/Eu$a$a;
+		METHOD a rayDistanceSqr (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)D
+		METHOD b raycastPosition (Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/phys/Vec3;
+		METHOD b pickFaceHandle (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/common/player/f;)Lcom/boehmod/blockfront/Eu$a$b;
+		METHOD b applyDrag (Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/common/player/f;)V
+		METHOD b update (Lnet/minecraft/world/entity/player/Player;Z)V
+		METHOD f onUse (Lnet/minecraft/world/entity/player/Player;)V
+		METHOD h onAttack (Lnet/minecraft/world/entity/player/Player;)V
+		METHOD i onCycleMode (Lnet/minecraft/world/entity/player/Player;)V
+		METHOD ls cancelDrag ()V
+		CLASS a a
+			FIELD aG position Lnet/minecraft/world/phys/Vec3;
+			FIELD b face Lnet/minecraft/core/Direction;
+			METHOD a face ()Lnet/minecraft/core/Direction;
+			METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+		CLASS b b
+			FIELD MN index I
+			FIELD a kind Lcom/boehmod/blockfront/Eu$a$b$a;
+			FIELD aH anchor Lnet/minecraft/world/phys/Vec3;
+			FIELD c face Lnet/minecraft/core/Direction;
+			METHOD a getKind ()Lcom/boehmod/blockfront/Eu$a$b$a;
+			METHOD a face ()Lnet/minecraft/core/Direction;
+			METHOD a getPoint (Lcom/boehmod/blockfront/common/player/f;)Lnet/minecraft/world/phys/Vec3;
+			METHOD a setPoint (Lcom/boehmod/blockfront/common/player/f;Lnet/minecraft/world/phys/Vec3;)Z
+			METHOD ds getIndex ()I
+			METHOD e anchor ()Lnet/minecraft/world/phys/Vec3;
+			CLASS a SelectionMode

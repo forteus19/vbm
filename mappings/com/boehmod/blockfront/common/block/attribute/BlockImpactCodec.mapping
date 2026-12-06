@@ -1,23 +1,69 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1429 com/boehmod/blockfront/common/block/attribute/BlockImpactCodec
-	FIELD field_8404 OVERLAY_EFFECT_TYPE_CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_8405 CODEC Lcom/mojang/serialization/Codec;
-	FIELD field_8406 INSTANCES Ljava/util/Map;
-	METHOD method_7887 (Lcom/boehmod/blockfront/unnamed/BF_1429;)Ljava/util/Optional;
+CLASS com/boehmod/blockfront/Fj com/boehmod/blockfront/common/block/attribute/BlockImpactCodec
+	FIELD a bulletHoleTextures Lcom/boehmod/blockfront/Fj$b;
+	FIELD a overlayEffectType Lcom/boehmod/blockfront/fE$a;
+	FIELD aC OVERLAY_EFFECT_TYPE_CODEC Lcom/mojang/serialization/Codec;
+	FIELD aD CODEC Lcom/mojang/serialization/Codec;
+	FIELD bo INSTANCES Ljava/util/Map;
+	FIELD ev impactParticles Ljava/util/List;
+	FIELD ew directionalImpactParticles Ljava/util/List;
+	FIELD hY impactSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD hZ impactDebrisSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD ia explosionDebrisSound Lnet/minecraft/resources/ResourceLocation;
+	FIELD lQ hardMaterial Z
+	FIELD lR displayBlockBreakParticles Z
+	FIELD lS displayBulletHole Z
+	METHOD E getImpactSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD F getImpactDebrisSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD G getExplosionDebrisSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD a getBulletHoleTextures ()Lcom/boehmod/blockfront/Fj$b;
+	METHOD a getOverlayEffectType ()Lcom/boehmod/blockfront/fE$a;
+	METHOD a method_7887 (Lcom/boehmod/blockfront/Fj;)Ljava/util/Optional;
 		ARG 0 data
-	METHOD method_7889 getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_1429;
+	METHOD a method_7886 (Lcom/boehmod/blockfront/fE$a;)Ljava/lang/String;
+	METHOD a method_7888 (Ljava/lang/String;)Lcom/boehmod/blockfront/fE$a;
+	METHOD a getByResourceLocation (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Fj;
 		ARG 0 location
-	METHOD method_7890 putInstance (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/unnamed/BF_1429;)V
+	METHOD a putInstance (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/Fj;)V
 		ARG 0 location
 		ARG 1 data
-	METHOD method_7894 clearInstances ()V
-	METHOD method_7895 (Lcom/boehmod/blockfront/unnamed/BF_1429;)Ljava/util/Optional;
+	METHOD a of (Lnet/minecraft/resources/ResourceLocation;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;ZZZLcom/boehmod/blockfront/Fj$b;Ljava/util/List;Ljava/util/List;)Lcom/boehmod/blockfront/Fj;
+	METHOD ae getImpactSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD af getImpactDebrisSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD ag getExplosionDebrisSound ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD b method_7895 (Lcom/boehmod/blockfront/Fj;)Ljava/util/Optional;
 		ARG 0 data
-	METHOD method_7899 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD c method_9205 (Lcom/boehmod/blockfront/Fj;)Ljava/util/Optional;
+	METHOD cg getImpactParticles ()Ljava/util/List;
+	METHOD ch getDirectionalImpactParticles ()Ljava/util/List;
+	METHOD g method_7899 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
 		ARG 0 instance
-	METHOD method_7900 getImpactSound ()Lnet/minecraft/sounds/SoundEvent;
-	METHOD method_7902 getExplosionDebrisSound ()Lnet/minecraft/sounds/SoundEvent;
-	CLASS BF_1430 Particle
-		FIELD field_8415 CODEC Lcom/mojang/serialization/Codec;
-		METHOD method_7904 getParticleOptions ()Lnet/minecraft/core/particles/ParticleOptions;
-		METHOD method_7905 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
-			ARG 0 instance
+	METHOD gz clearInstances ()V
+	METHOD hZ isHardMaterial ()Z
+	METHOD ia isDisplayBlockBreakParticles ()Z
+	METHOD ib isDisplayBulletHole ()Z
+	CLASS a ImpactParticle
+		FIELD Nw count I
+		FIELD aE COUNT Lcom/mojang/serialization/Codec;
+		FIELD c maxDistance Ljava/lang/Float;
+		FIELD ib particleType Lnet/minecraft/resources/ResourceLocation;
+		FIELD lT optional Z
+		METHOD G getCount ()I
+		METHOD K maxDistance ()Ljava/lang/Float;
+		METHOD a getParticleOptions ()Lnet/minecraft/core/particles/ParticleOptions;
+		METHOD a method_9435 (Lcom/boehmod/blockfront/Fj$a;)Ljava/util/Optional;
+		METHOD a method_9436 (Ljava/lang/Integer;Lnet/minecraft/resources/ResourceLocation;Ljava/util/Optional;Ljava/lang/Boolean;)Lcom/boehmod/blockfront/Fj$a;
+		METHOD ah particleType ()Lnet/minecraft/resources/ResourceLocation;
+		METHOD c isWithinDistance (D)Z
+		METHOD ic optional ()Z
+		METHOD r method_7905 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	CLASS b BulletHoleTextures
+		FIELD aF SMALL Lcom/mojang/serialization/Codec;
+		FIELD b DEFAULT Lcom/boehmod/blockfront/Fj$b;
+		FIELD ex small Ljava/util/List;
+		FIELD ey medium Ljava/util/List;
+		FIELD ez large Ljava/util/List;
+		METHOD a getTexturesFor (Lcom/boehmod/blockfront/Fm;)Ljava/util/List;
+		METHOD a method_10129 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD ci getSmall ()Ljava/util/List;
+		METHOD cj getMedium ()Ljava/util/List;
+		METHOD ck getLarge ()Ljava/util/List;

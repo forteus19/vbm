@@ -1,9 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1652 com/boehmod/blockfront/client/event/BFToastHandlerSubscriber
-	METHOD method_10136 onRenderFramePost (Lnet/neoforged/neoforge/client/event/RenderFrameEvent$Post;)V
+CLASS com/boehmod/blockfront/ba com/boehmod/blockfront/client/event/BFToastHandlerSubscriber
+	METHOD a onPre (Lnet/neoforged/neoforge/client/event/InputEvent$MouseButton$Pre;)V
 		ARG 0 event
-	METHOD method_9746 onClientTickPost (Lnet/neoforged/neoforge/client/event/ClientTickEvent$Post;)V
+	METHOD a onRenderFramePost (Lnet/neoforged/neoforge/client/event/RenderFrameEvent$Post;)V
 		ARG 0 event
-	METHOD method_9747 onMouseButtonPre (Lnet/neoforged/neoforge/client/event/InputEvent$MouseButton$Pre;)V
-		ARG 0 event
-	METHOD method_9749 onScreenMouseButtonPressedPre (Lnet/neoforged/neoforge/client/event/ScreenEvent$MouseButtonPressed$Pre;)V
+	METHOD a onScreenMouseButtonPressedPre (Lnet/neoforged/neoforge/client/event/ScreenEvent$MouseButtonPressed$Pre;)V
 		ARG 0 event

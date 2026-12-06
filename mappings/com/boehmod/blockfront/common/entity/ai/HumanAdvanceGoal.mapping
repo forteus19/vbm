@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/vT com/boehmod/blockfront/common/entity/ai/HumanAdvanceGoal
+	FIELD W targetPos Lnet/minecraft/world/phys/Vec3;
+	FIELD X lastCheckPos Lnet/minecraft/world/phys/Vec3;
+	FIELD e human Lcom/boehmod/blockfront/vP;
+	METHOD a checkStuck (Lnet/minecraft/world/phys/Vec3;DDD)V
+	METHOD iw spawnSprintParticles ()V
+	METHOD j setTarget (Lnet/minecraft/world/phys/Vec3;)V
+	METHOD k repath (Lnet/minecraft/world/phys/Vec3;)V

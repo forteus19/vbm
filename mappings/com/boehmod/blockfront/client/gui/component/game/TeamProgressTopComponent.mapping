@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_105 com/boehmod/blockfront/client/gui/component/game/TeamProgressTopComponent
+CLASS com/boehmod/blockfront/em com/boehmod/blockfront/client/gui/component/game/TeamProgressTopComponent
+	FIELD a maxProgressSupplier Ljava/util/function/IntSupplier;
+	FIELD ak teamName Ljava/lang/String;
+	FIELD gT field_11741 I
+	FIELD gU field_11742 I
+	FIELD gV field_11743 I
+	FIELD gW barWidth I
+	FIELD gX currentScore I
+	FIELD gY lastShownScore I
+	FIELD gZ field_11744 F
+	FIELD j label Lcom/boehmod/blockfront/qb;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD v getClippedProgress ()F

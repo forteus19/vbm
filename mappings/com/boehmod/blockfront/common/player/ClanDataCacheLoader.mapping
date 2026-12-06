@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/common/player/d com/boehmod/blockfront/common/player/ClanDataCacheLoader
+	METHOD b load (Ljava/util/UUID;)Lcom/boehmod/bflib/cloud/common/AbstractClanData;

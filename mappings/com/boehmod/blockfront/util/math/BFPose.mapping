@@ -1,93 +1,75 @@
-CLASS com/boehmod/blockfront/unnamed/BF_692 com/boehmod/blockfront/util/math/BFPose
-	FIELD field_2960 position Lnet/minecraft/world/phys/Vec3;
-	FIELD field_2961 rotation Lnet/minecraft/world/phys/Vec2;
-		COMMENT x = pitch, y = yaw
-	FIELD field_7398 BASE_CODEC Lcom/mojang/serialization/Codec;
-	METHOD <init> (DDD)V
-		ARG 1 x
-		ARG 3 y
-		ARG 5 z
-	METHOD <init> (DDDFF)V
-		ARG 1 x
-		ARG 3 y
-		ARG 5 z
-		ARG 7 pitch
-		ARG 8 yaw
-	METHOD <init> (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD <init> (Lnet/minecraft/core/BlockPos;FF)V
-		ARG 1 blockPos
-		ARG 2 pitch
-		ARG 3 yaw
-	METHOD <init> (Lnet/minecraft/world/entity/player/Player;)V
-		ARG 1 player
-	METHOD <init> (Lnet/minecraft/world/entity/player/Player;FF)V
-		ARG 1 player
-		ARG 2 pitch
-		ARG 3 yaw
-	METHOD <init> (Lnet/minecraft/world/phys/Vec3;FF)V
-		ARG 1 vec
-		ARG 2 pitch
-		ARG 3 yaw
-	METHOD equals (Ljava/lang/Object;)Z
+CLASS com/boehmod/blockfront/yH com/boehmod/blockfront/util/math/BFPose
+	FIELD d rotation Lnet/minecraft/world/phys/Vec2;
+	FIELD d position Lnet/minecraft/world/phys/Vec3;
+	FIELD o BASE_CODEC Lcom/mojang/serialization/Codec;
+	METHOD a distance (Lcom/boehmod/blockfront/yH;)D
 		ARG 1 other
-	METHOD method_3005 getPitch ()F
-	METHOD method_3006 getYaw ()F
-	METHOD method_3007 getSurroundingArea (I)Lnet/minecraft/world/phys/AABB;
-		ARG 1 size
-	METHOD method_3010 (Lcom/boehmod/blockfront/unnamed/BF_677;Lcom/boehmod/blockfront/unnamed/BF_565;)Z
+	METHOD a method_6424 (Lcom/boehmod/blockfront/yH;)Ljava/lang/Double;
+		ARG 0 pose
+	METHOD a method_6425 (Lcom/boehmod/blockfront/yH;)Ljava/lang/Float;
+		ARG 0 pose
+	METHOD a method_3010 (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/vV;)Z
 		ARG 1 bot
-	METHOD method_3012 distance (Lcom/boehmod/blockfront/unnamed/BF_692;)D
-		ARG 1 other
-	METHOD method_3015 (Ljava/util/Set;Lnet/minecraft/server/level/ServerPlayer;)Z
+	METHOD a getBotsInArea (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;I)Ljava/util/List;
+	METHOD a getBotsInArea (Lcom/boehmod/blockfront/yk;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;
+	METHOD a method_3015 (Ljava/util/Set;Lnet/minecraft/server/level/ServerPlayer;)Z
 		ARG 1 player
-	METHOD method_3016 (Ljava/util/Set;Lnet/minecraft/world/entity/player/Player;)Z
+	METHOD a method_3016 (Ljava/util/Set;Lnet/minecraft/world/entity/player/Player;)Z
 		ARG 1 player
-	METHOD method_3017 distance (Lnet/minecraft/core/BlockPos;)D
+	METHOD a distance (Lnet/minecraft/core/BlockPos;)D
 		ARG 1 blockPos
-	METHOD method_3018 readBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/unnamed/BF_692;
+	METHOD a readBuf (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/yH;
 		ARG 0 buf
-	METHOD method_3019 playersInSurroundingArea (Lnet/minecraft/server/level/ServerLevel;ILjava/util/Set;)Ljava/util/List;
+	METHOD a writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
+		ARG 1 buf
+	METHOD a playersInSurroundingArea (Lnet/minecraft/server/level/ServerLevel;ILjava/util/Set;)Ljava/util/List;
 		ARG 1 level
 		ARG 2 size
 		ARG 3 players
-	METHOD method_3020 distanceTo (Lnet/minecraft/world/entity/Entity;)F
+	METHOD a playersInSurroundingArea (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/AABB;Ljava/util/Set;)Ljava/util/List;
+	METHOD a distanceTo (Lnet/minecraft/world/entity/Entity;)F
 		ARG 1 entity
-	METHOD method_3021 isInRadius (Lnet/minecraft/world/entity/Entity;I)Z
-		ARG 1 entity
-		ARG 2 radius
-	METHOD method_3022 getVehiclesInArea (Lnet/minecraft/world/level/Level;I)Ljava/util/List;
+	METHOD a getVehiclesInArea (Lnet/minecraft/world/level/Level;I)Ljava/util/List;
 		ARG 1 level
 		ARG 2 radius
-	METHOD method_3023 getNearestPlayer (Lnet/minecraft/world/level/Level;I)Lnet/minecraft/world/entity/player/Player;
+	METHOD a getNearestPlayer (Lnet/minecraft/world/level/Level;I)Lnet/minecraft/world/entity/player/Player;
 		ARG 1 level
 		ARG 2 maxRadius
-	METHOD method_3025 distanceTo (Lnet/minecraft/world/phys/Vec3;)D
+	METHOD a playersInArea (Lnet/minecraft/world/level/Level;ILjava/util/Set;)Ljava/util/List;
+	METHOD a playersInArea (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/AABB;Ljava/util/Set;)Ljava/util/List;
+	METHOD aN getX ()D
+	METHOD aO getY ()D
+	METHOD aP getZ ()D
+	METHOD b getSurroundingArea (I)Lnet/minecraft/world/phys/AABB;
+		ARG 1 size
+	METHOD b distanceSqr (Lcom/boehmod/blockfront/yH;)D
+		ARG 1 other
+	METHOD b method_6426 (Lcom/boehmod/blockfront/yH;)Ljava/lang/Double;
+		ARG 0 pose
+	METHOD b method_6427 (Lcom/boehmod/blockfront/yH;)Ljava/lang/Float;
+		ARG 0 pose
+	METHOD b distanceTo (Lnet/minecraft/world/phys/Vec3;)D
 		ARG 1 vec
-	METHOD method_3026 distanceSqr (Lcom/boehmod/blockfront/unnamed/BF_692;)D
+	METHOD c method_6428 (Lcom/boehmod/blockfront/yH;)Ljava/lang/Double;
+		ARG 0 pose
+	METHOD c setFrom (Lcom/boehmod/blockfront/yH;)V
 		ARG 1 other
-	METHOD method_3027 writeBuf (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD c read (Lio/netty/buffer/ByteBuf;)V
 		ARG 1 buf
-	METHOD method_3028 asBlockPos ()Lnet/minecraft/core/BlockPos;
-	METHOD method_3029 copy ()Lcom/boehmod/blockfront/unnamed/BF_692;
-	METHOD method_3030 getX ()D
-	METHOD method_3031 getY ()D
-	METHOD method_3032 getZ ()D
-	METHOD method_6011 setFrom (Lcom/boehmod/blockfront/unnamed/BF_692;)V
-		ARG 1 other
-	METHOD method_6424 (Lcom/boehmod/blockfront/unnamed/BF_692;)Ljava/lang/Double;
-		ARG 0 pose
-	METHOD method_6425 (Lcom/boehmod/blockfront/unnamed/BF_692;)Ljava/lang/Float;
-		ARG 0 pose
-	METHOD method_6426 (Lcom/boehmod/blockfront/unnamed/BF_692;)Ljava/lang/Double;
-		ARG 0 pose
-	METHOD method_6427 (Lcom/boehmod/blockfront/unnamed/BF_692;)Ljava/lang/Float;
-		ARG 0 pose
-	METHOD method_6428 (Lcom/boehmod/blockfront/unnamed/BF_692;)Ljava/lang/Double;
-		ARG 0 pose
-	METHOD method_6429 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD cY getPitch ()F
+	METHOD cZ getYaw ()F
+	METHOD d copy ()Lcom/boehmod/blockfront/yH;
+	METHOD d asBlockPos ()Lnet/minecraft/core/BlockPos;
+	METHOD g method_6429 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
 		ARG 0 instance
-	METHOD method_6751 read (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD method_6752 write (Lio/netty/buffer/ByteBuf;)V
+	METHOD <init> (DDD)V
+		ARG 1 vec
+		ARG 2 pitch
+		ARG 3 yaw
+		ARG 5 z
+		ARG 7 pitch
+		ARG 8 yaw
+	METHOD equals (Ljava/lang/Object;)Z
+		ARG 1 other
+	METHOD write (Lio/netty/buffer/ByteBuf;)V
 		ARG 1 buf

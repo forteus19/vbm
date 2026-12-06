@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/CJ com/boehmod/blockfront/game/impl/defuse/DefuseWarmupStage
+	METHOD a createNextStage (Lcom/boehmod/blockfront/CD;)Lcom/boehmod/blockfront/DB;
+	METHOD l onPreGameSecond (Lcom/boehmod/blockfront/DC;)V

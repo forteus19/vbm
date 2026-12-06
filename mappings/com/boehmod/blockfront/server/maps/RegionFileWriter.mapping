@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/server/maps/h com/boehmod/blockfront/server/maps/RegionFileWriter
+	FIELD Vb SECTOR_BYTES I
+	FIELD Vd HEADER_ENTRY_COUNT I
+	FIELD Ve MAX_SECTOR_SPAN I
+	FIELD aL COMPRESSION_DEFLATE B
+	METHOD a lambda_newChunkMap (J)Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
+	METHOD a writeChunkRecord (Ljava/io/ByteArrayOutputStream;B[B)V
+	METHOD a writeRegionFile (Ljava/nio/file/Path;IILit/unimi/dsi/fastutil/longs/Long2ObjectMap;)J
+	METHOD a writeRegionFiles (Ljava/nio/file/Path;Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;)J
+	METHOD a compressNbt (Lnet/minecraft/nbt/CompoundTag;)[B

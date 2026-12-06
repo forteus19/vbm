@@ -1,4 +1,1 @@
-CLASS com/boehmod/blockfront/client/net/PacketListenerSetTimePacket
-	METHOD channelRead0 (Lio/netty/channel/ChannelHandlerContext;Ljava/lang/Object;)V
-		ARG 1 context
-		ARG 2 packet
+CLASS com/boehmod/blockfront/client/net/PacketListenerSetTimePacket com/boehmod/blockfront/client/net/PacketListenerSetTimePacket

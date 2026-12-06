@@ -1,6 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_886 com/boehmod/blockfront/game/impl/inf/ZombieSpawn
+CLASS com/boehmod/blockfront/Cs com/boehmod/blockfront/game/impl/inf/ZombieSpawn
+	FIELD al POSITION Lcom/mojang/serialization/Codec;
+	FIELD fS zoneID Ljava/lang/String;
+	FIELD n position Lcom/boehmod/blockfront/yH;
+	METHOD a method_6624 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD bk getZoneID ()Ljava/lang/String;
+	METHOD e position ()Lcom/boehmod/blockfront/yH;
 	METHOD <init> (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD <init> (Ljava/lang/String;Lcom/boehmod/blockfront/unnamed/BF_692;)V
 		ARG 1 id
 		ARG 2 location

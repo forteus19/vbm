@@ -1,1 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1437 com/boehmod/blockfront/common/item/MapEffectRotationWandItem
+CLASS com/boehmod/blockfront/En com/boehmod/blockfront/common/item/MapEffectRotationWandItem
+	FIELD fm REACH_DISTANCE D
+	CLASS a RotationHandler
+		FIELD ak selectedEffectId Ljava/util/UUID;
+		METHOD a playSound (Lnet/minecraft/core/Holder;F)V
+		METHOD a findTargetedEffect (Lnet/minecraft/world/entity/player/Player;)Lcom/boehmod/blockfront/zo;
+		METHOD c getMapEnvironment ()Lcom/boehmod/blockfront/Dm;
+		METHOD eJ reset ()V
+		METHOD f selectOrRotate (Lnet/minecraft/world/entity/player/Player;)V
+		METHOD ln deselect ()V
+		METHOD y getSelectedEffectId ()Ljava/util/UUID;

@@ -1,39 +1,51 @@
-CLASS com/boehmod/blockfront/unnamed/BF_892 com/boehmod/blockfront/game/GameVoteManager
-	FIELD field_3578 entries Ljava/util/List;
-	FIELD field_3579 active Z
-	FIELD field_3581 game Lcom/boehmod/blockfront/unnamed/BF_677;
-	FIELD field_3582 playersVoted Ljava/util/Set;
-	FIELD field_7220 playersRated Ljava/util/Set;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_677;)V
-		ARG 1 game
-	METHOD method_3715 getEntries ()Ljava/util/List;
-	METHOD method_3716 move (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_682;Lnet/minecraft/server/level/ServerLevel;)Z
+CLASS com/boehmod/blockfront/DW com/boehmod/blockfront/game/GameVoteManager
+	FIELD M playersVoted Ljava/util/Set;
+	FIELD MB field_6593 I
+	FIELD MC field_6594 I
+	FIELD N playersRated Ljava/util/Set;
+	FIELD O playersVoted_2 Ljava/util/Set;
+	FIELD P playersVoted_3 Ljava/util/Set;
+	FIELD aj pendingTransferGame Ljava/util/UUID;
+	FIELD em entries Ljava/util/List;
+	FIELD en entries_2 Ljava/util/List;
+	FIELD lv active Z
+	FIELD lw outcomeStarted Z
+	FIELD lx transferConfirmed Z
+	FIELD y game Lcom/boehmod/blockfront/yk;
+	FIELD z game_2 Lcom/boehmod/blockfront/yk;
+	METHOD A announceStreakLeader (Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD I removePlayer (Ljava/util/UUID;)V
+		ARG 1 uuid
+	METHOD J addPlayerRate (Ljava/util/UUID;)V
+		ARG 1 uuid
+	METHOD M hasPlayerRated (Ljava/util/UUID;)Z
+		ARG 1 uuid
+	METHOD a resolveLobbyMove (Lcom/boehmod/blockfront/sw;)Lcom/boehmod/blockfront/yz;
+	METHOD a populateAlternatives (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/Dk;)V
 		ARG 1 manager
-		ARG 2 playerManager
-		ARG 3 level
-	METHOD method_3717 vote (Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;Ljava/lang/String;)V
+		ARG 2 gameType
+	METHOD a populateAlternatives_2 (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;)V
+	METHOD a selectVoteCandidates (Lcom/boehmod/blockfront/sw;Ljava/util/List;ILjava/util/concurrent/ThreadLocalRandom;)Ljava/util/List;
+	METHOD a addSameTypeOptions (Lcom/boehmod/blockfront/sw;Ljava/util/List;Ljava/util/concurrent/ThreadLocalRandom;)V
+	METHOD a vote (Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;Ljava/lang/String;)V
 		ARG 1 player
 		ARG 2 map
 		ARG 3 gameType
-	METHOD method_3718 reset ()V
-	METHOD method_3719 startVoteSequence (Lcom/boehmod/blockfront/unnamed/BF_445;)V
-		ARG 1 manager
-	METHOD method_3720 isOption (Ljava/lang/String;)Z
+	METHOD aA isOption (Ljava/lang/String;)Z
 		ARG 1 name
-	METHOD method_3721 removePlayer (Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_5610 populateAlternatives (Lcom/boehmod/blockfront/unnamed/BF_445;Lcom/boehmod/blockfront/unnamed/BF_925;)V
-		ARG 1 manager
-		ARG 2 gameType
-	METHOD method_5611 populate (Ljava/util/List;Ljava/util/concurrent/ThreadLocalRandom;)V
-		ARG 1 games
-		ARG 2 random
-	METHOD method_6110 isActive ()Z
-	METHOD method_6111 hasPlayerRated (Ljava/util/UUID;)Z
-		ARG 1 uuid
-	METHOD method_6112 addPlayerRate (Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_6765 read (Lio/netty/buffer/ByteBuf;)V
+	METHOD aO onTransferResult (Z)V
+	METHOD ag reset ()V
+	METHOD b isMovePending (Lcom/boehmod/blockfront/sw;)Z
+	METHOD bZ getEntries ()Ljava/util/List;
+	METHOD c read (Lio/netty/buffer/ByteBuf;)V
 		ARG 1 buf
-	METHOD method_6766 write (Lio/netty/buffer/ByteBuf;)V
+	METHOD d startVoteSequence (Lcom/boehmod/blockfront/sw;)V
+		ARG 1 manager
+	METHOD e startVoteSequence_2 (Lcom/boehmod/blockfront/sw;)V
+	METHOD hy isActive ()Z
+	METHOD ll tickPendingMoves ()V
+	METHOD lm cancelPendingTransfer ()V
+	METHOD <init> (Lcom/boehmod/blockfront/yk;)V
+		ARG 1 game
+	METHOD write (Lio/netty/buffer/ByteBuf;)V
 		ARG 1 buf

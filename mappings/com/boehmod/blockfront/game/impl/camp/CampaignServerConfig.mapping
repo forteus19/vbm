@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/JY com/boehmod/blockfront/game/impl/camp/CampaignServerConfig
+	FIELD j GSON Lcom/google/gson/Gson;
+	FIELD kJ mission Ljava/lang/String;
+	FIELD kK FILE_NAME Ljava/lang/String;
+	FIELD oh freshWorldOnBoot Z
+	METHOD D getPv_2 ()Z
+	METHOD a createDefault ()Lcom/boehmod/blockfront/JY;
+	METHOD a load (Ljava/io/File;)Lcom/boehmod/blockfront/JY;
+	METHOD a save (Ljava/io/File;)V
+	METHOD aM getJB ()Ljava/lang/String;
+	METHOD jO getPv ()Z

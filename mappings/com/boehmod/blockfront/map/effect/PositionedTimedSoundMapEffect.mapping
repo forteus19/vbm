@@ -1,9 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_738 com/boehmod/blockfront/map/effect/PositionedTimedSoundMapEffect
-	FIELD field_3156 time I
-	FIELD field_3157 sound Ljava/util/function/Supplier;
-	FIELD field_3158 pitch F
-	FIELD field_3159 DEBUG_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	FIELD field_3161 volume F
-	FIELD field_3162 activationDistance F
-	FIELD field_3163 maxTime I
-	FIELD field_7503 CODEC Lcom/mojang/serialization/MapCodec;
+CLASS com/boehmod/blockfront/cX com/boehmod/blockfront/map/effect/PositionedTimedSoundMapEffect
+	FIELD a currentSound Lnet/minecraft/client/resources/sounds/SimpleSoundInstance;
+	FIELD dH maxTime I
+	METHOD T requiresFancyGraphics ()Z
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a updateClient (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V

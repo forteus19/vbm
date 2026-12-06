@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/G com/boehmod/blockfront/client/ac/check/ShaderModsCheck
+	FIELD ab checkCooldown I
+	FIELD ak CHECK_INTERVAL_TICKS I
+	FIELD o MOD_IDS Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD p PACKAGE_PREFIXES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD i getId ()I
+	METHOD i findShaderModId ()Ljava/lang/String;
+	METHOD j findShaderPackage ()Ljava/lang/String;

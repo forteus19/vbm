@@ -1,5 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_804 com/boehmod/blockfront/game/impl/dom/DominationPlayerManager
-	FIELD field_3410 CPOINT_DEFENDED_MESSAGE Lnet/minecraft/network/chat/Component;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_802;Lcom/boehmod/blockfront/common/player/c;)V
+CLASS com/boehmod/blockfront/BZ com/boehmod/blockfront/game/impl/dom/DominationPlayerManager
+	FIELD qd CPOINT_DEFENDED_MESSAGE Lnet/minecraft/network/chat/Component;
+	METHOD a onPlayerRespawn (Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a getWinningTeam (Lnet/minecraft/server/level/ServerLevel;Ljava/util/Set;Lcom/boehmod/blockfront/yt;)Lcom/boehmod/blockfront/yQ;
+	METHOD b onPlayerKilled (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/world/damagesource/DamageSource;Ljava/util/Set;)V
+	METHOD <init> (Lcom/boehmod/blockfront/BX;Lcom/boehmod/blockfront/common/player/c;)V
 		ARG 1 game
 		ARG 2 playerData

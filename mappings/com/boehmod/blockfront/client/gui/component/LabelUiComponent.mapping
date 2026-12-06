@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/qb com/boehmod/blockfront/client/gui/component/LabelUiComponent
+	FIELD Sm cachedMaxWidth F
+	FIELD a cachedLanguage Lnet/minecraft/locale/Language;
+	FIELD as text Lnet/minecraft/network/chat/Component;
+	FIELD bM scale F
+	FIELD bZ outlineColor Lcom/boehmod/blockfront/qM;
+	FIELD f layout Lcom/boehmod/blockfront/qi;
+	FIELD f visualText Lnet/minecraft/util/FormattedCharSequence;
+	FIELD gf shadow Z
+	FIELD ix cachedWidth I
+	METHOD E getAh ()Lnet/minecraft/network/chat/Component;
+	METHOD a scale (F)Lcom/boehmod/blockfront/qb;
+	METHOD a color (Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/qb;
+	METHOD a layout (Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/qb;
+	METHOD a text (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/qb;
+	METHOD a shadow (Z)Lcom/boehmod/blockfront/qb;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD bg textWidth ()I
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V
+	METHOD he refreshText ()V
+	CLASS 1 1

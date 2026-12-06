@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/yg$a com/boehmod/blockfront/util/UnusedEmptyClass3$Snapshot
+	FIELD a damageSource Lnet/minecraft/world/damagesource/DamageSource;
+	FIELD f player Lnet/minecraft/world/entity/player/Player;
+	METHOD a getA ()Lnet/minecraft/world/damagesource/DamageSource;
+	METHOD c getF ()Lnet/minecraft/world/entity/player/Player;

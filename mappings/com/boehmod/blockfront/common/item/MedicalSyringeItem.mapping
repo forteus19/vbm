@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_974 com/boehmod/blockfront/common/item/MedicalSyringeItem
+CLASS com/boehmod/blockfront/EK com/boehmod/blockfront/common/item/MedicalSyringeItem
+	FIELD qr HEALED_MESSAGE Lnet/minecraft/network/chat/Component;
+	METHOD a canApply (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Ljava/util/Set;)Z
+	METHOD a shouldScoreHeal (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/player/Player;)Z
+	METHOD a applyEffect (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/player/Player;)V
+	METHOD b getPopupMessage (Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/network/chat/Component;
+	METHOD d formatTargetNotice (Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/Component;
+	METHOD hA appliesMedicAssist ()Z

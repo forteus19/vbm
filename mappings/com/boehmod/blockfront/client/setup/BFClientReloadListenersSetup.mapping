@@ -1,3 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1099 com/boehmod/blockfront/client/setup/BFClientReloadListenersSetup
-	METHOD method_5131 register (Lnet/neoforged/neoforge/client/event/RegisterClientReloadListenersEvent;)V
+CLASS com/boehmod/blockfront/lu com/boehmod/blockfront/client/setup/BFClientReloadListenersSetup
+	METHOD a method_9119 (Lnet/minecraft/server/packs/resources/ResourceManager;)V
+	METHOD b method_9088 (Lnet/minecraft/server/packs/resources/ResourceManager;)V
+	METHOD b register (Lnet/neoforged/neoforge/client/event/RegisterClientReloadListenersEvent;)V
 		ARG 0 event
+	METHOD c method_5130 (Lnet/minecraft/server/packs/resources/ResourceManager;)V

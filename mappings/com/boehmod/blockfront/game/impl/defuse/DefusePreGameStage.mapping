@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/BS com/boehmod/blockfront/game/impl/defuse/DefusePreGameStage
+	METHOD a createNextStage_2 (Lcom/boehmod/blockfront/BK;)Lcom/boehmod/blockfront/DB;
+	METHOD a createNextStage (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/DB;
+	METHOD d onStageEnd (Lcom/boehmod/blockfront/DC;)V

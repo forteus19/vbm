@@ -1,2 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_763 com/boehmod/blockfront/game/impl/boot/BootcampTexturePoint
-	FIELD field_7403 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/yY com/boehmod/blockfront/game/impl/boot/BootcampTexturePoint
+	FIELD et textureName Ljava/lang/String;
+	FIELD gf texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD v CODEC Lcom/mojang/serialization/Codec;
+	METHOD L getTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a copy ()Lcom/boehmod/blockfront/yY;
+	METHOD a method_6458 (Lcom/boehmod/blockfront/yY;)Ljava/lang/Double;
+	METHOD a method_6459 (Lcom/boehmod/blockfront/yY;)Ljava/lang/Float;
+	METHOD a method_6460 (Lcom/boehmod/blockfront/yY;)Ljava/lang/String;
+	METHOD a method_6461 (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/String;)Lcom/boehmod/blockfront/yY;
+	METHOD b method_6462 (Lcom/boehmod/blockfront/yY;)Ljava/lang/Double;
+	METHOD b method_6463 (Lcom/boehmod/blockfront/yY;)Ljava/lang/Float;
+	METHOD c method_6464 (Lcom/boehmod/blockfront/yY;)Ljava/lang/Double;
+	METHOD c read (Lio/netty/buffer/ByteBuf;)V
+	METHOD d copy ()Lcom/boehmod/blockfront/yH;
+	METHOD j method_6429 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

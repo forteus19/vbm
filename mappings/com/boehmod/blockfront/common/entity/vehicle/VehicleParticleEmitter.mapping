@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/xf com/boehmod/blockfront/common/entity/vehicle/VehicleParticleEmitter
+	FIELD F offset Lnet/minecraft/world/phys/Vec3;
+	FIELD M velocity Lnet/minecraft/world/phys/Vec3;
+	METHOD J getTextureLocation ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createParticleOptions (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/wU;)Lnet/minecraft/core/particles/ParticleOptions;
+	METHOD a velocity (Lnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/xf;
+	METHOD b shouldEmit (Lcom/boehmod/blockfront/wU;)Z
+	METHOD f tickServer (Lcom/boehmod/blockfront/wU;)V
+	METHOD i tickClient (Lcom/boehmod/blockfront/wU;)V
+	METHOD j emit (Lcom/boehmod/blockfront/wU;)V

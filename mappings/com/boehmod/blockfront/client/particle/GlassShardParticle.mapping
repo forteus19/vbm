@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/kC com/boehmod/blockfront/client/particle/GlassShardParticle
+	FIELD LS MIN_ALPHA F
+	FIELD ee stained Z
+	METHOD V getAlphaMultiplier ()F
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	METHOD z setColor (I)V
+	CLASS a Provider
+		FIELD ef stained Z
+		FIELD l sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

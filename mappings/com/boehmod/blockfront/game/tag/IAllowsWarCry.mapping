@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_829 com/boehmod/blockfront/game/tag/IAllowsWarCry
+CLASS com/boehmod/blockfront/Bc com/boehmod/blockfront/game/tag/IAllowsWarCry
+	METHOD a canWarCry (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/server/level/ServerPlayer;)Z
+	METHOD a playWarCry (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/Do;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/UUID;)V
+	METHOD a markGGStageSeen (Lnet/minecraft/world/level/Level;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD a hasSeenGGStage (Lnet/minecraft/world/level/Level;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)Z
+	METHOD dG getSpawnProtectionRadius ()F

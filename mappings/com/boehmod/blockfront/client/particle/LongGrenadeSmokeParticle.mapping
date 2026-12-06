@@ -1,2 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_327 com/boehmod/blockfront/client/particle/LongGrenadeSmokeParticle
-	CLASS BF_328 Provider
+CLASS com/boehmod/blockfront/kg com/boehmod/blockfront/client/particle/LongGrenadeSmokeParticle
+	CLASS a Provider
+		FIELD a sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

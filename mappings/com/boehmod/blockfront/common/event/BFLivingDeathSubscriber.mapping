@@ -1,7 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_711 com/boehmod/blockfront/common/event/BFLivingDeathSubscriber
-	FIELD field_3029 SCOOTER_UUID Ljava/util/UUID;
-	METHOD method_3052 spawnCorpse (Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/entity/LivingEntity;)V
+CLASS com/boehmod/blockfront/xI com/boehmod/blockfront/common/event/BFLivingDeathSubscriber
+	FIELD K SCOOTER_UUID Ljava/util/UUID;
+	FIELD ZD field_3027 F
+	FIELD ZE field_3028 F
+	METHOD a hasOnlyUnloadedGuns (Lnet/minecraft/server/level/ServerPlayer;)Z
+	METHOD a method_3051 (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/world/entity/item/ItemEntity;
+	METHOD a spawnCorpse (Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/entity/LivingEntity;)V
 		ARG 0 damageSource
 		ARG 1 entity
-	METHOD method_3054 onLivingDeath (Lnet/neoforged/neoforge/event/entity/living/LivingDeathEvent;)V
+	METHOD a onLivingDeath (Lnet/neoforged/neoforge/event/entity/living/LivingDeathEvent;)V
 		ARG 0 event
+	METHOD c method_3053 (Lnet/minecraft/world/item/ItemStack;)Z

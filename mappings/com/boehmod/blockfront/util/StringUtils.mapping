@@ -1,16 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1062 com/boehmod/blockfront/util/StringUtils
-	FIELD field_4330 FANCY_CHARACTERS Lit/unimi/dsi/fastutil/chars/Char2ObjectMap;
-	FIELD field_4331 FORMAT Ljava/text/NumberFormat;
-	METHOD method_4545 formatLong (J)Ljava/lang/String;
-		ARG 0 value
-	METHOD method_4546 abbreviate (Ljava/lang/String;I)Ljava/lang/String;
+CLASS com/boehmod/blockfront/JH com/boehmod/blockfront/util/StringUtils
+	FIELD a FANCY_CHARACTERS Lit/unimi/dsi/fastutil/chars/Char2ObjectMap;
+	FIELD a FORMAT Ljava/text/NumberFormat;
+	METHOD I makeFancy (Ljava/lang/String;)Ljava/lang/String;
+		ARG 0 str
+	METHOD a abbreviate (Ljava/lang/String;I)Ljava/lang/String;
 		ARG 0 str
 		ARG 1 max
-	METHOD method_4547 abbreviate (Ljava/lang/String;II)Ljava/lang/String;
+	METHOD a abbreviate (Ljava/lang/String;II)Ljava/lang/String;
 		ARG 0 str
 		ARG 1 min
 		ARG 2 max
-	METHOD method_4548 formatDuration (J)Ljava/lang/String;
+	METHOD b formatDuration (I)Ljava/lang/String;
+	METHOD d formatTimeAgo (J)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD e formatLong (J)Ljava/lang/String;
+		ARG 0 value
+	METHOD f formatFloat (F)Ljava/lang/String;
+	METHOD f formatDuration (J)Ljava/lang/String;
 		ARG 0 millis
-	METHOD method_4549 makeFancy (Ljava/lang/String;)Ljava/lang/String;
-		ARG 0 str

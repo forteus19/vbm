@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/iq com/boehmod/blockfront/client/screen/profile/ProfileThemeEditScreen
+	FIELD a theme Lcom/boehmod/bflib/cloud/common/player/ProfileTheme;
+	FIELD a selectedChannel Lcom/boehmod/blockfront/iq$a;
+	FIELD a colorPicker Lcom/boehmod/blockfront/pJ;
+	FIELD b badge Lcom/boehmod/blockfront/jw;
+	FIELD bn SELECTED_CHANNEL_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD g hexField Lcom/boehmod/blockfront/qc;
+	FIELD lt TITLE Lnet/minecraft/network/chat/Component;
+	FIELD lu CANCEL Lnet/minecraft/network/chat/Component;
+	FIELD lv RESET Lnet/minecraft/network/chat/Component;
+	FIELD lw RESET_ALL Lnet/minecraft/network/chat/Component;
+	FIELD lx SAVE Lnet/minecraft/network/chat/Component;
+	FIELD x channelButtons Ljava/util/Map;
+	METHOD F open (Lnet/minecraft/client/Minecraft;)V
+	METHOD V getExtraHeight ()I
+	METHOD a applyColor (IZ)V
+	METHOD a selectChannel (Lcom/boehmod/blockfront/iq$a;)V
+	METHOD a addContent (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+	METHOD a createActionButton (Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/hm;
+	METHOD b applyChannel (Lcom/boehmod/blockfront/iq$a;)V
+	METHOD ea resetChannel ()V
+	METHOD eb saveTheme ()V
+	CLASS a ColorChannel

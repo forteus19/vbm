@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1214 com/boehmod/blockfront/client/world/weather/SnowWeatherEffect
+CLASS com/boehmod/blockfront/aI com/boehmod/blockfront/client/world/weather/SnowWeatherEffect
+	FIELD aK field_7054 F
+	FIELD bW field_7638 I
+	FIELD bX field_7639 I
+	FIELD bY field_7640 I
+	FIELD bZ field_7641 I
+	FIELD ca field_7642 I
+	METHOD a tick (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;F)V

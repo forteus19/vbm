@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/Jz com/boehmod/blockfront/client/gui/chat/ChatNameHighlighter
+	FIELD s HIGHLIGHT_STYLE Lnet/minecraft/network/chat/Style;
+	METHOD a isNameCharacter (C)Z
+	METHOD a indexOfWord (Ljava/lang/String;Ljava/lang/String;I)I
+	METHOD a findEarliestMatch (Ljava/lang/String;Ljava/util/List;I)I
+	METHOD a buildHighlightedText (Ljava/lang/String;Ljava/util/List;Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a highlightName (Lnet/minecraft/network/chat/Component;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD a highlightNames (Lnet/minecraft/network/chat/Component;Ljava/util/List;)Lnet/minecraft/network/chat/Component;
+	METHOD a highlightWithReplacement (Lnet/minecraft/network/chat/Component;Ljava/util/List;Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/Component;
+	METHOD b buildHighlightedTextSingle (Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD b matchLengthAt (Ljava/lang/String;Ljava/util/List;I)I
+	METHOD j containsName (Ljava/lang/String;Ljava/lang/String;)Z

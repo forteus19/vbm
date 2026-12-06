@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/et com/boehmod/blockfront/client/gui/hud/GunFeedComponent
+	FIELD hu bulletCount I
+	METHOD a setBulletCount (I)Lcom/boehmod/blockfront/et;
+	METHOD a update (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/network/chat/Style;IF)V
+	METHOD aP onBulletCountChanged ()V

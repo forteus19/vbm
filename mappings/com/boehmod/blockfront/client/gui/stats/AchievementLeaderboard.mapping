@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/if com/boehmod/blockfront/client/gui/stats/AchievementLeaderboard
+	FIELD DY WIDTH F
+	FIELD DZ HEIGHT F
+	FIELD Ea CONTENT_RIGHT_MARGIN F
+	FIELD Eb LOADING_WIDTH F
+	FIELD Ec HEADER_Y F
+	FIELD Ed HEADER_HEIGHT F
+	FIELD Ee HEADER_LABEL_OFFSET F
+	FIELD Ef REFRESH_ICON_Y F
+	FIELD Eg SCROLL_TIME_MS F
+	FIELD Eh SCROLL_VISIBLE_HEIGHT F
+	FIELD a scope Lcom/boehmod/blockfront/ig$a;
+	FIELD bb NODATA_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD bh countdownLabel Lcom/boehmod/blockfront/qb;
+	FIELD c loadingIndicator Lcom/boehmod/blockfront/hh;
+	FIELD dz REFRESH_BLACK_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD e scrollbar Lcom/boehmod/blockfront/pY;
+	FIELD h dataSupplier Ljava/util/function/Supplier;
+	FIELD ky ACHIEVEMENT_NODATA_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD t entriesColumn Lcom/boehmod/blockfront/pK;
+	METHOD aV refreshEntries ()V
+	METHOD dO updateCountdown ()V

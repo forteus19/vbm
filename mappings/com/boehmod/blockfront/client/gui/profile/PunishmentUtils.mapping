@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/iu com/boehmod/blockfront/client/gui/profile/PunishmentUtils
+	FIELD a PUNISHMENT_ORDER Ljava/util/Comparator;
+	FIELD b soundEngineHelper Lcom/boehmod/blockfront/qm;
+	FIELD ml PUNISHMENTS_ENDING_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mm PUNISHMENTS_PERMANENT_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a formatDuration (J)Ljava/lang/String;
+	METHOD a getReasonLines (Lcom/boehmod/bflib/cloud/common/player/Punishment;)Ljava/util/List;
+	METHOD a getTypeLabel (Lcom/boehmod/bflib/cloud/common/player/Punishment;)Lnet/minecraft/network/chat/Component;
+	METHOD a createDetailLabel (Ljava/lang/String;Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/Component;
+	METHOD a sortPunishments (Ljava/util/Collection;)Ljava/util/List;
+	METHOD a formatDate (Ljava/util/Date;)Ljava/lang/String;
+	METHOD af getSeenPunishmentIds ()Ljava/util/List;
+	METHOD ag getActivePunishments ()Ljava/util/List;
+	METHOD b getDetailLines (Lcom/boehmod/bflib/cloud/common/player/Punishment;)Ljava/util/List;
+	METHOD b getEndsLabel (Lcom/boehmod/bflib/cloud/common/player/Punishment;)Lnet/minecraft/network/chat/Component;
+	METHOD c createValueComponent (Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	CLASS a Status

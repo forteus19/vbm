@@ -1,165 +1,234 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1856 com/boehmod/blockfront/client/gui/UiComponent
-	FIELD field_13969 x F
-	FIELD field_13970 y F
-	FIELD field_13971 opacity F
-	FIELD field_13975 name Ljava/lang/String;
-	FIELD field_13979 visible Z
-	FIELD field_13981 tickHandlers Ljava/util/List;
-	FIELD field_13982 uiManager Lcom/boehmod/blockfront/unnamed/BF_1864;
-	FIELD field_13984 layoutProperties [Lcom/boehmod/blockfront/unnamed/BF_1934;
-	FIELD field_13985 layoutValuesComputed [Z
-	FIELD field_13986 children Ljava/util/List;
-	FIELD field_13987 frameHandlers Ljava/util/List;
-	FIELD field_13988 mouseClickedHandlers Ljava/util/List;
-	FIELD field_13989 mouseReleasedHandlers Ljava/util/List;
-	FIELD field_13990 mouseDraggedHandlers Ljava/util/List;
-	FIELD field_13991 mouseScrollHandlers Ljava/util/List;
-	FIELD field_13992 charTypedHandlers Ljava/util/List;
-	FIELD field_13993 drawHookMethodName Ljava/lang/String;
-	FIELD field_13995 parent Lcom/boehmod/blockfront/unnamed/BF_1856;
-	FIELD field_13996 tooltip Ljava/util/function/Supplier;
-	FIELD field_13997 color Lcom/boehmod/blockfront/unnamed/BF_1911;
-	FIELD field_13998 flowIgnored Z
-	FIELD field_13999 noRender Z
-	FIELD field_14000 cursorPassthrough Z
-	FIELD field_14001 scissorAddonPresent Z
-	FIELD field_14004 constraintCycleWarning Z
-	FIELD field_14005 renderAddons Ljava/util/List;
-	FIELD field_14006 narrationMessage Lnet/minecraft/network/chat/Component;
-	FIELD field_14007 NUM_LAYOUT_PROPERTIES I
-	FIELD field_14009 layoutFlagValues [I
-	FIELD field_14010 layoutValues [F
-	METHOD method_11493 getDebugName ()Ljava/lang/String;
-	METHOD method_11494 getDrawHookMethodName ()Ljava/lang/String;
-	METHOD method_11496 getChildren ()Ljava/util/List;
-	METHOD method_11498 scissorArea ()Z
-	METHOD method_11499 getUiManager ()Lcom/boehmod/blockfront/unnamed/BF_1864;
-	METHOD method_11500 getColor ()Lcom/boehmod/blockfront/unnamed/BF_1911;
-	METHOD method_11501 getTooltip ()Ljava/util/function/Supplier;
-	METHOD method_11505 x (F)Lcom/boehmod/blockfront/unnamed/BF_1856;
+CLASS com/boehmod/blockfront/px com/boehmod/blockfront/client/gui/UiComponent
+	FIELD F layoutValues [F
+	FIELD M layoutFlagValues [I
+	FIELD QX x F
+	FIELD QY y F
+	FIELD QZ opacity F
+	FIELD Ra translationX F
+	FIELD Rb translationY F
+	FIELD Rc MIN_RENDER_OPACITY F
+	FIELD a parent_2 Lcom/boehmod/blockfront/pz;
+	FIELD a DRAW_HOOK_CACHE Ljava/lang/ClassValue;
+	FIELD a layoutProperties [Lcom/boehmod/blockfront/qi;
+	FIELD a layoutValuesComputed [Z
+	FIELD ap visible Z
+	FIELD b uiManager Lcom/boehmod/blockfront/pD;
+	FIELD bK children Ljava/util/List;
+	FIELD bL frameHandlers Ljava/util/List;
+	FIELD bM mouseClickedHandlers Ljava/util/List;
+	FIELD bN mouseReleasedHandlers Ljava/util/List;
+	FIELD bN hovered Z
+	FIELD bO mouseDraggedHandlers Ljava/util/List;
+	FIELD bP mouseScrollHandlers Ljava/util/List;
+	FIELD bQ charTypedHandlers Ljava/util/List;
+	FIELD bR color Lcom/boehmod/blockfront/qM;
+	FIELD bR hoverHandlers Ljava/util/List;
+	FIELD bS unhoverHandlers Ljava/util/List;
+	FIELD bT focusHandlers Ljava/util/List;
+	FIELD bU blurHandlers Ljava/util/List;
+	FIELD bV tickHandlers Ljava/util/List;
+	FIELD bW children_2 Ljava/util/List;
+	FIELD bX children_3 Ljava/util/List;
+	FIELD cf drawHookMethodName Ljava/lang/String;
+	FIELD d parent Lcom/boehmod/blockfront/px;
+	FIELD f renderAddons Ljava/util/List;
+	FIELD fM flowIgnored Z
+	FIELD fN noRender Z
+	FIELD fO cursorPassthrough Z
+	FIELD fP scissorAddonPresent Z
+	FIELD fQ hoverSoundEnabled Z
+	FIELD fR focusable Z
+	FIELD fS constraintCycleWarning Z
+	FIELD ol narrationMessage Lnet/minecraft/network/chat/Component;
+	FIELD w tooltip Ljava/util/function/Supplier;
+	FIELD x name Ljava/lang/String;
+	FIELD xL NUM_LAYOUT_PROPERTIES I
+	FIELD xM lastPositionUpdateFlag I
+	METHOD D getNarrationMessage ()Lnet/minecraft/network/chat/Component;
+	METHOD Q getDebugName ()Ljava/lang/String;
+	METHOD R getDrawHookMethodName ()Ljava/lang/String;
+	METHOD Y setHovered (Z)V
+	METHOD Z setFocused (Z)V
+	METHOD a getUiManager ()Lcom/boehmod/blockfront/pD;
+	METHOD a self_2 ()Lcom/boehmod/blockfront/pz;
+	METHOD a getColor ()Lcom/boehmod/blockfront/qM;
+	METHOD a getTopmostComponentAt (DD)Lcom/boehmod/blockfront/px;
+	METHOD a contains (DD)Z
+	METHOD a getSmallestComponentAt (DDLcom/boehmod/blockfront/px;)Lcom/boehmod/blockfront/px;
+	METHOD a x (F)Lcom/boehmod/blockfront/px;
 		ARG 1 x
-	METHOD method_11506 size (FF)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a size (FF)Lcom/boehmod/blockfront/px;
 		ARG 1 width
 		ARG 2 height
-	METHOD method_11507 addTo (Lcom/boehmod/blockfront/unnamed/BF_1856;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a setUiManager (Lcom/boehmod/blockfront/pD;)V
+	METHOD a animate (Lcom/boehmod/blockfront/pE;F)Lcom/boehmod/blockfront/pC;
+	METHOD a addTo (Lcom/boehmod/blockfront/px;)Lcom/boehmod/blockfront/px;
 		ARG 1 parent
-	METHOD method_11508 removeChild (Lcom/boehmod/blockfront/unnamed/BF_1856;)V
-		ARG 1 child
-	METHOD method_11510 renderAddon (Lcom/boehmod/blockfront/unnamed/BF_1886;)Lcom/boehmod/blockfront/unnamed/BF_1856;
-		ARG 1 addon
-	METHOD method_11511 removeRenderAddon (Lcom/boehmod/blockfront/unnamed/BF_1886;)V
-		ARG 1 addon
-	METHOD method_11512 handleMouseScroll (Lcom/boehmod/blockfront/unnamed/BF_1890;)V
-		ARG 1 event
-	METHOD method_11513 color (Lcom/boehmod/blockfront/unnamed/BF_1911;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a markDirty (Lcom/boehmod/blockfront/pz;)V
+	METHOD a color (Lcom/boehmod/blockfront/qM;)Lcom/boehmod/blockfront/px;
 		ARG 1 color
-	METHOD method_11514 color (Lcom/boehmod/blockfront/unnamed/BF_1915;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a color (Lcom/boehmod/blockfront/qN;)Lcom/boehmod/blockfront/px;
 		ARG 1 target
-	METHOD method_11515 x (Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a x (Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/px;
 		ARG 1 layout
-	METHOD method_11516 position (Lcom/boehmod/blockfront/unnamed/BF_1934;Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a position (Lcom/boehmod/blockfront/qi;Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/px;
 		ARG 1 layoutX
 		ARG 2 layoutY
-	METHOD method_11517 getLayoutValue (Lcom/boehmod/blockfront/unnamed/BF_1952;)F
+	METHOD a getLayoutValue (Lcom/boehmod/blockfront/qk;)F
 		ARG 1 property
-	METHOD method_11518 getLayout (Lcom/boehmod/blockfront/unnamed/BF_1952;)Lcom/boehmod/blockfront/unnamed/BF_1934;
+	METHOD a getLayout (Lcom/boehmod/blockfront/qk;)Lcom/boehmod/blockfront/qi;
 		ARG 1 property
-	METHOD method_11519 warnConstraintCycle (Lcom/boehmod/blockfront/unnamed/BF_1952;)V
+	METHOD a warnConstraintCycle (Lcom/boehmod/blockfront/qk;)V
 		ARG 1 property
-	METHOD method_11520 layout (Lcom/boehmod/blockfront/unnamed/BF_1952;Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a layout (Lcom/boehmod/blockfront/qk;Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/px;
 		ARG 1 property
 		ARG 2 layout
-	METHOD method_11523 name (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a setLayoutProperty (Lcom/boehmod/blockfront/qk;Lcom/boehmod/blockfront/qi;)V
+	METHOD a addSoundIndicator (Lcom/boehmod/blockfront/qm;)Lcom/boehmod/blockfront/px;
+	METHOD a renderAddon (Lcom/boehmod/blockfront/qy;)Lcom/boehmod/blockfront/px;
+		ARG 1 addon
+	METHOD a removeRenderAddon (Lcom/boehmod/blockfront/qy;)V
+		ARG 1 addon
+	METHOD a removeChild_2 (Lcom/boehmod/blockfront/sr$a;)V
+	METHOD a onHover (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/px;
+	METHOD a addCloudSubscription (Ljava/lang/Runnable;[Lcom/boehmod/blockfront/ss;)Lcom/boehmod/blockfront/px;
+	METHOD a name (Ljava/lang/String;)Lcom/boehmod/blockfront/px;
 		ARG 1 name
-	METHOD method_11524 isDrawHookMethod (Ljava/lang/reflect/Method;)Z
+	METHOD a isDrawHookMethod (Ljava/lang/reflect/Method;)Z
 		ARG 0 method
-	METHOD method_11525 runEventHandlers (Ljava/util/List;Lcom/boehmod/blockfront/unnamed/BF_1887;)V
+	METHOD a runEventHandlers (Ljava/util/List;Lcom/boehmod/blockfront/qz;)V
 		ARG 0 handlers
 		ARG 1 event
-	METHOD method_11526 onMouseClicked (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a addCloudSubscriptionFor (Ljava/util/UUID;Ljava/lang/Runnable;[Lcom/boehmod/blockfront/ss;)Lcom/boehmod/blockfront/px;
+	METHOD a addIndicator (Ljava/util/function/BooleanSupplier;)Lcom/boehmod/blockfront/px;
+	METHOD a onMouseClicked (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/px;
 		ARG 1 handler
-	METHOD method_11527 tooltip (Ljava/util/function/Supplier;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a tooltip (Ljava/util/function/Supplier;)Lcom/boehmod/blockfront/px;
 		ARG 1 linesSupplier
-	METHOD method_11528 narration (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a narration (Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/px;
 		ARG 1 message
-	METHOD method_11529 visible (Z)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a visible (Z)Lcom/boehmod/blockfront/px;
 		ARG 1 visible
-	METHOD method_11530 children ([Lcom/boehmod/blockfront/unnamed/BF_1856;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a children ([Lcom/boehmod/blockfront/px;)Lcom/boehmod/blockfront/px;
 		ARG 1 children
-	METHOD method_11531 tooltip ([Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD a tooltip ([Lnet/minecraft/network/chat/Component;)Lcom/boehmod/blockfront/px;
 		ARG 1 lines
-	METHOD method_11532 isVisible ()Z
-	METHOD method_11533 getWidth ()F
-	METHOD method_11534 isFlowIgnored ()Z
-	METHOD method_11535 getHeight ()F
-	METHOD method_11536 isRenderingDisabled ()Z
-	METHOD method_11537 getX ()F
-	METHOD method_11538 isCursorPassthrough ()Z
-	METHOD method_11539 getY ()F
-	METHOD method_11540 scissorEnabled ()Z
-	METHOD method_11541 getEndX ()F
-	METHOD method_11543 getEndY ()F
-	METHOD method_11553 getOpacity ()F
-	METHOD method_11554 disableSiblingFlush ()Z
-	METHOD method_11556 hasHook ()Z
-	METHOD method_11557 self ()Lcom/boehmod/blockfront/unnamed/BF_1856;
-	METHOD method_11558 y (F)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD aM scissorArea ()Z
+	METHOD au getChildren ()Ljava/util/List;
+	METHOD b self ()Lcom/boehmod/blockfront/px;
+	METHOD b getTooltip ()Ljava/util/function/Supplier;
+	METHOD b y (F)Lcom/boehmod/blockfront/px;
 		ARG 1 y
-	METHOD method_11559 child (Lcom/boehmod/blockfront/unnamed/BF_1856;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD b child (Lcom/boehmod/blockfront/px;)Lcom/boehmod/blockfront/px;
 		ARG 1 child
-	METHOD method_11560 onChildAdded (Lcom/boehmod/blockfront/unnamed/BF_1856;)V
-		ARG 1 child
-	METHOD method_11561 handleCharTyped (Lcom/boehmod/blockfront/unnamed/BF_1888;)V
-		ARG 1 event
-	METHOD method_11562 y (Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD b propagateDirty (Lcom/boehmod/blockfront/pz;)V
+	METHOD b y (Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/px;
 		ARG 1 layout
-	METHOD method_11563 size (Lcom/boehmod/blockfront/unnamed/BF_1934;Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD b size (Lcom/boehmod/blockfront/qi;Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/px;
 		ARG 1 width
 		ARG 2 height
-	METHOD method_11565 initList (Ljava/util/List;)Ljava/util/List;
-	METHOD method_11566 onMouseReleased (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD b onUnhover (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/px;
+	METHOD b orEmpty (Ljava/util/List;)Ljava/util/List;
+	METHOD b onMouseReleased (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/px;
 		ARG 1 handler
-	METHOD method_11567 cursorPassthrough (Z)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD b cursorPassthrough (Z)Lcom/boehmod/blockfront/px;
 		ARG 1 cursorPassthrough
-	METHOD method_11568 getParent ()Lcom/boehmod/blockfront/unnamed/BF_1856;
-	METHOD method_11569 width (F)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD bh getWidth ()F
+	METHOD bi getHeight ()F
+	METHOD bj getX ()F
+	METHOD bk getY ()F
+	METHOD bl getEndX ()F
+	METHOD bm getEndY ()F
+	METHOD bn getContentOffsetX ()F
+	METHOD bo getContentOffsetY ()F
+	METHOD bp getTotalTranslationX ()F
+	METHOD bq getTotalTranslationY ()F
+	METHOD br getOpacity ()F
+	METHOD c getParent ()Lcom/boehmod/blockfront/px;
+	METHOD c width (F)Lcom/boehmod/blockfront/px;
 		ARG 1 width
-	METHOD method_11570 width (Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD c handleCharTyped (Lcom/boehmod/blockfront/qA;)V
+		ARG 1 event
+	METHOD c width (Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/px;
 		ARG 1 layout
-	METHOD method_11573 onMouseDragged (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD c onFocus (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/px;
+	METHOD c initList (Ljava/util/List;)Ljava/util/List;
+	METHOD c onMouseDragged (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/px;
 		ARG 1 handler
-	METHOD method_11575 getLastVisibleSibling ()Lcom/boehmod/blockfront/unnamed/BF_1856;
-	METHOD method_11576 height (F)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD c hoverSound (Z)Lcom/boehmod/blockfront/px;
+	METHOD cN isFlowIgnored ()Z
+	METHOD cO isRenderingDisabled ()Z
+	METHOD cP isCursorPassthrough ()Z
+	METHOD cQ scissorEnabled ()Z
+	METHOD cR isHoverSoundEnabled ()Z
+	METHOD cS isFocusable ()Z
+	METHOD cT isFocused ()Z
+	METHOD cU isHovered ()Z
+	METHOD cV acceptsClicks ()Z
+	METHOD cW acceptsScroll ()Z
+	METHOD cX isPickable ()Z
+	METHOD cY hasHook ()Z
+	METHOD cm isVisible ()Z
+	METHOD d getLastVisibleSibling ()Lcom/boehmod/blockfront/px;
+	METHOD d height (F)Lcom/boehmod/blockfront/px;
 		ARG 1 height
-	METHOD method_11577 height (Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD d handleMouseScroll (Lcom/boehmod/blockfront/qC;)V
+		ARG 1 event
+	METHOD d height (Lcom/boehmod/blockfront/qi;)Lcom/boehmod/blockfront/px;
 		ARG 1 layout
-	METHOD method_11579 onMouseScroll (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD d onBlur (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/px;
+	METHOD d onMouseScroll (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/px;
 		ARG 1 handler
-	METHOD method_11580 clearChildren ()V
-	METHOD method_11581 updatePosition ()V
-	METHOD method_11582 tick ()V
-	METHOD method_11583 center ()Lcom/boehmod/blockfront/unnamed/BF_1856;
-	METHOD method_11584 opacity (F)Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD e center ()Lcom/boehmod/blockfront/px;
+	METHOD e xFromEnd (F)Lcom/boehmod/blockfront/px;
+	METHOD e onTick (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/px;
+		ARG 1 handler
+	METHOD e onCharTyped (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/px;
+		ARG 1 handler
+	METHOD f fill ()Lcom/boehmod/blockfront/px;
+	METHOD f yFromEnd (F)Lcom/boehmod/blockfront/px;
+	METHOD f onTick_2 (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/px;
+	METHOD f onFrame (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/px;
+		ARG 1 handler
+	METHOD g flowIgnored ()Lcom/boehmod/blockfront/px;
+	METHOD g inset (F)Lcom/boehmod/blockfront/px;
+	METHOD g translate (FF)V
+	METHOD gI clearChildren ()V
+	METHOD gJ clearChildren_3 ()V
+	METHOD gK updatePosition ()V
+	METHOD gL updateTick ()V
+	METHOD gM clearChildren_2 ()V
+	METHOD h noRender ()Lcom/boehmod/blockfront/px;
+	METHOD h opacity (F)Lcom/boehmod/blockfront/px;
 		ARG 1 opacity
-	METHOD method_11586 onTick (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/unnamed/BF_1856;
-		ARG 1 handler
-	METHOD method_11588 onCharTyped (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/unnamed/BF_1856;
-		ARG 1 handler
-	METHOD method_11589 fill ()Lcom/boehmod/blockfront/unnamed/BF_1856;
-	METHOD method_11590 draw (Lcom/boehmod/blockfront/unnamed/BF_1858;)V
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V
 		ARG 1 graphics
-	METHOD method_11591 handleMouseClicked (Lcom/boehmod/blockfront/unnamed/BF_1889;)V
+	METHOD i noCursor ()Lcom/boehmod/blockfront/px;
+	METHOD j hoverSound ()Lcom/boehmod/blockfront/px;
+	METHOD k focusable ()Lcom/boehmod/blockfront/px;
+	METHOD l handleMouseClicked (Lcom/boehmod/blockfront/qB;)V
 		ARG 1 event
-	METHOD method_11592 onFrame (Ljava/util/function/Consumer;)Lcom/boehmod/blockfront/unnamed/BF_1856;
-		ARG 1 handler
-	METHOD method_11593 flowIgnored ()Lcom/boehmod/blockfront/unnamed/BF_1856;
-	METHOD method_11594 handleMouseReleased (Lcom/boehmod/blockfront/unnamed/BF_1889;)V
+	METHOD m handleMouseReleased (Lcom/boehmod/blockfront/qB;)V
 		ARG 1 event
-	METHOD method_11595 noRender ()Lcom/boehmod/blockfront/unnamed/BF_1856;
-	METHOD method_11596 handleMouseDragged (Lcom/boehmod/blockfront/unnamed/BF_1889;)V
+	METHOD m runHandlers (Ljava/util/List;)V
+	METHOD n handleMouseDragged (Lcom/boehmod/blockfront/qB;)V
 		ARG 1 event
-	METHOD method_11597 noCursor ()Lcom/boehmod/blockfront/unnamed/BF_1856;
-	METHOD method_11601 render (Lcom/boehmod/blockfront/unnamed/BF_1858;)V
+	METHOD r removeChild (Lcom/boehmod/blockfront/px;)V
+		ARG 1 child
+	METHOD s onChildAdded (Lcom/boehmod/blockfront/px;)V
+		ARG 1 child
+	METHOD s drawOverlay (Lcom/boehmod/blockfront/py;)V
+	METHOD t render (Lcom/boehmod/blockfront/py;)V
 		ARG 1 graphics
-	METHOD method_11602 getNarrationMessage ()Lnet/minecraft/network/chat/Component;
-	CLASS BF_1857 DrawHook
+	CLASS 1 1
+		METHOD a computeValue (Ljava/lang/Class;)Ljava/lang/Boolean;
+	CLASS a CloudSubscription
+		FIELD C playerId Ljava/util/UUID;
+		FIELD a categories [Lcom/boehmod/blockfront/ss;
+		FIELD l callback Ljava/lang/Runnable;
+		METHOD a getCategories ()[Lcom/boehmod/blockfront/ss;
+		METHOD b dispatch (Lcom/boehmod/blockfront/sr$a;)V
+		METHOD e getCallback ()Ljava/lang/Runnable;
+		METHOD j getPlayerId ()Ljava/util/UUID;
+	CLASS b DrawHook

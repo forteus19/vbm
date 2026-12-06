@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1459 com/boehmod/blockfront/common/net/packet/BFGrenadeCookStartPacket
+CLASS com/boehmod/blockfront/Ic com/boehmod/blockfront/common/net/packet/BFGrenadeCookStartPacket
+	FIELD aP TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aS STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD nl near Z
+	METHOD a handle (Lcom/boehmod/blockfront/Ic;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD jh near ()Z

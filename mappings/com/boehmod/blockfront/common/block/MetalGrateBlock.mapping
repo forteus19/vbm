@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/tF com/boehmod/blockfront/common/block/MetalGrateBlock
+	FIELD a HALF Lnet/minecraft/world/level/block/state/properties/EnumProperty;
+	FIELD h WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD h BOTTOM_SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;
+	FIELD i TOP_SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;
+	FIELD j HORIZONTAL_FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;

@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_401 com/boehmod/blockfront/client/sound/instance/ArtilleryVehicleSoundInstance
+CLASS com/boehmod/blockfront/pb com/boehmod/blockfront/client/sound/instance/ArtilleryVehicleSoundInstance
+	FIELD a turretConfig Lcom/boehmod/blockfront/xh;

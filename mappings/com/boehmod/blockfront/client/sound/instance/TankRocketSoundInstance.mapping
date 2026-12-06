@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_400 com/boehmod/blockfront/client/sound/instance/TankRocketSoundInstance
+CLASS com/boehmod/blockfront/pa com/boehmod/blockfront/client/sound/instance/TankRocketSoundInstance
+	FIELD fA stopRequested Z
+	METHOD cI shouldStop ()Z
+	METHOD gD stopSound ()V

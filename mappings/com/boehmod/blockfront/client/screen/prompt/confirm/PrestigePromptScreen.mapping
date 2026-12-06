@@ -1,1 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_248 com/boehmod/blockfront/client/screen/prompt/confirm/PrestigePromptScreen
+CLASS com/boehmod/blockfront/iD com/boehmod/blockfront/client/screen/prompt/confirm/PrestigePromptScreen
+	FIELD HP field_13300 F
+	FIELD HQ field_13301 F
+	FIELD HR field_13302 F
+	FIELD HS field_13303 F
+	FIELD aH initialized Z
+	FIELD aK field_13293 D
+	FIELD ba emberParticles Ljava/util/List;
+	FIELD br backgroundColor1 Lcom/boehmod/blockfront/qM;
+	FIELD bs backgroundColor2 Lcom/boehmod/blockfront/qM;
+	FIELD dS PLAYER_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD mA MESSAGE_CANCEL_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mB PRESTIGE_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD mz MESSAGE_PRESTIGE_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a addContent (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+	METHOD a openIfCanPrestige (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/rP;)Z
+	METHOD ai method_11306 ()Ljava/util/List;
+	METHOD aj method_11307 ()Ljava/util/List;
+	METHOD c method_1077 (FLcom/boehmod/blockfront/dO;)Z
+	METHOD c method_12123 (Lcom/boehmod/blockfront/k;Z)V
+	METHOD ec close_2_2 ()V
+	METHOD et close2 ()V
+	METHOD s initTitle (Lcom/boehmod/blockfront/pL;)V

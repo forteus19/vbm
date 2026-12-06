@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/je com/boehmod/blockfront/client/gui/settings/SettingsEntryPanel
+	FIELD JD MAX_VALUE_WIDTH F
+	FIELD j valueLabel Lcom/boehmod/blockfront/qg;
+	METHOD K getValueColumnWidth ()F
+	METHOD N getValueWidth ()F
+	METHOD a getTextWidth (Lnet/minecraft/network/chat/Component;)F
+	METHOD n setLabelText (Lnet/minecraft/network/chat/Component;)V
+	CLASS a ValueWidthProvider

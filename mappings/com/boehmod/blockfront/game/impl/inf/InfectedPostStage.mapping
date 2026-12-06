@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_837 com/boehmod/blockfront/game/impl/inf/InfectedPostStage
+CLASS com/boehmod/blockfront/CI com/boehmod/blockfront/game/impl/inf/InfectedPostStage
+	METHOD a onStageStart (Lcom/boehmod/blockfront/DC;)V

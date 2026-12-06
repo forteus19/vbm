@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_610 com/boehmod/blockfront/common/entity/FireGrenadeEntity
+CLASS com/boehmod/blockfront/wM com/boehmod/blockfront/common/entity/FireGrenadeEntity
+	FIELD b entityDamageCounts Lit/unimi/dsi/fastutil/ints/Int2IntOpenHashMap;
+	FIELD b entitiesInRange Lit/unimi/dsi/fastutil/ints/IntOpenHashSet;
+	METHOD bX getMaxBounces ()I
+	METHOD cP getMaxRadius ()F
+	METHOD cQ getGrowthRate ()F
+	METHOD d affectNearbyEntity (Lnet/minecraft/world/entity/Entity;)V
+	METHOD g getIgniteSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD iX tickClient ()V
+	METHOD jd spawnSmokeParticles ()V
+	METHOD je onBurnEnd ()V
+	METHOD jf spawnDetonationEffects ()V
+	METHOD jg ignite ()V
+	METHOD jj stopMovement ()V

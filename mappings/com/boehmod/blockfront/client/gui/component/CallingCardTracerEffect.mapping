@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/jC com/boehmod/blockfront/client/gui/component/CallingCardTracerEffect
+	FIELD f driftFactors [F
+	FIELD g phaseOffsets [F
+	METHOD a drawBand (Lcom/boehmod/blockfront/py;FFFFFFFFF)V
+	METHOD b toArgb (F)I
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

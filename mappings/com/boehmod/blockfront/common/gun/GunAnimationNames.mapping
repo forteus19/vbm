@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/DY com/boehmod/blockfront/common/gun/GunAnimationNames
+	FIELD gK IDLE_EMPTY Ljava/lang/String;
+	FIELD gL IDLE Ljava/lang/String;
+	FIELD gM FIRE Ljava/lang/String;
+	FIELD gN FIRE_EMPTY Ljava/lang/String;
+	FIELD gO EQUIP Ljava/lang/String;
+	FIELD gP ATTACK Ljava/lang/String;
+	FIELD gQ CALL Ljava/lang/String;

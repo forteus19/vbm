@@ -1,0 +1,3 @@
+CLASS com/boehmod/blockfront/uZ com/boehmod/blockfront/common/block/ShapeCache
+	FIELD ao shapes Ljava/util/Map;
+	METHOD a getShape (Lnet/minecraft/core/Direction;ZZZ)Lnet/minecraft/world/phys/shapes/VoxelShape;

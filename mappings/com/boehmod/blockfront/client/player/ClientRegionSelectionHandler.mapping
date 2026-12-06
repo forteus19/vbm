@@ -1,1 +1,28 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1524 com/boehmod/blockfront/client/player/ClientRegionSelectionHandler
+CLASS com/boehmod/blockfront/be com/boehmod/blockfront/client/player/ClientRegionSelectionHandler
+	FIELD T CAGE_GRID_STEP D
+	FIELD U CAGE_MIN_Y_MARGIN D
+	FIELD V CAGE_MAX_Y_MARGIN D
+	FIELD a cachedSelection Lcom/boehmod/blockfront/common/player/f;
+	FIELD b cachedBoundary Lcom/boehmod/blockfront/yJ;
+	FIELD br field_9187 F
+	FIELD bs field_9188 F
+	FIELD bt LINE_THICKNESS F
+	FIELD bu CAGE_FILL_ALPHA F
+	FIELD bv field_9191 F
+	FIELD bw FACE_ALPHA F
+	FIELD bx field_9193 F
+	FIELD c CAGE_SETTINGS Lcom/boehmod/blockfront/dx$d;
+	FIELD cO cachedModificationCount I
+	METHOD a tick (Lcom/boehmod/blockfront/bD;)V
+	METHOD a getBoundary (Lcom/boehmod/blockfront/common/player/f;Z)Lcom/boehmod/blockfront/yJ;
+	METHOD a renderFace (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/phys/AABB;Lnet/minecraft/core/Direction;IF)V
+	METHOD a renderPoint (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/phys/Vec3;IF)V
+	METHOD a renderAabbSelection (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/Camera;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/common/player/f;ILcom/boehmod/blockfront/Eu$a$b;)V
+	METHOD a renderBoundarySelection (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/Camera;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/entity/player/Player;Lcom/boehmod/blockfront/common/player/f;IZ)V
+	METHOD a onInputInteractionKeyMappingTriggered (Lnet/neoforged/neoforge/client/event/InputEvent$InteractionKeyMappingTriggered;)V
+	METHOD a onPre (Lnet/neoforged/neoforge/client/event/InputEvent$MouseButton$Pre;)V
+	METHOD a renderHudInfo (Lnet/neoforged/neoforge/client/event/RenderGuiEvent$Post;)V
+	METHOD a onRenderLevelStage (Lnet/neoforged/neoforge/client/event/RenderLevelStageEvent;)V
+	METHOD b isHoldingWand (Lnet/minecraft/world/entity/player/Player;)Z
+	CLASS 1 1
+		FIELD j field_9201 [I

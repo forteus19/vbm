@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/KV com/boehmod/blockfront/client/voice/VoiceReplayBuffer
+	FIELD da BUFFER_WINDOW_MILLIS J
+	FIELD e frames Ljava/util/ArrayDeque;
+	METHOD a addFrame (JLcom/boehmod/blockfront/JO;[BI)V
+	METHOD b framesSince (J)Ljava/util/List;
+	METHOD h evictBefore (J)V
+	METHOD k hasFrameSince (J)Z
+	METHOD q clear ()V
+	CLASS a Frame
+		FIELD H data [B
+		FIELD db timestampMs J
+		FIELD e channel Lcom/boehmod/blockfront/JO;
+		METHOD I getTimestampMs ()J
+		METHOD b getData ()[B
+		METHOD c getChannel ()Lcom/boehmod/blockfront/JO;

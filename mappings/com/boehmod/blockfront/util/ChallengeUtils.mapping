@@ -1,4 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_412 com/boehmod/blockfront/util/ChallengeUtils
-	FIELD field_6321 MESSAGE_ERROR Lnet/minecraft/network/chat/MutableComponent;
-	METHOD method_1464 getComponent (Lcom/boehmod/bflib/cloud/common/player/challenge/Challenge;)Lnet/minecraft/network/chat/Component;
+CLASS com/boehmod/blockfront/rG com/boehmod/blockfront/util/ChallengeUtils
+	FIELD r MESSAGE_ERROR Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a getComponent (Lcom/boehmod/bflib/cloud/common/player/challenge/Challenge;)Lnet/minecraft/network/chat/Component;
 		ARG 0 challenge
+	METHOD b getComponent_2 (Lcom/boehmod/bflib/cloud/common/player/challenge/Challenge;)Lnet/minecraft/network/chat/Component;

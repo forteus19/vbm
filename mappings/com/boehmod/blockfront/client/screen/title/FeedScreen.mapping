@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/hY com/boehmod/blockfront/client/screen/title/FeedScreen
+	FIELD ko if_ Lnet/minecraft/network/chat/Component;
+	FIELD kp TEXT_FEED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD z feedTime J
+	METHOD a addProfileWidgets (Lcom/boehmod/blockfront/pX;)V
+	METHOD dH refreshFeed ()V

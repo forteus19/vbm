@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/lI com/boehmod/blockfront/client/render/PanoramaCapture
+	FIELD b LOGGER Lorg/apache/logging/log4j/Logger;
+	FIELD bw pendingName Ljava/lang/String;
+	FIELD eu previousHideGui Z
+	FIELD vj PANORAMA_WIDTH I
+	FIELD vk PANORAMA_HEIGHT I
+	FIELD vl CAPTURE_DELAY_TICKS I
+	FIELD vm ticksUntilCapture I
+	METHOD a lambda_runTimestampedPanorama (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD a lambda_writePanorama (Ljava/nio/file/Path;Lcom/mojang/blaze3d/platform/NativeImage;Lnet/minecraft/client/Minecraft;)V
+	METHOD a lambda_openFileClickStyle (Ljava/nio/file/Path;Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/Style;
+	METHOD a lambda_reportSaveFailure (Lnet/minecraft/client/Minecraft;Ljava/io/IOException;)V
+	METHOD a lambda_showSuccessMessage (Lnet/minecraft/client/Minecraft;Lnet/minecraft/network/chat/MutableComponent;)V
+	METHOD a onRegisterClientCommands (Lnet/neoforged/neoforge/client/event/RegisterClientCommandsEvent;)V
+	METHOD a onRenderFrame (Lnet/neoforged/neoforge/client/event/RenderFrameEvent$Post;)V
+	METHOD b lambda_runNamedPanorama (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD b scheduleCapture (Ljava/lang/String;)I

@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/Al com/boehmod/blockfront/map/effect/TankVehicleMapEffect
+	FIELD H CODEC Lcom/mojang/serialization/MapCodec;
+	FIELD eA animation Ljava/lang/String;
+	FIELD fB texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD fP rotation F
+	FIELD gI VEHICLE_TANK_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD gt blockType Lnet/minecraft/resources/ResourceLocation;
+	FIELD jU bypassCulling Z
+	METHOD C getDirectionVector ()Lnet/minecraft/world/phys/Vec3;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD O getGf ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD a setRotation (FFF)V
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD az getDR ()Ljava/lang/String;
+	METHOD d getPathPos (F)Lnet/minecraft/world/phys/Vec3;
+	METHOD dg getRotationX ()F
+	METHOD dh getRotationY ()F
+	METHOD di getRotationZ ()F
+	METHOD e getPathDirection (F)Lnet/minecraft/world/phys/Vec3;
+	METHOD ge getLc ()Z
+	METHOD h setTexture (Lnet/minecraft/resources/ResourceLocation;)V
+	METHOD jL resetEnabledState ()V
+	METHOD r setFacingDirection (Lnet/minecraft/world/phys/Vec3;)V
+	METHOD v getFq ()Lnet/minecraft/resources/ResourceLocation;

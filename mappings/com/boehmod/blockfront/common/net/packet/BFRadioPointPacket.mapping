@@ -1,1 +1,12 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1041 com/boehmod/blockfront/common/net/packet/BFRadioPointPacket
+CLASS com/boehmod/blockfront/Hc com/boehmod/blockfront/common/net/packet/BFRadioPointPacket
+	FIELD P TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD Pf time I
+	FIELD S STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD be position Lnet/minecraft/world/phys/Vec3;
+	FIELD d gameEventType Lcom/boehmod/blockfront/Bq;
+	FIELD iN icon Ljava/lang/String;
+	METHOD b gameEventType ()Lcom/boehmod/blockfront/Bq;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD bW getIcon ()Ljava/lang/String;
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD gn getTime ()I

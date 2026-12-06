@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_419 com/boehmod/blockfront/client/render/overlay/DisclaimerOverlayRenderer
+CLASS com/boehmod/blockfront/nx com/boehmod/blockfront/client/render/overlay/DisclaimerOverlayRenderer
+	FIELD of TITLE_COMPONENT Lnet/minecraft/network/chat/Component;
+	FIELD og MESSAGE_GAMEPLAY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD wE field_1867 I
+	FIELD wF field_1868 I
+	METHOD a render (Lnet/neoforged/neoforge/client/event/RenderFrameEvent$Post;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/rP;Lcom/boehmod/blockfront/ln;Lcom/boehmod/blockfront/yk;IIZFF)V

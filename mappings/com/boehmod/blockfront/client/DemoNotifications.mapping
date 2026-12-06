@@ -1,0 +1,17 @@
+CLASS com/boehmod/blockfront/ia com/boehmod/blockfront/client/DemoNotifications
+	FIELD a soundEngineHelper Lcom/boehmod/blockfront/qm;
+	FIELD s SAMPLE_FRIEND_ID Ljava/util/UUID;
+	FIELD t SAMPLE_BRIGADIER_ID Ljava/util/UUID;
+	FIELD u SAMPLE_BRIGADE_ID Ljava/util/UUID;
+	METHOD a createSampleEntry (JLcom/boehmod/bflib/cloud/common/feed/FeedEntryType;JLjava/util/Map;)Lcom/boehmod/bflib/cloud/common/feed/FeedEntry;
+	METHOD a getStandingInvites (Lcom/boehmod/bflib/cloud/common/invite/StandingInviteKind;)Ljava/util/List;
+	METHOD aN isSampleMode ()Z
+	METHOD aa getMyFeedEntries ()Ljava/util/List;
+	METHOD ab getPunishments ()Ljava/util/List;
+	METHOD ac getUnreadCount ()I
+	METHOD ac createSampleFeedEntries ()Ljava/util/List;
+	METHOD d getLastSeenFeedId ()J
+	METHOD dH markAllSeen ()V
+	CLASS 1 1
+		METHOD aO hasPendingNotifications ()Z
+		METHOD dK dismissAll ()V

@@ -1,1 +1,24 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1447 com/boehmod/blockfront/common/net/packet/BFEditConfigurableGeoPacket
+CLASS com/boehmod/blockfront/GF com/boehmod/blockfront/common/net/packet/BFEditConfigurableGeoPacket
+	FIELD OS field_8481 I
+	FIELD aeg rotation F
+	FIELD aeh turretRotation F
+	FIELD iI animationName Ljava/lang/String;
+	FIELD iv model Lnet/minecraft/resources/ResourceLocation;
+	FIELD iw animation Lnet/minecraft/resources/ResourceLocation;
+	FIELD ix texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD mM realtime Z
+	FIELD mN solid Z
+	FIELD p pos Lnet/minecraft/core/BlockPos;
+	FIELD s TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD v STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/GF;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD am getModel ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD an getAnimation ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cd getAnimationName ()Ljava/lang/String;
+	METHOD f getTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD fd getRotation ()F
+	METHOD fe getTurretRotation ()F
+	METHOD g pos ()Lnet/minecraft/core/BlockPos;
+	METHOD iH isRealtime ()Z
+	METHOD iI isSolid ()Z

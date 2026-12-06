@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/vl com/boehmod/blockfront/game/impl/camp/MissionCommandRoot
+	METHOD a listBackups (Lcom/boehmod/blockfront/vp$a;)V
+	METHOD a listMissions (Lcom/boehmod/blockfront/vp$c;)V
+	METHOD a createMission (Lcom/boehmod/blockfront/vp$c;Ljava/lang/String;)V
+	METHOD a register (Lcom/mojang/brigadier/CommandDispatcher;)V
+	METHOD a requirePermission (Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+	METHOD a getHooks (Lcom/mojang/brigadier/context/CommandContext;)Lcom/boehmod/blockfront/FS;
+	METHOD a runNotify (Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+	METHOD a runWithSource (Lcom/mojang/brigadier/context/CommandContext;Ljava/util/function/Consumer;)I
+	METHOD a hookListCommand (Ljava/lang/String;Ljava/util/function/Function;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD a hookArgument (Ljava/lang/String;Ljava/util/function/Function;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+	METHOD a hookSuggestions (Ljava/util/function/Function;)Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+	METHOD b selectMission (Lcom/boehmod/blockfront/vp$c;Ljava/lang/String;)V
+	METHOD b addSpatialCommands (Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+	METHOD b runWithSession (Lcom/mojang/brigadier/context/CommandContext;Ljava/util/function/Consumer;)I
+	METHOD c runWithWritableSession (Lcom/mojang/brigadier/context/CommandContext;Ljava/util/function/Consumer;)I
+	METHOD d buildNotifyCommand ()Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD d runWithCampaign (Lcom/mojang/brigadier/context/CommandContext;Ljava/util/function/Consumer;)I
+	METHOD e buildRestoreCommand ()Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+	METHOD e missionNameArgument ()Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+	METHOD e restoreBackup (Lcom/boehmod/blockfront/vp$a;Ljava/lang/String;)V

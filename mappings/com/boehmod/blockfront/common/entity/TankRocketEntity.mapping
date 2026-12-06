@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_654 com/boehmod/blockfront/common/entity/TankRocketEntity
+CLASS com/boehmod/blockfront/wC com/boehmod/blockfront/common/entity/TankRocketEntity
+	FIELD Dl maxAgeTicks I
+	FIELD a flightSound Lcom/boehmod/blockfront/pa;
+	FIELD m stopSoundEventId B
+	METHOD a getExplosionType ()Lcom/boehmod/blockfront/yj;
+	METHOD a tickFlightEffects (Ljava/util/concurrent/ThreadLocalRandom;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a updateTrail (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD bV getMaxAgeTicks ()I
+	METHOD e getProximityWhistleSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD eR canWobble ()Z
+	METHOD eT shouldExplodeOnExpiry ()Z
+	METHOD f getFlightLoopSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD iW stopFlightSound ()V
+	METHOD ik explode ()V

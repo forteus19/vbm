@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1043 com/boehmod/blockfront/common/net/packet/BFSequencePacket
+CLASS com/boehmod/blockfront/Hk com/boehmod/blockfront/common/net/packet/BFSequencePacket
+	FIELD H settings Ljava/util/Optional;
+	FIELD X TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aa STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD e sequence Lcom/boehmod/blockfront/vB;
+	METHOD C settings ()Ljava/util/Optional;
+	METHOD a readSettings (Lnet/minecraft/network/RegistryFriendlyByteBuf;)Ljava/util/Optional;
+	METHOD a writeSettings (Lnet/minecraft/network/RegistryFriendlyByteBuf;Lcom/boehmod/blockfront/vF;)V
+	METHOD e sequence ()Lcom/boehmod/blockfront/vB;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

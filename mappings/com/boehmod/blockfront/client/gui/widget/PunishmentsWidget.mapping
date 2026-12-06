@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/hC com/boehmod/blockfront/client/gui/widget/PunishmentsWidget
+	FIELD aJ ICON_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD dk PROFILE_PUNISHMENTS_BLACK_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD jx PUNISHMENTS_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jy PUNISHMENTS_ENDING_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qA REFRESH_INTERVAL_TICKS I
+	FIELD qB tickCounter I
+	METHOD R buildTooltipLines ()Ljava/util/List;
+	METHOD ap refreshVisibility ()V
+	METHOD ar lambda_refreshPeriodically ()V
+	METHOD h lambda_onMouseClicked (Lcom/boehmod/blockfront/qB;)V

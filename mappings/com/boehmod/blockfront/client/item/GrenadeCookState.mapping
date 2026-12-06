@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/jG com/boehmod/blockfront/client/item/GrenadeCookState
+	FIELD a grenadeItem Lcom/boehmod/blockfront/ER;
+	FIELD dD cooking Z
+	FIELD dE weakThrow Z
+	FIELD tC cookTicks I
+	METHOD a startCooking (Lcom/boehmod/blockfront/ER;Z)V
+	METHOD an getCookTicks ()I
+	METHOD bi isCooking ()Z
+	METHOD bj isWeakThrow ()Z
+	METHOD ft stopCooking ()V
+	METHOD g tick (Lnet/minecraft/client/player/LocalPlayer;)V

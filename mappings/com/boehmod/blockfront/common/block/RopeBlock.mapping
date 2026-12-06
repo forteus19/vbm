@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/tS com/boehmod/blockfront/common/block/RopeBlock
+	FIELD l SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;
+	FIELD t SPARKING Lnet/minecraft/world/level/block/state/properties/BooleanProperty;
+	FIELD u WATERLOGGED Lnet/minecraft/world/level/block/state/properties/BooleanProperty;

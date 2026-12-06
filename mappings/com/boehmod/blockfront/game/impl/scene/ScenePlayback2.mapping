@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/CC com/boehmod/blockfront/game/impl/scene/ScenePlayback2
+	METHOD a getStatus ()Lcom/boehmod/blockfront/yr;
+	METHOD a createNextStage (Lcom/boehmod/blockfront/Cz;)Lcom/boehmod/blockfront/DB;
+	METHOD a canAdvanceStage (Lcom/boehmod/blockfront/DC;)Z
+	METHOD b onSecond (Lcom/boehmod/blockfront/DC;)V

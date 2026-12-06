@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/or com/boehmod/blockfront/common/data/EnvironmentSoundGroup
+	FIELD K entries Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD a randomEntries Lcom/boehmod/bflib/common/RandomCollection;
+	FIELD e ENTRIES Lcom/mojang/serialization/Codec;
+	FIELD fq location Lnet/minecraft/resources/ResourceLocation;
+	FIELD i GROUPS Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;
+	METHOD a getRandomEntry ()Lcom/boehmod/blockfront/op;
+	METHOD a getGroup (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/or;
+	METHOD av getEntries ()Ljava/util/List;
+	METHOD b getGroups ()Ljava/util/Map;
+	METHOD gz clearGroups ()V
+	METHOD t getLocation ()Lnet/minecraft/resources/ResourceLocation;
+	CLASS a WeightedEntry
+		FIELD a entry Lcom/boehmod/blockfront/op;
+		FIELD bV weight D
+		FIELD f WEIGHT Lcom/mojang/serialization/Codec;
+		METHOD a method_7080 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		METHOD ax weight ()D
+		METHOD b entry ()Lcom/boehmod/blockfront/op;

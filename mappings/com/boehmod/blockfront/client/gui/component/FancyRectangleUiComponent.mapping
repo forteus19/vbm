@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1867 com/boehmod/blockfront/client/gui/component/FancyRectangleUiComponent
+CLASS com/boehmod/blockfront/pG com/boehmod/blockfront/client/gui/component/FancyRectangleUiComponent
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

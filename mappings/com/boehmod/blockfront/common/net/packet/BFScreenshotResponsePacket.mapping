@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_455 com/boehmod/blockfront/common/net/packet/BFScreenshotResponsePacket
+CLASS com/boehmod/blockfront/sF com/boehmod/blockfront/common/net/packet/BFScreenshotResponsePacket
+	FIELD c STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD c TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD i bytes [B
+	METHOD a handle (Lcom/boehmod/blockfront/sF;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD e bytes ()[B

@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/hW com/boehmod/blockfront/client/feed/FeedPanel
+	FIELD CU WIDTH F
+	FIELD CV HEIGHT F
+	FIELD CW LOADING_SIZE F
+	FIELD a scrollList Lcom/boehmod/blockfront/hD;
+	FIELD b loadingIndicator Lcom/boehmod/blockfront/hh;
+	FIELD km FEED_EMPTY_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD kn FEED_LOADING_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD x lastSeenEntryId J
+	METHOD ap refreshFeed ()V

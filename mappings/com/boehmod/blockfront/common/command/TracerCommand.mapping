@@ -1,4 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1250 com/boehmod/blockfront/common/command/TracerCommand
-	METHOD method_6151 register (Lcom/mojang/brigadier/CommandDispatcher;Lnet/minecraft/commands/CommandBuildContext;)V
+CLASS com/boehmod/blockfront/vc com/boehmod/blockfront/common/command/TracerCommand
+	METHOD W method_6152 (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD a register (Lcom/mojang/brigadier/CommandDispatcher;Lnet/minecraft/commands/CommandBuildContext;)V
 		ARG 0 dispatcher
 		ARG 1 context
+	METHOD a method_6154 (Lnet/minecraft/commands/CommandSourceStack;)Z
+	METHOD a spawnTracer (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/Holder$Reference;)V

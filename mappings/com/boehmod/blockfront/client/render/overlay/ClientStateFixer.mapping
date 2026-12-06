@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_422 com/boehmod/blockfront/client/render/overlay/ClientStateFixer
+CLASS com/boehmod/blockfront/ny com/boehmod/blockfront/client/render/overlay/ClientStateFixer
+	METHOD a render (Lnet/neoforged/neoforge/client/event/RenderFrameEvent$Post;Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/Font;Lnet/minecraft/client/gui/GuiGraphics;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/rP;Lcom/boehmod/blockfront/ln;Lcom/boehmod/blockfront/yk;IIZFF)V

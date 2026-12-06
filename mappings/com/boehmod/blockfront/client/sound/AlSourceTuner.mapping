@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/oC com/boehmod/blockfront/client/sound/AlSourceTuner
+	METHOD a tuneSource (Lnet/minecraft/client/resources/sounds/SoundInstance;Lcom/mojang/blaze3d/audio/Channel;)V

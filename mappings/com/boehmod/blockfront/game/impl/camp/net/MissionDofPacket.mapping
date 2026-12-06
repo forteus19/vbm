@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/Iy com/boehmod/blockfront/game/impl/camp/net/MissionDofPacket
+	FIELD aeH focusDistance F
+	FIELD aeI focusRange F
+	FIELD aeJ blurStrength F
+	FIELD bl TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bp STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD ny enabled Z
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD fs getZK ()F
+	METHOD ft getZL ()F
+	METHOD fu getZM ()F
+	METHOD u getOO ()Z

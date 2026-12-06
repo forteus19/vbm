@@ -1,0 +1,22 @@
+CLASS com/boehmod/blockfront/FS com/boehmod/blockfront/game/impl/camp/CampServerHooks2
+	FIELD a sceneData Lcom/boehmod/blockfront/FW;
+	FIELD bA scriptSources Ljava/util/Map;
+	FIELD bB sequences Ljava/util/Map;
+	FIELD f missionPath Ljava/nio/file/Path;
+	FIELD hn missionId Ljava/lang/String;
+	FIELD ho packId Ljava/lang/String;
+	FIELD hp entryScriptSource Ljava/lang/String;
+	METHOD A getScriptSource (Ljava/lang/String;)Ljava/lang/String;
+	METHOD a getA ()Lcom/boehmod/blockfront/FW;
+	METHOD a setSceneData (Lcom/boehmod/blockfront/FW;)V
+	METHOD a putSequence (Ljava/lang/String;Lcom/boehmod/blockfront/Jf;)V
+	METHOD au setEntryScriptSource (Ljava/lang/String;)V
+	METHOD av removeSequence (Ljava/lang/String;)V
+	METHOD b getSequence (Ljava/lang/String;)Lcom/boehmod/blockfront/Jf;
+	METHOD bN getGp ()Ljava/lang/String;
+	METHOD bO getGp_2 ()Ljava/lang/String;
+	METHOD bP getGq ()Ljava/lang/String;
+	METHOD c structureKey (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+	METHOD f getF ()Ljava/nio/file/Path;
+	METHOD k setScriptSources (Ljava/util/Map;)V
+	METHOD w getSequenceNames ()Ljava/util/Set;

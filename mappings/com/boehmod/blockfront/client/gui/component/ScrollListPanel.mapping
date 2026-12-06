@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/hD com/boehmod/blockfront/client/gui/component/ScrollListPanel
+	FIELD r contentColumn Lcom/boehmod/blockfront/pK;
+	FIELD zy CONTENT_RIGHT_MARGIN F
+	METHOD a clear ()Lcom/boehmod/blockfront/hD;
+	METHOD c getR ()Lcom/boehmod/blockfront/pK;
+	METHOD n isEmpty ()Z

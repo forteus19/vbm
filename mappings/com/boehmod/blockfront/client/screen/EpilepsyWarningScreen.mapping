@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/gN com/boehmod/blockfront/client/screen/EpilepsyWarningScreen
+	FIELD cB BACKGROUND_EPILEPSY_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD cs accepted Z
+	FIELD gR EPILEPSY_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gS EPILEPSY_MESSAGE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gT BUTTON_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD gU MESSAGE_UNDERSTAND_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD N getLinks ()Ljava/util/List;
+	METHOD aD isAccepted ()Z
+	METHOD c getOpenSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD cF openNextScreen_2 ()V
+	METHOD n getBackgroundTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD n buildUi_2 (Lcom/boehmod/blockfront/pL;)V

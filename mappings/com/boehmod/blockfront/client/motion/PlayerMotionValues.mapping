@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/ri com/boehmod/blockfront/client/motion/PlayerMotionValues
+	METHOD a getHitResult (Lnet/minecraft/client/Minecraft;)Lnet/minecraft/world/phys/HitResult;
+	METHOD a getRemainingScopeTime (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/AbstractClientPlayer;F)F
+	METHOD a getAmmoLoaded (Lnet/minecraft/client/player/AbstractClientPlayer;)I
+	METHOD a getMotion (Lnet/minecraft/client/player/AbstractClientPlayer;)Lnet/minecraft/world/phys/Vec3;
+	METHOD ap getReloadCount ()I
+	METHOD b getWalkDistance (Lnet/minecraft/client/player/AbstractClientPlayer;)F
+	METHOD b getAmmoReserve (Lnet/minecraft/client/player/AbstractClientPlayer;)I
+	METHOD b isReloading (Lnet/minecraft/client/player/AbstractClientPlayer;)Z
+	METHOD c getPrevWalkDistance (Lnet/minecraft/client/player/AbstractClientPlayer;)F
+	METHOD c getCookHoldTicks (Lnet/minecraft/client/player/AbstractClientPlayer;)I
+	METHOD c isInspecting (Lnet/minecraft/client/player/AbstractClientPlayer;)Z
+	METHOD d getTotalWalkDistance (Lnet/minecraft/client/player/AbstractClientPlayer;)F
+	METHOD d isCookingGrenade (Lnet/minecraft/client/player/AbstractClientPlayer;)Z
+	METHOD e getGroundSpeed (Lnet/minecraft/client/player/AbstractClientPlayer;)F
+	METHOD f getPrevGroundSpeed (Lnet/minecraft/client/player/AbstractClientPlayer;)F
+	METHOD g getFallDistance (Lnet/minecraft/client/player/AbstractClientPlayer;)F
+	METHOD h getScopeValue (Lnet/minecraft/client/player/AbstractClientPlayer;)F

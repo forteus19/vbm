@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/eL com/boehmod/blockfront/client/gui/hud/KillIcon
+	FIELD a appear Lcom/boehmod/blockfront/re;
+	FIELD b flash Lcom/boehmod/blockfront/re;
+	FIELD br KILL_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bs KILL_FLASH_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD ir SLIDE_DISTANCE F
+	FIELD is APPEAR_SPEED F
+	FIELD it FLASH_DECAY_SPEED F
+	FIELD iu renderAppear F
+	FIELD jv SIZE I
+	FIELD l killTexture Lcom/boehmod/blockfront/pT;
+	FIELD m flashTexture Lcom/boehmod/blockfront/pT;
+	METHOD I translateYSupplier ()D
+	METHOD J zeroTranslateXSupplier ()D
+	METHOD d updateRenderValues (F)V
+	METHOD e getAppearProgress ()F

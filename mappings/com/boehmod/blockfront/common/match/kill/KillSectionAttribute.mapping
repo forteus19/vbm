@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_776 com/boehmod/blockfront/common/match/kill/KillSectionAttribute
+CLASS com/boehmod/blockfront/zf com/boehmod/blockfront/common/match/kill/KillSectionAttribute
+	FIELD FK field_14518 I
+	FIELD FL field_14519 I
+	FIELD eu icon Ljava/lang/String;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/zd;)V
+	METHOD a getWidth (Lnet/minecraft/client/gui/Font;)I
+	METHOD a buildUi (Lnet/minecraft/client/gui/Font;)Lcom/boehmod/blockfront/px;
+	METHOD cI getDebugColor ()I
+	METHOD d read (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD e write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

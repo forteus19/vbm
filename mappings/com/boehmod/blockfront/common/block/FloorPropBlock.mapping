@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_502 com/boehmod/blockfront/common/block/FloorPropBlock
+CLASS com/boehmod/blockfront/ue com/boehmod/blockfront/common/block/FloorPropBlock
+	FIELD q SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;

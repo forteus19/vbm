@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/jJ com/boehmod/blockfront/client/gun/ClientHandState
+	FIELD KN mainHandEquipProgress F
+	FIELD KO prevMainHandEquipProgress F
+	FIELD KP offhandEquipProgress F
+	FIELD KQ prevOffhandEquipProgress F
+	FIELD KR smoothedPitch F
+	FIELD KS prevSmoothedPitch F
+	FIELD KT smoothedYaw F
+	FIELD KU prevSmoothedYaw F
+	FIELD f mainHandItem Lnet/minecraft/world/item/ItemStack;
+	FIELD g offhandItem Lnet/minecraft/world/item/ItemStack;
+	METHOD a captureState (Lnet/minecraft/client/player/AbstractClientPlayer;)V
+	METHOD a renderHands (Lnet/minecraft/client/renderer/ItemInHandRenderer;FLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;Lnet/minecraft/client/player/AbstractClientPlayer;I)V
+	METHOD a renderHandFor (Lnet/minecraft/client/renderer/ItemInHandRenderer;FLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lnet/minecraft/client/player/AbstractClientPlayer;ILnet/minecraft/world/InteractionHand;FFLnet/minecraft/world/item/ItemStack;F)V
+	METHOD a isCustomRenderedItem (Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD b tickState (Lnet/minecraft/client/player/AbstractClientPlayer;)V

@@ -1,1 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1223 com/boehmod/blockfront/server/ac/bullet/BulletValidationEntry
+CLASS com/boehmod/blockfront/Kt com/boehmod/blockfront/server/ac/bullet/BulletValidationEntry
+	FIELD E weaponStack Lnet/minecraft/world/item/ItemStack;
+	FIELD Tw shotId I
+	FIELD afI reportedItemSpread F
+	FIELD afJ shootBackPitch F
+	FIELD bK position Lnet/minecraft/world/phys/Vec3;
+	FIELD cu shootTick J
+	FIELD fL pellets Ljava/util/List;
+	FIELD j gunItem Lcom/boehmod/blockfront/EX;
+	FIELD l direction Lnet/minecraft/world/phys/Vec2;
+	FIELD n serverPlayer Lnet/minecraft/server/level/ServerPlayer;
+	FIELD or skipSpread Z
+	METHOD a gunItem ()Lcom/boehmod/blockfront/EX;
+	METHOD cd pellets ()Ljava/util/List;
+	METHOD d position ()Lnet/minecraft/world/phys/Vec3;
+	METHOD e getServerPlayer ()Lnet/minecraft/server/level/ServerPlayer;
+	METHOD fO getTw ()I
+	METHOD fQ getReportedItemSpread ()F
+	METHOD fn getShootBackPitch ()F
+	METHOD i direction ()Lnet/minecraft/world/phys/Vec2;
+	METHOD jU skipSpread ()Z
+	METHOD p weaponStack ()Lnet/minecraft/world/item/ItemStack;
+	METHOD y shootTick ()J

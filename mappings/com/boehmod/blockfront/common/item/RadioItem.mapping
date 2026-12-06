@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_976 com/boehmod/blockfront/common/item/RadioItem
+CLASS com/boehmod/blockfront/EM com/boehmod/blockfront/common/item/RadioItem
+	FIELD a currentAction Lcom/boehmod/blockfront/Bq;
+	FIELD aI handRotation Lnet/minecraft/world/phys/Vec3;
+	FIELD fx field_3960 D
+	FIELD gY RADIO_CONTROLLER Ljava/lang/String;
+	METHOD T getHandRotation ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a modifyPlayerModel (Lnet/minecraft/client/Minecraft;ZLnet/minecraft/client/model/PlayerModel;Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/player/AbstractClientPlayer;FF)V
+	METHOD a sendCommand (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/core/BlockPos;)V
+	METHOD hz usesAimSystem ()Z
+	METHOD lu cycleAction ()V
+	CLASS a UseHandler
+		FIELD lA leftWasPressed Z
+		FIELD lz rightWasPressed Z
+		METHOD a handleClientUse (Lcom/boehmod/blockfront/EM;Lnet/minecraft/world/entity/Entity;Z)V

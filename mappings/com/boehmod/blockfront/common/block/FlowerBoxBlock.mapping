@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_529 com/boehmod/blockfront/common/block/FlowerBoxBlock
+CLASS com/boehmod/blockfront/tx com/boehmod/blockfront/common/block/FlowerBoxBlock
+	FIELD c SHAPE Lcom/boehmod/blockfront/uY;
+	FIELD g FACING Lnet/minecraft/world/level/block/state/properties/DirectionProperty;

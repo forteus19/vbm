@@ -1,1 +1,25 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1285 com/boehmod/blockfront/client/world/weather/SandstormWeatherEffect
+CLASS com/boehmod/blockfront/aG com/boehmod/blockfront/client/world/weather/SandstormWeatherEffect
+	FIELD a stormSound Lcom/boehmod/blockfront/pf;
+	FIELD aA field_7634 F
+	FIELD aB field_7635 F
+	FIELD aC field_7636 F
+	FIELD aD field_7617 F
+	FIELD aE field_7618 F
+	FIELD aF field_7619 F
+	FIELD aG field_7620 F
+	FIELD aH field_7621 F
+	FIELD aI field_7622 F
+	FIELD aJ lastIntensity F
+	FIELD ak intensityRising Z
+	FIELD az field_7633 F
+	FIELD bR field_7625 I
+	FIELD bS field_7626 I
+	FIELD bT field_7627 I
+	FIELD bU field_7628 I
+	FIELD f windDirection Lnet/minecraft/world/phys/Vec3;
+	FIELD g lateralDirection Lnet/minecraft/world/phys/Vec3;
+	FIELD o OVERLAY_SANDSTORM_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/gui/GuiGraphics;IIFF)V
+	METHOD a tick (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;F)V
+	METHOD f stop (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;)V
+	METHOD k computeStrength (F)F

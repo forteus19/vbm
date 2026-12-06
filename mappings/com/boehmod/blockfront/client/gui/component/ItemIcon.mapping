@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/jq com/boehmod/blockfront/client/gui/component/ItemIcon
+	FIELD JP field_14131 F
+	FIELD bM scale F
+	FIELD dv cached Z
+	FIELD e stack Lnet/minecraft/world/item/ItemStack;
+	METHOD a cached ()Lcom/boehmod/blockfront/jq;
+	METHOD a scale (F)Lcom/boehmod/blockfront/jq;
+	METHOD a stack (Lnet/minecraft/world/item/ItemStack;)Lcom/boehmod/blockfront/jq;
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

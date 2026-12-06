@@ -1,7 +1,92 @@
-CLASS com/boehmod/blockfront/unnamed/BF_339 com/boehmod/blockfront/client/render/geo/BFWeaponItemRenderer
-	FIELD field_1703 parts Ljava/util/List;
-	FIELD field_6505 graphics Lnet/minecraft/client/gui/GuiGraphics;
-	METHOD <init> (Lnet/minecraft/client/renderer/blockentity/BlockEntityRenderDispatcher;Lnet/minecraft/client/model/geom/EntityModelSet;Lcom/boehmod/blockfront/unnamed/BF_231;)V
+CLASS com/boehmod/blockfront/mQ com/boehmod/blockfront/client/render/geo/BFWeaponItemRenderer
+	FIELD G magTypeAimOffsets Ljava/util/Map;
+	FIELD H patternTextureCache Ljava/util/Map;
+	FIELD I templateTextureCache Ljava/util/Map;
+	FIELD J bakedMeshCache Ljava/util/Map;
+	FIELD NI field_8855 F
+	FIELD NJ field_8856 F
+	FIELD NK field_8857 F
+	FIELD NL wobbleTime F
+	FIELD NM wobble F
+	FIELD NN wobbleAmplitude F
+	FIELD NO renderOpacity F
+	FIELD NP sprintProgress F
+	FIELD NQ inverseSprintProgress F
+	FIELD a meshBuilder Lcom/boehmod/blockfront/mO$a;
+	FIELD a hasPatternUniform Lcom/mojang/blaze3d/shaders/AbstractUniform;
+	FIELD a skinTextureCache Lit/unimi/dsi/fastutil/floats/Float2ObjectMap;
+	FIELD a boneChain Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+	FIELD a tempVector Lorg/joml/Vector4f;
+	FIELD a leftBone Lsoftware/bernie/geckolib/cache/object/GeoBone;
+	FIELD b isGuiUniform Lcom/mojang/blaze3d/shaders/AbstractUniform;
+	FIELD b graphics Lnet/minecraft/client/gui/GuiGraphics;
+	FIELD b rightBone Lsoftware/bernie/geckolib/cache/object/GeoBone;
+	FIELD bA BONE_LEFT Ljava/lang/String;
+	FIELD bB BONE_RIGHT Ljava/lang/String;
+	FIELD bC BONE_AIMPOS Ljava/lang/String;
+	FIELD bD BONE_AIMPOS_MAG_TYPE_PREFIX Ljava/lang/String;
+	FIELD bE UNIFORM_PATTERN_OFFSET Ljava/lang/String;
+	FIELD bF UNIFORM_HAS_PATTERN Ljava/lang/String;
+	FIELD bG UNIFORM_IS_GUI Ljava/lang/String;
+	FIELD bH UNIFORM_SILHOUETTE Ljava/lang/String;
+	FIELD br parts Ljava/util/List;
+	FIELD c silhouetteUniform Lcom/mojang/blaze3d/shaders/AbstractUniform;
+	FIELD d patternOffsetUniform Lcom/mojang/blaze3d/shaders/AbstractUniform;
+	FIELD d BLOOD_TEXTURES [Lnet/minecraft/resources/ResourceLocation;
+	FIELD e poseQuaternion Lorg/joml/Quaternionf;
+	FIELD e MUD_TEXTURES [Lnet/minecraft/resources/ResourceLocation;
+	FIELD eF field_10779 Z
+	FIELD eG field_1704 Z
+	FIELD eW DEFAULT_BLOOD_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eX DEFAULT_MUD_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD eY patternTexture Lnet/minecraft/resources/ResourceLocation;
+	FIELD f patternShader Lnet/minecraft/client/renderer/ShaderInstance;
+	FIELD f tempMatrix Lorg/joml/Matrix4f;
+	FIELD h aimOffset Lorg/joml/Vector3f;
+	FIELD i tempNormal Lorg/joml/Vector3f;
+	FIELD j aimOffset_2 Lorg/joml/Vector3f;
+	FIELD k boneCenter Lorg/joml/Vector3f;
+	FIELD u minecraft Lnet/minecraft/client/Minecraft;
+	FIELD wn field_6516 I
+	FIELD wo reloadCounter I
+	FIELD wp cachedReloadCounter I
+	FIELD wq cachedBakedMeshReloadCounter I
+	METHOD a getRenderInstanceId (Lcom/boehmod/blockfront/Ew;)J
+	METHOD a getAimOffset (Lcom/boehmod/blockfront/Ew;)Lorg/joml/Vector3f;
+	METHOD a method_1240 (Lcom/boehmod/blockfront/Ew;)V
+	METHOD a getRenderType (Lcom/boehmod/blockfront/Ew;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/client/renderer/MultiBufferSource;F)Lnet/minecraft/client/renderer/RenderType;
+	METHOD a renderWeaponOnBone (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/AbstractClientPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;ILsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/mD;Z)V
+	METHOD a applyAimPose (Lcom/mojang/blaze3d/vertex/PoseStack;FZLorg/joml/Vector3f;)V
+	METHOD a defaultRenderWithParts (Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/boehmod/blockfront/Ew;Lnet/minecraft/client/renderer/MultiBufferSource;Lnet/minecraft/client/renderer/RenderType;Lcom/mojang/blaze3d/vertex/VertexConsumer;FFI)V
+	METHOD a renderWeapon (Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/boehmod/blockfront/Ew;Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;Lnet/minecraft/client/renderer/RenderType;Lnet/minecraft/client/renderer/MultiBufferSource;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)V
+	METHOD a renderBone (Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/boehmod/blockfront/Ew;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/client/renderer/RenderType;Lnet/minecraft/client/renderer/MultiBufferSource;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)V
+	METHOD a applyBoneChainTransform (Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;)V
+	METHOD a renderRecursivelySafely (Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/client/renderer/RenderType;Lnet/minecraft/client/renderer/MultiBufferSource;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)V
+	METHOD a method_6034 (Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a cacheMagAimOffsets (Ljava/util/List;Lorg/joml/Vector3f;)V
+	METHOD a renderPlayerWeapons (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/AbstractClientPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;IZ)V
+	METHOD a renderFirstPersonPose (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/boehmod/blockfront/lp;Lcom/boehmod/blockfront/Ew;FLorg/apache/commons/lang3/mutable/MutableInt;)Z
+	METHOD a renderParts (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/boehmod/blockfront/lp;Lcom/boehmod/blockfront/Ew;Lorg/apache/commons/lang3/mutable/MutableInt;)Z
+	METHOD a applyBoneWobble (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;F)V
+	METHOD a canBakeMesh (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/mojang/blaze3d/vertex/PoseStack;)Z
+	METHOD a cacheBoneData (Lnet/minecraft/client/Minecraft;Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;)V
+	METHOD a method_10106 (Lnet/minecraft/client/renderer/RenderType;)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+	METHOD a bakeItemMesh (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;I)Lcom/boehmod/blockfront/mO;
+	METHOD a method_5589 (Lsoftware/bernie/geckolib/cache/object/GeoBone;)V
+	METHOD a computeBoneCenter (Lsoftware/bernie/geckolib/cache/object/GeoBone;Lorg/joml/Vector3f;)V
+	METHOD a computeAimOffset (Lsoftware/bernie/geckolib/cache/object/GeoBone;Lorg/joml/Vector3f;Lorg/joml/Vector3f;)V
+	METHOD b method_6035 (Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD b method_5590 (Lsoftware/bernie/geckolib/cache/object/GeoBone;)V
+	METHOD bT isBakingMesh ()Z
+	METHOD d getSkinTextureLocation (Lcom/boehmod/blockfront/Ew;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD <init> (Lnet/minecraft/client/renderer/blockentity/BlockEntityRenderDispatcher;Lnet/minecraft/client/model/geom/EntityModelSet;Lcom/boehmod/blockfront/jV;)V
 		ARG 1 dispatcher
 		ARG 2 modelSet
 		ARG 3 model
+	CLASS a ModelVariant
+		FIELD bI magType Ljava/lang/String;
+		FIELD bJ barrelType Ljava/lang/String;
+		FIELD eH scope Z
+		METHOD E getMagType ()Ljava/lang/String;
+		METHOD F getBarrelType ()Ljava/lang/String;
+		METHOD bU scope ()Z

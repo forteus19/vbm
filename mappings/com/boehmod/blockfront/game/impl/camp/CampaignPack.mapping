@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/Ge com/boehmod/blockfront/game/impl/camp/CampaignPack
+	FIELD a fileSystem Ljava/nio/file/FileSystem;
+	FIELD b info Lcom/boehmod/blockfront/Gf;
+	FIELD bT missions Ljava/util/Map;
+	FIELD bU translations Ljava/util/Map;
+	FIELD g GSON Lcom/google/gson/Gson;
+	FIELD i root Ljava/nio/file/Path;
+	METHOD K getTranslations ()Ljava/util/Map;
+	METHOD a compareVersions (Ljava/lang/String;Ljava/lang/String;)I
+	METHOD a findById (Ljava/nio/file/Path;Ljava/lang/String;)Lcom/boehmod/blockfront/Ge;
+	METHOD a readPackInfo (Ljava/nio/file/Path;Ljava/lang/String;)Lcom/boehmod/blockfront/Gf;
+	METHOD a findPath (Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/Path;
+	METHOD aD removeMission (Ljava/lang/String;)V
+	METHOD aF isValidId (Ljava/lang/String;)Z
+	METHOD b getB ()Lcom/boehmod/blockfront/Gf;
+	METHOD b addMission (Lcom/boehmod/blockfront/FS;)V
+	METHOD b open (Ljava/nio/file/Path;)Lcom/boehmod/blockfront/Ge;
+	METHOD b readTranslations (Ljava/nio/file/Path;)Ljava/util/Map;
+	METHOD c getMission (Ljava/lang/String;)Lcom/boehmod/blockfront/FS;
+	METHOD d missionKey (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+	METHOD g getI ()Ljava/nio/file/Path;
+	METHOD h getI_2 ()Ljava/nio/file/Path;
+	METHOD iz isDirectory ()Z
+	METHOD t getMissions ()Ljava/util/Collection;

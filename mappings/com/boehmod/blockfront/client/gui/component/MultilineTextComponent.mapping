@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/qd com/boehmod/blockfront/client/gui/component/MultilineTextComponent
+	FIELD P lines Ljava/util/List;
+	FIELD Sy field_14319 F
+	FIELD Sz lineHeight F
+	FIELD f hoverStyle Lnet/minecraft/network/chat/Style;
+	FIELD gf dropShadow Z
+	METHOD a updateSize ()Lcom/boehmod/blockfront/qd;
+	METHOD a lineHeight (F)Lcom/boehmod/blockfront/qd;
+	METHOD a lines (Ljava/util/List;)Lcom/boehmod/blockfront/qd;
+	METHOD a dropShadow (Z)Lcom/boehmod/blockfront/qd;
+	METHOD b getHoverStyle ()Lnet/minecraft/network/chat/Style;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

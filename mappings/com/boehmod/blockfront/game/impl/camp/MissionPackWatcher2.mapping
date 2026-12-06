@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/FT com/boehmod/blockfront/game/impl/camp/MissionPackWatcher2
+	FIELD b watchService Ljava/nio/file/WatchService;
+	FIELD bC RELOAD_DELAY_MS J
+	FIELD bC pendingReloads Ljava/util/Map;
+	FIELD bD SELF_WRITE_WINDOW_MS J
+	FIELD bD selfWriteTimes Ljava/util/Map;
+	FIELD c scriptFiles Lcom/boehmod/blockfront/FX;
+	FIELD g rootPath Ljava/nio/file/Path;
+	METHOD a registerWatch (Ljava/nio/file/Path;Ljava/lang/String;)V
+	METHOD a handleWatchEvent (Ljava/nio/file/WatchKey;Ljava/nio/file/WatchEvent;)V
+	METHOD a announceReload (Lnet/minecraft/server/MinecraftServer;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD a reloadPackEntry (Lnet/minecraft/server/MinecraftServer;Ljava/lang/String;)V
+	METHOD a notifyAdmins (Lnet/minecraft/server/MinecraftServer;Lnet/minecraft/network/chat/Component;)V
+	METHOD aw queuePackReload (Ljava/lang/String;)V
+	METHOD b resolveMissionId (Ljava/nio/file/Path;Ljava/lang/String;)Ljava/lang/String;
+	METHOD b reloadMission (Lnet/minecraft/server/MinecraftServer;Ljava/lang/String;)V
+	METHOD c relativePath (Ljava/nio/file/Path;)Ljava/lang/String;
+	METHOD g watchPackFolder (Ljava/nio/file/Path;)V
+	METHOD h watchMissionFolder (Ljava/nio/file/Path;)V
+	METHOD h isKnownZipPack (Ljava/nio/file/Path;)Z
+	METHOD hT stop ()V
+	METHOD i markSelfWrite (Ljava/lang/String;Ljava/lang/String;)V
+	METHOD j queueMissionReload (Ljava/lang/String;Ljava/lang/String;)V
+	METHOD lw processPendingReloads ()V

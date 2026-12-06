@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1557 com/boehmod/blockfront/client/ac/check/JavaAgentCheck
+CLASS com/boehmod/blockfront/z com/boehmod/blockfront/client/ac/check/JavaAgentCheck
+	FIELD d AGENT_PREFIXES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD e ALLOWED_AGENT_CLASSES Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD r field_9507 Ljava/lang/String;
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a findAgentArguments ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a isAllowedAgent (Ljava/lang/String;)Z
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD i getId ()I

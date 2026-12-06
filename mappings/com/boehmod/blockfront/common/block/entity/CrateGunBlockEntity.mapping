@@ -1,12 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_579 com/boehmod/blockfront/common/block/entity/CrateGunBlockEntity
-	FIELD field_2455 refreshTimer I
-	FIELD field_2457 nearestGame Lcom/boehmod/blockfront/unnamed/BF_677;
-	FIELD field_2462 nearestGameTimer I
-	METHOD <init> (Ljava/lang/String;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V
-		ARG 1 id
-		ARG 2 pos
-		ARG 3 state
-	METHOD method_2078 tick (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/unnamed/BF_579;)V
-		ARG 0 level
-		ARG 1 crate
-	METHOD method_2080 getNearestActiveGame ()Lcom/boehmod/blockfront/unnamed/BF_677;
+CLASS com/boehmod/blockfront/uT com/boehmod/blockfront/common/block/entity/CrateGunBlockEntity
+	FIELD Au DEFAULT_REFRESH_INTERVAL I
+	FIELD Av refreshCountdown I
+	FIELD Aw gameScanCountdown I
+	FIELD WC GAME_SEARCH_RADIUS F
+	FIELD j nearestGame Lcom/boehmod/blockfront/yk;
+	METHOD a tick (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/uT;)V
+	METHOD c getNearestActiveGame ()Lcom/boehmod/blockfront/yk;

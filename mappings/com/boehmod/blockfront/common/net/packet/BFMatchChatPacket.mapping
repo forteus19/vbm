@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/GU com/boehmod/blockfront/common/net/packet/BFMatchChatPacket
+	FIELD H TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD K STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD at senderId Ljava/util/UUID;
+	FIELD qB message Lnet/minecraft/network/chat/Component;
+	METHOD a getMessage ()Lnet/minecraft/network/chat/Component;
+	METHOD e getSenderId ()Ljava/util/UUID;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

@@ -1,2 +1,50 @@
-CLASS com/boehmod/blockfront/unnamed/BF_983 com/boehmod/blockfront/common/item/GrenadeFragItem
-	CLASS BF_984 Type
+CLASS com/boehmod/blockfront/ER com/boehmod/blockfront/common/item/GrenadeFragItem
+	FIELD MX FUSE_TICKS I
+	FIELD acI OVERHAND_THROW_POWER F
+	FIELD acJ UNDERHAND_THROW_POWER F
+	FIELD acK vehicleDamage F
+	FIELD acL vehicleDamageRadius F
+	FIELD fy MIN_THROW_DISTANCE D
+	FIELD gZ BF_PRIMED Ljava/lang/String;
+	FIELD i spec Lcom/boehmod/blockfront/EQ;
+	FIELD lC cookingEnabled Z
+	METHOD B getThrowSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD C getBounceSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD D getIgniteSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD a getGrenadeType ()Lcom/boehmod/blockfront/ER$a;
+	METHOD a setMaxVehicleDamage (F)Lcom/boehmod/blockfront/ER;
+	METHOD a throwGrenade (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/server/level/ServerPlayer;F)V
+	METHOD a throwGrenade (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/server/level/ServerPlayer;FI)V
+	METHOD a throwGrenadeFromHand (Lcom/boehmod/blockfront/common/player/c;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/server/level/ServerPlayer;ZI)V
+	METHOD a onMouseButtonPressed (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD a handleCookInput (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Z)Z
+	METHOD a modifyPlayerModel (Lnet/minecraft/client/Minecraft;ZLnet/minecraft/client/model/PlayerModel;Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/player/AbstractClientPlayer;FF)V
+	METHOD a getThrowPower (Lnet/minecraft/client/player/LocalPlayer;Z)F
+	METHOD a tryThrowCooked (Lnet/minecraft/client/player/LocalPlayer;Z)Z
+	METHOD a lambda_shootFromPlayer (Lnet/minecraft/server/level/ServerPlayer;FLcom/boehmod/blockfront/vM;)V
+	METHOD a lambda_placeAtPlayer (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/vM;)V
+	METHOD a setupProjectile (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/phys/Vec3;FFFLcom/boehmod/blockfront/vM;)V
+	METHOD a lambda_primedProperty (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/entity/LivingEntity;I)F
+	METHOD a dropProjectile (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/server/level/ServerPlayer;I)V
+	METHOD a createProjectileEntity (Lnet/minecraft/world/level/Level;)Lcom/boehmod/blockfront/vM;
+	METHOD a createProjectile (Lnet/minecraft/world/level/Level;ILjava/util/function/Consumer;)Lcom/boehmod/blockfront/vM;
+	METHOD a throwFromEntity (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;FI)V
+	METHOD a throwProjectile (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/phys/Vec3;FFF)Lcom/boehmod/blockfront/vM;
+	METHOD a playThrowSound (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;FFFI)V
+	METHOD a lambda_shootFromPos (Lnet/minecraft/world/phys/Vec3;FFFLcom/boehmod/blockfront/vM;)V
+	METHOD a withCookingEnabled (Z)Lcom/boehmod/blockfront/ER;
+	METHOD b setVehicleDamageRadius (F)Lcom/boehmod/blockfront/ER;
+	METHOD b onMouseButtonReleased (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD b handleDirectInput (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Z)Z
+	METHOD c onMouseButtonPressed_2 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD c lambda_markPrimed (Lnet/minecraft/nbt/CompoundTag;)V
+	METHOD cE getVehicleDamage ()F
+	METHOD cF getVehicleDamageRadius ()F
+	METHOD d onMouseButtonReleased_2 (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;)Z
+	METHOD d setPrimed (Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/world/item/ItemStack;
+	METHOD fr getCookDuration ()I
+	METHOD hB requiresCooking ()Z
+	METHOD hC isCookingPose ()Z
+	METHOD hD allowsFuseClamp ()Z
+	METHOD hE isCookingEnabled ()Z
+	CLASS a GrenadeType

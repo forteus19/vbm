@@ -1,0 +1,24 @@
+CLASS com/boehmod/blockfront/zP com/boehmod/blockfront/map/effect/ArtilleryStrikeMapEffect
+	FIELD FZ intervalTicks I
+	FIELD gi FALLING_ARTILLERY_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD h startPos Lnet/minecraft/world/phys/Vec2;
+	FIELD i endPos Lnet/minecraft/world/phys/Vec2;
+	FIELD l CODEC Lcom/mojang/serialization/MapCodec;
+	METHOD J getGf_2 ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD K getPromptFields ()Ljava/util/List;
+	METHOD a lambda$getInterval (Lcom/boehmod/blockfront/zP;)Ljava/lang/Integer;
+	METHOD a lambda$getEndPos (Lcom/boehmod/blockfront/zP;)Lnet/minecraft/world/phys/Vec2;
+	METHOD a access$setIntervalTicks (Ljava/lang/Integer;)V
+	METHOD a updateServer (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/sw;Lcom/boehmod/blockfront/yk;Lnet/minecraft/util/RandomSource;Ljava/util/Set;)V
+	METHOD a codecCreate (Lnet/minecraft/world/phys/Vec2;Lnet/minecraft/world/phys/Vec2;Ljava/lang/Integer;)Lcom/boehmod/blockfront/zP;
+	METHOD b access$getIntervalTicks ()Ljava/lang/Integer;
+	METHOD b lambda$getStartPos (Lcom/boehmod/blockfront/zP;)Lnet/minecraft/world/phys/Vec2;
+	METHOD b access$setEndPos (Lnet/minecraft/world/phys/Vec2;)V
+	METHOD c access$setStartPos (Lnet/minecraft/world/phys/Vec2;)V
+	METHOD cK getDr ()I
+	METHOD e getStartPos ()Lnet/minecraft/world/phys/Vec2;
+	METHOD f getEndPos ()Lnet/minecraft/world/phys/Vec2;
+	METHOD f codecBuilder (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD g access$getEndPos ()Lnet/minecraft/world/phys/Vec2;
+	METHOD h access$getStartPos ()Lnet/minecraft/world/phys/Vec2;
+	METHOD jL resetEnabledState ()V

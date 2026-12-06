@@ -1,20 +1,23 @@
-CLASS com/boehmod/blockfront/unnamed/BF_891 com/boehmod/blockfront/game/GameVoteOption
-	FIELD field_3572 gameUUID Ljava/util/UUID;
-	FIELD field_3574 gameType Ljava/lang/String;
-	FIELD field_3576 playerVotes Ljava/util/Set;
-	FIELD field_3577 name Ljava/lang/String;
-	FIELD field_6405 nationTypes Ljava/util/List;
-	FIELD field_6746 environmentName Ljava/lang/String;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_677;)V
-		ARG 1 game
-	METHOD method_3707 getGameType ()Ljava/lang/String;
-	METHOD method_3708 getGameUUID ()Ljava/util/UUID;
-	METHOD method_3712 getPlayerVotes ()Ljava/util/Set;
-	METHOD method_3713 addPlayerVote (Ljava/util/UUID;)V
+CLASS com/boehmod/blockfront/DV com/boehmod/blockfront/game/GameVoteOption
+	FIELD ai gameUUID Ljava/util/UUID;
+	FIELD bj weightedVoters Ljava/util/Map;
+	FIELD el nationTypes Ljava/util/List;
+	FIELD gI environmentName Ljava/lang/String;
+	FIELD gJ gameType Ljava/lang/String;
+	FIELD x name Ljava/lang/String;
+	METHOD H addPlayerVote (Ljava/util/UUID;)V
 		ARG 1 uuid
-	METHOD method_5537 getNationTypes ()Ljava/util/List;
-	METHOD method_5714 getEnvironmentName ()Ljava/lang/String;
-	METHOD method_6763 read (Lio/netty/buffer/ByteBuf;)V
+	METHOD L hasVoter (Ljava/util/UUID;)Z
+	METHOD a getGameUUID ()Ljava/util/UUID;
+	METHOD aK getNationTypes ()Ljava/util/List;
+	METHOD bF getEnvironmentName ()Ljava/lang/String;
+	METHOD bG getGameType ()Ljava/lang/String;
+	METHOD c read (Lio/netty/buffer/ByteBuf;)V
 		ARG 1 buf
-	METHOD method_6764 write (Lio/netty/buffer/ByteBuf;)V
+	METHOD fm getTotalWeight ()I
+	METHOD g addVoter (Ljava/util/UUID;I)V
+	METHOD r getVoters ()Ljava/util/Collection;
+	METHOD <init> (Lcom/boehmod/blockfront/yk;)V
+		ARG 1 game
+	METHOD write (Lio/netty/buffer/ByteBuf;)V
 		ARG 1 buf

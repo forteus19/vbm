@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/BH com/boehmod/blockfront/game/impl/scene/ScenePlayback
+	METHOD a getStatus ()Lcom/boehmod/blockfront/yr;
+	METHOD a createNextStage (Lcom/boehmod/blockfront/Bw;)Lcom/boehmod/blockfront/DB;
+	METHOD a onStageStart (Lcom/boehmod/blockfront/DC;)V
+	METHOD a canAdvanceStage (Lcom/boehmod/blockfront/DC;)Z
+	METHOD a onPlayerInit (Lcom/boehmod/blockfront/DC;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD b onSecond (Lcom/boehmod/blockfront/DC;)V
+	METHOD b initStagePlayer (Lcom/boehmod/blockfront/DC;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD d onStageEnd (Lcom/boehmod/blockfront/DC;)V
+	METHOD e initStagePlayers (Lcom/boehmod/blockfront/DC;)V

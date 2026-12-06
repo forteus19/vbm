@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/bw com/boehmod/blockfront/client/event/TabListKeySubscriber
+	METHOD a onPre (Lnet/neoforged/neoforge/client/event/InputEvent$MouseButton$Pre;)V

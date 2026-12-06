@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_777 com/boehmod/blockfront/common/match/kill/KillSectionWeapon
+CLASS com/boehmod/blockfront/zg com/boehmod/blockfront/common/match/kill/KillSectionWeapon
+	FIELD FM field_14523 I
+	FIELD ZV field_3316 F
+	FIELD ZW field_3315 F
+	FIELD ZX field_14520 F
+	FIELD ZY field_14521 F
+	FIELD ZZ field_14522 F
+	FIELD a weaponStack Lnet/minecraft/world/item/ItemStack;
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/zd;)V
+	METHOD a getWidth (Lnet/minecraft/client/gui/Font;)I
+	METHOD a buildUi (Lnet/minecraft/client/gui/Font;)Lcom/boehmod/blockfront/px;
+	METHOD cI getDebugColor ()I
+	METHOD d read (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD e write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V

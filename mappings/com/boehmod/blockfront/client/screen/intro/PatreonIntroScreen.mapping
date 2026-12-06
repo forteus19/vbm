@@ -1,1 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1208 com/boehmod/blockfront/client/screen/intro/PatreonIntroScreen
+CLASS com/boehmod/blockfront/gS com/boehmod/blockfront/client/screen/intro/PatreonIntroScreen
+	FIELD cG BACKGROUND_PATREON_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD hi PATREON_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD hj PATREON_MESSAGE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD hk BUTTON_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD hl BUTTON_TIP_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD hm MESSAGE_VISIT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD hn MESSAGE_SKIP_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD N getLinks ()Ljava/util/List;
+	METHOD c getOpenSound ()Lnet/minecraft/sounds/SoundEvent;
+	METHOD cE openNextScreen_2 ()V
+	METHOD cF openNextScreen2 ()V
+	METHOD n getBackgroundTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD n buildUi_2 (Lcom/boehmod/blockfront/pL;)V

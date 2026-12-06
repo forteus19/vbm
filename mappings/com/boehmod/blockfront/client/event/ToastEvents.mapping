@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/bz com/boehmod/blockfront/client/event/ToastEvents
+	METHOD a onToastAdd (Lnet/neoforged/neoforge/client/event/ToastAddEvent;)V

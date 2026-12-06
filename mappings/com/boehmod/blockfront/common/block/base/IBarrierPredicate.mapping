@@ -1,3 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_513 com/boehmod/blockfront/common/block/base/IBarrierPredicate
+CLASS com/boehmod/blockfront/uz com/boehmod/blockfront/common/block/base/IBarrierPredicate
+	METHOD f blocksEntity (Lnet/minecraft/world/entity/Entity;)Z
 	METHOD shouldBlockCollision (Lnet/minecraft/world/entity/Entity;)Z
 		ARG 1 entity

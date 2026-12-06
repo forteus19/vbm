@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1462 com/boehmod/blockfront/common/net/packet/BFRotateMapEffectPacket
+CLASS com/boehmod/blockfront/Hj com/boehmod/blockfront/common/net/packet/BFRotateMapEffectPacket
+	FIELD W TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD Z STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD aC mapEffectID Ljava/util/UUID;
+	FIELD aem rotationX F
+	FIELD aen rotationY F
+	FIELD aeo rotationZ F
+	METHOD A mapEffectID ()Ljava/util/UUID;
+	METHOD a handle (Lcom/boehmod/blockfront/Hj;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD fg getRotationX ()F
+	METHOD fh getRotationY ()F
+	METHOD fi getRotationZ ()F

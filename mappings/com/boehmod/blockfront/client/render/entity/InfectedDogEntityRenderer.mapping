@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_370 com/boehmod/blockfront/client/render/entity/InfectedDogEntityRenderer
+CLASS com/boehmod/blockfront/mr com/boehmod/blockfront/client/render/entity/InfectedDogEntityRenderer
+	FIELD eE DOG_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getTextureLocation (Lcom/boehmod/blockfront/wo;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lcom/boehmod/blockfront/wo;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V

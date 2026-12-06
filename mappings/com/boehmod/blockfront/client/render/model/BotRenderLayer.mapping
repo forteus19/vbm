@@ -1,5 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_355 com/boehmod/blockfront/client/render/model/BotRenderLayer
-	FIELD field_1743 EYES Lnet/minecraft/client/model/geom/ModelLayerLocation;
-	FIELD field_1745 GAME_ARMOR Lnet/minecraft/client/model/geom/ModelLayerLocation;
-	FIELD field_1748 GAME_ARMOR_SLIM Lnet/minecraft/client/model/geom/ModelLayerLocation;
-	FIELD field_1754 GAME_BACKPACK Lnet/minecraft/client/model/geom/ModelLayerLocation;
+CLASS com/boehmod/blockfront/nj com/boehmod/blockfront/client/render/model/BotRenderLayer
+	FIELD a backpackModel Lcom/boehmod/blockfront/jN;
+	FIELD a faceModel Lnet/minecraft/client/model/HumanoidModel;
+	FIELD a EYES Lnet/minecraft/client/model/geom/ModelLayerLocation;
+	FIELD b armorModel Lcom/boehmod/blockfront/jO;
+	FIELD b GAME_ARMOR Lnet/minecraft/client/model/geom/ModelLayerLocation;
+	FIELD c slimArmorModel Lcom/boehmod/blockfront/jO;
+	FIELD c GAME_ARMOR_SLIM Lnet/minecraft/client/model/geom/ModelLayerLocation;
+	FIELD d GAME_BACKPACK Lnet/minecraft/client/model/geom/ModelLayerLocation;
+	FIELD f FACE_TEXTURES [Lnet/minecraft/resources/ResourceLocation;
+	FIELD ff EYES0_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD fg MOUTH0_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD fh MOUTH1_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getArmorModel (Lcom/boehmod/blockfront/vV;)Lcom/boehmod/blockfront/jO;
+	METHOD a render (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;ILcom/boehmod/blockfront/vV;FFFFFF)V
+	METHOD a renderModel (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lnet/minecraft/client/model/EntityModel;Lnet/minecraft/resources/ResourceLocation;I)V
+	METHOD a renderFace (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lnet/minecraft/resources/ResourceLocation;I)V

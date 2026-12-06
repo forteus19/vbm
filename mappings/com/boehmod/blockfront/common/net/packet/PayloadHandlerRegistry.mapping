@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/Gp com/boehmod/blockfront/common/net/packet/PayloadHandlerRegistry
+	FIELD ca handlers Ljava/util/Map;
+	METHOD a isRegistered (Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;)Z
+	METHOD a register (Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;Lnet/neoforged/neoforge/network/handling/IPayloadHandler;)V
+	METHOD a handle (Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V

@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/qF com/boehmod/blockfront/client/gui/component/UiScreenTransition
+	METHOD a withSound (Ljava/util/function/Supplier;F)Lcom/boehmod/blockfront/qF;
+	METHOD b apply (Lcom/boehmod/blockfront/pL;Lcom/boehmod/blockfront/pL;)V
+	METHOD bZ getDuration ()F

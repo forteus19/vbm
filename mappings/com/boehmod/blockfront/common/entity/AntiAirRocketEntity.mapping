@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_650 com/boehmod/blockfront/common/entity/AntiAirRocketEntity
+CLASS com/boehmod/blockfront/wx com/boehmod/blockfront/common/entity/AntiAirRocketEntity
+	METHOD a getExplosionType ()Lcom/boehmod/blockfront/yj;
+	METHOD bV getMaxAgeTicks ()I
+	METHOD cE getVehicleDamage ()F
+	METHOD eR canWobble ()Z

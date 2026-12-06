@@ -1,1 +1,53 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1485 com/boehmod/blockfront/client/screen/profile/ProfileMatchesScreen
+CLASS com/boehmod/blockfront/ip com/boehmod/blockfront/client/screen/profile/ProfileMatchesScreen
+	FIELD FZ TAB_SPACING F
+	FIELD Ga CHART_PANEL_WIDTH F
+	FIELD Gb TAB_WIDTH F
+	FIELD Gc TAB_LABEL_OFFSET_Y F
+	FIELD Gd SIDEBAR_Y F
+	FIELD Ge LOADING_WIDTH F
+	FIELD a filter Lcom/boehmod/blockfront/ip$a;
+	FIELD a column Lcom/boehmod/blockfront/ip$b;
+	FIELD a tab Lcom/boehmod/blockfront/ip$c;
+	FIELD ab contentPanel Lcom/boehmod/blockfront/pL;
+	FIELD bm COLOR_WHITE Lcom/boehmod/blockfront/qM;
+	FIELD cV requestSent Z
+	FIELD cW dataLoaded Z
+	FIELD dE REFRESH_ICON Lnet/minecraft/resources/ResourceLocation;
+	FIELD ln MATCHES_TAB Lnet/minecraft/network/chat/Component;
+	FIELD lo PERFORMANCE_TAB Lnet/minecraft/network/chat/Component;
+	FIELD lp REFRESH_TEXT Lnet/minecraft/network/chat/Component;
+	FIELD lq FETCHING_TEXT Lnet/minecraft/network/chat/Component;
+	FIELD lr NO_DATA_TEXT Lnet/minecraft/network/chat/Component;
+	FIELD ls NO_FILTER_TEXT Lnet/minecraft/network/chat/Component;
+	FIELD rf FILTER_ICON_SIZE I
+	FIELD rg field_8938 I
+	FIELD rh field_13810 I
+	FIELD ri REFRESH_COOLDOWN_TICKS I
+	FIELD rj refreshCooldown I
+	FIELD u sidebar Lcom/boehmod/blockfront/pK;
+	FIELD y matchesTabButton Lcom/boehmod/blockfront/hm;
+	FIELD z performanceTabButton Lcom/boehmod/blockfront/hm;
+	METHOD a lambda_updateFetchingText (Lcom/boehmod/blockfront/hh;Lcom/boehmod/blockfront/py;)V
+	METHOD a setFilter (Lcom/boehmod/blockfront/ip$a;)V
+	METHOD a setColumn (Lcom/boehmod/blockfront/ip$b;)V
+	METHOD a setTab (Lcom/boehmod/blockfront/ip$c;)V
+	METHOD a lambda_updateRefreshIcon (Lcom/boehmod/blockfront/ql;)V
+	METHOD a buildChartEntries (Lit/unimi/dsi/fastutil/objects/ObjectList;)Ljava/util/List;
+	METHOD a lambda_matchTooltip (Lit/unimi/dsi/fastutil/objects/ObjectList;I)Ljava/util/List;
+	METHOD a lambda_chartValueFormatter (Ljava/lang/Float;Ljava/lang/Float;)Lnet/minecraft/network/chat/Component;
+	METHOD a createTabButton (Lnet/minecraft/network/chat/Component;Lcom/boehmod/blockfront/ip$c;)Lcom/boehmod/blockfront/hm;
+	METHOD ap refresh ()Z
+	METHOD b lambda_setColumn (Lcom/boehmod/blockfront/ip$a;)V
+	METHOD b lambda_setFilter (Lcom/boehmod/blockfront/ip$b;)V
+	METHOD b lambda_setTab (Lcom/boehmod/blockfront/ip$c;)V
+	METHOD c createCompactFilterIcon (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;)Lcom/boehmod/blockfront/ql;
+	METHOD d setFilter_2 (Lcom/boehmod/blockfront/pK;)V
+	METHOD dW rebuild ()V
+	METHOD dX rebuildSidebar ()V
+	METHOD dY onRefresh ()V
+	METHOD dZ requestMatches ()V
+	METHOD k showMessage (Lnet/minecraft/network/chat/Component;)V
+	CLASS a MatchFilter
+	CLASS b StatColumn
+		FIELD KD KILL_DEATH_RATIO Lcom/boehmod/blockfront/ip$b;
+	CLASS c StatsTab

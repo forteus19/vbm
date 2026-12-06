@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/eK com/boehmod/blockfront/client/gui/hud/KillFeedList
+	FIELD bz isDebugVisible Z
+	FIELD iq debugSectionAlpha F
+	FIELD l backgroundColor Lcom/boehmod/blockfront/qM;
+	FIELD n entries Ljava/util/Map;
+	METHOD a updateEntries (Ljava/util/List;Lnet/minecraft/client/gui/Font;)V
+	METHOD a createEntry (Lnet/minecraft/client/gui/Font;Lcom/boehmod/blockfront/zd;)Lcom/boehmod/blockfront/eK$a;
+	METHOD j setDebugVisible (Z)V
+	CLASS a Entry
+		FIELD W debugRectangles Ljava/util/List;
+		FIELD a entry Lcom/boehmod/blockfront/zd;
+		FIELD d row Lcom/boehmod/blockfront/pX;
+		METHOD I method_10733 ()D
+		METHOD a method_10731 (Lcom/boehmod/blockfront/zd;)D
+		METHOD k setDebugVisible (Z)V

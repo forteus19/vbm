@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1018 com/boehmod/blockfront/common/net/packet/BFGameBuyItemRequestPacket
+CLASS com/boehmod/blockfront/HV com/boehmod/blockfront/common/net/packet/BFGameBuyItemRequestPacket
+	FIELD PN index I
+	FIELD aI TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aL STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/HV;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD ds getIndex ()I

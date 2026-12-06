@@ -1,25 +1,50 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1619 com/boehmod/blockfront/client/render/trail/BFTrail
-	FIELD field_10006 config Lcom/boehmod/blockfront/unnamed/BF_1620;
-	FIELD field_10008 x D
-	FIELD field_10009 y D
-	FIELD field_10010 z D
-	FIELD field_10011 prevX D
-	FIELD field_10012 prevY D
-	FIELD field_10013 prevZ D
-	FIELD field_10014 distance D
-	FIELD field_10015 prevDistance D
-	FIELD field_10016 points Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
-	FIELD field_10017 hasPosition Z
-	FIELD field_10018 active Z
-	FIELD field_10022 ticksSinceUpdate I
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1620;)V
-		ARG 1 config
-	METHOD method_9383 getStartHalfWidth ()F
-	METHOD method_9384 getEndHalfWidth ()F
-	METHOD method_9385 getTextureLengthBlocks ()F
-	METHOD method_9386 shouldRemove ()Z
-	METHOD method_9388 getConfig ()Lcom/boehmod/blockfront/unnamed/BF_1620;
-	METHOD method_9391 (Lcom/boehmod/blockfront/unnamed/BF_1621;)Z
+CLASS com/boehmod/blockfront/nF com/boehmod/blockfront/client/render/trail/BFTrail
+	FIELD OP widthScale F
+	FIELD OQ speedFade F
+	FIELD a config Lcom/boehmod/blockfront/nG;
+	FIELD bI field_10007 D
+	FIELD bJ x D
+	FIELD bK y D
+	FIELD bL z D
+	FIELD bM prevX D
+	FIELD bN prevY D
+	FIELD bO prevZ D
+	FIELD bP distance D
+	FIELD bQ prevDistance D
+	FIELD c points Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+	FIELD eL hasPosition Z
+	FIELD eM active Z
+	FIELD wL ACTIVE_TIMEOUT_TICKS I
+	FIELD wM MAX_POINTS I
+	FIELD wN color I
+	FIELD wO ticksSinceUpdate I
+	METHOD a appendPoint (DDDIDF)V
+	METHOD a method_9391 (Lcom/boehmod/blockfront/nH;)Z
 		ARG 1 point
-	METHOD method_9393 getPointLifetimeTicks ()I
-	METHOD method_9398 getPoints ()Ljava/util/List;
+	METHOD a addPoint (Lnet/minecraft/world/phys/Vec3;I)V
+	METHOD a addPoint (Lnet/minecraft/world/phys/Vec3;IF)V
+	METHOD aN getPointLifetimeTicks ()I
+	METHOD aO getColor2 ()I
+	METHOD aP getCurveSubdivisions ()I
+	METHOD aQ getPathSmoothingPasses ()I
+	METHOD ah getStartHalfWidth ()F
+	METHOD ai getEndHalfWidth ()F
+	METHOD aj getTextureLengthBlocks ()F
+	METHOD ak getWidth ()F
+	METHOD al getRiseSpeed ()F
+	METHOD am getHeadFadeTicks ()F
+	METHOD an getRenderDepthScale ()F
+	METHOD aq getPoints ()Ljava/util/List;
+	METHOD b calculateSpeedFade (D)F
+	METHOD bW shouldAddPoint ()Z
+	METHOD bX shouldRemove ()Z
+	METHOD bY isActive ()Z
+	METHOD bZ hasCurvatureWidthCap ()Z
+	METHOD c getConfig ()Lcom/boehmod/blockfront/nG;
+	METHOD ca isViewmodel ()Z
+	METHOD h getInterpolatedX (F)D
+	METHOD i getInterpolatedY (F)D
+	METHOD j getInterpolatedZ (F)D
+	METHOD k getInterpolatedDistance (F)D
+	METHOD <init> (Lcom/boehmod/blockfront/nG;)V
+		ARG 1 config

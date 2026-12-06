@@ -1,1 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_967 com/boehmod/blockfront/common/net/packet/BFClientNotificationPacket
+CLASS com/boehmod/blockfront/GP com/boehmod/blockfront/common/net/packet/BFClientNotificationPacket
+	FIELD C TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD F STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD qA ERROR_TIME_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qz ERROR_DISABLED_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a handle (Lcom/boehmod/blockfront/GP;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V

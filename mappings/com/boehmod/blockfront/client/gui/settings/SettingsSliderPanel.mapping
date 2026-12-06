@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/iY com/boehmod/blockfront/client/gui/settings/SettingsSliderPanel
+	FIELD IT percentTextWidth F
+	FIELD a sliderSetting Lcom/boehmod/blockfront/nS;
+	FIELD bF TRACK_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD bz valueLabel Lcom/boehmod/blockfront/qb;
+	FIELD tn lastValuePercent I
+	METHOD K getValueColumnWidth ()F
+	METHOD a sliderProgressSupplier (Lcom/boehmod/blockfront/nS;)D
+	METHOD ap onSectionTick ()V
+	METHOD c formatPercent (I)Lnet/minecraft/network/chat/Component;

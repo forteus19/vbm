@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/fe com/boehmod/blockfront/client/gui/component/EdgeStripsComponent
+	FIELD jf stripThickness F
+	FIELD kH ticksRemaining I
+	FIELD kI prevTicksRemaining I
+	FIELD kJ fadeDurationTicks I
+	FIELD l topStrip Lcom/boehmod/blockfront/pH;
+	FIELD m bottomStrip Lcom/boehmod/blockfront/pH;
+	FIELD n leftStrip Lcom/boehmod/blockfront/pH;
+	FIELD o rightStrip Lcom/boehmod/blockfront/pH;
+	METHOD b startFlash (III)V
+	METHOD e updateFade (Lcom/boehmod/blockfront/py;)V

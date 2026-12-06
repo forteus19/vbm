@@ -1,0 +1,14 @@
+CLASS com/boehmod/blockfront/pT com/boehmod/blockfront/client/gui/component/TextureComponent
+	FIELD Cq zoom F
+	FIELD RI uMin F
+	FIELD RJ vMin F
+	FIELD RK uMax F
+	FIELD RL vMax F
+	FIELD RM aspectRatio F
+	FIELD l texture Lnet/minecraft/resources/ResourceLocation;
+	METHOD a setUv (FFFF)Lcom/boehmod/blockfront/pT;
+	METHOD b setZoom (F)Lcom/boehmod/blockfront/pT;
+	METHOD b setTexture (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/pT;
+	METHOD bb skipsPreDrawFlush ()Z
+	METHOD c setAspectRatio (F)Lcom/boehmod/blockfront/pT;
+	METHOD h draw (Lcom/boehmod/blockfront/py;)V

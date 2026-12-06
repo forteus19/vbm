@@ -1,3 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_760 com/boehmod/blockfront/client/sound/EnvironmentManager
-	METHOD method_5866 stop (Lnet/minecraft/client/Minecraft;)V
+CLASS com/boehmod/blockfront/ca com/boehmod/blockfront/client/sound/EnvironmentManager
+	FIELD cY field_6990 F
+	FIELD cZ time F
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD k stop (Lnet/minecraft/client/Minecraft;)V
 		ARG 1 minecraft
+	METHOD p getTime ()F

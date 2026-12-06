@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_110 com/boehmod/blockfront/client/gui/component/game/TTTPlayerRoleTopComponent
+CLASS com/boehmod/blockfront/er com/boehmod/blockfront/client/gui/component/game/TTTPlayerRoleTopComponent
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/CO;Lcom/boehmod/blockfront/CP;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yl;Lcom/boehmod/blockfront/bX;Lnet/minecraft/client/player/LocalPlayer;)V

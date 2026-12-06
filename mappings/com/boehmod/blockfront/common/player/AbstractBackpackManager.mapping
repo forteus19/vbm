@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/common/player/a com/boehmod/blockfront/common/player/AbstractBackpackManager
+	FIELD D explosiveStack Lnet/minecraft/world/item/ItemStack;
+	FIELD QF field_1146 I
+	FIELD QG fuseTicks I
+	FIELD QH targetEntityId I
+	FIELD a playerData Lcom/boehmod/blockfront/common/player/b;
+	FIELD ib armed Z
+	METHOD a write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD a armBackpack (Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;)V
+	METHOD a tick (Lnet/minecraft/world/level/Level;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD aQ setArmed (Z)V
+	METHOD b explode (Lnet/minecraft/world/level/Level;Lnet/minecraft/server/level/ServerPlayer;)V
+	METHOD e read (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD eO isArmed ()Z
+	METHOD lI reset ()V

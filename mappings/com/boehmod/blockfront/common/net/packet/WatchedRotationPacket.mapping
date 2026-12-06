@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/HA com/boehmod/blockfront/common/net/packet/WatchedRotationPacket
+	FIELD Pm entityId I
+	FIELD aex PACKING_SCALE F
+	FIELD an TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aq STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD b yaw S
+	FIELD c pitch S
+	METHOD a packDegrees (F)S
+	METHOD a create (IFF)Lcom/boehmod/blockfront/HA;
+	METHOD b getPackedYaw ()S
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD c getPackedPitch ()S
+	METHOD fk getYaw ()F
+	METHOD fl getPitch ()F
+	METHOD fs getNl ()I
+	METHOD gt getNl_2 ()I

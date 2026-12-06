@@ -1,0 +1,9 @@
+CLASS com/boehmod/blockfront/oa com/boehmod/blockfront/client/settings/BFClientSettingStringSet
+	FIELD d values Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	METHOD a read (Lcom/google/gson/JsonObject;)V
+	METHOD a setAll (Ljava/util/Collection;)Z
+	METHOD b write (Lcom/google/gson/JsonObject;)V
+	METHOD e getValues ()Ljava/util/Set;
+	METHOD l contains (Ljava/lang/String;)Z
+	METHOD m add (Ljava/lang/String;)Z
+	METHOD n remove (Ljava/lang/String;)Z

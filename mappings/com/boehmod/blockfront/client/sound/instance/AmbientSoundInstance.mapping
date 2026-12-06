@@ -1,6 +1,16 @@
-CLASS com/boehmod/blockfront/unnamed/BF_399 com/boehmod/blockfront/client/sound/instance/AmbientSoundInstance
-	FIELD field_6987 DEBUG_TEXTURE Lnet/minecraft/resources/ResourceLocation;
-	METHOD method_5925 renderDebug (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;)V
+CLASS com/boehmod/blockfront/oV com/boehmod/blockfront/client/sound/instance/AmbientSoundInstance
+	FIELD A gameId Ljava/util/UUID;
+	FIELD I offset Lnet/minecraft/world/phys/Vec3;
+	FIELD Qh field_6404 F
+	FIELD Qi currentVolume F
+	FIELD Qj targetVolume F
+	FIELD b environmentManager Lcom/boehmod/blockfront/ca;
+	FIELD fs DEBUG_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD w minecraft Lnet/minecraft/client/Minecraft;
+	FIELD xB field_6988 I
+	FIELD xC phaseIndex I
+	METHOD a renderDebug (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/Camera;)V
 		ARG 1 poseStack
 		ARG 2 graphics
 		ARG 3 camera
+	METHOD t setTargetVolume (F)V

@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_913 com/boehmod/blockfront/common/item/FlagItem
+CLASS com/boehmod/blockfront/EF com/boehmod/blockfront/common/item/FlagItem
+	METHOD a modifyPlayerModel (Lnet/minecraft/client/Minecraft;ZLnet/minecraft/client/model/PlayerModel;Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/player/AbstractClientPlayer;FF)V

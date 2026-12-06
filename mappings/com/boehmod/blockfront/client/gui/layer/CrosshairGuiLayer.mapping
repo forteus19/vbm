@@ -1,3 +1,27 @@
-CLASS com/boehmod/blockfront/unnamed/BF_116 com/boehmod/blockfront/client/gui/layer/CrosshairGuiLayer
-	FIELD field_527 isKill Z
-	FIELD field_533 hitMarkerTimer I
+CLASS com/boehmod/blockfront/fA com/boehmod/blockfront/client/gui/layer/CrosshairGuiLayer
+	FIELD B scopeOverlay_2 Lcom/boehmod/blockfront/pT;
+	FIELD a scopeOverlay Lcom/boehmod/blockfront/fF;
+	FIELD a attackIndicator Lcom/boehmod/blockfront/jk;
+	FIELD a crosshair Lcom/boehmod/blockfront/jp;
+	FIELD bH field_12495 Z
+	FIELD bL HITMARKER_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD d clientManager Lcom/boehmod/blockfront/k;
+	FIELD d componentManager Lcom/boehmod/blockfront/pD;
+	FIELD kA SWAY_SCALE F
+	FIELD kB SPREAD_SCALE F
+	FIELD kC RECOIL_SPREAD_SCALE F
+	FIELD kD HITMARKER_MAX_SCALE F
+	FIELD kE swayX F
+	FIELD kF swayY F
+	FIELD kG crosshairAlpha F
+	FIELD kH attackIndicatorOffset F
+	FIELD lS HITMARKER_SIZE I
+	FIELD p KILL_HITMARKER_COLOR Lcom/boehmod/blockfront/qM;
+	METHOD F method_11051 ()D
+	METHOD G method_11052 ()D
+	METHOD H method_11055 ()D
+	METHOD I method_11056 ()D
+	METHOD J method_11057 ()D
+	METHOD a getCrosshair ()Lcom/boehmod/blockfront/J;
+	METHOD a updateCrosshair (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/ItemStack;ZIIF)V
+	METHOD a render (Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/DeltaTracker;Lcom/boehmod/blockfront/k;)V

@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/dw com/boehmod/blockfront/client/gui/UiColors
+	FIELD a WHITE Lcom/boehmod/blockfront/qM;
+	FIELD b BLACK Lcom/boehmod/blockfront/qM;
+	FIELD c BLACK_TRANSPARENT Lcom/boehmod/blockfront/qM;
+	FIELD d PRESTIGE Lcom/boehmod/blockfront/qM;
+	FIELD e PRESTIGE_HOVER Lcom/boehmod/blockfront/qM;
+	FIELD f STOPWATCH Lcom/boehmod/blockfront/qM;

@@ -1,9 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1889 com/boehmod/blockfront/client/gui/event/UiMouseButtonEvent
-	FIELD field_14105 mouseX D
-	FIELD field_14106 mouseY D
-	FIELD field_14107 button I
-	METHOD method_11737 mouseX ()D
-	METHOD method_11738 mouseY ()D
-	METHOD method_11739 button ()I
-	METHOD method_11740 isLeftButton ()Z
-	METHOD method_11741 isRightButton ()Z
+CLASS com/boehmod/blockfront/qB com/boehmod/blockfront/client/gui/event/UiMouseButtonEvent
+	FIELD bZ mouseX D
+	FIELD ca mouseY D
+	FIELD yU button I
+	METHOD ay mouseX ()D
+	METHOD az mouseY ()D
+	METHOD bn button ()I
+	METHOD dh isLeftButton ()Z
+	METHOD di isRightButton ()Z

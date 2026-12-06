@@ -1,10 +1,17 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1253 com/boehmod/blockfront/common/data/BotVoicesLoader
-	FIELD field_7361 DIRECTORY Ljava/lang/String;
-	FIELD field_7362 data Ljava/util/Map;
+CLASS com/boehmod/blockfront/sM com/boehmod/blockfront/common/data/BotVoicesLoader
+	FIELD ai data Ljava/util/Map;
+	FIELD cT DIRECTORY Ljava/lang/String;
+	METHOD F bootstrap ()V
+	METHOD a getCodec ()Lcom/mojang/serialization/Codec;
+	METHOD a method_7096 (Lcom/boehmod/blockfront/Be;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a createKey (Lcom/boehmod/blockfront/Be;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a method_7122 (Ljava/lang/Object;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a apply (Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
+	METHOD f populate (Ljava/util/Map;)V
+		ARG 0 botVoices
+	METHOD i getData ()Ljava/util/Map;
+	METHOD k getDirectory ()Ljava/lang/String;
 	METHOD apply (Ljava/lang/Object;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V
 		ARG 1 data
 		ARG 2 resourceManager
 		ARG 3 profiler
-	METHOD method_6226 populate (Ljava/util/Map;)V
-		ARG 0 botVoices
-	METHOD method_6233 getData ()Ljava/util/Map;

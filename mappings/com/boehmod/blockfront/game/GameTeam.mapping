@@ -1,16 +1,68 @@
-CLASS com/boehmod/blockfront/unnamed/BF_686 com/boehmod/blockfront/game/GameTeam
-	FIELD field_2929 playerSpawns Ljava/util/List;
-	FIELD field_2931 players Lit/unimi/dsi/fastutil/objects/ObjectOpenHashSet;
-	FIELD field_2932 name Ljava/lang/String;
-	FIELD field_2933 styleText Lnet/minecraft/network/chat/Style;
-	FIELD field_2934 styleIcon Lnet/minecraft/network/chat/Style;
-	FIELD field_2935 color I
-	FIELD field_2936 iconColor I
-	FIELD field_2937 maxPlayers I
-	FIELD field_2938 game Lcom/boehmod/blockfront/unnamed/BF_677;
-	FIELD field_7219 unmodifiablePlayers Ljava/util/Set;
-	FIELD field_7565 statData Lcom/boehmod/blockfront/unnamed/BF_1279;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/lang/String;Lnet/minecraft/network/chat/Style;Lnet/minecraft/network/chat/Style;I)V
+CLASS com/boehmod/blockfront/ys com/boehmod/blockfront/game/GameTeam
+	FIELD A unmodifiablePlayers Ljava/util/Set;
+	FIELD Ex color I
+	FIELD Ey iconColor I
+	FIELD Ez maxPlayers I
+	FIELD b statData Lcom/boehmod/blockfront/yp;
+	FIELD cD playerSpawns Ljava/util/List;
+	FIELD d players Lit/unimi/dsi/fastutil/objects/ObjectOpenHashSet;
+	FIELD eg name Ljava/lang/String;
+	FIELD l styleText Lnet/minecraft/network/chat/Style;
+	FIELD m styleIcon Lnet/minecraft/network/chat/Style;
+	FIELD n game Lcom/boehmod/blockfront/yk;
+	METHOD a getStatInt (Lcom/boehmod/blockfront/DP;)I
+		ARG 1 stat
+	METHOD a getStatInt (Lcom/boehmod/blockfront/DP;I)I
+		ARG 1 stat
+		ARG 2 defaultValue
+	METHOD a putStatInt (Lcom/boehmod/blockfront/DP;I)V
+		ARG 1 stat
+		ARG 2 value
+	METHOD a teleportPlayersToSpawns (Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/yk;)V
+		ARG 1 dataHandler
+		ARG 2 game
+	METHOD a method_2811 (Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/yk;Ljava/util/UUID;)V
+		ARG 3 uuid
+	METHOD a getDivisionData (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/Do;
+		ARG 1 game
+	METHOD a randomSpawn (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/yH;
+		ARG 1 game
+	METHOD a sendPacket (Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;)V
+		ARG 1 payload
+	METHOD aN getPlayerSpawns ()Ljava/util/List;
+	METHOD b decreaseStatInt (Lcom/boehmod/blockfront/DP;I)V
+		ARG 1 stat
+		ARG 2 amount
+	METHOD b addPlayerSpawn (Lcom/boehmod/blockfront/yH;)V
+		ARG 1 pose
+	METHOD b addPlayer (Lnet/minecraft/server/level/ServerPlayer;)Z
+		ARG 1 player
+	METHOD c getStyleText ()Lnet/minecraft/network/chat/Style;
+	METHOD cs getMaxPlayers ()I
+	METHOD cu getIconColor ()I
+	METHOD d getStyleIcon ()Lnet/minecraft/network/chat/Style;
+	METHOD e canFitPlayers (I)Z
+	METHOD e writeBuf (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 buf
+	METHOD f write (Lio/netty/buffer/ByteBuf;)V
+	METHOD fD isAllies ()Z
+	METHOD fE isAxis ()Z
+	METHOD fF isAcceptingPlayers ()Z
+	METHOD j readBuf (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 buf
+	METHOD jA clearPlayerSpawns ()V
+	METHOD jy clearStatData ()V
+	METHOD jz clearPlayers ()V
+	METHOD k read (Lio/netty/buffer/ByteBuf;)V
+	METHOD m getPlayers ()Ljava/util/Set;
+	METHOD q randomPlayer ()Ljava/util/UUID;
+	METHOD s removePlayer (Ljava/util/UUID;)V
+		ARG 1 uuid
+	METHOD s addPlayer (Ljava/util/UUID;)Z
+		ARG 1 uuid
+	METHOD t hasPlayer (Ljava/util/UUID;)Z
+		ARG 1 uuid
+	METHOD <init> (Lcom/boehmod/blockfront/yk;Ljava/lang/String;Lnet/minecraft/network/chat/Style;Lnet/minecraft/network/chat/Style;I)V
 		ARG 1 game
 		ARG 2 name
 		ARG 3 styleText
@@ -18,53 +70,3 @@ CLASS com/boehmod/blockfront/unnamed/BF_686 com/boehmod/blockfront/game/GameTeam
 		ARG 5 maxPlayers
 	METHOD equals (Ljava/lang/Object;)Z
 		ARG 1 other
-	METHOD method_2809 getStyleText ()Lnet/minecraft/network/chat/Style;
-	METHOD method_2810 teleportPlayersToSpawns (Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/unnamed/BF_677;)V
-		ARG 1 dataHandler
-		ARG 2 game
-	METHOD method_2811 (Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/unnamed/BF_677;Ljava/util/UUID;)V
-		ARG 3 uuid
-	METHOD method_2812 randomSpawn (Lcom/boehmod/blockfront/unnamed/BF_677;)Lcom/boehmod/blockfront/unnamed/BF_692;
-		ARG 1 game
-	METHOD method_2813 getDivisionData (Lcom/boehmod/blockfront/unnamed/BF_677;)Lcom/boehmod/blockfront/unnamed/BF_929;
-		ARG 1 game
-	METHOD method_2814 getStatInt (Lcom/boehmod/blockfront/unnamed/BF_941;)I
-		ARG 1 stat
-	METHOD method_2815 getStatInt (Lcom/boehmod/blockfront/unnamed/BF_941;I)I
-		ARG 1 stat
-		ARG 2 defaultValue
-	METHOD method_2816 decreaseStatInt (Lcom/boehmod/blockfront/unnamed/BF_941;I)V
-		ARG 1 stat
-		ARG 2 amount
-	METHOD method_2820 getMaxPlayers ()I
-	METHOD method_2821 getIconColor ()I
-	METHOD method_2822 numPlayers ()I
-	METHOD method_2823 isAllies ()Z
-	METHOD method_2824 isAxis ()Z
-	METHOD method_2825 isAcceptingPlayers ()Z
-	METHOD method_2826 getStyleIcon ()Lnet/minecraft/network/chat/Style;
-	METHOD method_2827 addPlayerSpawn (Lcom/boehmod/blockfront/unnamed/BF_692;)V
-		ARG 1 pose
-	METHOD method_2828 addPlayer (Lnet/minecraft/server/level/ServerPlayer;)Z
-		ARG 1 player
-	METHOD method_2829 clearStatData ()V
-	METHOD method_2830 clearPlayers ()V
-	METHOD method_2831 clearPlayerSpawns ()V
-	METHOD method_2832 removePlayer (Ljava/util/UUID;)V
-		ARG 1 uuid
-	METHOD method_2833 addPlayer (Ljava/util/UUID;)Z
-		ARG 1 uuid
-	METHOD method_2834 hasPlayer (Ljava/util/UUID;)Z
-		ARG 1 uuid
-	METHOD method_2835 randomPlayer ()Ljava/util/UUID;
-	METHOD method_2836 writeBuf (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD method_2837 getPlayers ()Ljava/util/Set;
-	METHOD method_2838 readBuf (Lio/netty/buffer/ByteBuf;)V
-		ARG 1 buf
-	METHOD method_2842 getPlayerSpawns ()Ljava/util/List;
-	METHOD method_6047 sendPacket (Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;)V
-		ARG 1 payload
-	METHOD method_6746 putStatInt (Lcom/boehmod/blockfront/unnamed/BF_941;I)V
-		ARG 1 stat
-		ARG 2 value

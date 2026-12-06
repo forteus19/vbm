@@ -1,5 +1,19 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1428 com/boehmod/blockfront/common/block/attribute/BlockAttributeCodec
-	FIELD field_8396 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Fi com/boehmod/blockfront/common/block/attribute/BlockAttributeCodec
+	FIELD aB CODEC Lcom/mojang/serialization/Codec;
+	FIELD et blocks Ljava/util/List;
+	FIELD eu soundTypes Ljava/util/List;
+	FIELD lO preventsWeaponClipping Z
+	FIELD lP seeThrough Z
+	FIELD u traversable Ljava/util/Optional;
+	FIELD v impact Ljava/util/Optional;
+	METHOD a method_7875 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		ARG 0 instance
+	METHOD ce getBlocks ()Ljava/util/List;
+	METHOD cf getSoundTypes ()Ljava/util/List;
+	METHOD hX isPreventsWeaponClipping ()Z
+	METHOD hY isSeeThrough ()Z
+	METHOD p getTraversable ()Ljava/util/Optional;
+	METHOD q getImpact ()Ljava/util/Optional;
 	METHOD <init> (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/List;Ljava/util/List;ZZ)V
 		ARG 1 traversable
 		ARG 2 impact
@@ -7,5 +21,3 @@ CLASS com/boehmod/blockfront/unnamed/BF_1428 com/boehmod/blockfront/common/block
 		ARG 4 soundTypes
 		ARG 5 preventsWeaponClipping
 		ARG 6 seeThrough
-	METHOD method_7875 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
-		ARG 0 instance

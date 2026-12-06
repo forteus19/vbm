@@ -1,0 +1,19 @@
+CLASS com/boehmod/blockfront/bW com/boehmod/blockfront/client/feed/FeedMessage
+	FIELD X text Lnet/minecraft/network/chat/Component;
+	FIELD dm color I
+	FIELD dn COLOR_WHITE I
+	FIELD do COLOR_GRAY I
+	FIELD dp COLOR_RANK_UP I
+	FIELD dq COLOR_BRIGADE I
+	FIELD dr COLOR_PRESTIGE I
+	FIELD ds COLOR_ACHIEVEMENT I
+	FIELD dt COLOR_OFFICIAL I
+	FIELD du COLOR_DAILY_CHALLENGES I
+	FIELD dv COLOR_LOGIN_STREAK I
+	METHOD a getL ()Lnet/minecraft/network/chat/Component;
+	METHOD a buildClanTag (Lcom/boehmod/bflib/cloud/common/feed/FeedEntry;)Lnet/minecraft/network/chat/Component;
+	METHOD a buildEntryText (Lcom/boehmod/bflib/cloud/common/feed/FeedEntry;ILnet/minecraft/network/chat/Component;Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/Component;
+	METHOD a fromEntry (Lcom/boehmod/bflib/cloud/common/feed/FeedEntry;Lcom/boehmod/bflib/cloud/common/CloudRegistry;)Lcom/boehmod/blockfront/bW;
+	METHOD a formatMint (Ljava/lang/String;)Ljava/lang/String;
+	METHOD s getCN ()I
+	CLASS 1 1

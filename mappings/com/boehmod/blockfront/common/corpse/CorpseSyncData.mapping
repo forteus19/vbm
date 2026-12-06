@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/GG com/boehmod/blockfront/common/corpse/CorpseSyncData
+	FIELD OT raceIndex I
+	FIELD OU MAX_POSE_LENGTH I
+	FIELD iJ pose Ljava/lang/String;
+	FIELD iy texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD mO blood Z
+	FIELD q pos Lnet/minecraft/core/BlockPos;
+	FIELD t TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD w STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/GG;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD ao getTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD ce getPose ()Ljava/lang/String;
+	METHOD g getPos ()Lnet/minecraft/core/BlockPos;
+	METHOD gk getRaceIndex ()I
+	METHOD iJ isBlood ()Z

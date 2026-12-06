@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/bP com/boehmod/blockfront/client/event/FireRateSubscriber
+	FIELD a MENU_MUSIC Lcom/boehmod/blockfront/oR;
+	FIELD a SEARCHING_MUSIC Lcom/boehmod/blockfront/oS;
+	FIELD aq menuMusicEnabled Z

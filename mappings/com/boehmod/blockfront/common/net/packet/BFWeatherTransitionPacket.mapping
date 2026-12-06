@@ -1,1 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1458 com/boehmod/blockfront/common/net/packet/BFWeatherTransitionPacket
+CLASS com/boehmod/blockfront/HC com/boehmod/blockfront/common/net/packet/BFWeatherTransitionPacket
+	FIELD Pq newEntryIndex I
+	FIELD Pr transitionTicks I
+	FIELD aE mapEffectId Ljava/util/UUID;
+	FIELD ap TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD as STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD C mapEffectId ()Ljava/util/UUID;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD gu getNewEntryIndex ()I
+	METHOD gv getTransitionTicks ()I

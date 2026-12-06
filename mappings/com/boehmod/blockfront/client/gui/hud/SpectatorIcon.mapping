@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/ff com/boehmod/blockfront/client/gui/hud/SpectatorIcon
+	FIELD a respawningCounter Lcom/boehmod/blockfront/ff$a;
+	FIELD b teamCounter Lcom/boehmod/blockfront/ff$a;
+	FIELD bB SPECTATOR_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD kK field_11648 I
+	FIELD kL field_11649 I
+	METHOD a update (IILcom/boehmod/blockfront/ys;)Z
+	CLASS a Counter
+		FIELD Q label Lcom/boehmod/blockfront/qb;
+		FIELD jd lastCount I
+		FIELD kv lastColor I
+		FIELD q icon Lcom/boehmod/blockfront/pT;
+		METHOD b update (II)V

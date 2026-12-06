@@ -1,1 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_525 com/boehmod/blockfront/common/block/SmallLightPropBlock
+CLASS com/boehmod/blockfront/to com/boehmod/blockfront/common/block/SmallLightPropBlock
+	FIELD c SHAPE Lnet/minecraft/world/phys/shapes/VoxelShape;

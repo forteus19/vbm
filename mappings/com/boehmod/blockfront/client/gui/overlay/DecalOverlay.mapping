@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/fE com/boehmod/blockfront/client/gui/overlay/DecalOverlay
+	FIELD A opacity F
+	FIELD B prevOpacity F
+	FIELD bQ texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD kQ field_12530 F
+	METHOD V tick ()Z
+	METHOD a buildComponent ()Lcom/boehmod/blockfront/px;
+	METHOD i getOpacity (F)F
+	CLASS a DecalType
+		FIELD id path Ljava/lang/String;

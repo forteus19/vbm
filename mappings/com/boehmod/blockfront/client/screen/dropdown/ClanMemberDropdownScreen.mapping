@@ -1,1 +1,33 @@
-CLASS com/boehmod/blockfront/unnamed/BF_136 com/boehmod/blockfront/client/screen/dropdown/ClanMemberDropdownScreen
+CLASS com/boehmod/blockfront/dG com/boehmod/blockfront/client/screen/dropdown/ClanMemberDropdownScreen
+	FIELD aC TEXT_PROFILE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aD GAME_SPECTATE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aE SPECTATE_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aF BLOCKED_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aG PARTY_IN_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aH CLAN_PROMOTE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aI PROMOTE_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aJ CLAN_DEMOTE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aK DEMOTE_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aL CLAN_TRANSFER_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aM TRANSFER_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aN CLAN_TRANSFER_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD aO TRANSFER_TIP_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD aP CLAN_KICK_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aQ KICK_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aR TRANSFER_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aS KICK_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aT TEXT_REPORT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aU REPORT_TIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD aV KICK_TITLE_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD aW TEXT_REPORT_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD aX REPORT_TIP_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD b memberData Lcom/boehmod/blockfront/rP;
+	FIELD g memberUuid Ljava/util/UUID;
+	METHOD a getSocialRelation ()Lcom/boehmod/blockfront/ha;
+	METHOD a method_12148 (Lcom/boehmod/blockfront/f;Ljava/util/UUID;)V
+	METHOD a method_12150 (Lcom/boehmod/blockfront/f;Ljava/util/UUID;Z)V
+	METHOD a addClanActions (Lcom/boehmod/blockfront/rP;Lcom/boehmod/bflib/cloud/common/AbstractClanData;Ljava/util/UUID;Ljava/util/UUID;Lnet/minecraft/network/chat/Component;)V
+	METHOD ar method_10869_2 ()V
+	METHOD b getCloudData ()Lcom/boehmod/blockfront/rP;
+	METHOD b method_12154 (Lcom/boehmod/blockfront/f;Ljava/util/UUID;)V
+	METHOD b method_12152 (Lcom/boehmod/blockfront/f;Z)V

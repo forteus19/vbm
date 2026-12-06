@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/wm com/boehmod/blockfront/common/entity/goal/BotSightedTargetGoal
+	FIELD CQ field_2444 I
+	FIELD CR field_2445 I
+	FIELD g botEntity Lcom/boehmod/blockfront/vV;
+	METHOD d method_2056 (Lnet/minecraft/world/entity/LivingEntity;)Z
+	CLASS a Sighting
+		FIELD CS sightCount I
+		FIELD CT unseenTicks I
+		FIELD f entity Lnet/minecraft/world/entity/LivingEntity;
+		METHOD bR getSightCount ()I
+		METHOD e getEntity ()Lnet/minecraft/world/entity/LivingEntity;
+		METHOD eN isExpired ()Z
+		METHOD iN incrementSightCount ()V
+		METHOD iO decrementUnseenTicks ()V
+		METHOD iP resetUnseenTicks ()V

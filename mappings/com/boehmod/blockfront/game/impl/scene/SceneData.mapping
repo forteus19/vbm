@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/Jf com/boehmod/blockfront/game/impl/scene/SceneData
+	FIELD Ri formatVersion I
+	FIELD bt CODEC Lcom/mojang/serialization/Codec;
+	FIELD ex mapName Ljava/lang/String;
+	FIELD fs actors Ljava/util/List;
+	FIELD ft cameraPoints Ljava/util/List;
+	FIELD fu cameras Ljava/util/List;
+	FIELD o commandBuilder Lcom/boehmod/blockfront/sX;
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD a lambda_codecGetFormatVersion (Lcom/boehmod/blockfront/Jf;)Ljava/lang/Integer;
+	METHOD a lambda_codecGetMapName (Lcom/boehmod/blockfront/Jf;)Ljava/lang/String;
+	METHOD a lambda_codecGetCameras (Lcom/boehmod/blockfront/Jf;)Ljava/util/List;
+	METHOD a findActorByUuid (Ljava/util/UUID;)Lcom/boehmod/blockfront/Jg;
+	METHOD aH setMapName (Ljava/lang/String;)V
+	METHOD b lambda_codecGetCameraPoints (Lcom/boehmod/blockfront/Jf;)Ljava/util/List;
+	METHOD b addActor (Lcom/boehmod/blockfront/Jg;)V
+	METHOD c lambda_codecGetActors (Lcom/boehmod/blockfront/Jf;)Ljava/util/List;
+	METHOD c sendErrorMessages (Lnet/minecraft/commands/CommandSource;)V
+	METHOD cK getEX ()Ljava/util/List;
+	METHOD cL getEY ()Ljava/util/List;
+	METHOD cM getEZ ()Ljava/util/List;
+	METHOD g lambda_makeCodec (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD hd getMaxActorFrameCount ()I
+	METHOD ic resetState ()V
+	METHOD v getDR ()Ljava/lang/String;

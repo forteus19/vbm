@@ -1,1 +1,4 @@
-CLASS com/boehmod/blockfront/unnamed/BF_613 com/boehmod/blockfront/common/entity/HolyGrenadeEntity
+CLASS com/boehmod/blockfront/wP com/boehmod/blockfront/common/entity/HolyGrenadeEntity
+	FIELD DA field_8960 I
+	FIELD Dz field_8959 I
+	METHOD cG getExplosionPower ()F

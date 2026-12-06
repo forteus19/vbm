@@ -1,13 +1,42 @@
-CLASS com/boehmod/blockfront/unnamed/BF_3 com/boehmod/blockfront/client/corpse/ClientCorpseManager
-	FIELD field_17 bakery Lcom/boehmod/blockfront/client/corpse/physics/b;
-	FIELD field_18 lastUpdates Ljava/util/Map;
-	FIELD field_24 ragdollRenderers Ljava/util/List;
-	METHOD method_17 createPart (Lcom/boehmod/blockfront/unnamed/BF_15;Lcom/boehmod/blockfront/unnamed/BF_6;DLnet/minecraft/client/model/geom/PartPose;[Lcom/boehmod/blockfront/unnamed/BF_5;)Lcom/boehmod/blockfront/unnamed/BF_4;
+CLASS com/boehmod/blockfront/Y com/boehmod/blockfront/client/corpse/ClientCorpseManager
+	FIELD a bakery Lcom/boehmod/blockfront/client/corpse/physics/b;
+	FIELD a physicsIdCounter Ljava/util/concurrent/atomic/AtomicInteger;
+	FIELD aA MAX_RAGDOLLS_FAST I
+	FIELD au field_29 I
+	FIELD av SECTION_STAMP_EXPIRY_TICKS I
+	FIELD aw field_13 I
+	FIELD ax PHYSICS_SUBSTEPS_FANCY I
+	FIELD ay PHYSICS_SUBSTEPS_FAST I
+	FIELD az MAX_RAGDOLLS_FANCY I
+	FIELD b renderersByTexture Lit/unimi/dsi/fastutil/objects/Object2ObjectLinkedOpenHashMap;
+	FIELD c ragdollRenderers Ljava/util/List;
+	FIELD d visibleRenderers Ljava/util/List;
+	FIELD e lastUpdates Ljava/util/Map;
+	FIELD e sectionBlockIds [I
+	FIELD o GRAVITY_Y D
+	FIELD p PHYSICS_STEP D
+	FIELD p field_21 F
+	FIELD q field_25 D
+	FIELD q field_23 F
+	FIELD r field_26 F
+	FIELD s field_27 F
+	FIELD t field_28 F
+	METHOD J clear ()V
+	METHOD K freeCollider ()V
+	METHOD a method_15 (JLnet/minecraft/client/multiplayer/ClientChunkCache;Ljava/util/Map$Entry;)Z
+	METHOD a addRagdoll (Lcom/boehmod/blockfront/X;)V
+	METHOD a createPart (Lcom/boehmod/blockfront/al;Lcom/boehmod/blockfront/ab;DLnet/minecraft/client/model/geom/PartPose;[Lcom/boehmod/blockfront/aa;)Lcom/boehmod/blockfront/Z;
 		ARG 0 context
 		ARG 1 bodyPart
 		ARG 4 partPose
 		ARG 5 layers
-	METHOD method_18 render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lcom/boehmod/blockfront/unnamed/BF_271;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;F)V
+	METHOD a method_9179 (Ljava/lang/Object;)Ljava/util/List;
+	METHOD a ragdollEntity (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/Hr$a;Lnet/minecraft/world/entity/LivingEntity;F)Lcom/boehmod/blockfront/X;
+		ARG 1 minecraft
+		ARG 2 data
+		ARG 3 entity
+		ARG 4 delta
+	METHOD a render (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/ln;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;F)V
 		ARG 1 minecraft
 		ARG 2 manager
 		ARG 3 playerData
@@ -15,22 +44,20 @@ CLASS com/boehmod/blockfront/unnamed/BF_3 com/boehmod/blockfront/client/corpse/C
 		ARG 5 player
 		ARG 6 poseStack
 		ARG 7 deltaTick
-	METHOD method_20 update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_606;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
-	METHOD method_21 ragdollEntity (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/unnamed/BF_1049$BF_1050;Lnet/minecraft/world/entity/LivingEntity;F)Lcom/boehmod/blockfront/unnamed/BF_2;
-		ARG 1 minecraft
-		ARG 2 data
-		ARG 3 entity
-		ARG 4 delta
-	METHOD method_22 spawnCorpse (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/unnamed/BF_1049$BF_1050;Ljava/util/Random;)V
+	METHOD a method_19 (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/renderer/culling/Frustum;Lcom/boehmod/blockfront/X;)Z
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a spawnCorpse (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/Hr$a;Ljava/util/Random;)V
 		ARG 1 minecraft
 		ARG 2 level
 		ARG 3 player
 		ARG 4 entity
 		ARG 5 data
 		ARG 6 random
-	METHOD method_23 addChunkSection (Lnet/minecraft/world/level/chunk/LevelChunkSection;III)V
+	METHOD a isSpectatedEntity (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/entity/LivingEntity;)Z
+	METHOD a addChunkSection (Lnet/minecraft/world/level/chunk/LevelChunkSection;III)V
 		ARG 1 section
-	METHOD method_26 instantiateCollider (Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD b removeRagdoll (Lcom/boehmod/blockfront/X;)V
+	METHOD b updateChunkSections (Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD c instantiateCollider (Lnet/minecraft/client/multiplayer/ClientLevel;)V
 		ARG 1 level
-	METHOD method_27 clear ()V
-	METHOD method_28 freeCollider ()V
+	METHOD w isRustPhysicsEnabled ()Z

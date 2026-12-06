@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/uO com/boehmod/blockfront/common/block/entity/WallAlarmBlockEntity
+	FIELD As field_8052 I
+	FIELD At blinkTicks I
+	FIELD Wu field_14493 F
+	FIELD Wv field_8049 F
+	FIELD Ww field_14494 F
+	FIELD Wx field_8051 F
+	FIELD c brightLightHandle Lfoundry/veil/api/client/render/light/renderer/LightRenderHandle;
+	FIELD d dimLightHandle Lfoundry/veil/api/client/render/light/renderer/LightRenderHandle;
+	FIELD hC blinkOn Z
+	METHOD a updateLights (Lnet/minecraft/core/BlockPos;Lcom/boehmod/blockfront/uO;)V

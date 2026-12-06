@@ -1,2 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_568 com/boehmod/blockfront/common/entity/goal/ProjectileBotGoal
-	METHOD method_2037 getEntityClass ()Ljava/lang/Class;
+CLASS com/boehmod/blockfront/wa com/boehmod/blockfront/common/entity/goal/ProjectileBotGoal
+	FIELD Cj field_2407 I
+	FIELD Ck repathTicks I
+	FIELD Xv field_2405 F
+	FIELD Xw range F
+	FIELD a path Lnet/minecraft/world/level/pathfinder/Path;
+	FIELD b navigation Lnet/minecraft/world/entity/ai/navigation/PathNavigation;
+	FIELD i targetPredicate Ljava/util/function/Predicate;
+	FIELD i threat Lnet/minecraft/world/entity/Entity;
+	METHOD a getEntityClass ()Ljava/lang/Class;
+	METHOD k isValidTarget (Lnet/minecraft/world/entity/Entity;)Z
+	METHOD l isThreat (Lnet/minecraft/world/entity/Entity;)Z
+	METHOD m method_2040 (Lnet/minecraft/world/entity/Entity;)Z

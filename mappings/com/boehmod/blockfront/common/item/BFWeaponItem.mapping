@@ -1,6 +1,47 @@
-CLASS com/boehmod/blockfront/unnamed/BF_906 com/boehmod/blockfront/common/item/BFWeaponItem
-	FIELD field_3633 wobbleIntensity F
-	FIELD field_8456 spreadConfig Lnet/minecraft/resources/ResourceLocation;
+CLASS com/boehmod/blockfront/Ew com/boehmod/blockfront/common/item/BFWeaponItem
+	FIELD MO field_3636 I
+	FIELD MP field_6774 I
+	FIELD acj wobbleIntensity F
+	FIELD ack headSway F
+	FIELD acl prevHeadSway F
+	FIELD acm wallTiltSpeed F
+	FIELD gW weaponId Ljava/lang/String;
+	FIELD hS itemTexture Lnet/minecraft/resources/ResourceLocation;
+	FIELD hT animationFile Lnet/minecraft/resources/ResourceLocation;
+	FIELD hU modelFile Lnet/minecraft/resources/ResourceLocation;
+	FIELD hV spreadConfig Lnet/minecraft/resources/ResourceLocation;
+	METHOD T getHandRotation ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a getSpreadConfig ()Lcom/boehmod/blockfront/Ek;
+	METHOD a wobbleIntensity (F)Lcom/boehmod/blockfront/Ew;
+		ARG 1 wobbleIntensity
+	METHOD a spread (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/Ew;
+		ARG 1 spread
+	METHOD a getOriginalOwner (Lnet/minecraft/world/item/ItemStack;)Ljava/lang/String;
+	METHOD a buildDisplayName (Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/network/chat/Component;
+	METHOD a setSkinId (Lnet/minecraft/world/item/ItemStack;F)V
+	METHOD a tickActiveTimers (Lnet/minecraft/world/item/ItemStack;I)V
+	METHOD a setSticker (Lnet/minecraft/world/item/ItemStack;II)V
+	METHOD a setOriginalOwner (Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)V
+	METHOD a method_3766 (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/entity/LivingEntity;I)F
+	METHOD a loadComponents (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/Entity;)V
+		ARG 1 stack
+		ARG 2 entity
+	METHOD a handleAnimationState (Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;
+	METHOD a handleCustomInstructionKeyframeEvent (Lsoftware/bernie/geckolib/animation/keyframe/event/CustomInstructionKeyframeEvent;)V
+	METHOD a handleSoundKeyframeEvent (Lsoftware/bernie/geckolib/animation/keyframe/event/SoundKeyframeEvent;)V
+	METHOD aa getItemTexture ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD ab getAnimationFile ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD ac getModelFile ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD b wallTiltSpeed (F)Lcom/boehmod/blockfront/Ew;
+	METHOD b getSkinId (Lnet/minecraft/world/item/ItemStack;)F
+	METHOD bI getWeaponId ()Ljava/lang/String;
+	METHOD c getStickerIndex (Lnet/minecraft/world/item/ItemStack;I)I
+		ARG 0 itemStack
+		ARG 1 sticker
+	METHOD e updateHeadSway (Lnet/minecraft/world/entity/Entity;)V
+	METHOD eq getWobbleIntensity ()F
+	METHOD er getWallTiltSpeed ()F
+	METHOD hz usesAimSystem ()Z
 	METHOD getName (Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/network/chat/Component;
 		ARG 1 itemStack
 	METHOD inventoryTick (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;IZ)V
@@ -9,20 +50,5 @@ CLASS com/boehmod/blockfront/unnamed/BF_906 com/boehmod/blockfront/common/item/B
 		ARG 3 entity
 		ARG 4 slotId
 		ARG 5 isSelected
-	METHOD method_3758 getSpreadConfig ()Lcom/boehmod/blockfront/unnamed/BF_900;
-	METHOD method_3759 wobbleIntensity (F)Lcom/boehmod/blockfront/unnamed/BF_906;
-		ARG 1 wobbleIntensity
-	METHOD method_3761 getOriginalOwner (Lnet/minecraft/world/item/ItemStack;)Ljava/lang/String;
-	METHOD method_3762 setSkinId (Lnet/minecraft/world/item/ItemStack;F)V
-	METHOD method_3763 getStickerIndex (Lnet/minecraft/world/item/ItemStack;I)I
-		ARG 0 itemStack
-		ARG 1 sticker
-	METHOD method_3764 setSticker (Lnet/minecraft/world/item/ItemStack;II)V
-	METHOD method_3765 setOriginalOwner (Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)V
-	METHOD method_3767 loadComponents (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/Entity;)V
-		ARG 1 stack
-		ARG 2 entity
-	METHOD method_3770 getWobbleIntensity ()F
-	METHOD method_7959 spread (Lnet/minecraft/resources/ResourceLocation;)Lcom/boehmod/blockfront/unnamed/BF_906;
-		ARG 1 spread
-	METHOD method_8881 getWallTiltSpeed ()F
+	CLASS 1 1
+		FIELD a renderer Lcom/boehmod/blockfront/mQ;

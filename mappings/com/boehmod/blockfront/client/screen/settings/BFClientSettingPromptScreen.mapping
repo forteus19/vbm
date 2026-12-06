@@ -1,1 +1,3 @@
-CLASS com/boehmod/blockfront/unnamed/BF_250 com/boehmod/blockfront/client/screen/settings/BFClientSettingPromptScreen
+CLASS com/boehmod/blockfront/iF com/boehmod/blockfront/client/screen/settings/BFClientSettingPromptScreen
+	FIELD a prompt Lcom/boehmod/blockfront/ob;
+	METHOD co confirm ()V

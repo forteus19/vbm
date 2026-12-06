@@ -1,6 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_766 com/boehmod/blockfront/map/WeatherEffectType
-	FIELD field_3287 id Ljava/lang/String;
+CLASS com/boehmod/blockfront/zb com/boehmod/blockfront/map/WeatherEffectType
 	METHOD <init> (Ljava/lang/String;ILjava/lang/String;)V
 		ARG 3 id
-	METHOD fromId (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_766;
+	METHOD fromId (Ljava/lang/String;)Lcom/boehmod/blockfront/zb;
 		ARG 0 id

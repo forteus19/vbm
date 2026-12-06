@@ -1,16 +1,30 @@
-CLASS com/boehmod/blockfront/unnamed/BF_774 com/boehmod/blockfront/common/match/kill/KillFeedEntry
-	FIELD field_3303 sections Lit/unimi/dsi/fastutil/objects/ObjectList;
-	FIELD field_3304 type Lcom/boehmod/blockfront/unnamed/BF_721;
-	METHOD method_3206 getType ()Lcom/boehmod/blockfront/unnamed/BF_721;
-	METHOD method_3207 type (Lcom/boehmod/blockfront/unnamed/BF_721;)Lcom/boehmod/blockfront/unnamed/BF_774;
-		ARG 1 type
-	METHOD method_3208 addSection (Lcom/boehmod/blockfront/unnamed/BF_775;)V
+CLASS com/boehmod/blockfront/zd com/boehmod/blockfront/common/match/kill/KillFeedEntry
+	FIELD FH ageTicks I
+	FIELD FI field_3308 I
+	FIELD U victimId Ljava/util/UUID;
+	FIELD V killerId Ljava/util/UUID;
+	FIELD Z sections Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD ZT animatedWidth F
+	FIELD ZU prevWidth F
+	FIELD a type Lcom/boehmod/blockfront/zk;
+	METHOD a getType ()Lcom/boehmod/blockfront/zk;
+	METHOD a addSection (Lcom/boehmod/blockfront/ze;)V
 		ARG 1 section
-	METHOD method_3215 write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
-		ARG 1 buf
-	METHOD method_3216 read (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
-		ARG 1 buf
-	METHOD method_3219 detectType (Lnet/minecraft/client/Minecraft;)V
+	METHOD a type (Lcom/boehmod/blockfront/zk;)Lcom/boehmod/blockfront/zd;
+		ARG 1 type
+	METHOD a update (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;)Z
+	METHOD a getWidth (Lnet/minecraft/client/gui/Font;)I
+	METHOD a fromBuf (Lnet/minecraft/network/RegistryFriendlyByteBuf;)Lcom/boehmod/blockfront/zd;
+	METHOD a readEntry (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD aT getSections ()Ljava/util/List;
+	METHOD ar detectType (Lnet/minecraft/client/Minecraft;)V
 		ARG 1 minecraft
-	METHOD method_7254 initSections (Lnet/minecraft/client/Minecraft;)V
+	METHOD at getSlideOffset (F)F
+	METHOD b write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+		ARG 1 buf
+	METHOD c read (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+		ARG 1 buf
+	METHOD r initSections (Lnet/minecraft/client/Minecraft;)V
 		ARG 1 minecraft
+	METHOD y setVictimId (Ljava/util/UUID;)V
+	METHOD z setKillerId (Ljava/util/UUID;)V

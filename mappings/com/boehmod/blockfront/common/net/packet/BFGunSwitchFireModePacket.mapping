@@ -1,1 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1595 com/boehmod/blockfront/common/net/packet/BFGunSwitchFireModePacket
+CLASS com/boehmod/blockfront/Il com/boehmod/blockfront/common/net/packet/BFGunSwitchFireModePacket
+	FIELD aY TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bb STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD a handle (Lcom/boehmod/blockfront/Il;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V

@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_625 com/boehmod/blockfront/common/entity/vehicle/CommonVehicleControl
+CLASS com/boehmod/blockfront/xc com/boehmod/blockfront/common/entity/vehicle/CommonVehicleControl
+	FIELD Zh field_2702 F
+	METHOD a getSteerAngles (Lcom/boehmod/blockfront/wU;)Lnet/minecraft/world/phys/Vec2;
+	METHOD a applyMotion (Lcom/boehmod/blockfront/wU;Z)V
+	METHOD a getTurnAmount (Lcom/boehmod/blockfront/xb;)F
+	METHOD b getWheelRotationDeltas (Lcom/boehmod/blockfront/wU;)Lnet/minecraft/world/phys/Vec2;
+	METHOD b handleDriverInput (Lcom/boehmod/blockfront/wU;Lnet/minecraft/client/player/LocalPlayer;)V
+	METHOD f tickControl (Lcom/boehmod/blockfront/wU;)V

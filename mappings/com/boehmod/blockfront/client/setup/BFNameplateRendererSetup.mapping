@@ -1,2 +1,2 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1098 com/boehmod/blockfront/client/setup/BFNameplateRendererSetup
-	METHOD method_5129 register ()V
+CLASS com/boehmod/blockfront/lt com/boehmod/blockfront/client/setup/BFNameplateRendererSetup
+	METHOD gb register ()V

@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/mh com/boehmod/blockfront/client/render/model/BakedVehicleMeshKey
+	FIELD b blockState Lnet/minecraft/world/level/block/state/BlockState;
+	FIELD wd packedLight I
+	METHOD a blockState ()Lnet/minecraft/world/level/block/state/BlockState;
+	METHOD aJ getPackedLight ()I

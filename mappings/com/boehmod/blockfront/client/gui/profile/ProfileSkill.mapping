@@ -1,0 +1,26 @@
+CLASS com/boehmod/blockfront/hH com/boehmod/blockfront/client/gui/profile/ProfileSkill
+	FIELD Aa ICON_HEIGHT F
+	FIELD Ab ICON_WIDTH F
+	FIELD Ac LABEL_X F
+	FIELD Ad LABEL_Y F
+	FIELD Ae MAX_TITLE_WIDTH F
+	FIELD ab rankIcon Lcom/boehmod/blockfront/pT;
+	FIELD ba rankLabel Lcom/boehmod/blockfront/qb;
+	FIELD g skillRank Lcom/boehmod/bflib/cloud/common/player/SkillRank;
+	FIELD jE SKILL_UNRANKED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jF SKILL_TOOLTIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jG TOOLTIP_TITLE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jH UNRANKED_TOOLTIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jI SKILL_HIDDEN_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jJ HIDDEN_TOOLTIP_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jK HIDDEN_TOOLTIP_LABEL_2 Lnet/minecraft/network/chat/Component;
+	FIELD zY WIDTH F
+	FIELD zZ HEIGHT F
+	METHOD R buildSkillComponents ()Ljava/util/List;
+	METHOD a getRankTooltip (Lcom/boehmod/bflib/cloud/common/player/AbstractPlayerCloudData;)Ljava/util/List;
+	METHOD a getRankComponent (Lcom/boehmod/bflib/cloud/common/player/AbstractPlayerCloudData;)Lnet/minecraft/network/chat/Component;
+	METHOD a buildRankTooltip (Lcom/boehmod/bflib/cloud/common/player/SkillRank;)Ljava/util/List;
+	METHOD a abbreviateRankTitle (Lnet/minecraft/client/Minecraft;Lcom/boehmod/bflib/cloud/common/player/SkillRank;)Ljava/lang/String;
+	METHOD ap refreshRank ()V
+	CLASS 1 1
+		FIELD A field_14579 [I

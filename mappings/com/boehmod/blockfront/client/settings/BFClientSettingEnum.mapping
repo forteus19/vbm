@@ -1,0 +1,18 @@
+CLASS com/boehmod/blockfront/nR com/boehmod/blockfront/client/settings/BFClientSettingEnum
+	FIELD a defaultValue Ljava/lang/Enum;
+	FIELD a values [Ljava/lang/Enum;
+	FIELD b value Ljava/lang/Enum;
+	FIELD h nameFunction Ljava/util/function/Function;
+	METHOD A getValueLabel ()Lnet/minecraft/network/chat/Component;
+	METHOD K getValueName ()Ljava/lang/String;
+	METHOD a createWidget ()Lcom/boehmod/blockfront/jb;
+	METHOD a getB ()Ljava/lang/Enum;
+	METHOD a read (Lcom/google/gson/JsonObject;)V
+	METHOD a getValueLabel (Ljava/lang/Enum;)Lnet/minecraft/network/chat/Component;
+	METHOD a setValue (Ljava/lang/Enum;)V
+	METHOD a onClick (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/screens/Screen;I)V
+	METHOD ag resetToDefault ()V
+	METHOD ar getValueLabels ()Ljava/util/List;
+	METHOD b write (Lcom/google/gson/JsonObject;)V
+	METHOD cd isAtDefault ()Z
+	METHOD k setValueByName (Ljava/lang/String;)Z

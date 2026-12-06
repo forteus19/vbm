@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/KF com/boehmod/blockfront/client/event/BFGameModeChangeSubscriber
+	METHOD a onGameModeChange (Lnet/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerChangeGameModeEvent;)V

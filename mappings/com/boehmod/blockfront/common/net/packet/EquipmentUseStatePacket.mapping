@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/GL com/boehmod/blockfront/common/net/packet/EquipmentUseStatePacket
+	FIELD B STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD mP using Z
+	FIELD y TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	METHOD a handle (Lcom/boehmod/blockfront/GL;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD iN using ()Z

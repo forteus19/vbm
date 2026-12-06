@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_374 com/boehmod/blockfront/client/render/entity/FlamethowerFireEntityRenderer
+CLASS com/boehmod/blockfront/mw com/boehmod/blockfront/client/render/entity/FlamethowerFireEntityRenderer
+	FIELD bp FLAME_TEXTURES Ljava/util/List;
+	FIELD wi field_1783 I
+	METHOD a getTextureLocation (Lcom/boehmod/blockfront/wG;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a render (Lcom/boehmod/blockfront/wG;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V
+	METHOD a shouldRender (Lcom/boehmod/blockfront/wG;Lnet/minecraft/client/renderer/culling/Frustum;DDD)Z
+	METHOD a vertex (Lcom/mojang/blaze3d/vertex/VertexConsumer;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/vertex/PoseStack$Pose;FFFFF)V

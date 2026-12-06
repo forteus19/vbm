@@ -1,3 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1463 com/boehmod/blockfront/common/net/packet/BFSyncTemplatesPacket
-	METHOD method_8074 create (Lcom/boehmod/blockfront/unnamed/BF_677;)Lcom/boehmod/blockfront/unnamed/BF_1463;
+CLASS com/boehmod/blockfront/Ht com/boehmod/blockfront/common/net/packet/BFSyncTemplatesPacket
+	FIELD ag TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aj STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD u data [B
+	METHOD a create (Lcom/boehmod/blockfront/yk;)Lcom/boehmod/blockfront/Ht;
 		ARG 0 game
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD h data ()[B

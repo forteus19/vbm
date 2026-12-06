@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/P com/boehmod/blockfront/game/impl/camp/CampaignWorldHelper
+	METHOD p isInternalCampaignsOpen ()Z

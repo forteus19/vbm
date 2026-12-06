@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/uW com/boehmod/blockfront/common/block/entity/CeilingAlarmBlockEntity
+	FIELD Ax field_8039 I
+	FIELD WD field_8038 F
+	FIELD WE rotationDegrees F
+	FIELD e areaLightHandle Lfoundry/veil/api/client/render/light/renderer/LightRenderHandle;
+	FIELD f pointLightHandle Lfoundry/veil/api/client/render/light/renderer/LightRenderHandle;
+	METHOD a updateLights (Lnet/minecraft/core/BlockPos;Lcom/boehmod/blockfront/uW;)V

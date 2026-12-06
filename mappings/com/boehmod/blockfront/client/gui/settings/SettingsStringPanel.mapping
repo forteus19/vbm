@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/iV com/boehmod/blockfront/client/gui/settings/SettingsStringPanel
+	FIELD IP textWidth F
+	FIELD IQ MAX_TEXT_WIDTH F
+	FIELD a setting Lcom/boehmod/blockfront/nN;
+	FIELD bb ELLIPSIS Ljava/lang/String;
+	FIELD bc lastValue Ljava/lang/String;
+	FIELD bi tooltipLines Ljava/util/List;
+	FIELD by valueLabel Lcom/boehmod/blockfront/qb;
+	METHOD K getValueColumnWidth ()F
+	METHOD al getBi ()Ljava/util/List;
+	METHOD ap onSectionTick ()V

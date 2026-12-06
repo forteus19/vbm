@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/Ia com/boehmod/blockfront/common/net/packet/PlayerGlowPacket
+	FIELD PP color I
+	FIELD PQ durationTicks I
+	FIELD aH targetId Ljava/util/UUID;
+	FIELD aN TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD aQ STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD bo getMi ()I
+	METHOD gz getLK ()I
+	METHOD l getAt ()Ljava/util/UUID;

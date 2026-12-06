@@ -1,2 +1,15 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1264 com/boehmod/blockfront/assets/impl/GameAssetCodec
-	FIELD field_7436 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Bh com/boehmod/blockfront/assets/impl/GameAssetCodec
+	FIELD R CODEC Lcom/mojang/serialization/Codec;
+	FIELD a gameModeData Lcom/boehmod/blockfront/Bi;
+	FIELD cS teams Ljava/util/List;
+	FIELD d lobby Ljava/util/Optional;
+	FIELD eK gameName Ljava/lang/String;
+	FIELD eL mapName Ljava/lang/String;
+	FIELD kn inRotation Z
+	METHOD a method_6500 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD aJ getGameName ()Ljava/lang/String;
+	METHOD aK getMapName ()Ljava/lang/String;
+	METHOD b gameModeData ()Lcom/boehmod/blockfront/Bi;
+	METHOD bf teams ()Ljava/util/List;
+	METHOD g lobby ()Ljava/util/Optional;
+	METHOD gw inRotation ()Z

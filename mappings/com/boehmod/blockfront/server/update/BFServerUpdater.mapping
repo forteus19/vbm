@@ -1,1 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1546 com/boehmod/blockfront/server/update/BFServerUpdater
+CLASS com/boehmod/blockfront/Kl com/boehmod/blockfront/server/update/BFServerUpdater
+	FIELD Oe rebootTicks I
+	FIELD Tj field_9362 I
+	FIELD Tk field_9363 I
+	FIELD Tl field_9364 I
+	FIELD Tm field_9409 I
+	FIELD Tn field_9410 I
+	FIELD To retryTicks I
+	FIELD Tp downloadDelayTicks I
+	FIELD oq automatic Z
+	METHOD mg handleStagedUpdate ()V
+	METHOD s shutdownForInstall ()V
+	METHOD s broadcast (Lnet/minecraft/network/chat/Component;)V

@@ -1,0 +1,23 @@
+CLASS com/boehmod/blockfront/hw com/boehmod/blockfront/client/gui/menu/NetworkStatusText
+	FIELD Q reconnectProgressBar Lcom/boehmod/blockfront/pH;
+	FIELD V reconnectPanel Lcom/boehmod/blockfront/pL;
+	FIELD aC PROGRESS_TRACK_COLOR Lcom/boehmod/blockfront/qM;
+	FIELD aT statusLabel Lcom/boehmod/blockfront/qb;
+	FIELD aU reconnectLabel Lcom/boehmod/blockfront/qb;
+	FIELD cD queueMessageShown Z
+	FIELD jk MESSAGE_ONLINE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jl MESSAGE_OFFLINE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jm NETWORK_VERIFIED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jn NETWORK_UNVERIFIED_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD jo UNKNOWN_VALUE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qx reconnectTick I
+	FIELD qy previousReconnectTick I
+	FIELD yF field_12764 F
+	FIELD yG field_12765 F
+	FIELD yH field_12766 F
+	FIELD yI field_12767 F
+	METHOD a buildQueueMessage (Lcom/boehmod/bflib/cloud/packet/primitives/CloudLoginQueuePacket;)Lnet/minecraft/network/chat/Component;
+	METHOD ap updateStatus ()V
+	METHOD b updateReconnectProgress (Lcom/boehmod/blockfront/pH;Lcom/boehmod/blockfront/py;)V
+	METHOD c pulseLine (Lcom/boehmod/blockfront/py;)V
+	METHOD cj updateNetworkStatusText ()V

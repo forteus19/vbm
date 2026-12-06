@@ -1,2 +1,29 @@
-CLASS com/boehmod/blockfront/unnamed/BF_841 com/boehmod/blockfront/game/impl/tdm/TeamDeathmatchGame
-	FIELD field_3451 command Lcom/boehmod/blockfront/unnamed/BF_462;
+CLASS com/boehmod/blockfront/CK com/boehmod/blockfront/game/impl/tdm/TeamDeathmatchGame
+	FIELD d sequence Lcom/boehmod/blockfront/vB;
+	FIELD k command Lcom/boehmod/blockfront/sX;
+	FIELD kZ field_3450 Z
+	METHOD a getVictoryAchievement ()Lcom/boehmod/bflib/cloud/common/player/achievement/CloudAchievement;
+	METHOD a getCodecData ()Lcom/boehmod/blockfront/Bi;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/CL;
+	METHOD a getScoreConfig ()Lcom/boehmod/blockfront/CM;
+	METHOD a createFirstStage ()Lcom/boehmod/blockfront/DB;
+	METHOD a getLobbyMoveResult ()Lcom/boehmod/blockfront/JT;
+	METHOD a getCommand ()Lcom/boehmod/blockfront/sX;
+	METHOD a createPlayerManager ()Lcom/boehmod/blockfront/yl;
+	METHOD a readCodecData (Lcom/boehmod/blockfront/Bi;)V
+	METHOD a getSwitchTeamMessage (Lnet/minecraft/server/level/ServerPlayer;)Lnet/minecraft/network/chat/Component;
+	METHOD a onCallout (Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lcom/boehmod/blockfront/yK;)V
+	METHOD b playerSwitchTeam (Lcom/boehmod/blockfront/sw;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V
+	METHOD b setSequence (Lcom/boehmod/blockfront/vB;)V
+	METHOD b getMaximumPlayerSounds (Lnet/minecraft/server/level/ServerPlayer;)I
+	METHOD c method_8680_3 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)Ljava/util/Collection;
+	METHOD d getSequence ()Lcom/boehmod/blockfront/vB;
+	METHOD dp getSoundboardCooldown ()I
+	METHOD f method_2668 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD gk hasClassLimits ()Z
+	METHOD gl shouldClassesRequireExp ()Z
+	METHOD gm shouldClassesRequireRank ()Z
+	METHOD gn shouldForceClassSelection ()Z
+	METHOD i method_3486 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)V
+	METHOD j getBannedClasses ()Ljava/util/Set;
+	METHOD l method_8680_2 (Lcom/mojang/brigadier/context/CommandContext;[Ljava/lang/String;)Ljava/util/Collection;

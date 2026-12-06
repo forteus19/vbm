@@ -1,0 +1,13 @@
+CLASS com/boehmod/blockfront/vh com/boehmod/blockfront/common/command/ShadeCommandHandler
+	FIELD co cachedFamilies Ljava/util/List;
+	METHOD E runSetCommand (Lcom/mojang/brigadier/context/CommandContext;)I
+	METHOD a register (Lcom/mojang/brigadier/CommandDispatcher;)V
+	METHOD a literalWhite (Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a toFamilyName (Ljava/lang/String;Lnet/minecraft/resources/ResourceLocation;)Ljava/lang/String;
+	METHOD a matchesShadeSuffix (Ljava/lang/String;Lnet/minecraft/resources/ResourceLocation;)Z
+	METHOD a hasPermission (Lnet/minecraft/commands/CommandSourceStack;)Z
+	METHOD a executeSet (Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;)I
+	METHOD a sendMessage (Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;[Ljava/lang/Object;)V
+	METHOD aF getFamilySuggestions ()Ljava/util/List;
+	METHOD al isKnownFamily (Ljava/lang/String;)Z
+	METHOD j suggestFamilies (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;

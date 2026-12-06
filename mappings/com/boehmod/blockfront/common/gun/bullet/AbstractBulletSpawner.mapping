@@ -1,20 +1,91 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1001 com/boehmod/blockfront/common/gun/bullet/AbstractBulletSpawner
-	FIELD field_4108 damage Lcom/boehmod/blockfront/unnamed/BF_951;
-	FIELD field_4109 blockCollisions Ljava/util/List;
-	FIELD field_4110 entityIds Lit/unimi/dsi/fastutil/ints/IntSet;
-	FIELD field_4111 livingCollisions Ljava/util/List;
-	FIELD field_4112 dataHandler Lcom/boehmod/blockfront/common/player/c;
-	METHOD <init> (Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/unnamed/BF_951;)V
+CLASS com/boehmod/blockfront/Fn com/boehmod/blockfront/common/gun/bullet/AbstractBulletSpawner
+	FIELD NA MAX_BLOCK_TRAVERSALS I
+	FIELD NB MAX_BLOCK_TRAVERSALS_2 I
+	FIELD NC blockTraversalCount I
+	FIELD ND processedBlockCollisions I
+	FIELD NE processedLivingCollisions I
+	FIELD Nz DEBUG_SHAPE_LIFETIME I
+	FIELD aM hitLocation Lnet/minecraft/world/phys/Vec3;
+	FIELD aN startPos Lnet/minecraft/world/phys/Vec3;
+	FIELD aO direction Lnet/minecraft/world/phys/Vec3;
+	FIELD acM damageReduction F
+	FIELD c damage Lcom/boehmod/blockfront/Fw;
+	FIELD eA blockCollisions Ljava/util/List;
+	FIELD eB livingCollisions Ljava/util/List;
+	FIELD f dataHandler Lcom/boehmod/blockfront/common/player/c;
+	FIELD f lastBlockFace Lnet/minecraft/core/Direction;
+	FIELD fA field_9939 D
+	FIELD fB field_9940 D
+	FIELD fC PARALLEL_EPSILON D
+	FIELD fD field_10314 D
+	FIELD fE field_9942 D
+	FIELD fF RAY_OFFSET D
+	FIELD fG HIT_SCAN_BOX_WIDTH D
+	FIELD fI travelDistance D
+	FIELD fJ maxDistance D
+	FIELD fz field_7332 D
+	FIELD i entityIds Lit/unimi/dsi/fastutil/ints/IntSet;
+	FIELD l lastBlockPos Lnet/minecraft/core/BlockPos;
+	FIELD lU finished_2 Z
+	FIELD lV finished Z
+	METHOD X getCurrentPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD Y getEndPosition ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a setDamage (Lcom/boehmod/blockfront/Fw;)V
+		ARG 1 damage
+	METHOD a isSameTarget (Lcom/boehmod/blockfront/Jt;Lcom/boehmod/blockfront/Jt;)Z
+	METHOD a onEntityHit (Lcom/boehmod/blockfront/Jt;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a createLivingCollision (Lcom/boehmod/blockfront/Jt;Lnet/minecraft/world/phys/Vec3;FZZLnet/minecraft/core/Direction;)Lcom/boehmod/blockfront/EU;
+	METHOD a clipEntity (Lcom/boehmod/blockfront/Jt;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+	METHOD a traceEntities (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/Ju;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+	METHOD a createEntityCollisionProvider (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;)Lcom/boehmod/blockfront/Ju;
+	METHOD a advanceFlight (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;D)Z
+	METHOD a clipSegment (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/Ju;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/BlockHitResult;
+	METHOD a traceSegment (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/Ju;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a handleBlockCollisions (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/List;)V
+	METHOD a handleLivingCollisions (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/List;Lnet/minecraft/util/RandomSource;Ljava/util/Random;)V
+	METHOD a processCollisions (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/util/RandomSource;Ljava/util/Random;)V
+	METHOD a addDebugBox (Lcom/boehmod/blockfront/vy;)V
+		ARG 1 debugBox
+	METHOD a addDebugLine (Lcom/boehmod/blockfront/vz;)V
+		ARG 1 debugLine
+	METHOD a getFacing (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/core/Direction;
+	METHOD a getOrigin (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/world/phys/Vec3;
+		ARG 1 entity
+	METHOD a isNoScope (Lnet/minecraft/world/entity/LivingEntity;)Z
+	METHOD a getTracerOffset (Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/EX;)Lnet/minecraft/world/phys/Vec3;
+	METHOD a spawnTracer (Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/EX;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a addLivingCollision (Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/Jt;Lnet/minecraft/world/phys/Vec3;)V
+	METHOD a beginShot (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/EX;Lcom/boehmod/blockfront/FO;JI)V
+	METHOD a computeShotDirection (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/FO;IJ)Lnet/minecraft/world/phys/Vec3;
+	METHOD a clipRayToBlockShape (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/Vec3;
+	METHOD a handleBlockPenetration (Lnet/minecraft/world/level/Level;Lcom/boehmod/blockfront/Fk;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/Direction;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/phys/BlockHitResult;)Z
+	METHOD a computeBlockReduction (Lnet/minecraft/world/level/Level;Ljava/util/List;)F
+	METHOD a addBlockCollision (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;Lnet/minecraft/world/phys/BlockHitResult;)V
+	METHOD a clipAabb (Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Ljava/util/Optional;
+	METHOD a applyRecoilToPitch (Lnet/minecraft/world/phys/Vec2;F)Lnet/minecraft/world/phys/Vec2;
+	METHOD a computePatternSpread (Lnet/minecraft/world/phys/Vec2;Lcom/boehmod/blockfront/FR;IJFF)Lnet/minecraft/world/phys/Vec3;
+	METHOD a computeRandomSpread (Lnet/minecraft/world/phys/Vec2;Lnet/minecraft/util/RandomSource;FF)Lnet/minecraft/world/phys/Vec3;
+	METHOD a computeShotDirection (Lnet/minecraft/world/phys/Vec2;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/FO;IJFF)Lnet/minecraft/world/phys/Vec3;
+	METHOD a rotateOffset (Lnet/minecraft/world/phys/Vec3;FF)Lnet/minecraft/world/phys/Vec3;
+	METHOD a findClosestFace (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/shapes/VoxelShape;)Lnet/minecraft/core/Direction;
+	METHOD a intersectRayAabb (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/AABB;)Lcom/boehmod/blockfront/Fn$a;
+	METHOD a clipRayToVoxelShape (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/shapes/VoxelShape;Lnet/minecraft/core/BlockPos;)Ljava/util/Optional;
+	METHOD aJ getBlockCollisions ()Ljava/util/List;
+	METHOD ag reset ()V
+	METHOD b resetAndSetDamage (Lcom/boehmod/blockfront/Fw;)V
+	METHOD b isBlockShapeIncomplete (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)Z
+	METHOD c getStartPosition (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/world/phys/Vec3;
+	METHOD cl getLivingCollisions ()Ljava/util/List;
+	METHOD f removeEntity (IZ)V
+	METHOD id isFinished ()Z
+	METHOD ie isFinished_3 ()Z
+	METHOD o isFinished_2 ()Z
+	METHOD z setDirection (Lnet/minecraft/world/phys/Vec3;)V
+	METHOD <init> (Lcom/boehmod/blockfront/common/player/c;Lcom/boehmod/blockfront/Fw;)V
 		ARG 1 dataHandler
 		ARG 2 damage
-	METHOD method_4261 addDebugLine (Lcom/boehmod/blockfront/unnamed/BF_17;)V
-		ARG 1 debugLine
-	METHOD method_5788 addDebugBox (Lcom/boehmod/blockfront/unnamed/BF_1187;)V
-		ARG 1 debugBox
-	METHOD method_5791 getOrigin (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/world/phys/Vec3;
-		ARG 1 entity
-	METHOD method_5792 registerLivingCollisions (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/unnamed/BF_1193;)V
-	METHOD method_5793 registerLivingCollisionsInternal (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/LivingEntity;Lcom/boehmod/blockfront/unnamed/BF_1193;)V
-	METHOD method_6114 setDamage (Lcom/boehmod/blockfront/unnamed/BF_951;)V
-		ARG 1 damage
-	METHOD method_6115 reset ()V
+	CLASS a IntersectionRange
+		FIELD fK enter D
+		FIELD fL exit D
+		METHOD aT getEnter ()D
+		METHOD aU getExit ()D

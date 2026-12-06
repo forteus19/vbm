@@ -1,11 +1,10 @@
-CLASS com/boehmod/blockfront/unnamed/BF_719 com/boehmod/blockfront/cloud/client/ClientCloudAuth
-	FIELD field_3034 ERROR_TITLE Lnet/minecraft/network/chat/Component;
-	FIELD field_3035 SERVER_ID Ljava/lang/String;
-	FIELD field_3036 ERROR_CREDENTIALS Lnet/minecraft/network/chat/Component;
-	FIELD field_3037 ERROR_UNKNOWN Lnet/minecraft/network/chat/Component;
-	FIELD field_3038 authenticated Z
-	METHOD method_3062 tryAuthenticate (Lnet/minecraft/client/Minecraft;)V
-		ARG 1 minecraft
-	METHOD method_3063 getServerId ()Ljava/lang/String;
-	METHOD method_3064 isAuthenticated ()Z
-	METHOD method_3065 generateServerId ()Ljava/lang/String;
+CLASS com/boehmod/blockfront/m com/boehmod/blockfront/cloud/client/ClientCloudAuth
+	FIELD C ERROR_TITLE Lnet/minecraft/network/chat/Component;
+	FIELD D ERROR_CREDENTIALS Lnet/minecraft/network/chat/Component;
+	FIELD E ERROR_UNKNOWN Lnet/minecraft/network/chat/Component;
+	FIELD F LOGIN_UNREACHABLE_LABEL Lnet/minecraft/network/chat/Component;
+	METHOD a translateAuthException (Lcom/mojang/authlib/exceptions/AuthenticationException;)Lnet/minecraft/network/chat/Component;
+	METHOD a logAuthFailure (Lcom/mojang/authlib/exceptions/AuthenticationException;)V
+	METHOD a joinServerWithError (Lnet/minecraft/client/Minecraft;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+	METHOD a joinServer (Lnet/minecraft/client/Minecraft;Ljava/lang/String;)Z
+	METHOD a createMatchTicketProof ([B)[B

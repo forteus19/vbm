@@ -1,1 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1450 com/boehmod/blockfront/common/net/packet/BFEditTemplateReferencePacket
+CLASS com/boehmod/blockfront/GJ com/boehmod/blockfront/common/net/packet/BFEditTemplateReferencePacket
+	FIELD ar referenceEffectUUID Ljava/util/UUID;
+	FIELD i GSON Lcom/google/gson/Gson;
+	FIELD iL overridesJson Ljava/lang/String;
+	FIELD w TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD z STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	METHOD B referenceEffectUUID ()Ljava/util/UUID;
+	METHOD a handle (Lcom/boehmod/blockfront/GJ;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a create (Ljava/util/UUID;Lcom/google/gson/JsonObject;)Lcom/boehmod/blockfront/GJ;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V
+	METHOD cf getOverridesJson ()Ljava/lang/String;

@@ -1,1 +1,21 @@
-CLASS com/boehmod/blockfront/unnamed/BF_191 com/boehmod/blockfront/client/screen/BFCreditsScreen
+CLASS com/boehmod/blockfront/gb com/boehmod/blockfront/client/screen/BFCreditsScreen
+	FIELD C backgroundRect Lcom/boehmod/blockfront/pH;
+	FIELD a currentEntry Lcom/boehmod/blockfront/ga;
+	FIELD ar entries Ljava/util/List;
+	FIELD g ENTRY_STYLE Lnet/minecraft/network/chat/Style;
+	FIELD h minecraft Lnet/minecraft/client/Minecraft;
+	FIELD l manager Lcom/boehmod/blockfront/k;
+	FIELD mC field_12070 F
+	FIELD mD field_12071 F
+	FIELD mE field_12072 F
+	FIELD mF field_12073 F
+	FIELD mG field_12074 F
+	FIELD mH field_12075 F
+	FIELD mI field_12076 F
+	FIELD nu field_1143 I
+	FIELD z contentPanel Lcom/boehmod/blockfront/pL;
+	METHOD a showEntry (Lcom/boehmod/blockfront/ga;)V
+	METHOD a method_10908 (Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/M;)V
+	METHOD ca method_11798_2 ()V
+	METHOD g buildUi (Lcom/boehmod/blockfront/pL;)V
+	METHOD i method_10910 (Lcom/boehmod/blockfront/py;)V

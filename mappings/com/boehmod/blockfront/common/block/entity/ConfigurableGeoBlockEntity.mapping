@@ -1,1 +1,44 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1375 com/boehmod/blockfront/common/block/entity/ConfigurableGeoBlockEntity
+CLASS com/boehmod/blockfront/uR com/boehmod/blockfront/common/block/entity/ConfigurableGeoBlockEntity
+	FIELD WA DEFAULT_TURRET_ROTATION F
+	FIELD WB turretRotation F
+	FIELD Wz DEFAULT_ROTATION F
+	FIELD bT realtime Z
+	FIELD bU solid Z
+	FIELD dp DEFAULT_ANIMATION_NAME Ljava/lang/String;
+	FIELD dq KEY_MODEL Ljava/lang/String;
+	FIELD dr KEY_ANIMATION Ljava/lang/String;
+	FIELD ds KEY_ANIMATION_NAME Ljava/lang/String;
+	FIELD dt KEY_TEXTURE Ljava/lang/String;
+	FIELD du KEY_ROTATION Ljava/lang/String;
+	FIELD dv KEY_TURRET_ROTATION Ljava/lang/String;
+	FIELD dw KEY_REALTIME Ljava/lang/String;
+	FIELD dx KEY_SOLID Ljava/lang/String;
+	FIELD dy animationName Ljava/lang/String;
+	FIELD ej animation Lnet/minecraft/resources/ResourceLocation;
+	FIELD ek model Lnet/minecraft/resources/ResourceLocation;
+	FIELD fC DEFAULT_MODEL Lnet/minecraft/resources/ResourceLocation;
+	FIELD fD DEFAULT_ANIMATION Lnet/minecraft/resources/ResourceLocation;
+	FIELD fE DEFAULT_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD fF texture Lnet/minecraft/resources/ResourceLocation;
+	FIELD fP rotation F
+	FIELD hF DEFAULT_REALTIME Z
+	FIELD hG DEFAULT_SOLID Z
+	FIELD hH dirty Z
+	METHOD a parseResourceLocation (Ljava/lang/String;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a tryApplyPreset (Lnet/minecraft/nbt/CompoundTag;)Z
+	METHOD a applyConfig (Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/resources/ResourceLocation;Ljava/lang/String;Lnet/minecraft/resources/ResourceLocation;FFZZ)V
+	METHOD a animationPredicate (Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;
+	METHOD ai getAnimationName ()Ljava/lang/String;
+	METHOD cr getRotationDegrees ()F
+	METHOD cs getYawOffset ()F
+	METHOD cu getTurretRotation ()F
+	METHOD cv getAbsoluteTurretRotation ()F
+	METHOD dT isSolid ()Z
+	METHOD dU isRealtime ()Z
+	METHOD dW isRealtime_2 ()Z
+	METHOD t getRotation ()F
+	METHOD w getModel ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD x getAnimation ()Lnet/minecraft/resources/ResourceLocation;
+	METHOD y getConfiguredTexture ()Lnet/minecraft/resources/ResourceLocation;
+	CLASS a ClientChunkUpdater
+		METHOD a markSectionDirty (Lnet/minecraft/core/BlockPos;)V

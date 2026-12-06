@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/FZ com/boehmod/blockfront/game/impl/camp/ScriptPathPattern
+	FIELD e SCRIPT_PATH_PATTERN Ljava/util/regex/Pattern;
+	METHOD a createLocalizedTextWithFallback (Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD a createLocalizedTextWithFallbacks (Ljava/lang/String;Ljava/util/Map;)Lnet/minecraft/network/chat/MutableComponent;
+	METHOD aC isScriptPath (Ljava/lang/String;)Z
+	METHOD e createLocalizedText (Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;

@@ -1,1 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1538 com/boehmod/blockfront/common/net/packet/BFRegionSelectionPacket
+CLASS com/boehmod/blockfront/Hd com/boehmod/blockfront/common/net/packet/BFRegionSelectionPacket
+	FIELD Q TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD T STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD b selection Lcom/boehmod/blockfront/common/player/f;
+	METHOD a selection ()Lcom/boehmod/blockfront/common/player/f;
+	METHOD a handle (Lcom/boehmod/blockfront/Hd;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V
+	METHOD a decode (Lnet/minecraft/network/FriendlyByteBuf;)Lcom/boehmod/blockfront/common/player/f;
+	METHOD b write (Lnet/minecraft/network/FriendlyByteBuf;)V

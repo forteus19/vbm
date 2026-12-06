@@ -1,41 +1,51 @@
-CLASS com/boehmod/blockfront/unnamed/BF_150 com/boehmod/blockfront/client/BFClient
-	METHOD method_5939 registerClientExtensions (Lnet/neoforged/neoforge/client/extensions/common/RegisterClientExtensionsEvent;)V
-		ARG 0 event
-	METHOD method_5965 registerBlockColorHandlers (Lnet/neoforged/neoforge/client/event/RegisterColorHandlersEvent$Block;)V
-		ARG 0 event
-	METHOD method_5966 registerItemColorHandlers (Lnet/neoforged/neoforge/client/event/RegisterColorHandlersEvent$Item;)V
-		ARG 0 event
-	METHOD method_618 getManager ()Lcom/boehmod/blockfront/unnamed/BF_606;
-	METHOD method_619 init (Lcom/boehmod/blockfront/unnamed/BF_27;Lnet/neoforged/fml/event/lifecycle/FMLClientSetupEvent;)V
+CLASS com/boehmod/blockfront/c com/boehmod/blockfront/client/BFClient
+	METHOD a getManager ()Lcom/boehmod/blockfront/k;
+	METHOD a initPacketHandlers ()V
+	METHOD a init (Lcom/boehmod/blockfront/a;Lnet/neoforged/fml/event/lifecycle/FMLClientSetupEvent;)V
 		ARG 0 bf
 		ARG 1 event
-	METHOD method_620 setup (Lcom/boehmod/blockfront/unnamed/BF_606;)V
+	METHOD a setup (Lcom/boehmod/blockfront/k;)V
 		ARG 0 manager
-	METHOD method_622 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
+	METHOD a method_5961 (Lcom/boehmod/blockfront/uN;)Lnet/minecraft/world/level/block/Block;
+	METHOD a method_5962 (Lcom/boehmod/blockfront/uN;)Z
+	METHOD a method_622 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
 		ARG 1 context
-	METHOD method_623 registerLayerDefinitions (Lnet/neoforged/neoforge/client/event/EntityRenderersEvent$RegisterLayerDefinitions;)V
+	METHOD a method_5963 (Lnet/minecraft/world/item/ItemStack;I)I
+	METHOD a method_5964 (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockAndTintGetter;Lnet/minecraft/core/BlockPos;I)I
+	METHOD a onEntityRenderersRegisterLayerDefinitions (Lnet/neoforged/neoforge/client/event/EntityRenderersEvent$RegisterLayerDefinitions;)V
 		ARG 0 event
-	METHOD method_624 registerRenderers (Lnet/neoforged/neoforge/client/event/EntityRenderersEvent$RegisterRenderers;)V
+	METHOD a onEntityRenderersRegisterRenderers (Lnet/neoforged/neoforge/client/event/EntityRenderersEvent$RegisterRenderers;)V
 		ARG 0 event
-	METHOD method_625 registerClientReloadListeners (Lnet/neoforged/neoforge/client/event/RegisterClientReloadListenersEvent;)V
+	METHOD a onModelRegisterAdditional (Lnet/neoforged/neoforge/client/event/ModelEvent$RegisterAdditional;)V
 		ARG 0 event
-	METHOD method_626 registerDimensionEffects (Lnet/neoforged/neoforge/client/event/RegisterDimensionSpecialEffectsEvent;)V
+	METHOD a onRegisterClientReloadListeners (Lnet/neoforged/neoforge/client/event/RegisterClientReloadListenersEvent;)V
 		ARG 0 event
-	METHOD method_627 registerGuiLayers (Lnet/neoforged/neoforge/client/event/RegisterGuiLayersEvent;)V
+	METHOD a registerBlockColorHandlers (Lnet/neoforged/neoforge/client/event/RegisterColorHandlersEvent$Block;)V
 		ARG 0 event
-	METHOD method_628 registerKeyMappings (Lnet/neoforged/neoforge/client/event/RegisterKeyMappingsEvent;)V
+	METHOD a registerItemColorHandlers (Lnet/neoforged/neoforge/client/event/RegisterColorHandlersEvent$Item;)V
 		ARG 0 event
-	METHOD method_629 registerParticleProviders (Lnet/neoforged/neoforge/client/event/RegisterParticleProvidersEvent;)V
+	METHOD a registerDimensionEffects (Lnet/neoforged/neoforge/client/event/RegisterDimensionSpecialEffectsEvent;)V
 		ARG 0 event
-	METHOD method_630 registerShaders (Lnet/neoforged/neoforge/client/event/RegisterShadersEvent;)V
+	METHOD a onRegisterGuiLayers (Lnet/neoforged/neoforge/client/event/RegisterGuiLayersEvent;)V
 		ARG 0 event
-	METHOD method_633 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
+	METHOD a onRegisterKeyMappings (Lnet/neoforged/neoforge/client/event/RegisterKeyMappingsEvent;)V
+		ARG 0 event
+	METHOD a onRegisterParticleProviders (Lnet/neoforged/neoforge/client/event/RegisterParticleProvidersEvent;)V
+		ARG 0 event
+	METHOD a onRegisterRenderBuffers (Lnet/neoforged/neoforge/client/event/RegisterRenderBuffersEvent;)V
+	METHOD a onRegisterShaders (Lnet/neoforged/neoforge/client/event/RegisterShadersEvent;)V
+		ARG 0 event
+	METHOD a registerSpriteSourceTypes (Lnet/neoforged/neoforge/client/event/RegisterSpriteSourceTypesEvent;)V
+	METHOD a registerClientExtensions (Lnet/neoforged/neoforge/client/extensions/common/RegisterClientExtensionsEvent;)V
+		ARG 0 event
+	METHOD b method_631 (Lcom/boehmod/blockfront/k;)V
+	METHOD b method_5967 (Lcom/boehmod/blockfront/uN;)Lnet/minecraft/world/level/block/Block;
+	METHOD b method_5968 (Lcom/boehmod/blockfront/uN;)Z
+	METHOD b method_633 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
 		ARG 1 context
-	METHOD method_634 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
+	METHOD c method_634 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
 		ARG 1 context
-	METHOD method_635 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
+	METHOD d method_635 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
 		ARG 1 context
-	METHOD method_636 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
+	METHOD e method_636 (Lnet/minecraft/client/renderer/entity/ItemRenderer;Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)Lnet/minecraft/client/renderer/entity/EntityRenderer;
 		ARG 1 context
-	METHOD method_9297 onRegisterAdditionalModels (Lnet/neoforged/neoforge/client/event/ModelEvent$RegisterAdditional;)V
-		ARG 0 event

@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/Ga com/boehmod/blockfront/game/impl/camp/MissionNetSender2
+	FIELD Oi boundaryTicks I
+	FIELD ah boxes Lit/unimi/dsi/fastutil/objects/ObjectList;
+	FIELD ai boundaries Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD a addBoundary (Lcom/boehmod/blockfront/yJ;)V
+	METHOD b addBox (Lnet/minecraft/world/phys/AABB;)V
+	METHOD d contains (Lnet/minecraft/world/phys/Vec3;)Z
+	METHOD gd getKR ()I
+	METHOD n isEmpty ()Z
+	METHOD p getBoxes ()Lit/unimi/dsi/fastutil/objects/ObjectList;
+	METHOD q getBoundaries ()Lit/unimi/dsi/fastutil/objects/ObjectList;

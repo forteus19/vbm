@@ -1,4 +1,5 @@
-CLASS com/boehmod/blockfront/unnamed/BF_155 com/boehmod/blockfront/client/screen/match/summary/MatchSummaryChatScreen
-	FIELD field_803 parent Lcom/boehmod/blockfront/unnamed/BF_153;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_153;)V
+CLASS com/boehmod/blockfront/gE com/boehmod/blockfront/client/screen/match/summary/MatchSummaryChatScreen
+	FIELD b parent Lcom/boehmod/blockfront/gA;
+	FIELD cq shouldOpenChat Z
+	METHOD <init> (Lcom/boehmod/blockfront/gA;)V
 		ARG 1 parent

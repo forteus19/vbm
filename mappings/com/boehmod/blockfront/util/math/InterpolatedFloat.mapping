@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/re com/boehmod/blockfront/util/math/InterpolatedFloat
+	FIELD Pi current F
+	FIELD UB previous F
+	METHOD B set (F)V
+	METHOD ah getInterpolated (F)F

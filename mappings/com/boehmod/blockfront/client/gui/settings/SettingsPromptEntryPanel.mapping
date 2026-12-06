@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/jd com/boehmod/blockfront/client/gui/settings/SettingsPromptEntryPanel
+	FIELD b setting Lcom/boehmod/blockfront/ob;
+	FIELD bc lastDescriptionKey Ljava/lang/String;
+	FIELD nX labelText Lnet/minecraft/network/chat/Component;
+	METHOD N getValueWidth ()F
+	METHOD ap onSectionTick ()V

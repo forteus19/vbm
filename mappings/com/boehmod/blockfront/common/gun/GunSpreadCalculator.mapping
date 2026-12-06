@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/Fg com/boehmod/blockfront/common/gun/GunSpreadCalculator
+	FIELD acU field_6940 F
+	FIELD acV field_6941 F
+	FIELD acW field_6942 F
+	METHOD a isInRange (FFF)Z
+	METHOD a calculateSpread (Lcom/boehmod/blockfront/Ek;Lcom/boehmod/blockfront/Es;Lcom/boehmod/blockfront/Fv;FF)F
+	METHOD a calculateClientSpread (Lcom/boehmod/blockfront/Ek;Lcom/boehmod/blockfront/Fv;)F
+	METHOD a calculateCrawlingSpread (Lcom/boehmod/blockfront/Ek;Lcom/boehmod/blockfront/Fv;Z)F
+	METHOD a calculateJumpingSpread (Lcom/boehmod/blockfront/Fv;Lcom/boehmod/blockfront/Ek;)F
+	CLASS 1 1
+		FIELD an field_6618 [I

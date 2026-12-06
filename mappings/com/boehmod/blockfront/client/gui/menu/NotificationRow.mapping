@@ -1,0 +1,4 @@
+CLASS com/boehmod/blockfront/hZ com/boehmod/blockfront/client/gui/menu/NotificationRow
+	FIELD aY timeColor Lcom/boehmod/blockfront/qM;
+	FIELD k hoverAnimation Lcom/boehmod/blockfront/pF;
+	METHOD a onClick (Ljava/lang/Runnable;)Lcom/boehmod/blockfront/hZ;

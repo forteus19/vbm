@@ -1,1 +1,20 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1121 com/boehmod/blockfront/client/ac/check/ResourcePacksCheck
+CLASS com/boehmod/blockfront/D com/boehmod/blockfront/client/ac/check/ResourcePacksCheck
+	FIELD ah field_9563 I
+	FIELD u field_6276 Ljava/lang/String;
+	FIELD v field_6277 Ljava/lang/String;
+	METHOD a getStage ()Lcom/boehmod/blockfront/u$a;
+	METHOD a hasSubdirectory (Ljava/io/File;Ljava/lang/String;)Z
+	METHOD a scanDirectoryForXrayFiles (Ljava/nio/file/Path;Lit/unimi/dsi/fastutil/objects/ObjectList;)V
+	METHOD a scanForShaderPacks (Ljava/nio/file/Path;Ljava/lang/String;Lit/unimi/dsi/fastutil/objects/ObjectList;)V
+	METHOD a relativePath (Ljava/nio/file/Path;Ljava/nio/file/Path;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/sB;)Ljava/lang/String;
+	METHOD a run (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/u;)Ljava/lang/String;
+	METHOD b zipContains (Ljava/io/File;Ljava/lang/String;)Z
+	METHOD i getId ()I
+	CLASS 1 1
+		FIELD a field_9564 Ljava/nio/file/Path;
+		FIELD m field_6278 Lit/unimi/dsi/fastutil/objects/ObjectList;
+		FIELD w field_6279 Ljava/lang/String;
+		METHOD a visitFileFailed (Ljava/nio/file/Path;Ljava/io/IOException;)Ljava/nio/file/FileVisitResult;
+		METHOD a visitFile (Ljava/nio/file/Path;Ljava/nio/file/attribute/BasicFileAttributes;)Ljava/nio/file/FileVisitResult;
+		METHOD b preVisitDirectory (Ljava/nio/file/Path;Ljava/nio/file/attribute/BasicFileAttributes;)Ljava/nio/file/FileVisitResult;

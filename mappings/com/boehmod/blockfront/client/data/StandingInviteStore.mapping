@@ -1,0 +1,11 @@
+CLASS com/boehmod/blockfront/pu com/boehmod/blockfront/client/data/StandingInviteStore
+	FIELD as loaded Z
+	FIELD bJ invites Ljava/util/List;
+	METHOD a countInvites (Lcom/boehmod/bflib/cloud/common/invite/StandingInviteKind;)I
+	METHOD a getInvites (Lcom/boehmod/bflib/cloud/common/invite/StandingInviteKind;)Ljava/util/List;
+	METHOD a getInviteCountLabel (Lcom/boehmod/bflib/cloud/common/invite/StandingInviteKind;)Lnet/minecraft/network/chat/Component;
+	METHOD a removeInvite (Lcom/boehmod/bflib/cloud/common/invite/StandingInviteKind;Ljava/util/UUID;)V
+	METHOD a lambda_removeInvite (Lcom/boehmod/bflib/cloud/common/invite/StandingInviteKind;Ljava/util/UUID;Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;)Z
+	METHOD a setInvites (Ljava/util/List;)Z
+	METHOD aw getAllCountLabels ()Ljava/util/List;
+	METHOD n isEmpty ()Z

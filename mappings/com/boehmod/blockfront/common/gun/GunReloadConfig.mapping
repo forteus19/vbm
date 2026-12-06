@@ -1,3 +1,13 @@
-CLASS com/boehmod/blockfront/unnamed/BF_953 com/boehmod/blockfront/common/gun/GunReloadConfig
-	FIELD field_11041 CODEC Lcom/mojang/serialization/Codec;
-	METHOD method_3954 hasEmptyDuration ()Z
+CLASS com/boehmod/blockfront/FE com/boehmod/blockfront/common/gun/GunReloadConfig
+	FIELD aO CODEC Lcom/mojang/serialization/Codec;
+	METHOD a createReloadPlan (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;II)Lcom/boehmod/blockfront/Fb;
+	METHOD a appendReloadStagesResumed (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;IIILjava/util/List;)V
+	METHOD a appendReloadStages (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;IILjava/util/List;)V
+	METHOD a lambda_getTypeId (Lcom/boehmod/blockfront/FE;)Lcom/mojang/serialization/DataResult;
+	METHOD b appendReloadStages_2 (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;IILjava/util/List;)V
+	METHOD bK getTypeId ()Ljava/lang/String;
+	METHOD c appendReloadStages_3 (Lcom/boehmod/blockfront/EX;Lnet/minecraft/world/item/ItemStack;IILjava/util/List;)V
+	METHOD c lambda_codecDispatch (Ljava/lang/String;)Lcom/mojang/serialization/DataResult;
+	METHOD e toTicks (F)I
+	METHOD ih hasEmptyDuration ()Z
+	METHOD z lambda_unknownTypeMessage (Ljava/lang/String;)Ljava/lang/String;

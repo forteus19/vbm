@@ -1,7 +1,14 @@
-CLASS com/boehmod/blockfront/unnamed/BF_11 com/boehmod/blockfront/util/math/Box3i
-	FIELD field_68 minX I
-	FIELD field_69 minY I
-	FIELD field_70 minZ I
-	FIELD field_71 maxX I
-	FIELD field_72 maxY I
-	FIELD field_73 maxZ I
+CLASS com/boehmod/blockfront/ah com/boehmod/blockfront/util/math/Box3i
+	FIELD a EMPTY Lcom/boehmod/blockfront/ai;
+	FIELD aG minX I
+	FIELD aH minY I
+	FIELD aI minZ I
+	FIELD aJ maxX I
+	FIELD aK maxY I
+	FIELD aL maxZ I
+	METHOD a setCorners (IIIIII)Lcom/boehmod/blockfront/ah;
+	METHOD a set (Lcom/boehmod/blockfront/ai;)Lcom/boehmod/blockfront/ah;
+	METHOD b setBounds (IIIIII)Lcom/boehmod/blockfront/ah;
+	METHOD b copyFrom (Lcom/boehmod/blockfront/ai;)Lcom/boehmod/blockfront/ah;
+	METHOD m minY ()I
+	METHOD n maxY ()I

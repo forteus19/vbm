@@ -1,1 +1,11 @@
-CLASS com/boehmod/blockfront/unnamed/BF_354 com/boehmod/blockfront/client/render/geo/gun/StickersGunGeoPart
+CLASS com/boehmod/blockfront/ni com/boehmod/blockfront/client/render/geo/gun/StickersGunGeoPart
+	FIELD fd DEBUG_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD fe DEBUG_CLEAR_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD i stickerTextures Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
+	METHOD a method_6036 (I)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a getStickerTexture (Lcom/boehmod/bflib/cloud/common/item/types/CloudItemSticker;)Lnet/minecraft/resources/ResourceLocation;
+	METHOD a renderSticker (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/resources/ResourceLocation;Lorg/joml/Vector3f;Lorg/joml/Vector3f;Lorg/joml/Vector3f;Lorg/joml/Vector3f;III)V
+	METHOD a shouldSkipRendering (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/gui/GuiGraphics;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;ZIIIFFF)Z
+	METHOD a renderBoneOverride (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lcom/boehmod/blockfront/Ew;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/mojang/blaze3d/vertex/VertexConsumer;ZFIII)Z
+	METHOD a renderCustomParts (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/item/ItemStack;Lorg/apache/commons/lang3/mutable/MutableInt;Lcom/boehmod/blockfront/Fv;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/ln;)Z
+	METHOD a renderBoneEffect (Lnet/minecraft/client/Minecraft;Lcom/mojang/blaze3d/vertex/PoseStack;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemDisplayContext;Lcom/boehmod/blockfront/Ew;FFFF)V

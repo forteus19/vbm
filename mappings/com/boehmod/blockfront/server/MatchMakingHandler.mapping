@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/Kb com/boehmod/blockfront/server/MatchMakingHandler
+	FIELD Ta ticksSinceRefresh I
+	FIELD c serverManager Lcom/boehmod/blockfront/Kg;
+	FIELD l regionKeys Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	FIELD m featuredMaps Lit/unimi/dsi/fastutil/objects/ObjectSet;
+	FIELD ol dirty Z
+	FIELD om wasVerified Z
+	FIELD on active Z
+	FIELD p restartCountdowns Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+	METHOD a setRegionKeys (Ljava/util/Collection;)V
+	METHOD b setFeaturedMaps (Ljava/util/Collection;)V
+	METHOD b reschedulePlayer (Ljava/util/UUID;Ljava/util/UUID;)V
+	METHOD b handleLobbyTransferResult (Ljava/util/UUID;Z)V
+	METHOD b assignPlayerToMatch (Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)Z
+	METHOD c requestLobbyTransfer (Lcom/boehmod/blockfront/yk;Lcom/boehmod/blockfront/yk;)Z
+	METHOD c findGameByRoster (Ljava/util/UUID;)Lcom/boehmod/blockfront/yk;
+	METHOD d isMatchMakingRegion (Lcom/boehmod/blockfront/yk;)Z
+	METHOD e isFeaturedMap (Lcom/boehmod/blockfront/yk;)Z
+	METHOD h scheduleRestarts (Ljava/util/Set;)V
+	METHOD jS getOn ()Z
+	METHOD lX tick ()V
+	METHOD lY requestRefresh ()V
+	METHOD lZ sendGameStatus ()V
+	METHOD ma tickRestarts ()V
+	CLASS 1 1

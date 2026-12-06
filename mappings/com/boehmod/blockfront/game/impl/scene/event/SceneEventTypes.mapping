@@ -1,0 +1,10 @@
+CLASS com/boehmod/blockfront/Jm com/boehmod/blockfront/game/impl/scene/event/SceneEventTypes
+	FIELD aB TYPE_INT B
+	FIELD aC TYPE_FLOAT B
+	FIELD aD TYPE_BOOL B
+	FIELD fC ACTOR_EVENT_NAMES Ljava/util/List;
+	FIELD fD CAMERA_EVENT_NAMES Ljava/util/List;
+	METHOD a getEventProperties (Lcom/boehmod/blockfront/Jl;)Ljava/util/List;
+	METHOD a setEventProperty (Lcom/boehmod/blockfront/Jl;Ljava/lang/String;F)Lcom/boehmod/blockfront/Jl;
+	METHOD a createEvent (Ljava/lang/String;ILnet/minecraft/world/phys/Vec3;)Lcom/boehmod/blockfront/Jl;
+	METHOD a lambda_addLookProperties (Ljava/util/List;Lcom/boehmod/blockfront/Jl$m;)V

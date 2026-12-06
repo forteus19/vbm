@@ -1,2 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1434 com/boehmod/blockfront/common/item/MapEffectCreatorWandItem
-	CLASS BF_1435 Mode
+CLASS com/boehmod/blockfront/Em com/boehmod/blockfront/common/item/MapEffectCreatorWandItem
+	FIELD fk REACH_DISTANCE D
+	FIELD fl ROUNDING_FACTOR D
+	CLASS a EditorAction
+	CLASS b EditorActions
+		METHOD a getCurrentAction ()Lcom/boehmod/blockfront/Em$a;
+		METHOD a openTemplatePicker (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/phys/Vec3;)V
+		METHOD a getTargetPos (Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/phys/Vec3;
+		METHOD a method_7924 (Lnet/minecraft/world/phys/Vec3;Ljava/lang/String;)V
+		METHOD as cycleAction (Lnet/minecraft/client/Minecraft;)V
+		METHOD b openEffectTypePicker (Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/phys/Vec3;)V
+		METHOD b method_7927 (Lnet/minecraft/world/phys/Vec3;Ljava/lang/String;)V
+		METHOD e openCreateScreen (Ljava/lang/String;Lnet/minecraft/world/phys/Vec3;)V
+		METHOD f performAction (Lnet/minecraft/world/entity/player/Player;)V
+		METHOD g roundCoordinate (D)D
+		METHOD j method_7925 (Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+		METHOD x method_7930 (Ljava/lang/String;)Ljava/lang/String;
+		METHOD y method_7931 (Ljava/lang/String;)Ljava/lang/String;

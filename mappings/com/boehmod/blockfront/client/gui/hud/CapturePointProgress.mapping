@@ -1,0 +1,21 @@
+CLASS com/boehmod/blockfront/ev com/boehmod/blockfront/client/gui/hud/CapturePointProgress
+	FIELD b capturePoint Lcom/boehmod/blockfront/yF;
+	FIELD bh PROGRESS_TEXTURE Lnet/minecraft/resources/ResourceLocation;
+	FIELD bq captured Z
+	FIELD hA WIDTH I
+	FIELD hB HEIGHT I
+	FIELD hC ANCHOR_Y I
+	FIELD hD LABEL_Y I
+	FIELD hE TRACK_X I
+	FIELD hF TRACK_Y I
+	FIELD hG TRACK_WIDTH I
+	FIELD hH TRACK_HEIGHT I
+	FIELD hI BAR_X I
+	FIELD hJ BAR_Y I
+	FIELD hK BAR_WIDTH I
+	FIELD hL BAR_HEIGHT I
+	FIELD ho PROGRESS_MARGIN F
+	FIELD k progressBarTexture Lcom/boehmod/blockfront/pT;
+	FIELD s captureLabel Lcom/boehmod/blockfront/qb;
+	METHOD a setCapturePoint (Lcom/boehmod/blockfront/yF;Lnet/minecraft/network/chat/Component;Lnet/minecraft/resources/ResourceLocation;Z)V
+	METHOD v getProgress ()F

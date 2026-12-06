@@ -1,4 +1,8 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1063 com/boehmod/blockfront/server/BFServer
-	METHOD method_4550 init (Lcom/boehmod/blockfront/unnamed/BF_27;Lnet/neoforged/fml/event/lifecycle/FMLDedicatedServerSetupEvent;)V
+CLASS com/boehmod/blockfront/JW com/boehmod/blockfront/server/BFServer
+	FIELD iB MATCH_LEVELS_PACK_ID Lnet/minecraft/resources/ResourceLocation;
+	FIELD qQ MATCH_LEVELS_PACK_TITLE Lnet/minecraft/network/chat/Component;
+	METHOD a init (Lcom/boehmod/blockfront/a;Lnet/neoforged/fml/event/lifecycle/FMLDedicatedServerSetupEvent;)V
 		ARG 0 bf
 		ARG 1 event
+	METHOD a addPackFinders (Lnet/neoforged/neoforge/event/AddPackFindersEvent;)V
+	METHOD b lambda$init (Lcom/boehmod/blockfront/Kg;)V

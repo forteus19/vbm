@@ -1,0 +1,27 @@
+CLASS com/boehmod/blockfront/rh com/boehmod/blockfront/client/motion/PlayerAnimationState
+	FIELD A recoilModelDistance Lcom/boehmod/blockfront/re;
+	FIELD B weaponSwayX Lcom/boehmod/blockfront/re;
+	FIELD C weaponSwayY Lcom/boehmod/blockfront/re;
+	FIELD D weaponSwayZ Lcom/boehmod/blockfront/re;
+	FIELD aq mainHandLastRenderNanos J
+	FIELD ar offHandLastRenderNanos J
+	FIELD g scopeZoom Lcom/boehmod/blockfront/re;
+	FIELD h reloading Lcom/boehmod/blockfront/re;
+	FIELD i lookSway Lcom/boehmod/blockfront/re;
+	FIELD j sprintPose Lcom/boehmod/blockfront/re;
+	FIELD k wallTilt Lcom/boehmod/blockfront/re;
+	FIELD l bipod Lcom/boehmod/blockfront/re;
+	FIELD m inspecting Lcom/boehmod/blockfront/re;
+	FIELD n reloadBob Lcom/boehmod/blockfront/re;
+	FIELD o fusePulse Lcom/boehmod/blockfront/re;
+	FIELD p equipPose Lcom/boehmod/blockfront/re;
+	FIELD q walkBob Lcom/boehmod/blockfront/re;
+	FIELD r sprintBob Lcom/boehmod/blockfront/re;
+	FIELD s vehicleBob Lcom/boehmod/blockfront/re;
+	FIELD t radioHold Lcom/boehmod/blockfront/re;
+	FIELD u inGameFade Lcom/boehmod/blockfront/re;
+	FIELD v scopeSwayPitch Lcom/boehmod/blockfront/re;
+	FIELD w scopeSwayYaw Lcom/boehmod/blockfront/re;
+	FIELD x recoilKick Lcom/boehmod/blockfront/re;
+	FIELD y recoilCameraPitch Lcom/boehmod/blockfront/re;
+	FIELD z recoilModelPitch Lcom/boehmod/blockfront/re;

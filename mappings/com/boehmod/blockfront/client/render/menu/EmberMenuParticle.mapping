@@ -1,0 +1,25 @@
+CLASS com/boehmod/blockfront/dM com/boehmod/blockfront/client/render/menu/EmberMenuParticle
+	FIELD A opacity F
+	FIELD a EMBER_COLORS Lit/unimi/dsi/fastutil/ints/IntList;
+	FIELD fP rotation F
+	FIELD fW x F
+	FIELD fX y F
+	FIELD gd field_11297 F
+	FIELD ge field_11298 F
+	FIELD gf field_11299 F
+	FIELD gg RISE_SPEED F
+	FIELD gg phaseOffset I
+	FIELD gh FADE_SPEED F
+	FIELD gh color I
+	FIELD gi field_11302 F
+	FIELD gj field_11303 F
+	FIELD gk prevX F
+	FIELD gl prevY F
+	FIELD gm renderX F
+	FIELD gn renderY F
+	METHOD B method_10683 ()D
+	METHOD C method_10684 ()D
+	METHOD D method_10685 ()D
+	METHOD a getType ()Lcom/boehmod/blockfront/dO$a;
+	METHOD a createComponent ()Lcom/boehmod/blockfront/px;
+	METHOD a shouldRemove (F)Z

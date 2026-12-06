@@ -1,0 +1,32 @@
+CLASS com/boehmod/blockfront/hb com/boehmod/blockfront/client/gui/menu/social/SocialFriends
+	FIELD f collapsedTabs Ljava/util/Set;
+	FIELD h parentScreen Lnet/minecraft/client/gui/screens/Screen;
+	FIELD if RAIL_BRIGADE_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ig REQUESTS_FRIENDS_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ih REQUESTS_CLANS_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD ii REQUESTS_FRIEND_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD oC refreshCounter I
+	FIELD q contentColumn Lcom/boehmod/blockfront/pK;
+	FIELD qj clanRefreshIntervalTicks I
+	FIELD qk dropdownWidth I
+	FIELD ql dropdownHeight I
+	FIELD vt rowHeight F
+	FIELD vu rowScale F
+	METHOD a addFriendRequestRow (Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;)V
+	METHOD a createInviteRow (Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;Lcom/boehmod/blockfront/ha;)Lcom/boehmod/blockfront/ji;
+	METHOD a openFriendRequestProfile (Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;Lcom/boehmod/blockfront/qB;)V
+	METHOD a toggleTab (Lcom/boehmod/blockfront/hb$a;)V
+	METHOD a addSection (Lcom/boehmod/blockfront/hb$a;Lnet/minecraft/network/chat/Component;Ljava/lang/Runnable;[Lnet/minecraft/network/chat/Component;)V
+	METHOD a createPlayerRow (Ljava/util/UUID;Lcom/boehmod/blockfront/ha;)Lcom/boehmod/blockfront/ji;
+	METHOD a openPlayerDropdown (Ljava/util/UUID;Lcom/boehmod/blockfront/ji;Lcom/boehmod/blockfront/ha;Lcom/boehmod/blockfront/qB;)V
+	METHOD aV rebuildSections ()V
+	METHOD b addBrigadeInviteRow (Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;)V
+	METHOD b openBrigadeInviteScreen (Lcom/boehmod/bflib/cloud/common/invite/StandingInvite;Lcom/boehmod/blockfront/qB;)V
+	METHOD b addFriendRows (Ljava/util/Set;)V
+	METHOD c buildFriendsRows (Ljava/util/Set;)V
+	METHOD cN refreshClanPeriodically ()V
+	METHOD d buildOfflineRows (Ljava/util/Set;)V
+	METHOD f buildFriendRequestRows (Ljava/util/List;)V
+	METHOD g buildBrigadeInviteRows (Ljava/util/List;)V
+	METHOD h buildBrigadeMemberRows (Ljava/util/List;)V
+	CLASS a SocialTab

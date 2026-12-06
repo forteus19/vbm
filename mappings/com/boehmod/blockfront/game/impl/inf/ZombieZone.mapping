@@ -1,14 +1,18 @@
-CLASS com/boehmod/blockfront/unnamed/BF_887 com/boehmod/blockfront/game/impl/inf/ZombieZone
-	FIELD field_3558 spawns Ljava/util/List;
-	FIELD field_3559 active Z
-	FIELD field_3560 id Ljava/lang/String;
-	FIELD field_7511 CODEC Lcom/mojang/serialization/Codec;
+CLASS com/boehmod/blockfront/Ct com/boehmod/blockfront/game/impl/inf/ZombieZone
+	FIELD aF active Z
+	FIELD am CODEC Lcom/mojang/serialization/Codec;
+	FIELD dP spawns Ljava/util/List;
+	METHOD S isActive ()Z
+	METHOD a getRandomSpawn ()Lcom/boehmod/blockfront/Cs;
+	METHOD a method_6625 (Lcom/boehmod/blockfront/Ct;)Ljava/lang/String;
+	METHOD a method_6626 (Lcom/boehmod/blockfront/Ct;)Ljava/util/List;
+	METHOD a method_6627 (Ljava/lang/String;Ljava/util/List;)Lcom/boehmod/blockfront/Ct;
+	METHOD bQ getSpawns ()Ljava/util/List;
+	METHOD bl getId ()Ljava/lang/String;
+	METHOD c read (Lio/netty/buffer/ByteBuf;)V
+	METHOD d method_6628 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+	METHOD kJ setInactive ()V
+	METHOD s setActive (Z)V
+		ARG 1 active
 	METHOD <init> (Ljava/lang/String;)V
 		ARG 1 id
-	METHOD method_3689 getId ()Ljava/lang/String;
-	METHOD method_3690 getSpawns ()Ljava/util/List;
-	METHOD method_3691 setActive (Z)V
-		ARG 1 active
-	METHOD method_3692 getRandomSpawn ()Lcom/boehmod/blockfront/unnamed/BF_886;
-	METHOD method_3693 isActive ()Z
-	METHOD method_3694 setInactive ()V

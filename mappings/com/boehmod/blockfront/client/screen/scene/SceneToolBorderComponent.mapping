@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/fd com/boehmod/blockfront/client/screen/scene/SceneToolBorderComponent
+	FIELD m TOOL_BORDER_COLOR Lcom/boehmod/blockfront/qM;

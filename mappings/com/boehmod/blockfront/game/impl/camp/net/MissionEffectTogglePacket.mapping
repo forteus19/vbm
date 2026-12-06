@@ -1,0 +1,8 @@
+CLASS com/boehmod/blockfront/Ir com/boehmod/blockfront/game/impl/camp/net/MissionEffectTogglePacket
+	FIELD be TYPE Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;
+	FIELD bh STREAM_CODEC Lnet/minecraft/network/codec/StreamCodec;
+	FIELD jf effectId Ljava/lang/String;
+	FIELD nt enabled Z
+	METHOD ci getHZ ()Ljava/lang/String;
+	METHOD g write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD jm getOJ ()Z

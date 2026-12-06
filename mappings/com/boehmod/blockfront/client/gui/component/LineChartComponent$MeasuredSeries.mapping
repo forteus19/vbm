@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/Fo com/boehmod/blockfront/client/gui/component/LineChartComponent$MeasuredSeries
+	FIELD NF argb I
+	FIELD aP startPos Lnet/minecraft/world/phys/Vec3;
+	FIELD aQ endPos Lnet/minecraft/world/phys/Vec3;
+	FIELD acZ labelWidth F
+	FIELD ada axisMax F
+	FIELD adb axisStep F
+	FIELD c item Lnet/minecraft/core/Holder;
+	METHOD Z getAK ()Lnet/minecraft/world/phys/Vec3;
+	METHOD a read (Lnet/minecraft/network/RegistryFriendlyByteBuf;)Lcom/boehmod/blockfront/Fo;
+	METHOD b write (Lnet/minecraft/network/RegistryFriendlyByteBuf;)V
+	METHOD c getItem ()Lnet/minecraft/core/Holder;
+	METHOD eA getAxisMax ()F
+	METHOD eB getAxisStep ()F
+	METHOD s getLH ()I
+	METHOD y getAJ ()Lnet/minecraft/world/phys/Vec3;

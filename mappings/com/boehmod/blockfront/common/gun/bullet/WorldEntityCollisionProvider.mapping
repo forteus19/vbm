@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/Jw com/boehmod/blockfront/common/gun/bullet/WorldEntityCollisionProvider
+	FIELD RZ timestamp I
+	FIELD afz damageMultiplier F
+	FIELD b level Lnet/minecraft/world/level/Level;
+	METHOD a getCollisionEntry (Lcom/boehmod/blockfront/sw;ILnet/minecraft/world/entity/LivingEntity;)Lcom/boehmod/blockfront/Jt;
+	METHOD a collectCollisions (Lcom/boehmod/blockfront/sw;Lnet/minecraft/world/phys/AABB;Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/List;

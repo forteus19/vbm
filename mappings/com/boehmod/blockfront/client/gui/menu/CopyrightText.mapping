@@ -1,0 +1,15 @@
+CLASS com/boehmod/blockfront/hn com/boehmod/blockfront/client/gui/menu/CopyrightText
+	FIELD aJ DISCLAIMER Ljava/lang/String;
+	FIELD ax copyrightColor Lcom/boehmod/blockfront/qM;
+	FIELD ay disclaimerColor Lcom/boehmod/blockfront/qM;
+	FIELD iA MC_LEFT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD iB COPYRIGHT_RIGHT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD iy YEAR_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD iz COPYRIGHT_LEFT_LABEL Lnet/minecraft/network/chat/Component;
+	FIELD qq CURRENT_YEAR I
+	FIELD qr field_12669 I
+	FIELD xp field_12670 F
+	FIELD xq field_12671 F
+	FIELD xr field_12672 F
+	FIELD xs field_12673 F
+	FIELD xt field_12674 F

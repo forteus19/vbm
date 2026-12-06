@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/mk com/boehmod/blockfront/client/render/model/VehicleMeshCache
+	FIELD E meshes Ljava/util/Map;
+	FIELD N tickCount J
+	FIELD wh field_1770 I
+	METHOD a get (Lcom/boehmod/blockfront/mh;)Lcom/boehmod/blockfront/mg;
+	METHOD a put (Lcom/boehmod/blockfront/mh;Lcom/mojang/blaze3d/vertex/VertexBuffer;)V
+	METHOD q clear ()V

@@ -1,1 +1,7 @@
-CLASS com/boehmod/blockfront/unnamed/BF_947 com/boehmod/blockfront/common/gun/bullet/EntityBulletHit
+CLASS com/boehmod/blockfront/Fq com/boehmod/blockfront/common/gun/bullet/EntityBulletHit
+	FIELD a entitySnapshot Lcom/boehmod/blockfront/Jt;
+	FIELD aR intersection Lnet/minecraft/world/phys/Vec3;
+	FIELD fM distanceSqr D
+	METHOD a entitySnapshot ()Lcom/boehmod/blockfront/Jt;
+	METHOD aV distanceSqr ()D
+	METHOD aa intersection ()Lnet/minecraft/world/phys/Vec3;

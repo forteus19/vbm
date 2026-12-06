@@ -1,2 +1,6 @@
-CLASS com/boehmod/blockfront/unnamed/BF_315 com/boehmod/blockfront/client/particle/FallingSnowParticle
-	CLASS BF_316 Provider
+CLASS com/boehmod/blockfront/kz com/boehmod/blockfront/client/particle/FallingSnowParticle
+	FIELD LQ field_7057 F
+	METHOD a getRenderMode ()Lcom/boehmod/blockfront/lh;
+	CLASS a Provider
+		FIELD j sprites Lnet/minecraft/client/particle/SpriteSet;
+		METHOD a createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;

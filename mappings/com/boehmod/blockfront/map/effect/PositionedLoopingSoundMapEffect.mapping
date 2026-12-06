@@ -1,8 +1,9 @@
-CLASS com/boehmod/blockfront/unnamed/BF_1181 com/boehmod/blockfront/map/effect/PositionedLoopingSoundMapEffect
-	FIELD field_6715 soundInstance Lcom/boehmod/blockfront/unnamed/BF_1171;
-	FIELD field_6716 sound Ljava/util/function/Supplier;
-	FIELD field_6717 pitch F
-	FIELD field_6718 volume F
-	FIELD field_7499 CODEC Lcom/mojang/serialization/MapCodec;
-	METHOD <init> (Ljava/util/function/Supplier;Lnet/minecraft/world/phys/Vec3;)V
-		ARG 1 sound
+CLASS com/boehmod/blockfront/cR com/boehmod/blockfront/map/effect/PositionedLoopingSoundMapEffect
+	FIELD a soundInstance Lcom/boehmod/blockfront/oL;
+	METHOD a onActivated (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD a getInfoLines (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;Ljava/util/List;)V
+	METHOD a onStop (Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/RandomSource;)V
+	METHOD b onDeactivated (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;)V
+	METHOD b updateClientActive (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/k;Lnet/minecraft/util/RandomSource;Lcom/boehmod/blockfront/yk;Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/client/multiplayer/ClientLevel;F)V
+	METHOD b playSound (Lnet/minecraft/client/Minecraft;Lcom/boehmod/blockfront/yk;)V
+	METHOD v stopSound (Lnet/minecraft/client/Minecraft;)V
