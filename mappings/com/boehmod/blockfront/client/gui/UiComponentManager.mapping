@@ -1,10 +1,13 @@
 CLASS com/boehmod/blockfront/unnamed/BF_1864 com/boehmod/blockfront/client/gui/UiComponentManager
-	FIELD field_14052 activeInterpolations Ljava/util/List;
+	FIELD field_14052 activeInterpolators Ljava/util/List;
 	FIELD field_14055 componentGraphics Lcom/boehmod/blockfront/unnamed/BF_1858;
 	FIELD field_14056 root Lcom/boehmod/blockfront/unnamed/BF_1871;
 	FIELD field_14057 vanillaTooltips Z
 	FIELD field_14063 prevNanos J
 	METHOD method_11677 getRoot ()Lcom/boehmod/blockfront/unnamed/BF_1871;
+	METHOD method_11681 cancelInterpolators (Lcom/boehmod/blockfront/unnamed/BF_1856;Lcom/boehmod/blockfront/unnamed/BF_1852$BF_1855;)V
+		ARG 1 component
+		ARG 2 interpolatorTarget
 	METHOD method_11684 render (Lnet/minecraft/client/gui/GuiGraphics;DD)V
 		ARG 1 guiGraphics
 		ARG 2 mouseX

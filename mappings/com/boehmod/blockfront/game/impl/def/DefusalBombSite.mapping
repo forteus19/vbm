@@ -1,0 +1,16 @@
+CLASS com/boehmod/blockfront/unnamed/BF_1993 com/boehmod/blockfront/game/impl/def/DefusalBombSite
+	FIELD field_14972 box Lnet/minecraft/world/phys/AABB;
+	FIELD field_14973 name Ljava/lang/String;
+	METHOD <init> (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 buf
+	METHOD <init> (Ljava/lang/String;Lnet/minecraft/world/phys/AABB;)V
+		ARG 1 name
+		ARG 2 box
+	METHOD method_12299 setBox (Lnet/minecraft/world/phys/AABB;)V
+		ARG 1 box
+	METHOD method_12300 write (Lio/netty/buffer/ByteBuf;)V
+		ARG 1 buf
+	METHOD method_12301 getBox ()Lnet/minecraft/world/phys/AABB;
+	METHOD method_12302 isWithinBox (Lnet/minecraft/world/entity/Entity;)Z
+		ARG 1 entity
+	METHOD method_12303 getBoxCenter ()Lnet/minecraft/world/phys/Vec3;

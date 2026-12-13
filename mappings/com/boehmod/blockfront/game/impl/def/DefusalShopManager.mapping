@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/unnamed/BF_1998 com/boehmod/blockfront/game/impl/def/DefusalShopManager
+	METHOD method_12431 reset ()V

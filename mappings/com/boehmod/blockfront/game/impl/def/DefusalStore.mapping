@@ -1,0 +1,12 @@
+CLASS com/boehmod/blockfront/unnamed/BF_2021 com/boehmod/blockfront/game/impl/def/DefusalStore
+	FIELD field_15160 EMPTY Lcom/boehmod/blockfront/unnamed/BF_2021;
+	FIELD field_15161 CODEC Lcom/mojang/serialization/Codec;
+	FIELD field_15162 INSTANCES Ljava/util/Map;
+	METHOD method_12531 get (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_2021;
+		ARG 0 key
+	METHOD method_12532 register (Lnet/minecraft/resources/ResourceLocation;Lcom/boehmod/blockfront/unnamed/BF_2021;)V
+		ARG 0 resourceLocation
+		ARG 1 defusalStore
+	METHOD method_12537 clearInstances ()V
+	CLASS BF_2022 Tier
+		FIELD field_15166 CODEC Lcom/mojang/serialization/Codec;

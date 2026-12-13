@@ -1,0 +1,7 @@
+CLASS com/boehmod/blockfront/unnamed/BF_2003 com/boehmod/blockfront/game/impl/def/DefusalConfig
+	FIELD field_15086 DEFAULT Lcom/boehmod/blockfront/unnamed/BF_2003;
+	CLASS BF_2004 Combat
+	CLASS BF_2005 Economy
+	CLASS BF_2006 Grenades
+	CLASS BF_2007 Match
+	CLASS BF_2008 Timers

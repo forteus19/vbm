@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/unnamed/BF_1994 com/boehmod/blockfront/game/impl/def/DefusalGame
+	FIELD field_14975 bombManager Lcom/boehmod/blockfront/unnamed/BF_1995;
+	FIELD field_14976 shopManager Lcom/boehmod/blockfront/unnamed/BF_1998;
+	FIELD field_14978 roundEndReason Lcom/boehmod/blockfront/unnamed/BF_2002;
+	FIELD field_14988 command Lcom/boehmod/blockfront/unnamed/BF_462;
+	METHOD method_12310 getDefusalConfig ()Lcom/boehmod/blockfront/unnamed/BF_2003;

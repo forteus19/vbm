@@ -1,4 +1,6 @@
 CLASS com/boehmod/blockfront/unnamed/BF_185 com/boehmod/blockfront/client/screen/BFOverlayScreen
+	FIELD field_14199 uiManager Lcom/boehmod/blockfront/unnamed/BF_1864;
+	FIELD field_14200 parent Lnet/minecraft/client/gui/screens/Screen;
 	METHOD <init> (Lnet/minecraft/client/gui/screens/Screen;Lnet/minecraft/network/chat/Component;)V
 		ARG 1 parentScreen
 		ARG 2 title

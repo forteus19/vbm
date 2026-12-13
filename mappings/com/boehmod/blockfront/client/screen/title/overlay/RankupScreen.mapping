@@ -1,2 +1,3 @@
 CLASS com/boehmod/blockfront/unnamed/BF_188 com/boehmod/blockfront/client/screen/title/overlay/RankupScreen
 	FIELD field_1072 newRank Z
+	FIELD field_11980 newSkillRank Lcom/boehmod/bflib/cloud/common/player/SkillRank;

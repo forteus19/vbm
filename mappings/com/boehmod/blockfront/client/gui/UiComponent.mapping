@@ -45,6 +45,9 @@ CLASS com/boehmod/blockfront/unnamed/BF_1856 com/boehmod/blockfront/client/gui/U
 		ARG 1 parent
 	METHOD method_11508 removeChild (Lcom/boehmod/blockfront/unnamed/BF_1856;)V
 		ARG 1 child
+	METHOD method_11509 interpolator (Lcom/boehmod/blockfront/unnamed/BF_1865;F)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 interpolation
+		ARG 2 value
 	METHOD method_11510 renderAddon (Lcom/boehmod/blockfront/unnamed/BF_1886;)Lcom/boehmod/blockfront/unnamed/BF_1856;
 		ARG 1 addon
 	METHOD method_11511 removeRenderAddon (Lcom/boehmod/blockfront/unnamed/BF_1886;)V
@@ -67,6 +70,9 @@ CLASS com/boehmod/blockfront/unnamed/BF_1856 com/boehmod/blockfront/client/gui/U
 	METHOD method_11519 warnConstraintCycle (Lcom/boehmod/blockfront/unnamed/BF_1952;)V
 		ARG 1 property
 	METHOD method_11520 layout (Lcom/boehmod/blockfront/unnamed/BF_1952;Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1856;
+		ARG 1 property
+		ARG 2 layout
+	METHOD method_11521 setLayout (Lcom/boehmod/blockfront/unnamed/BF_1952;Lcom/boehmod/blockfront/unnamed/BF_1934;)V
 		ARG 1 property
 		ARG 2 layout
 	METHOD method_11523 name (Ljava/lang/String;)Lcom/boehmod/blockfront/unnamed/BF_1856;
@@ -159,6 +165,8 @@ CLASS com/boehmod/blockfront/unnamed/BF_1856 com/boehmod/blockfront/client/gui/U
 	METHOD method_11596 handleMouseDragged (Lcom/boehmod/blockfront/unnamed/BF_1889;)V
 		ARG 1 event
 	METHOD method_11597 noCursor ()Lcom/boehmod/blockfront/unnamed/BF_1856;
+	METHOD method_11600 drawAbove (Lcom/boehmod/blockfront/unnamed/BF_1858;)V
+		ARG 1 graphics
 	METHOD method_11601 render (Lcom/boehmod/blockfront/unnamed/BF_1858;)V
 		ARG 1 graphics
 	METHOD method_11602 getNarrationMessage ()Lnet/minecraft/network/chat/Component;

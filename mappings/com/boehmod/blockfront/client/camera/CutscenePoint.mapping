@@ -1,5 +1,5 @@
 CLASS com/boehmod/blockfront/unnamed/BF_596 com/boehmod/blockfront/client/camera/CutscenePoint
-	FIELD field_2481 interpolationType Lcom/boehmod/blockfront/unnamed/BF_600;
+	FIELD field_2481 interpolation Lcom/boehmod/blockfront/unnamed/BF_600;
 	FIELD field_2482 startRelativeMode Lcom/boehmod/blockfront/unnamed/BF_602;
 	FIELD field_2483 start Lcom/boehmod/blockfront/unnamed/BF_692;
 	FIELD field_2484 instructions Ljava/util/List;
@@ -15,7 +15,7 @@ CLASS com/boehmod/blockfront/unnamed/BF_596 com/boehmod/blockfront/client/camera
 	METHOD method_2146 getFadeToDuration ()F
 	METHOD method_2147 getDurationSeconds ()F
 	METHOD method_2149 getFOV ()I
-	METHOD method_2150 getInterpolationType ()Lcom/boehmod/blockfront/unnamed/BF_600;
+	METHOD method_2150 getInterpolation ()Lcom/boehmod/blockfront/unnamed/BF_600;
 	METHOD method_2151 getStart ()Lcom/boehmod/blockfront/unnamed/BF_692;
 	METHOD method_2152 startRoll (F)Lcom/boehmod/blockfront/unnamed/BF_596;
 		ARG 1 startRoll
@@ -23,8 +23,8 @@ CLASS com/boehmod/blockfront/unnamed/BF_596 com/boehmod/blockfront/client/camera
 		ARG 1 fov
 	METHOD method_2156 textElement (Lcom/boehmod/blockfront/unnamed/BF_554;)Lcom/boehmod/blockfront/unnamed/BF_596;
 		ARG 1 textElement
-	METHOD method_2157 interpolationType (Lcom/boehmod/blockfront/unnamed/BF_600;)Lcom/boehmod/blockfront/unnamed/BF_596;
-		ARG 1 interpolationType
+	METHOD method_2157 interpolation (Lcom/boehmod/blockfront/unnamed/BF_600;)Lcom/boehmod/blockfront/unnamed/BF_596;
+		ARG 1 interpolation
 	METHOD method_2158 startRelativeMode (Lcom/boehmod/blockfront/unnamed/BF_602;)Lcom/boehmod/blockfront/unnamed/BF_596;
 		ARG 1 startRelativeMode
 	METHOD method_2159 start (Lcom/boehmod/blockfront/unnamed/BF_692;)Lcom/boehmod/blockfront/unnamed/BF_596;

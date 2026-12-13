@@ -1,0 +1,33 @@
+CLASS com/boehmod/blockfront/unnamed/BF_1852 com/boehmod/blockfront/client/gui/UiInterpolator
+	FIELD field_13953 fromOpacity F
+	FIELD field_13954 toOpacity F
+	FIELD field_13955 target Lcom/boehmod/blockfront/unnamed/BF_1852$BF_1855;
+	FIELD field_13956 interpolation Lcom/boehmod/blockfront/unnamed/BF_1865;
+	FIELD field_13957 fromLayout Lcom/boehmod/blockfront/unnamed/BF_1934;
+	FIELD field_13958 toLayout Lcom/boehmod/blockfront/unnamed/BF_1934;
+	FIELD field_13959 component Lcom/boehmod/blockfront/unnamed/BF_1856;
+	FIELD field_13961 fromColor Lcom/boehmod/blockfront/unnamed/BF_1911;
+	FIELD field_13962 toColor Lcom/boehmod/blockfront/unnamed/BF_1911;
+	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1856;Lcom/boehmod/blockfront/unnamed/BF_1852$BF_1855;Lcom/boehmod/blockfront/unnamed/BF_1865;FFLjava/lang/Runnable;)V
+		ARG 1 component
+		ARG 2 target
+		ARG 3 interpolation
+	METHOD method_11482 ofOpacity (Lcom/boehmod/blockfront/unnamed/BF_1856;FLcom/boehmod/blockfront/unnamed/BF_1865;FFLjava/lang/Runnable;)Lcom/boehmod/blockfront/unnamed/BF_1852;
+		ARG 0 component
+		ARG 1 opacity
+		ARG 2 interpolation
+	METHOD method_11483 ofColor (Lcom/boehmod/blockfront/unnamed/BF_1856;Lcom/boehmod/blockfront/unnamed/BF_1911;Lcom/boehmod/blockfront/unnamed/BF_1865;FFLjava/lang/Runnable;)Lcom/boehmod/blockfront/unnamed/BF_1852;
+		ARG 0 component
+		ARG 1 color
+		ARG 2 interpolation
+	METHOD method_11484 ofLayout (Lcom/boehmod/blockfront/unnamed/BF_1856;Lcom/boehmod/blockfront/unnamed/BF_1952;Lcom/boehmod/blockfront/unnamed/BF_1934;Lcom/boehmod/blockfront/unnamed/BF_1865;FFLjava/lang/Runnable;)Lcom/boehmod/blockfront/unnamed/BF_1852;
+		ARG 0 component
+		ARG 1 layoutProperty
+		ARG 2 layout
+		ARG 3 interpolation
+	METHOD method_11488 setToEnd ()V
+	CLASS BF_1853 LayoutImpl
+	CLASS BF_1854 ColorImpl
+	CLASS BF_1855 Target
+		METHOD method_11492 of (Lcom/boehmod/blockfront/unnamed/BF_1952;)Lcom/boehmod/blockfront/unnamed/BF_1852$BF_1855;
+			ARG 0 property

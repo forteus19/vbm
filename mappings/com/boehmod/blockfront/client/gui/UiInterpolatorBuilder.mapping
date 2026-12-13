@@ -1,0 +1,36 @@
+CLASS com/boehmod/blockfront/unnamed/BF_1863 com/boehmod/blockfront/client/gui/UiInterpolatorBuilder
+	FIELD field_14040 opacity F
+	FIELD field_14041 value F
+	FIELD field_14042 interpolation Lcom/boehmod/blockfront/unnamed/BF_1865;
+	FIELD field_14043 layouts [Lcom/boehmod/blockfront/unnamed/BF_1934;
+	FIELD field_14044 component Lcom/boehmod/blockfront/unnamed/BF_1856;
+	FIELD field_14046 color Lcom/boehmod/blockfront/unnamed/BF_1911;
+	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1856;Lcom/boehmod/blockfront/unnamed/BF_1865;F)V
+		ARG 1 component
+		ARG 2 interpolation
+		ARG 3 value
+	METHOD method_11663 x (F)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 px
+	METHOD method_11664 color (Lcom/boehmod/blockfront/unnamed/BF_1911;)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 color
+	METHOD method_11665 color (Lcom/boehmod/blockfront/unnamed/BF_1915;)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 target
+	METHOD method_11666 x (Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 layout
+	METHOD method_11667 layout (Lcom/boehmod/blockfront/unnamed/BF_1952;Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 property
+		ARG 2 layout
+	METHOD method_11669 y (F)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 px
+	METHOD method_11670 y (Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 layout
+	METHOD method_11671 width (F)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 px
+	METHOD method_11672 width (Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 layout
+	METHOD method_11673 height (F)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 px
+	METHOD method_11674 height (Lcom/boehmod/blockfront/unnamed/BF_1934;)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 layout
+	METHOD method_11675 opacity (F)Lcom/boehmod/blockfront/unnamed/BF_1863;
+		ARG 1 opacity

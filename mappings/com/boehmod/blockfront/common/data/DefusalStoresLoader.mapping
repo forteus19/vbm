@@ -1,0 +1,2 @@
+CLASS com/boehmod/blockfront/unnamed/BF_1990 com/boehmod/blockfront/common/data/DefusalStoresLoader
+	METHOD method_12253 bootstrap ()V

@@ -6,6 +6,21 @@ CLASS com/boehmod/blockfront/unnamed/BF_497 com/boehmod/blockfront/cloud/client/
 	FIELD field_2152 VERIFY_COMMAND Lnet/minecraft/network/chat/Component;
 	FIELD field_2153 DISCORD_TITLE Lnet/minecraft/network/chat/Component;
 	FIELD field_2154 DISCORD_MESSAGE Lnet/minecraft/network/chat/Component;
+	METHOD method_11473 triggerNewSkillRank (Lcom/boehmod/bflib/cloud/packet/common/PacketTriggerNewSkillRank;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection
+	METHOD method_12224 mmMatchReady (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMMatchReady;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection
+	METHOD method_12225 mmMatchReadyUpdate (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMMatchReadyUpdate;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection
+	METHOD method_12226 mmReconnectState (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMReconnectState;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection
+	METHOD method_12227 mmSearchResumed (Lcom/boehmod/bflib/cloud/packet/common/mm/PacketMMSearchResumed;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection
 	METHOD method_1785 chatMessageFromCloud (Lcom/boehmod/bflib/cloud/packet/common/PacketChatMessageFromCloud;Lcom/boehmod/bflib/cloud/connection/Connection;)V
 		ARG 0 packet
 		ARG 1 connection
@@ -70,3 +85,5 @@ CLASS com/boehmod/blockfront/unnamed/BF_497 com/boehmod/blockfront/cloud/client/
 		ARG 0 packet
 		ARG 1 connection
 	METHOD method_9982 notificationUpdate (Lcom/boehmod/bflib/cloud/packet/common/PacketNotificationUpdate;Lcom/boehmod/bflib/cloud/connection/Connection;)V
+		ARG 0 packet
+		ARG 1 connection

@@ -1,0 +1,6 @@
+CLASS com/boehmod/blockfront/unnamed/BF_1865 com/boehmod/blockfront/util/math/Interpolation
+	METHOD apply (F)F
+		ARG 1 t
+	METHOD power (FI)F
+		ARG 0 t
+		ARG 1 power

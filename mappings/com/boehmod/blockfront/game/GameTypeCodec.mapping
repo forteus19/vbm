@@ -1,6 +1,6 @@
 CLASS com/boehmod/blockfront/unnamed/BF_1265 com/boehmod/blockfront/game/GameTypeCodec
 	FIELD field_7443 KEY_MAP Ljava/util/Map;
-	FIELD field_7444 CODEC Lcom/mojang/serialization/Codec;
+	FIELD field_7444 BASE_CODEC Lcom/mojang/serialization/Codec;
 	METHOD method_6505 key ()Ljava/lang/String;
 	METHOD method_6506 (Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
 		ARG 0 key
@@ -22,3 +22,7 @@ CLASS com/boehmod/blockfront/unnamed/BF_1265 com/boehmod/blockfront/game/GameTyp
 		FIELD field_9073 CODEC Lcom/mojang/serialization/MapCodec;
 	CLASS BF_1510 OffensiveObjective
 		FIELD field_9078 CODEC Lcom/mojang/serialization/Codec;
+	CLASS BF_2015 BombSite
+		FIELD field_15140 CODEC Lcom/mojang/serialization/Codec;
+	CLASS BF_2016 Defusal
+		FIELD field_15143 CODEC Lcom/mojang/serialization/MapCodec;

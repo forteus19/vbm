@@ -1,0 +1,5 @@
+CLASS com/boehmod/blockfront/unnamed/BF_1995 com/boehmod/blockfront/game/impl/def/DefusalBombManager
+	FIELD field_15022 game Lcom/boehmod/blockfront/unnamed/BF_1994;
+	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_1994;)V
+		ARG 1 game
+	METHOD method_12377 reset ()V

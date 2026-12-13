@@ -10,6 +10,8 @@ CLASS com/boehmod/blockfront/unnamed/BF_878 com/boehmod/blockfront/game/impl/inf
 	FIELD field_3536 numInfectedToSpawn I
 	METHOD method_3634 getZone (Ljava/lang/String;)Ljava/util/Optional;
 		ARG 1 id
+	METHOD method_3638 filterAvailablePlayers (Ljava/util/Set;)Ljava/util/Set;
+		ARG 1 players
 	METHOD method_3640 relocateVendor (Lnet/minecraft/server/level/ServerLevel;Lcom/boehmod/blockfront/unnamed/BF_692;)V
 		ARG 1 level
 		ARG 2 pose
@@ -17,3 +19,5 @@ CLASS com/boehmod/blockfront/unnamed/BF_878 com/boehmod/blockfront/game/impl/inf
 		ARG 1 level
 		ARG 2 players
 	METHOD method_3648 refreshShopItems ()V
+	METHOD method_8415 isPlayerUnavailable (Ljava/util/UUID;)Z
+		ARG 1 uu9id
