@@ -178,10 +178,6 @@ CLASS com/boehmod/blockfront/unnamed/BF_682 com/boehmod/blockfront/game/Abstract
 	METHOD method_8400 tickSpectator (Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/common/player/b;)V
 		ARG 1 player
 		ARG 2 playerData
-	METHOD method_8402 addSpectator (Lcom/boehmod/blockfront/unnamed/BF_445;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V
-		ARG 1 manager
-		ARG 2 level
-		ARG 3 player
 	METHOD method_8404 removeSpectator (Lcom/boehmod/blockfront/unnamed/BF_445;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V
 		ARG 1 manager
 		ARG 2 level

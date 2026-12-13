@@ -33,10 +33,6 @@ CLASS com/boehmod/blockfront/unnamed/BF_445 com/boehmod/blockfront/common/BFAbst
 		ARG 3 level
 		ARG 4 player
 		ARG 5 uuid
-	METHOD method_1556 assignPlayerToGame (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/unnamed/BF_677;)Z
-		ARG 1 level
-		ARG 2 player
-		ARG 3 game
 	METHOD method_1558 getAvailableGames (Lcom/boehmod/blockfront/unnamed/BF_925;Lcom/boehmod/blockfront/unnamed/BF_677;)Ljava/util/List;
 		ARG 1 gameEntry
 		ARG 2 game
@@ -95,8 +91,4 @@ CLASS com/boehmod/blockfront/unnamed/BF_445 com/boehmod/blockfront/common/BFAbst
 		ARG 1 game
 	METHOD method_7164 removeGame (Lcom/boehmod/blockfront/unnamed/BF_677;)V
 		ARG 1 game
-	METHOD method_8380 assignSpectatorToGame (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lcom/boehmod/blockfront/unnamed/BF_677;)Z
-		ARG 1 level
-		ARG 2 player
-		ARG 3 game
 	METHOD method_9231 getBatchedStatManager ()Lcom/boehmod/blockfront/unnamed/BF_1591;

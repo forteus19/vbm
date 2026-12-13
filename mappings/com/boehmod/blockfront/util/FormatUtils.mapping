@@ -7,8 +7,6 @@ CLASS com/boehmod/blockfront/unnamed/BF_409 com/boehmod/blockfront/util/FormatUt
 		ARG 0 font
 		ARG 1 text
 		ARG 2 maxWidth
-	METHOD method_1450 proseStrings (Ljava/util/List;)Ljava/lang/String;
-		ARG 0 strings
 	METHOD method_1451 convertFormatting (Ljava/lang/String;)Ljava/lang/String;
 		ARG 0 text
 	METHOD method_1452 (Ljava/lang/String;)Ljava/lang/String;

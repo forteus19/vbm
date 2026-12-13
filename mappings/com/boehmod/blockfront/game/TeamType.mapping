@@ -26,7 +26,6 @@ CLASS com/boehmod/blockfront/unnamed/BF_929 com/boehmod/blockfront/game/TeamType
 	METHOD method_3893 getRandomLoadout (ZLjava/util/function/Predicate;)Ljava/util/Optional;
 		ARG 1 checkBotFriendly
 		ARG 2 predicate
-	METHOD method_3894 getId ()I
 	METHOD method_3896 (Lorg/apache/commons/lang3/tuple/Pair;)Z
 		ARG 0 pair
 	METHOD method_3897 getLoadouts ()Ljava/util/Map;

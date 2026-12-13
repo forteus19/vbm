@@ -1,5 +1,4 @@
 CLASS com/boehmod/blockfront/unnamed/BF_1861 com/boehmod/blockfront/client/sound/UiSounds
-	METHOD method_11651 sideMenuClose ()V
 	METHOD method_11652 play (Lnet/minecraft/sounds/SoundEvent;F)V
 		ARG 0 soundEvent
 		ARG 1 pitch
