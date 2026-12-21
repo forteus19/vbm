@@ -35,12 +35,6 @@ CLASS com/boehmod/blockfront/unnamed/BF_677 com/boehmod/blockfront/game/Abstract
 	FIELD field_8111 REBALANCE_NOTIFICATION Lnet/minecraft/network/chat/Component;
 	FIELD field_8113 envVersion I
 	FIELD field_9058 CONCLUDED_MESSAGE Lnet/minecraft/network/chat/Component;
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_445;)V
-		ARG 1 manager
-	METHOD <init> (Lcom/boehmod/blockfront/unnamed/BF_445;Ljava/lang/String;Ljava/lang/String;)V
-		ARG 1 manager
-		ARG 2 type
-		ARG 3 typeDisplayName
 	METHOD compareTo (Ljava/lang/Object;)I
 		ARG 1 other
 	METHOD equals (Ljava/lang/Object;)Z
